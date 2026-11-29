@@ -3,11 +3,13 @@
   "sources": {
     "google_scholar": {
       "profile_id": "qb_dl6AAAAAJ",
-      "snapshot_at": "2026-11-26T22:10:01.000Z"
+      "snapshot_at": "2026-11-26T22:10:01.000Z",
+      "last_profile_check_at": "2026-11-29T18:12:03.000Z"
     },
     "researchgate": {
       "source_sheet_url": "https://docs.google.com/spreadsheets/d/1EzhlDMjJzBeuTbsL7mfTNqHBRWi-SPBzSjyTr-a3bzA/edit?usp=sharing",
-      "backlog_reviewed_on": "2026-11-27"
+      "backlog_reviewed_on": "2026-11-27",
+      "last_batch_reviewed_on": "2026-11-29"
     }
   },
   "model": {
@@ -29251,7 +29253,7 @@
         "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15993444050702760686,6853660955860687698",
         "authors": "E Bogomolov, A Eliseeva, T Galimzyanov, E Glukhov, A Shapkin, ...",
         "publication_summary": "arXiv preprint arXiv:2406.11612, 2024",
-        "reported_citation_count": 81,
+        "reported_citation_count": 82,
         "capture_status": "matched"
       }
     },
@@ -56735,7 +56737,7 @@
         "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1820434812356595826,16306603803809119627",
         "authors": "A Sergeyuk*, Y Golubev*, T Bryksin, I Ahmed",
         "publication_summary": "[IST] Information and Software Technology 178, 107610, 2025",
-        "reported_citation_count": 248,
+        "reported_citation_count": 251,
         "capture_status": "matched"
       }
     },
@@ -57755,7 +57757,20 @@
         ],
         "scholar_clusters": []
       },
-      "related_versions": []
+      "related_versions": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "Software-Engineering-as-an-Artifact: From Engines to Systems That Build Themselves",
+          "publication_summary": "J Frattini, R Feldt, P Lenberg - arXiv preprint arXiv:2611.30247, 2026 - arxiv.org",
+          "result_type": null,
+          "resource_urls": [
+            "https://arxiv.org/pdf/2611.30247"
+          ],
+          "result_ids": [
+            "cZYH969Ta_oJ"
+          ]
+        }
+      }
     },
     {
       "id": "doi:10.1007/s10100-026-01046-6",
@@ -57776,7 +57791,20 @@
         "arxiv": [],
         "scholar_clusters": []
       },
-      "related_versions": []
+      "related_versions": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "Ranking of EU member states based on sectoral adoption of artificial intelligence",
+          "publication_summary": "Z Bánhidi, I Dobos, G Lülök - Central European Journal of Operations …, 2026 - Springer",
+          "result_type": null,
+          "resource_urls": [
+            "https://link.springer.com/content/pdf/10.1007/s10100-026-01046-6.pdf"
+          ],
+          "result_ids": [
+            "HmMURNLxBtkJ"
+          ]
+        }
+      }
     },
     {
       "id": "arxiv:2611.33218",
@@ -57799,7 +57827,20 @@
         ],
         "scholar_clusters": []
       },
-      "related_versions": []
+      "related_versions": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "Demystifying Real-world LLM Service Freeloading",
+          "publication_summary": "X Hou, S Wang, W Pan, Y Zhao, H Wang - arXiv preprint arXiv:2611.33218, 2026 - arxiv.org",
+          "result_type": null,
+          "resource_urls": [
+            "https://arxiv.org/pdf/2611.33218"
+          ],
+          "result_ids": [
+            "3GUKET0UAjkJ"
+          ]
+        }
+      }
     },
     {
       "id": "doi:10.1145/3540250.3558954",
@@ -58531,6 +58572,95 @@
         "scholar_clusters": []
       },
       "related_versions": []
+    },
+    {
+      "id": "cluster:5727118273964008600",
+      "title": "Orthros: Phase-Aware Heterogeneous Attention for Efficient Transformers",
+      "authors": [
+        "Yuhong Chou",
+        "Zehao Liu",
+        "Yuqi Pan",
+        "Qian Liu",
+        "Xianwei Chen",
+        "Zhongzhu Zhou",
+        "Jibin Wu"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint",
+      "url": "https://arxiv.org/abs/2610.13735",
+      "alternate_titles": [],
+      "identifiers": {
+        "doi": [
+          "10.48550/arXiv.2610.13735"
+        ],
+        "arxiv": [
+          "2610.13735"
+        ],
+        "scholar_clusters": [
+          "5727118273964008600"
+        ]
+      },
+      "metadata": {
+        "google_scholar": {
+          "title": "Orthros: Phase-Aware Heterogeneous Attention for Efficient Transformers",
+          "publication_summary": "Y Chou, Z Liu, Y Pan, Q Liu, X Chen, Z Zhou… - arXiv preprint arXiv …, 2026 - arxiv.org",
+          "result_type": null,
+          "resource_urls": [
+            "https://arxiv.org/pdf/2610.13735"
+          ],
+          "result_ids": [
+            "mORFArrPek8J"
+          ]
+        }
+      }
+    },
+    {
+      "id": "doi:10.1016/j.infsof.2026.108408",
+      "title": "How developers experience debugging unfamiliar codebases with code tours generated and evaluated by local LLMs",
+      "authors": [
+        "Martin Balfroid",
+        "Julien Albert",
+        "Dzenatan Aliti",
+        "Xavier Devroey",
+        "Benoît Vanderose"
+      ],
+      "year": 2026,
+      "venue": "Information and Software Technology",
+      "url": "https://doi.org/10.1016/j.infsof.2026.108408",
+      "alternate_titles": [
+        "How Developers Experience Debugging Unfamiliar Codebases with Code Tours Generated and Evaluated by Local LLMs"
+      ],
+      "identifiers": {
+        "doi": [
+          "10.1016/j.infsof.2026.108408"
+        ],
+        "arxiv": [
+          "2607.26987"
+        ],
+        "scholar_clusters": []
+      }
+    },
+    {
+      "id": "doi:10.1007/978-3-032-45954-1_13",
+      "title": "Understanding AI Assistance in Professional Software Engineering: An Interview Study of Development Practices and Workflows",
+      "authors": [
+        "Mihaela Yurieva Hristova",
+        "Rocio Gala Scaramuzza",
+        "Catalina-Elena Popovici",
+        "Paolo Burelli",
+        "Paolo Tell"
+      ],
+      "year": 2026,
+      "venue": "Product-Focused Software Process Improvement",
+      "url": "https://doi.org/10.1007/978-3-032-45954-1_13",
+      "alternate_titles": [],
+      "identifiers": {
+        "doi": [
+          "10.1007/978-3-032-45954-1_13"
+        ],
+        "arxiv": [],
+        "scholar_clusters": []
+      }
     }
   ],
   "citations": [
@@ -65870,19 +66000,19 @@
       "id": "citation:64facd2a6990f5dc6ddf034727a777798de3b6a8243bcccffcd502b0447700da",
       "citing_work_id": "arxiv:2611.30247",
       "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
-      "source": "researchgate"
+      "source": "google_scholar"
     },
     {
       "id": "citation:b609d01e5175e201c46985e7c24ce7617591f2117c1b57539fa4ff4c865c2533",
       "citing_work_id": "doi:10.1007/s10100-026-01046-6",
       "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
-      "source": "researchgate"
+      "source": "google_scholar"
     },
     {
       "id": "citation:c300cce83ade80fa46098520dd2b4ad73b10cda1172935cf20e34cf4dbb6ac18",
       "citing_work_id": "arxiv:2611.33218",
       "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
-      "source": "researchgate"
+      "source": "google_scholar"
     },
     {
       "id": "citation:33b787a49d27e4aa6ad60cd01e0841ccaa9b5d16ae8df666aeea292ac67b1c44",
@@ -66080,6 +66210,24 @@
       "id": "citation:127214ffe550101505922188b5476543ecc814495d88377d057eca902610be25",
       "citing_work_id": "doi:10.66660/ghyn.v1i10.11",
       "cited_work_id": "doi:10.1145/3524842.3528477",
+      "source": "researchgate"
+    },
+    {
+      "id": "citation:c3b4c0c9f511fa0be5b3b7a405f7e29b1a08ce36bd6a5fee95aba6da15c47159",
+      "citing_work_id": "cluster:5727118273964008600",
+      "cited_work_id": "cluster:15993444050702760686",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:ad89374d9178cc705ebc1be78e1705e06f274867dd848d6aa4dafb13a4379ff2",
+      "citing_work_id": "doi:10.1016/j.infsof.2026.108408",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "source": "researchgate"
+    },
+    {
+      "id": "citation:e7d7d66adbc4d15c8c2b446a6d02c9de2f1c5c202bf624d551c806c1dc4557af",
+      "citing_work_id": "doi:10.1007/978-3-032-45954-1_13",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
       "source": "researchgate"
     }
   ],
@@ -97901,7 +98049,7 @@
       "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
       "raw_title": "Software-Engineering-as-an-Artifact: From Engines to Systems That Build Themselves",
       "backlog_row_id": 21,
-      "disposition": "accepted",
+      "disposition": "ignored",
       "citing_work_id": "arxiv:2611.30247",
       "source_url": "https://arxiv.org/abs/2611.30247",
       "evidence": {
@@ -97910,7 +98058,8 @@
         "locator": "PDF page 5"
       },
       "notes": null,
-      "citation_id": "citation:64facd2a6990f5dc6ddf034727a777798de3b6a8243bcccffcd502b0447700da"
+      "reason_code": "promoted_to_scholar",
+      "related_citation_id": "citation:64facd2a6990f5dc6ddf034727a777798de3b6a8243bcccffcd502b0447700da"
     },
     {
       "id": "researchgate:backlog-2026-11-27:22",
@@ -97919,7 +98068,7 @@
       "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
       "raw_title": "Ranking of EU member states based on sectoral adoption of artificial intelligence",
       "backlog_row_id": 22,
-      "disposition": "accepted",
+      "disposition": "ignored",
       "citing_work_id": "doi:10.1007/s10100-026-01046-6",
       "source_url": "https://link.springer.com/article/10.1007/s10100-026-01046-6",
       "evidence": {
@@ -97928,7 +98077,8 @@
         "locator": "PDF page 23"
       },
       "notes": null,
-      "citation_id": "citation:b609d01e5175e201c46985e7c24ce7617591f2117c1b57539fa4ff4c865c2533"
+      "reason_code": "promoted_to_scholar",
+      "related_citation_id": "citation:b609d01e5175e201c46985e7c24ce7617591f2117c1b57539fa4ff4c865c2533"
     },
     {
       "id": "researchgate:backlog-2026-11-27:23",
@@ -97937,7 +98087,7 @@
       "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
       "raw_title": "Demystifying Real-world LLM Service Freeloading",
       "backlog_row_id": 23,
-      "disposition": "accepted",
+      "disposition": "ignored",
       "citing_work_id": "arxiv:2611.33218",
       "source_url": "https://arxiv.org/abs/2611.33218",
       "evidence": {
@@ -97946,7 +98096,8 @@
         "locator": "PDF page 16"
       },
       "notes": null,
-      "citation_id": "citation:c300cce83ade80fa46098520dd2b4ad73b10cda1172935cf20e34cf4dbb6ac18"
+      "reason_code": "promoted_to_scholar",
+      "related_citation_id": "citation:c300cce83ade80fa46098520dd2b4ad73b10cda1172935cf20e34cf4dbb6ac18"
     },
     {
       "id": "researchgate:backlog-2026-11-27:24",
@@ -98627,6 +98778,149 @@
       "reason": "Reference 35 cites Stack Trace Deduplication. The reported DapStep link was rejected.",
       "evidence": {
         "url": "https://link.springer.com/article/10.1007/s10586-026-06200-y#CR35"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:isC4tDSrTZIC:mORFArrPek8J",
+      "source": "google_scholar",
+      "observed_at": "2026-11-29T18:12:07.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "cluster:5727118273964008600",
+      "cited_work_id": "cluster:15993444050702760686",
+      "raw_title": "Orthros: Phase-Aware Heterogeneous Attention for Efficient Transformers",
+      "source_record": {
+        "result_id": "mORFArrPek8J",
+        "cluster_id": "5727118273964008600",
+        "rank": 50,
+        "url": "https://arxiv.org/abs/2610.13735",
+        "title": "Orthros: Phase-Aware Heterogeneous Attention for Efficient Transformers",
+        "authors": [
+          "Y Chou",
+          "Z Liu",
+          "Y Pan",
+          "Q Liu",
+          "X Chen",
+          "Z Zhou"
+        ],
+        "publication_summary": "Y Chou, Z Liu, Y Pan, Q Liu, X Chen, Z Zhou… - arXiv preprint arXiv …, 2026 - arxiv.org",
+        "type": ""
+      },
+      "citation_id": "citation:c3b4c0c9f511fa0be5b3b7a405f7e29b1a08ce36bd6a5fee95aba6da15c47159",
+      "evidence": {
+        "url": "https://arxiv.org/html/2610.13735v1"
+      }
+    },
+    {
+      "id": "researchgate:weekly-2026-11-29:2",
+      "source": "researchgate",
+      "reviewed_on": "2026-11-29",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "How Developers Experience Debugging Unfamiliar Codebases with Code Tours Generated and Evaluated by Local LLMs",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.1016/j.infsof.2026.108408",
+      "citation_id": "citation:ad89374d9178cc705ebc1be78e1705e06f274867dd848d6aa4dafb13a4379ff2",
+      "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0950584926003976#preview-section-references",
+      "evidence": {
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950584926003976#preview-section-references",
+        "locator": "ScienceDirect journal pre-proof bibliography"
+      }
+    },
+    {
+      "id": "researchgate:weekly-2026-11-29:3",
+      "source": "researchgate",
+      "reviewed_on": "2026-11-29",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "Understanding AI Assistance in Professional Software Engineering: An Interview Study of Development Practices and Workflows",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.1007/978-3-032-45954-1_13",
+      "citation_id": "citation:e7d7d66adbc4d15c8c2b446a6d02c9de2f1c5c202bf624d551c806c1dc4557af",
+      "source_url": "https://link.springer.com/chapter/10.1007/978-3-032-45954-1_13#ref-CR24",
+      "evidence": {
+        "url": "https://link.springer.com/chapter/10.1007/978-3-032-45954-1_13#ref-CR24",
+        "locator": "Springer proceedings chapter, reference 24"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:TFP_iSt0sucC:3GUKET0UAjkJ",
+      "source": "google_scholar",
+      "observed_at": "2026-11-29T18:12:15.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "arxiv:2611.33218",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "Demystifying Real-world LLM Service Freeloading",
+      "source_record": {
+        "result_id": "3GUKET0UAjkJ",
+        "cluster_id": null,
+        "rank": 91,
+        "url": "https://arxiv.org/abs/2611.33218",
+        "title": "Demystifying Real-world LLM Service Freeloading",
+        "authors": [
+          "X Hou",
+          "S Wang",
+          "W Pan",
+          "Y Zhao",
+          "H Wang"
+        ],
+        "publication_summary": "X Hou, S Wang, W Pan, Y Zhao, H Wang - arXiv preprint arXiv:2611.33218, 2026 - arxiv.org",
+        "type": ""
+      },
+      "citation_id": "citation:c300cce83ade80fa46098520dd2b4ad73b10cda1172935cf20e34cf4dbb6ac18",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/2611.33218#page=16"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:TFP_iSt0sucC:HmMURNLxBtkJ",
+      "source": "google_scholar",
+      "observed_at": "2026-11-29T18:12:15.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.1007/s10100-026-01046-6",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "Ranking of EU member states based on sectoral adoption of artificial intelligence",
+      "source_record": {
+        "result_id": "HmMURNLxBtkJ",
+        "cluster_id": null,
+        "rank": 92,
+        "url": "https://link.springer.com/article/10.1007/s10100-026-01046-6",
+        "title": "Ranking of EU member states based on sectoral adoption of artificial intelligence",
+        "authors": [
+          "Z Bánhidi",
+          "I Dobos",
+          "G Lülök"
+        ],
+        "publication_summary": "Z Bánhidi, I Dobos, G Lülök - Central European Journal of Operations …, 2026 - Springer",
+        "type": ""
+      },
+      "citation_id": "citation:b609d01e5175e201c46985e7c24ce7617591f2117c1b57539fa4ff4c865c2533",
+      "evidence": {
+        "url": "https://doi.org/10.1007/s10100-026-01046-6"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:TFP_iSt0sucC:cZYH969Ta_oJ",
+      "source": "google_scholar",
+      "observed_at": "2026-11-29T18:12:28.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "arxiv:2611.30247",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "Software-Engineering-as-an-Artifact: From Engines to Systems That Build Themselves",
+      "source_record": {
+        "result_id": "cZYH969Ta_oJ",
+        "cluster_id": null,
+        "rank": 146,
+        "url": "https://arxiv.org/abs/2611.30247",
+        "title": "Software-Engineering-as-an-Artifact: From Engines to Systems That Build Themselves",
+        "authors": [
+          "J Frattini",
+          "R Feldt",
+          "P Lenberg"
+        ],
+        "publication_summary": "J Frattini, R Feldt, P Lenberg - arXiv preprint arXiv:2611.30247, 2026 - arxiv.org",
+        "type": ""
+      },
+      "citation_id": "citation:64facd2a6990f5dc6ddf034727a777798de3b6a8243bcccffcd502b0447700da",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/2611.30247#page=5"
       }
     }
   ]
