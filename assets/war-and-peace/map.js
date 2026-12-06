@@ -4,6 +4,8 @@ const portraits = JSON.parse(document.getElementById('portrait-data')?.textConte
 
 const $ = id => document.getElementById(id);
 const graph = window.warAndPeaceGraph ?? JSON.parse($('graph-data').textContent);
+const language = document.documentElement.lang || 'ru';
+const translate = text => graph.ui?.[text] ?? text;
 const scene = $('scene');
 const types = {
   service: '#5c7849', support: '#a64e77', conflict: '#36373d', misc: '#8c9198',
@@ -13,10 +15,10 @@ const relationNames = graph.relationLabels;
 const connectionOrder = Object.keys(relationNames);
 const familyOrder = ['spouse', 'parent', 'grandparent', 'sibling', 'child', 'grandchild',
   'aunt_uncle', 'cousin', 'niece_nephew'];
-const pluralRules = new Intl.PluralRules('ru');
+const pluralRules = new Intl.PluralRules(language);
 const nodes = new Map(graph.nodes.map(node => [node.id, node]));
 const categoryNodes = new Map(graph.categories.map(category => [category.name, { ...category, id: category.name }]));
-const catalog = [...nodes.values()].sort((a, b) => a.name.localeCompare(b.name, 'ru'));
+const catalog = [...nodes.values()].sort((a, b) => a.name.localeCompare(b.name, language));
 const edgesById = new Map(graph.edges.map(edge => [edge.id, edge]));
 const adjacent = new Map(catalog.map(node => [node.id, []]));
 for (const edge of graph.edges) {
@@ -37,7 +39,9 @@ const html = (tag, content, className) => {
   return el;
 };
 const normalize = value => value.toLowerCase().replaceAll('ё', 'е').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
-const searchNames = new Map(catalog.map(node => [node.id, normalize([node.name, ...(node.aliases ?? [])].join(' '))]));
+const searchNames = new Map(catalog.map(node => [
+  node.id, normalize([node.name, ...(node.aliases ?? []), ...(node.searchAliases ?? [])].join(' ')),
+]));
 const other = (edge, id) => edge.source === id ? edge.target : edge.source;
 const initial = new URLSearchParams(location.hash.slice(1)).get('character');
 let selected = nodes.has(initial) ? initial : 'p210';
@@ -117,13 +121,13 @@ function colorFilter(id, heading, allLabel, options, change) {
 }
 
 const categoryOptions = [...categoryNodes.values()];
-const catalogFilter = colorFilter('category', 'Категория в поиске', 'Все категории', categoryOptions, renderCatalog);
-const relationFilter = colorFilter('relation', 'Тип связи', 'Все связи', Object.entries(relationNames)
+const catalogFilter = colorFilter('category', translate('Категория в поиске'), translate('Все категории'), categoryOptions, renderCatalog);
+const relationFilter = colorFilter('relation', translate('Тип связи'), translate('Все связи'), Object.entries(relationNames)
   .map(([id, name]) => ({ id, name, color: types[id] })), () => { renderDetails(); renderScene(); });
 
 function personLabel(node) {
-  return [node.name, node.profile?.historicity === 'historical' && 'Историческое лицо',
-    node.crossed && 'Умирает в романе'].filter(Boolean).join(' · ');
+  return [node.name, node.profile?.historicity === 'historical' && translate('Историческое лицо'),
+    node.crossed && translate('Умирает в романе')].filter(Boolean).join(' · ');
 }
 
 function nodeButton(node, caption) {
@@ -134,12 +138,12 @@ function nodeButton(node, caption) {
   appendName(name, node);
   if (node.profile?.historicity === 'historical') {
     const mark = html('span', ' 🪶', 'historical-mark');
-    mark.setAttribute('aria-label', 'Историческое лицо');
+    mark.setAttribute('aria-label', translate('Историческое лицо'));
     name.append(mark);
   }
   if (node.crossed) {
     const mark = html('span', ' 💀', 'death-mark');
-    mark.setAttribute('aria-label', 'Умирает в романе');
+    mark.setAttribute('aria-label', translate('Умирает в романе'));
     name.append(mark);
   }
   if (caption) name.append(html('small', caption));
@@ -162,7 +166,7 @@ function renderCatalog() {
   for (const button of buttons) {
     if (button.dataset.node === selected) button.setAttribute('aria-current', 'true');
   }
-  $('results').textContent = matches.length ? `Найдено ${matches.length}` : 'Ничего не найдено';
+  $('results').textContent = matches.length ? translate('Найдено {count}').replace('{count}', matches.length) : translate('Ничего не найдено');
   $('catalogList').replaceChildren(...buttons);
 }
 
@@ -187,14 +191,14 @@ function renderDetails() {
   const panel = $('details');
   panel.scrollTop = 0;
   if (!profileOpen) {
-    panel.replaceChildren(html('p', 'Выберите персонажа на карте или в списке.', 'muted'));
+    panel.replaceChildren(html('p', translate('Выберите персонажа на карте или в списке.'), 'muted'));
     return;
   }
   const node = nodes.get(selected);
   const heading = html('h2');
   appendName(heading, node);
   panel.replaceChildren(heading);
-  appendConnections(panel, 'Связи', connections());
+  appendConnections(panel, translate('Связи'), connections());
 }
 
 function sourceLink(label, address) {
@@ -219,19 +223,19 @@ function renderProfile(node, expanded = false) {
   }
   card.append(heading, categoryList);
   const status = {
-    historical: 'Историческое лицо',
-    fictional: 'Вымышленный персонаж',
-  }[profile?.historicity] ?? 'Историчность не установлена';
+    historical: translate('Историческое лицо'),
+    fictional: translate('Вымышленный персонаж'),
+  }[profile?.historicity] ?? translate('Историчность не установлена');
   const statusLine = html('p', status, `profile-status ${profile?.historicity ?? 'unknown'}`);
   if (profile?.historicity === 'historical') {
     const icon = html('span', '🪶 ', 'status-icon');
     icon.setAttribute('aria-hidden', 'true');
     statusLine.prepend(icon);
-    if (profile.wikipedia) statusLine.append(' — ', sourceLink('Википедия', profile.wikipedia));
+    if (profile.wikipedia) statusLine.append(' — ', sourceLink(translate('Википедия'), profile.wikipedia));
   }
   card.append(statusLine);
   if (node.crossed) {
-    const death = html('p', 'Умирает в романе', 'profile-status profile-death');
+    const death = html('p', translate('Умирает в романе'), 'profile-status profile-death');
     const icon = html('span', '💀 ', 'status-icon');
     icon.setAttribute('aria-hidden', 'true');
     death.prepend(icon);
@@ -243,14 +247,14 @@ function renderProfile(node, expanded = false) {
     image.alt = personLabel(node);
     image.src = portraits[node.id] ?? profile.portrait.path;
     const caption = html('figcaption');
-    caption.append(sourceLink('Источник изображения', profile.portrait.source));
+    caption.append(sourceLink(translate('Источник изображения'), profile.portrait.source));
     figure.append(image, caption);
     card.append(figure);
   }
   if (profile?.description) card.append(html('p', profile.description, 'profile-description'));
   if (profile?.reviewNote) card.append(html('p', profile.reviewNote, 'profile-description'));
   if (!expanded) {
-    const more = html('button', 'Подробные описания связей', 'connection-button');
+    const more = html('button', translate('Подробные описания связей'), 'connection-button');
     more.type = 'button';
     more.setAttribute('aria-haspopup', 'dialog');
     more.addEventListener('click', () => openConnectionDialog(selected, popup.getBoundingClientRect()));
@@ -272,7 +276,7 @@ function compareConnections(id, first, second) {
   }
   return connectionOrder.indexOf(first.kind) - connectionOrder.indexOf(second.kind) ||
     familyRank(first) - familyRank(second) ||
-    nodes.get(other(first, id)).name.localeCompare(nodes.get(other(second, id)).name, 'ru');
+    nodes.get(other(first, id)).name.localeCompare(nodes.get(other(second, id)).name, language);
 }
 
 function openConnectionDialog(id, origin) {
@@ -282,11 +286,11 @@ function openConnectionDialog(id, origin) {
   const rows = $('connectionRows');
   const dialog = $('connectionDialog');
   const wasOpen = dialog.open;
-  $('connectionTitle').textContent = 'Окружение';
-  $('connectionCount').textContent = `Связи · ${edges.length}`;
+  $('connectionTitle').textContent = translate('Окружение');
+  $('connectionCount').textContent = `${translate('Связи')} · ${edges.length}`;
   const anchorCard = renderProfile(node, true);
   connectionCardColor(anchorCard, node);
-  const mapButton = html('button', 'Показать на карте', 'connection-button');
+  const mapButton = html('button', translate('Показать на карте'), 'connection-button');
   mapButton.type = 'button';
   mapButton.addEventListener('click', () => {
     dialog.close();
@@ -299,7 +303,7 @@ function openConnectionDialog(id, origin) {
   rows.replaceChildren();
   rows.classList.toggle('is-empty', !edges.length);
   dialog.classList.toggle('is-empty', !edges.length);
-  if (!edges.length) rows.append(html('p', 'У этого персонажа нет личных связей на карте.', 'empty-connections'));
+  if (!edges.length) rows.append(html('p', translate('У этого персонажа нет личных связей на карте.'), 'empty-connections'));
   for (const kind of connectionOrder) {
     const groupEdges = edges.filter(edge => edge.kind === kind).sort((a, b) => compareConnections(id, a, b));
     if (!groupEdges.length) continue;
@@ -433,7 +437,7 @@ function appendConnections(panel, heading, edges) {
     const item = html('li');
     item.append(nodeButton(nodes.get(other(edge, selected)), caption));
     if (edge.note) item.append(html('p', edge.note, 'note muted'));
-    if (edge.review) item.append(html('p', `На сверку. ${edge.review}`, 'note review-note'));
+    if (edge.review) item.append(html('p', `${translate('На сверку.')} ${edge.review}`, 'note review-note'));
     list.append(item);
   }
   panel.append(list);
@@ -640,7 +644,7 @@ function drawMapZones() {
     layer.append(svg('rect', { class: `map-region ${zone.id}`, x: inset, y: zone.top,
       width: width - 2 * inset, height: zone.bottom - zone.top, rx: 14 }));
     layer.append(svg('text', { class: 'map-region-title', x: width / 2, y: zone.titleY,
-      'text-anchor': 'middle', 'dominant-baseline': 'central' }, zone.title.toLocaleUpperCase('ru')));
+      'text-anchor': 'middle', 'dominant-baseline': 'central' }, zone.title.toLocaleUpperCase(language)));
   }
   for (const y of graph.layout.guideRows) {
     layer.append(svg('line', { class: 'map-guide', x1: inset + 9, x2: width - inset - 9, y1: y, y2: y }));
@@ -661,8 +665,10 @@ function renderScene() {
   scene.replaceChildren(...parts);
   const people = catalog.length;
   const links = edges.length;
-  const peopleWord = { one: 'персонаж', few: 'персонажа', many: 'персонажей' };
-  const linksWord = { one: 'связь', few: 'связи', many: 'связей' };
+  const peopleWord = language === 'en' ? { one: 'character', other: 'characters' }
+    : { one: 'персонаж', few: 'персонажа', many: 'персонажей' };
+  const linksWord = language === 'en' ? { one: 'relationship', other: 'relationships' }
+    : { one: 'связь', few: 'связи', many: 'связей' };
   const totals = `${people} ${peopleWord[pluralRules.select(people)]} · ${links} ${linksWord[pluralRules.select(links)]}`;
   for (const id of ['totals', 'compactTotals']) {
     if ($(id).textContent !== totals) $(id).textContent = totals;
@@ -777,8 +783,8 @@ function expandMap(expanded) {
     }
   }
   fullscreenButton.setAttribute('aria-pressed', String(expanded));
-  fullscreenButton.querySelector('.desktop-only').textContent = expanded ? 'Свернуть карту' : 'Открыть на весь экран';
-  fullscreenButton.querySelector('.compact-only').textContent = expanded ? 'Свернуть карту' : 'На весь экран';
+  fullscreenButton.querySelector('.desktop-only').textContent = expanded ? translate('Свернуть карту') : translate('Открыть на весь экран');
+  fullscreenButton.querySelector('.compact-only').textContent = expanded ? translate('Свернуть карту') : translate('На весь экран');
   fullscreenButton.focus({ preventScroll: true });
 }
 fullscreenButton.addEventListener('click', () => {

@@ -9,13 +9,34 @@ author_profile: true
 
 {% include base_path %}
 
-<p style="color:#8a0000;"><i>Внимание: на схеме есть спойлеры к роману!</i></p>
+<div class="war-page-controls">
+  <p><i data-war-copy="ru">Внимание: на схеме есть спойлеры к роману!</i><i data-war-copy="en" lang="en" hidden>Spoiler warning: this map reveals plot details.</i></p>
+  <div class="war-language-switch" role="group" aria-label="Язык страницы / Page language">
+    <button type="button" data-war-language="ru" lang="ru" aria-pressed="true">Русский</button>
+    <button type="button" data-war-language="en" lang="en" aria-pressed="false">English</button>
+  </div>
+</div>
 
-<p>На данной схеме вы можете изучить всех героев романа Льва Николаевича Толстого «Война и мир», а также связи между ними.
+<p data-war-copy="ru">На данной схеме вы можете изучить всех героев романа Льва Николаевича Толстого «Война и мир», а также связи между ними.
 Передвигайтесь по карте, приближайтесь и кликайте на персонажей, чтобы подсветить конкретно их связи, и используйте кнопку «<em>Подробные описания связей</em>» для развёрнутых текстуальных пояснений.
 Схемой удобнее пользоваться в режиме на весь экран.</p>
+<p data-war-copy="en" lang="en" hidden>On this map, you can explore the characters in Leo Tolstoy’s <em>War and Peace</em> and the relationships between them.
+Drag to move around, zoom in, and select a character to highlight their connections. Choose <em>Relationship details</em> for written explanations.
+The map is easiest to use in the expanded view.</p>
 
 <style>
+  .war-page-controls { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: .85em; }
+  .war-page-controls p { margin: 0; color: #8a0000; }
+  .war-language-switch { display: inline-flex; flex: 0 0 auto; padding: 3px; border: 1px solid #d9d5c8; border-radius: 8px; background: #f5efe3; }
+  .war-language-switch button { border: 0; border-radius: 5px; padding: .43em .85em; min-height: 36px; background: transparent; color: #38352c; font: inherit; font-size: .82em; cursor: pointer; }
+  .war-language-switch button[aria-pressed="true"] { background: #fff; box-shadow: 0 1px 3px #35302024; font-weight: 700; }
+  .war-language-switch button:focus-visible { outline: 2px solid #864526; outline-offset: 1px; }
+  @media (max-width: 660px) {
+    .war-page-controls { flex-direction: column; align-items: stretch; }
+    .war-language-switch { order: -1; width: 100%; }
+    .war-language-switch button { flex: 1 1 50%; min-height: 42px; }
+  }
+
   .war-map-preview { position: relative; padding-bottom: calc((100% - 2px) * var(--map-ratio, .704) + var(--map-bars, 110px) + 2px); margin: 0 0 1.8em; }
   .war-map-surface { position: absolute; inset: 0; }
   .war-map-surface iframe { box-sizing: border-box; display: block; width: 100%; height: 100%; border: 1px solid #dddcd0; border-radius: 8px; background: #faf8f1; }
@@ -35,17 +56,30 @@ author_profile: true
 </section>
 
 <details class="war-map-history">
-  <summary>История создания</summary>
-  <p>То, что вы видите выше, — плод переработки моего школьного проекта 2013 года. Тогда, в десятом классе, я обожал этот роман — особенно его масштаб — и хотел как-то наглядно его выразить.
+  <summary><span data-war-copy="ru">История создания</span><span data-war-copy="en" lang="en" hidden>How the map was made</span></summary>
+  <p data-war-copy="ru">То, что вы видите выше, — плод переработки моего школьного проекта 2013 года. Тогда, в десятом классе, я обожал этот роман — особенно его масштаб — и хотел как-то наглядно его выразить.
   Пока я читал его, я честно выписывал всех новых уникальных именованных персонажей и связи между ними ручкой на форзац книги, испортив таким образом все четыре тома.
   По вечерам дома я наносил новые данные на схему в Microsoft Publisher, а в самом конце перерисовал её всю в один 17-часовой заход (прямо как Толстой!).</p>
-  <p>К сожалению, чувство системности у меня тогда не было развито, поэтому результат получился очень нагруженным и хаотичным.
+<p data-war-copy="en" lang="en" hidden>What you see above is a reworking of my 2013 school project. I was in tenth grade, I loved the novel, especially its scale, and I wanted to find a way to show that scale visually.
+As I read, I dutifully wrote every new named character and every relationship in pen on the endpapers, ruining all four volumes in the process.
+In the evenings, I added what I’d found to the diagram in Microsoft Publisher. At the very end, I redrew the whole thing in one seventeen-hour sitting (just like Tolstoy!).</p>
+  <p data-war-copy="ru">К сожалению, чувство системности у меня тогда не было развито, поэтому результат получился очень нагруженным и хаотичным.
   Более того, когда я уже закончил схему и мне надо было её представлять на научных чтениях, я осознал, что нужно ещё придумать, <em>зачем</em> она нужна.
   Тогда я выдумал, что, мол, схема символизирует главную идею Толстого, высказанную во второй части эпилога, — что историю двигают не личности, а массы. О как!</p>
+<p data-war-copy="en" lang="en" hidden>Unfortunately, I didn’t have much of a sense of how to organise the material at the time, and the result was dense and chaotic.
+Worse, I had already finished the diagram and was about to present it at a student research conference when I realised that I still had to think of a reason <em>why</em> anyone needed it.
+So I made up an explanation. The diagram supposedly embodied Tolstoy’s main idea from the second part of the epilogue, that history is driven by the masses. How about that!</p>
   <img src="/images/war_and_peace.jpg" title="Схема героев романа Л. Н. Толстого «Война и мир»" alt="Схема (карта) героев романа Л. Н. Толстого «Война и мир»: все персонажи и связи между ними на одной большой схеме.">
-  <p>Много лет спустя, уже в агентскую эпоху, я вернулся к схеме и переделал её по-умному.
+  <p data-war-copy="ru">Много лет спустя, уже в агентскую эпоху, я вернулся к схеме и переделал её по-умному.
   С помощью моделей Astra, Sol и Opus я итеративно проверял персонажей, категории и связи.
   Так выяснилось, что Данила Купор — это название танца, а Иверская — это икона, а я и то, и то, считал персонажами. Много чего интересного выяснилось!
   С помощью агентов я сгенерировал и проверил краткие описания персонажей и связей, а также сделал собственно интерактивный навигатор.
   Я очень надеюсь, что схема эта будет полезна всем читателям и сейчас! В наше время коротких текстов и короткого внимания «Война и мир» нужна, как никогда.</p>
+<p data-war-copy="en" lang="en" hidden>Many years later, in the age of AI agents, I came back to the diagram and rebuilt it properly.
+I used Astra, Sol, and Opus to check the characters, categories, and relationships in several rounds.
+It turned out that Danila Kupor is the name of a dance and that ‘the Iverskaya’ refers to an icon. I had counted both as characters. There were plenty of other surprises!
+With the help of the agents, I wrote and checked short descriptions of the characters and their relationships, and built the interactive map itself.
+I hope the map proves useful to readers today. In an age of short texts and short attention spans, we need <em>War and Peace</em> more than ever.</p>
 </details>
+
+<script defer src="/assets/war-and-peace/language-switch.js"></script>
