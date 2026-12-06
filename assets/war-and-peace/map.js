@@ -231,7 +231,10 @@ function renderProfile(node, expanded = false) {
     const icon = html('span', '🪶 ', 'status-icon');
     icon.setAttribute('aria-hidden', 'true');
     statusLine.prepend(icon);
-    if (profile.wikipedia) statusLine.append(' — ', sourceLink(translate('Википедия'), profile.wikipedia));
+    if (profile.wikipedia) {
+      const wikiLabel = profile.wikipedia.startsWith('https://en.wikipedia.org/') ? 'Wikipedia' : translate('Википедия');
+      statusLine.append(' — ', sourceLink(wikiLabel, profile.wikipedia));
+    }
   }
   card.append(statusLine);
   if (node.crossed) {

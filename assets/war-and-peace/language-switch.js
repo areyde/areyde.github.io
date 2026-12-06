@@ -36,6 +36,7 @@
       const copy = next === 'en' ? english : russian;
       heading.textContent = copy.heading;
       article.lang = next;
+      document.documentElement.lang = next;
       document.title = copy.title;
       original.title = copy.imageTitle;
       original.alt = copy.imageAlt;
