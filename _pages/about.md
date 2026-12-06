@@ -10,97 +10,97 @@ redirect_from:
 
 My name is Yaroslav Golubev, I am a research administrator and a data analyst at
 [JetBrains Research](https://research.jetbrains.org/), led by [Dr. Timofey Bryksin](https://jzuken.github.io/). 
-I also enjoy philosophy, linguistics, history, Chinese language and culture, and writing poetry. Feel free to [drop me a line](mailto:yaroslav.golubev[at]jetbrains.com)! ✍️
+I also enjoy philosophy, linguistics, history, Chinese language and culture, and writing poetry. Feel free to [drop me a line](mailto:yaroslav.golubev[at]jetbrains.com)!
 
-<h2 style="margin-top: -5px;">Background & Education 🖼️</h2>
+<h2 style="margin-top: -5px;">Background & Education</h2>
 
-Born and raised in Saint Petersburg, Russia. ⚓
+Born and raised in Saint Petersburg, Russia.
 
-In 2018, I obtained a Bachelor's degree in <b>Applied Physics</b> 👨‍🔬 from [ITMO University](https://en.itmo.ru/), with a major in laser
+In 2018, I obtained a Bachelor's degree in <b>Applied Physics</b> from [ITMO University](https://en.itmo.ru/), with a major in laser
 technologies, and planned to become a researcher. While there, I worked as a lab assistant, a guide in the educational museum of optics, as well as a
 secretary in the International Students office, and participated in the [THE BRICS & Emerging Economies Universities Summit](https://areyde.com/brics/)
-as a representative of Russian students. Every summer, I also worked as a camp counselor. 🏕️
+as a representative of Russian students. Every summer, I also worked as a camp counselor.
 
-In 2020, I obtained a Master's degree with honors in <b>Laser Technologies</b> ⚡ from the same university,
+In 2020, I obtained a Master's degree with honors in <b>Laser Technologies</b> from the same university,
 with a major in biological and medical applications. During the first year, I worked as an engineer in the lab and a 
 [scientific interviewer](https://areyde.com/interviews/) at the university's news portal, and also led the School of Laser Technologies for highschoolers. 
-While studying there, I was lucky to join JetBrains and fell in love with data science. 📊
+While studying there, I was lucky to join JetBrains and fell in love with data science.
 
-In 2025, I obtained a Bachelor's degree with honors in <b>Philosophy</b> 💭 from [Herzen University](https://en.hspu.org/), with a major in philosophical anthropology.
+In 2025, I obtained a Bachelor's degree with honors in <b>Philosophy</b> from [Herzen University](https://en.hspu.org/), with a major in philosophical anthropology.
 I personally focused on religious teachings, Eastern, and especially Chinese philosophy. 
 During this time, I studied the Chinese language and [served as an administrator](https://areyde.com/eastern_studies_and_esotericism/)  in research centers dedicated to Eastern culture and mysticism.
-In 2022, I moved to the lovely Belgrade, Serbia, and thus finished my education remotely. 🏰
+In 2022, I moved to the lovely Belgrade, Serbia, and thus finished my education remotely.
 
-Since 2025, I am getting a remote Master's degree in <b>Religious Studies</b> 🛐 from the [Russian Christian Academy for Humanities](https://rhga.ru/?siteLang=en), with a major
-in the history and anthropology of mystical and esoteric traditions. I still help out with running conferences in the same research centers. 🔮
+Since 2025, I am getting a remote Master's degree in <b>Religious Studies</b> from the [Russian Christian Academy for Humanities](https://rhga.ru/?siteLang=en), with a major
+in the history and anthropology of mystical and esoteric traditions. I still help out with running conferences in the same research centers.
 
 I strongly believe that everyone benefits from fundamental and diverse knowledge, and that both technical skills and humanities are required to flourish and reach your true potential.
-All my life is centered around education, and I try to provide it to the future generation too. 👨🏻‍🏫
+All my life is centered around education, and I try to provide it to the future generation too.
 
-<h2 style="margin-top: -5px;">Research 🔬</h2>
+<h2 style="margin-top: -5px;">Research</h2>
 
 <h3 style="margin-top: -1px;">Software Engineering & AI</h3>
 
-While I used to carry out research of my own, I realized that I enjoy helping other people more, and became a <b>research administrator</b>, with the goal of supporting other researchers, both administratively and academically. 🤝
+While I used to carry out research of my own, I realized that I enjoy helping other people more, and became a <b>research administrator</b>, with the goal of supporting other researchers, both administratively and academically.
 Nowadays, I mostly assist in different stages of projects: planning the work, conceptualizing research questions, conducting evaluations, analyzing data, and writing up the results. Throughout the years, this enabled me to touch on [all kinds of subjects](https://areyde.com/publications/), including AI in programming, computer science education, stack trace processing, Jupyter notebooks, code completion, code quality, serverless computing, psychology of programming, and others.
 It is a great privilege to learn more about these areas from my colleagues. I also do a lot of [academic work](https://areyde.com/academic_work/) like reviewing papers and organizing conferences. The [IDE Workshop](https://ide-workshop.github.io/) is my greatest pride in this regard. 
-While I used to teach more, I still occasionally give classes. 🎓
+While I used to teach more, I still occasionally give classes.
 
 The overarching theme of <b>my own studies</b> in software engineering was mining large corpora of existing source code and analyzing them to discover various
 patterns, as well as better understand how developers write software. While
 I was lucky to participate in a number of [practical collaborations](https://areyde.com/datasets_and_tools/), my personal interest always leaned closer
 to the analytical and the descriptive side of things. Specific topics of my research were:
 
-* code clones, 🐑
-* open-source software licenses, 📝
-* code changes (patterns and automatic fixes), ️✨
-* refactorings, 🛠️
-* code and test smells, 👃
-* evolution of software ecosystems, 🌱
-* AI assistants. 🦾
+* code clones,
+* open-source software licenses,
+* code changes (patterns and automatic fixes),
+* refactorings,
+* code and test smells,
+* evolution of software ecosystems,
+* AI assistants.
 
 <h3 style="margin-top: -1px;">Laser Technologies</h3>
 
-Before my work in software engineering, I used to [do research](https://areyde.com/physics_conferences/) in the field of laser physics. 💥
+Before my work in software engineering, I used to [do research](https://areyde.com/physics_conferences/) in the field of laser physics.
 While I did not get far, my studies related to laser-matter interaction, specifically, laser irradiation with ultra-short (femtosecond) pulses. 
-With a major in laser technologies in biological and medical applications, my last studies were dedicated to combatting viruses, as well as creating colloidal solutions of nanoparticles with antibacterial properties (topical in 2020). 🧫
+With a major in laser technologies in biological and medical applications, my last studies were dedicated to combatting viruses, as well as creating colloidal solutions of nanoparticles with antibacterial properties (topical in 2020).
 
 <h3 style="margin-top: -3px;">Humanities</h3>
 
-Humanities are an important part of my life that takes place in parallel to my main job. 🏺 My research in this regard exists mostly
+Humanities are an important part of my life that takes place in parallel to my main job. My research in this regard exists mostly
 as part of my education. In my philosophical degree, I studied Taoism a lot, especially Zhuangzi,
 and conducted research about the concept of relativity in ancient Taoist texts. Now, as part of my religious studies,
-I am exploring esoteric practices within Russian emigration in Yugoslavia a hundred years ago. 🪬
+I am exploring esoteric practices within Russian emigration in Yugoslavia a hundred years ago.
 
-<a href="https://scholar.google.com/citations?user=qb_dl6AAAAAJ&hl=en">Google Scholar</a> says I have <b>{{ site.data.citations.total }}</b> citations and an h-index of <b>{{ site.data.citations.h_index }}</b>. Cool! (I wrote this auto-scraper, I am very proud of it, and I want to use it to the fullest!) 🤓
+<a href="https://scholar.google.com/citations?user=qb_dl6AAAAAJ&hl=en">Google Scholar</a> says I have <b>{{ site.data.citations.total }}</b> citations and an h-index of <b>{{ site.data.citations.h_index }}</b>. Cool! (I wrote this auto-scraper, I am very proud of it, and I want to use it to the fullest!)
 
-<h2 style="margin-top: -5px;">Other work 🛠️</h2>
+<h2 style="margin-top: -5px;">Other work</h2>
 
-Above, I mentioned the research, academic, and educational aspects of my work as the **research administrator**, but they are not the only ones. 💼
+Above, I mentioned the research, academic, and educational aspects of my work as the **research administrator**, but they are not the only ones.
 JetBrains Research is a fully fledged R&D department and reached ~100 people, so there is a lot of work for it to function properly.
 I serve as a secretary in the department leadership, organize internal events and facilitate them, maintain documentation, and prepare reports for the company's management.
-Most importantly, I try to improve the people's overall well-being. 🥰
+Most importantly, I try to improve the people's overall well-being.
 
-Additionally, I work part-time as a **data analyst**, analyzing open-source repositories to help with various product decisions. 🕵🏻
+Additionally, I work part-time as a **data analyst**, analyzing open-source repositories to help with various product decisions.
 I studied the structure, features, dependencies, and prevalence of projects in Kotlin, Java, Python, C#, Go, JavaScript, PHP, Rust, and many other languages.
 Through this research, I helped Kotlin itself, nearly all JetBrains IDEs, and some AI Products make concrete decisions: e.g., sunset Kotlin features, define the project structure in our build system, and prioritize AI libraries to support.
-For the last two years, I maintain the entire analytical pipeline by myself: finding tasks, operationalizing them, coming up with metrics, communicating the results, and following up to make sure they are useful. 📈
+For the last two years, I maintain the entire analytical pipeline by myself: finding tasks, operationalizing them, coming up with metrics, communicating the results, and following up to make sure they are useful.
 
-<h2 style="margin-top: -5px;">Beyond work 🎨</h2>
+<h2 style="margin-top: -5px;">Beyond work</h2>
 
 **Writing**. I am, and always was, a very text-based person. I think in text, perceive the world in text, and that's how I started writing papers in the first place.
 If I had to choose the most important thing I do in my life, that would be [writing poetry](https://areyde.com/poetry/). 
 For inspiration, I draw on my favourite literature, namely, the Russian classics of the second half of the 19th century.
-Sometimes I put random thoughts into [essays](https://areyde.com/notes/) and in my _days of yore_ I wrote and recorded a couple of [songs](https://areyde.com/music/). 📜
+Sometimes I put random thoughts into [essays](https://areyde.com/notes/) and in my _days of yore_ I wrote and recorded a couple of [songs](https://areyde.com/music/).
 
-**Even more humanities**. In addition to my philosophical and religious studies, more recently I also fell in love with history, from the dawn of time to ≈1929 (I really do not get along with the 20th century). 🪶
+**Even more humanities**. In addition to my philosophical and religious studies, more recently I also fell in love with history, from the dawn of time to ≈1929 (I really do not get along with the 20th century).
 I particularly like Chinese history, the history of West Asia in the first centuries CE, Early Medieval times (islam and the Tang dynasty), and the steppe history of Central Asia.
-A narrow period from ≈1860s to the end of the First World War is my main inspiration and passion in everything — history, poetry, prose, paintings, classical music, and overall aesthetics. 🏛️
+A narrow period from ≈1860s to the end of the First World War is my main inspiration and passion in everything — history, poetry, prose, paintings, classical music, and overall aesthetics.
 
 **Chinese language**. Another major love of mine is the Chinese language. 
 I learned it for my studies, but I also love analyzing its content, history, and evolution.
 I created and maintain the [Chinese language database](https://areyde.com/chinese/), which includes character and word frequency lists, HSK 2.0 and HSK 3.0 levels, pinyin, meanings, radicals, and stroke counts.
-It can be used to both analyze the language and learn it. 🐉
+It can be used to both analyze the language and learn it.
 
 **Travel**. I like physical sports, in particular, [walking and biking](https://areyde.com/srbija/) a lot (and putting it on a map, of course).
-I also wrote down and visualized [all the places where I have ever been](https://areyde.com/travels/): more than 350 cities and towns in 28 countries. Luckily, their number can only go up! 🧳
+I also wrote down and visualized [all the places where I have ever been](https://areyde.com/travels/): more than 350 cities and towns in 28 countries. Luckily, their number can only go up!
