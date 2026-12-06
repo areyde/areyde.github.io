@@ -10,19 +10,15 @@ author_profile: true
 {% include base_path %}
 
 <div class="war-page-controls">
-  <p><i data-war-copy="ru">Внимание: на схеме есть спойлеры к роману!</i><i data-war-copy="en" lang="en" hidden>Spoiler warning: this map reveals plot details.</i></p>
+  <p><i data-war-copy="ru">Внимание: на схеме есть спойлеры к роману!</i><i data-war-copy="en" lang="en" hidden>Spoiler warning: this map reveals plot details!</i></p>
   <div class="war-language-switch" role="group" aria-label="Язык страницы / Page language">
     <button type="button" data-war-language="ru" lang="ru" aria-pressed="true">Русский</button>
     <button type="button" data-war-language="en" lang="en" aria-pressed="false">English</button>
   </div>
 </div>
 
-<p data-war-copy="ru">На данной схеме вы можете изучить всех героев романа Льва Николаевича Толстого «Война и мир», а также связи между ними.
-Передвигайтесь по карте, приближайтесь и кликайте на персонажей, чтобы подсветить конкретно их связи, и используйте кнопку «<em>Подробные описания связей</em>» для развёрнутых текстуальных пояснений.
-Схемой удобнее пользоваться в режиме на весь экран.</p>
-<p data-war-copy="en" lang="en" hidden>On this map, you can explore the characters in Leo Tolstoy’s <em>War and Peace</em> and the relationships between them.
-Drag to move around, zoom in, and select a character to highlight their connections. Choose <em>Relationship details</em> for written explanations.
-The map is easiest to use in the expanded view.</p>
+<p data-war-copy="ru">Передвигайтесь по карте, приближайте её и кликайте на персонажей, чтобы подсветить их связи, и используйте кнопку «<em>Подробные описания связей</em>» для развёрнутых текстуальных пояснений. Схемой удобнее пользоваться в режиме на весь экран.</p>
+<p data-war-copy="en" lang="en" hidden>Drag the map to move around, zoom in, and select a character to highlight their connections. Select <em>Relationship details</em> for more detailed written explanations. The map is easiest to use in the expanded view.</p>
 
 <style>
   .war-page-controls { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: .85em; }
@@ -66,8 +62,8 @@ In the evenings, I added what I’d found to the diagram in Microsoft Publisher.
   <p data-war-copy="ru">К сожалению, чувство системности у меня тогда не было развито, поэтому результат получился очень нагруженным и хаотичным.
   Более того, когда я уже закончил схему и мне надо было её представлять на научных чтениях, я осознал, что нужно ещё придумать, <em>зачем</em> она нужна.
   Тогда я выдумал, что, мол, схема символизирует главную идею Толстого, высказанную во второй части эпилога, — что историю двигают не личности, а массы. О как!</p>
-<p data-war-copy="en" lang="en" hidden>Unfortunately, I didn’t have much of a sense of how to organise the material at the time, and the result was dense and chaotic.
-Worse, I had already finished the diagram and was about to present it at a student research conference when I realised that I still had to think of a reason <em>why</em> anyone needed it.
+<p data-war-copy="en" lang="en" hidden>Unfortunately, I didn’t have much of a sense of how to organize the material at the time, and the result was dense and chaotic.
+Worse, I had already finished the diagram and was about to present it at a student research conference when I realized that I still had to think of a reason <em>why</em> anyone needed it.
 So I made up an explanation. The diagram supposedly embodied Tolstoy’s main idea from the second part of the epilogue, that history is driven by the masses. How about that!</p>
   <img src="/images/war_and_peace.jpg" title="Схема героев романа Л. Н. Толстого «Война и мир»" alt="Схема (карта) героев романа Л. Н. Толстого «Война и мир»: все персонажи и связи между ними на одной большой схеме.">
   <p data-war-copy="ru">Много лет спустя, уже в агентскую эпоху, я вернулся к схеме и переделал её по-умному.
