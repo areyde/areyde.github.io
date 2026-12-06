@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Война и мир — карта персонажей</title>
+<link rel="stylesheet" href="map.css">
+<body class="embedded">
+<main class="workspace">
+  <section class="center" aria-label="Интерактивная карта">
+    <div class="tools">
+      <button id="showSearch" class="search-button" type="button" aria-expanded="false" aria-controls="catalogPanel"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"><circle cx="6.8" cy="6.8" r="4.2"/><path d="m10 10 3.5 3.5"/></svg>Найти персонажа</button>
+      <details id="relation" class="color-filter"></details>
+      <div id="totals" class="totals" aria-live="polite"></div>
+      <div class="navigation" role="group" aria-label="Навигация по графу">
+        <button type="button" id="minus" aria-label="Уменьшить">−</button>
+        <button type="button" id="plus" aria-label="Увеличить">+</button>
+        <button type="button" id="fit">По размеру</button>
+        <button type="button" id="fullscreen" class="panel-action" aria-pressed="false">Открыть на весь экран</button>
+      </div>
+      <aside id="catalogPanel" class="catalog" aria-label="Поиск персонажей" hidden>
+        <label class="sr" for="search">Поиск по имени</label>
+        <input id="search" type="search" placeholder="Имя или фамилия" autocomplete="off">
+        <details id="category" class="color-filter"></details>
+        <div id="results" class="muted" aria-live="polite"></div>
+        <div id="catalogList" class="catalog-list" tabindex="0" aria-label="Персонажи"></div>
+      </aside>
+    </div>
+    <div class="stage" id="stage">
+      <svg id="scene" tabindex="0" role="group" aria-label="Граф персонажей" xmlns="http://www.w3.org/2000/svg"></svg>
+      <section id="profilePopup" class="profile-popup" aria-labelledby="profileName" hidden>
+        <button type="button" id="closeProfile" class="close-profile" aria-label="Закрыть карточку">×</button>
+        <div id="profileContent"></div>
+      </section>
+      <div id="edgeTooltip" class="edge-tooltip" role="tooltip" hidden></div>
+    </div>
+    <div class="statusbar"><span>Передвигайтесь по карте, приближайтесь и кликайте на персонажей. Масштаб меняется колёсиком мыши.</span><button id="showLegend" class="panel-action" type="button">Легенда</button></div>
+  </section>
+  <aside id="details" class="details" tabindex="0" aria-label="Выбранная карточка"></aside>
+</main>
+<dialog id="connectionDialog" class="connection-dialog" aria-labelledby="connectionTitle">
+  <div class="connection-heading">
+    <div><h2 id="connectionTitle"></h2><p id="connectionCount" class="muted"></p></div>
+    <form method="dialog"><button type="submit" aria-label="Закрыть описания связей" autofocus>×</button></form>
+  </div>
+  <div id="connectionBody" class="connection-body">
+    <div id="connectionAnchor" class="connection-anchor"></div>
+    <div id="connectionRows" class="connection-rows" tabindex="0" aria-label="Окружение персонажа"></div>
+    <svg id="connectionBranches" class="connection-branches" aria-hidden="true"></svg>
+  </div>
+</dialog>
+<dialog id="legend">
+  <form method="dialog"><button type="submit" class="legend-close" aria-label="Закрыть">×</button></form>
+  <h2>Легенда</h2>
+  <h3>Категории персонажей</h3>
+  <div id="legendCategories" class="legend-grid"></div>
+  <h3>Типы связей</h3>
+  <div id="legendRelations" class="legend-grid"></div>
+  <div class="legend-status"><strong class="historical-mark">🪶 Историческое лицо</strong><strong class="death-mark">💀 Умирает в романе</strong></div>
+</dialog>
+<script defer src="graph-data.js"></script>
+<script defer src="map.js"></script>
+</body>
+</html>
