@@ -4,12 +4,12 @@
     "google_scholar": {
       "profile_id": "qb_dl6AAAAAJ",
       "snapshot_at": "2026-11-26T22:10:01.000Z",
-      "last_profile_check_at": "2026-11-29T18:12:03.000Z"
+      "last_profile_check_at": "2026-12-06T23:03:16.000Z"
     },
     "researchgate": {
       "source_sheet_url": "https://docs.google.com/spreadsheets/d/1EzhlDMjJzBeuTbsL7mfTNqHBRWi-SPBzSjyTr-a3bzA/edit?usp=sharing",
       "backlog_reviewed_on": "2026-11-27",
-      "last_batch_reviewed_on": "2026-11-29"
+      "last_batch_reviewed_on": "2026-12-06"
     }
   },
   "model": {
@@ -11489,12 +11489,15 @@
       "year": null,
       "venue": null,
       "url": "https://www.researchgate.net/profile/Gregorio-Buzzelli/publication/416311759_FORMAZIONE_E_IA_L'ECOSISTEMA_ITALIANO_DELLA_FORMAZIONE_E_LE_PROPOSTE_DI_POLICY_POSSIBILI/links/6ad60220e807b426879a221e/FORMAZIONE-E-IA-LECOSISTEMA-ITALIANO-DELLA-FORMAZIONE-E-LE-PROPOSTE-DI-POLICY-POSSIBILI.pdf",
-      "alternate_titles": [],
+      "alternate_titles": [
+        "Trasformazione digitale e intelligenza artificiale in Italia: istituzioni, imprese e mercato del lavoro"
+      ],
       "identifiers": {
         "doi": [],
         "arxiv": [],
         "scholar_clusters": [
-          "3479003338882236335"
+          "3479003338882236335",
+          "9984447626897037470"
         ]
       },
       "metadata": {
@@ -11504,7 +11507,8 @@
           "result_type": "Pdf",
           "resource_urls": [],
           "result_ids": [
-            "rz95qhrnRzAJ"
+            "rz95qhrnRzAJ",
+            "npiwfzfij4oJ"
           ]
         },
         "crossref": null,
@@ -29253,7 +29257,7 @@
         "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15993444050702760686,6853660955860687698",
         "authors": "E Bogomolov, A Eliseeva, T Galimzyanov, E Glukhov, A Shapkin, ...",
         "publication_summary": "arXiv preprint arXiv:2406.11612, 2024",
-        "reported_citation_count": 82,
+        "reported_citation_count": 83,
         "capture_status": "matched"
       }
     },
@@ -35208,7 +35212,7 @@
         "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4700539189779136422",
         "authors": "K Grotov, S Titov, V Sotnikov, Y Golubev, T Bryksin",
         "publication_summary": "🏆 [MSR'22 Technical] Proceedings of the 19th International Conference on …, 2022",
-        "reported_citation_count": 83,
+        "reported_citation_count": 84,
         "capture_status": "matched"
       }
     },
@@ -56737,7 +56741,7 @@
         "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1820434812356595826,16306603803809119627",
         "authors": "A Sergeyuk*, Y Golubev*, T Bryksin, I Ahmed",
         "publication_summary": "[IST] Information and Software Technology 178, 107610, 2025",
-        "reported_citation_count": 251,
+        "reported_citation_count": 256,
         "capture_status": "matched"
       }
     },
@@ -56879,7 +56883,7 @@
         "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12500933415093811239",
         "authors": "S Kudryashov, A Samokhvalov, Y Golubev, D Ivanov, M Garcia, V Veiko, ...",
         "publication_summary": "Applied Surface Science 537, 147940, 2021",
-        "reported_citation_count": 32,
+        "reported_citation_count": 33,
         "capture_status": "matched"
       }
     },
@@ -58637,7 +58641,22 @@
         "arxiv": [
           "2607.26987"
         ],
-        "scholar_clusters": []
+        "scholar_clusters": [
+          "1959322367205693216"
+        ]
+      },
+      "metadata": {
+        "google_scholar": {
+          "title": "How developers experience debugging unfamiliar codebases with code tours generated and evaluated by local LLMS",
+          "publication_summary": "M Balfroid, J Albert, D Aliti, X Devroey… - Information and Software …, 2026 - Elsevier",
+          "result_type": null,
+          "resource_urls": [
+            "https://arxiv.org/pdf/2607.26987"
+          ],
+          "result_ids": [
+            "INfF4U_pMBsJ"
+          ]
+        }
       }
     },
     {
@@ -58658,6 +58677,267 @@
         "doi": [
           "10.1007/978-3-032-45954-1_13"
         ],
+        "arxiv": [],
+        "scholar_clusters": []
+      },
+      "metadata": {
+        "google_scholar": {
+          "title": "Understanding AI Assistance in Professional Software Engineering: An Interview Study of Development Practices and Workflows",
+          "publication_summary": "MY Hristova, RG Scaramuzza, CE Popovici… - … Conference on Product …, 2026 - Springer",
+          "result_type": null,
+          "resource_urls": [],
+          "result_ids": [
+            "4eXepBcGPRwJ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "arxiv:2612.02985",
+      "title": "LinearSpec: Drafting from the Target's Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models",
+      "authors": [
+        "Haiyu Wang",
+        "Sai Qian Zhang",
+        "Steven Li"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint",
+      "url": "https://arxiv.org/abs/2612.02985",
+      "identifiers": {
+        "doi": [
+          "10.48550/arXiv.2612.02985"
+        ],
+        "arxiv": [
+          "2612.02985"
+        ],
+        "scholar_clusters": []
+      },
+      "alternate_titles": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "LinearSpec: Drafting from the Target's Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models",
+          "publication_summary": "H Wang, SQ Zhang, S Li - arXiv preprint arXiv:2612.02985, 2026 - arxiv.org",
+          "result_type": null,
+          "resource_urls": [
+            "https://arxiv.org/pdf/2612.02985"
+          ],
+          "result_ids": [
+            "0F7q9LblvcUJ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "result:gRlqMEjHcwQJ",
+      "title": "An End-to-End MLOps Framework for Automating Machine Learning Workflows in Vehicle Insurance Systems",
+      "authors": [
+        "H Kishore"
+      ],
+      "year": 2026,
+      "venue": "2026 2nd International Conference on Next-Gen …",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11800323/",
+      "identifiers": {
+        "doi": [],
+        "arxiv": [],
+        "scholar_clusters": []
+      },
+      "alternate_titles": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "An End-to-End MLOps Framework for Automating Machine Learning Workflows in Vehicle Insurance Systems",
+          "publication_summary": "H Kishore - 2026 2nd International Conference on Next-Gen …, 2026 - ieeexplore.ieee.org",
+          "result_type": null,
+          "resource_urls": [],
+          "result_ids": [
+            "gRlqMEjHcwQJ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cluster:6625309553836399085",
+      "title": "\"Trusting the Pipeline, Not the AI\": Agency and Adoption in AI-Assisted Software Development",
+      "authors": [
+        "Doran Holger Scholl",
+        "Dominic Lammert",
+        "Stefanie Betz",
+        "Jürgen Pfeffer"
+      ],
+      "year": 2026,
+      "venue": "AI-HCD 2026: 1st Symposium on Artificial Intelligence throughout the Human-Centered Design Process",
+      "url": "https://dl.gi.de/server/api/core/bitstreams/34118b88-65eb-4c3c-b721-1249abb836ae/content",
+      "identifiers": {
+        "doi": [],
+        "arxiv": [],
+        "scholar_clusters": [
+          "6625309553836399085"
+        ]
+      },
+      "alternate_titles": [
+        "\" Trusting the Pipeline, Not the AI\": Agency and Adoption in AI-Assisted Software Development"
+      ],
+      "metadata": {
+        "google_scholar": {
+          "title": "\" Trusting the Pipeline, Not the AI\": Agency and Adoption in AI-Assisted Software Development",
+          "publication_summary": "DH Scholl, D Lammert, S Betz, J Pfeffer - Proc. 1st Symposium on Artificial …, 2026 - dl.gi.de",
+          "result_type": "Pdf",
+          "resource_urls": [
+            "https://dl.gi.de/server/api/core/bitstreams/34118b88-65eb-4c3c-b721-1249abb836ae/content"
+          ],
+          "result_ids": [
+            "7Zlr0-_T8VsJ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cluster:3336345183660119687",
+      "title": "Empirical Investigation of Transparency in AI Supply Chain",
+      "authors": [
+        "Federica Pepe"
+      ],
+      "year": 2026,
+      "venue": "PhD thesis, Università degli Studi del Sannio",
+      "url": "https://tesidottorato.depositolegale.it/handle/20.500.14242/386666",
+      "identifiers": {
+        "doi": [],
+        "arxiv": [],
+        "scholar_clusters": [
+          "3336345183660119687"
+        ]
+      },
+      "alternate_titles": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "Empirical Investigation of Transparency in AI Supply Chain",
+          "publication_summary": "F Pepe - 2026 - tesidottorato.depositolegale.it",
+          "result_type": null,
+          "resource_urls": [
+            "https://tesidottorato.depositolegale.it/bitstream/20.500.14242/386666/4/Tesi_PhD_Federica_Pepe.pdf"
+          ],
+          "result_ids": [
+            "h5YlkEQUTS4J"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cluster:18018267206520628810",
+      "title": "Особенности абляции германия бихроматическими наносекундными лазерными импульсами в воздушной и жидкой средах",
+      "authors": [
+        "В. Е. Рогалин",
+        "В. Ю. Железнов",
+        "А. И. Иванова",
+        "И. А. Каплунов",
+        "В. В. Лычковский",
+        "С. И. Миколуцкий",
+        "Ю. В. Хомич",
+        "А. Н. Чумаков"
+      ],
+      "year": 2026,
+      "venue": "Физика и техника полупроводников 60 (10), 486–490",
+      "url": "https://www.mathnet.ru/rus/phts10671",
+      "identifiers": {
+        "doi": [],
+        "arxiv": [],
+        "scholar_clusters": [
+          "18018267206520628810"
+        ]
+      },
+      "alternate_titles": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "Особенности абляции германия бихроматическими наносекундными лазерными импульсами в воздушной и жидкой средах",
+          "publication_summary": "ВЕ Рогалин, ВЮ Железнов, АИ Иванова… - Физика и техника …, 2026 - mathnet.ru",
+          "result_type": null,
+          "resource_urls": [
+            "https://www.mathnet.ru/php/getFT.phtml?jrnid=phts&paperid=10671&what=fullt"
+          ],
+          "result_ids": [
+            "Sma7OI--DfoJ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "doi:10.24071/usdb.v4.608",
+      "title": "Pemanfaatan AI dalam pengembangan aplikasi pendataan umat berbasis Android offline di APMR",
+      "authors": [
+        "Valentino Banyu Ampar Paraya",
+        "Yossi Alisia",
+        "Marcelina Lidia Damayanti",
+        "John Philio Simandjuntak",
+        "Nico Ndaru Pratama"
+      ],
+      "year": 2026,
+      "venue": "Prosiding Seminar Nasional Sanata Dharma Berbagi",
+      "url": "https://doi.org/10.24071/usdb.v4.608",
+      "alternate_titles": [],
+      "identifiers": {
+        "doi": [
+          "10.24071/usdb.v4.608"
+        ],
+        "arxiv": [],
+        "scholar_clusters": []
+      }
+    },
+    {
+      "id": "doi:10.28991/HIJ-2026-07-04-024",
+      "title": "AI-Assisted Code Generation in Regulated Enterprises: Evidence, Trade-Offs, and a Risk-Tiered Governance Framework",
+      "authors": [
+        "Mamdouh Alenezi",
+        "Mohammed Akour",
+        "Omaia Al-Omari"
+      ],
+      "year": 2026,
+      "venue": "HighTech and Innovation Journal",
+      "url": "https://doi.org/10.28991/HIJ-2026-07-04-024",
+      "alternate_titles": [],
+      "identifiers": {
+        "doi": [
+          "10.28991/HIJ-2026-07-04-024"
+        ],
+        "arxiv": [],
+        "scholar_clusters": []
+      }
+    },
+    {
+      "id": "doi:10.3390/higheredu5040157",
+      "title": "Transforming Engineering Education with AI Coding Assistants: Effects on Student Self-Efficacy, Knowledge Sharing, and Collaboration Intentions",
+      "authors": [
+        "Asish Oommen Mathew",
+        "Aditi Rishiraj",
+        "Anasuya K. Lingappa"
+      ],
+      "year": 2026,
+      "venue": "Trends in Higher Education",
+      "url": "https://doi.org/10.3390/higheredu5040157",
+      "alternate_titles": [],
+      "identifiers": {
+        "doi": [
+          "10.3390/higheredu5040157"
+        ],
+        "arxiv": [],
+        "scholar_clusters": []
+      }
+    },
+    {
+      "id": "researchgate:418797935",
+      "title": "AI Usage Habits and Over-Reliance among Vietnamese Computer Science Students: A Principal Component Analysis",
+      "authors": [
+        "Trịnh Minh Khôi",
+        "Nguyễn Văn Công",
+        "Bùi Vĩnh An",
+        "Hoàng Hải Long"
+      ],
+      "year": 2026,
+      "venue": "Vietnamese-German University",
+      "url": "https://www.researchgate.net/publication/418797935_Data_Analysis_in_High_Dimensions",
+      "alternate_titles": [
+        "Data Analysis in High Dimensions"
+      ],
+      "identifiers": {
+        "doi": [],
         "arxiv": [],
         "scholar_clusters": []
       }
@@ -66222,11 +66502,65 @@
       "id": "citation:ad89374d9178cc705ebc1be78e1705e06f274867dd848d6aa4dafb13a4379ff2",
       "citing_work_id": "doi:10.1016/j.infsof.2026.108408",
       "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
-      "source": "researchgate"
+      "source": "google_scholar"
     },
     {
       "id": "citation:e7d7d66adbc4d15c8c2b446a6d02c9de2f1c5c202bf624d551c806c1dc4557af",
       "citing_work_id": "doi:10.1007/978-3-032-45954-1_13",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:03063b09b5bbe1c271ad4b4c94a9abd1d0273c14056912c0c88e50bd03b4f525",
+      "citing_work_id": "arxiv:2612.02985",
+      "cited_work_id": "cluster:15993444050702760686",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:212fc9bca5473dd8760117c98b7370c3501325fc030d299af08f1f4749d50807",
+      "citing_work_id": "result:gRlqMEjHcwQJ",
+      "cited_work_id": "doi:10.1145/3524842.3528447",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:40202c644cafdc5441a796d1078b18ef7296c0b314ac8ac1fbbac1b12ca650dc",
+      "citing_work_id": "cluster:6625309553836399085",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:ea92c8900c9d637c664c6387973a6c0399712bf1d4bf2c353de7549c9b4e6fcc",
+      "citing_work_id": "cluster:3336345183660119687",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:ad84a54f3c3aeb47e773c4122605447ec22d8cfc65528b480e7107fb117681c9",
+      "citing_work_id": "cluster:18018267206520628810",
+      "cited_work_id": "qb_dl6AAAAAJ:YsMSGLbcyi4C",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:bddac60645752772fd440ee53eb3d1328e2cd2a7dc4a06a278be80be8cfec125",
+      "citing_work_id": "doi:10.24071/usdb.v4.608",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "source": "researchgate"
+    },
+    {
+      "id": "citation:ead178b69ceff5a015d50627055ae7270421119ccf802c00e4612a3d60278d5c",
+      "citing_work_id": "doi:10.28991/HIJ-2026-07-04-024",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "source": "researchgate"
+    },
+    {
+      "id": "citation:1e59fcda4975b9951d078527ff3b207afb779a703d274d7149f62d67fafdcdd1",
+      "citing_work_id": "doi:10.3390/higheredu5040157",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "source": "researchgate"
+    },
+    {
+      "id": "citation:92f494cbb593f84ff1348ffb230c2b86e607ba13572b5ab753ab3653ed432dcc",
+      "citing_work_id": "researchgate:418797935",
       "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
       "source": "researchgate"
     }
@@ -71598,26 +71932,46 @@
       "citation_id": "citation:ee7f6cee08ce885b45c8efa8a5cd650da8ba02fd31b0a028e105271862ff3d95"
     },
     {
-      "id": "scholar:qb_dl6AAAAAJ:TFP_iSt0sucC:rz95qhrnRzAJ",
+      "id": "scholar:qb_dl6AAAAAJ:TFP_iSt0sucC:npiwfzfij4oJ",
       "source": "google_scholar",
-      "observed_at": "2026-11-26T22:10:01.000Z",
+      "observed_at": "2026-12-06T23:03:46.000Z",
       "disposition": "accepted",
       "citing_work_id": "cluster:3479003338882236335",
       "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
-      "raw_title": "Trasformazione digitale e intelligenza artificiale in Italia",
+      "raw_title": "Trasformazione digitale e intelligenza artificiale in Italia: istituzioni, imprese e mercato del lavoro",
       "source_record": {
-        "result_id": "rz95qhrnRzAJ",
-        "cluster_id": "3479003338882236335",
-        "rank": 235,
-        "url": "https://www.researchgate.net/profile/Gregorio-Buzzelli/publication/416311759_FORMAZIONE_E_IA_L'ECOSISTEMA_ITALIANO_DELLA_FORMAZIONE_E_LE_PROPOSTE_DI_POLICY_POSSIBILI/links/6ad60220e807b426879a221e/FORMAZIONE-E-IA-LECOSISTEMA-ITALIANO-DELLA-FORMAZIONE-E-LE-PROPOSTE-DI-POLICY-POSSIBILI.pdf",
-        "title": "Trasformazione digitale e intelligenza artificiale in Italia",
+        "result_id": "npiwfzfij4oJ",
+        "cluster_id": "9984447626897037470",
+        "rank": 200,
+        "url": "https://www.torrossa.com/it/resources/an/6402877",
+        "title": "Trasformazione digitale e intelligenza artificiale in Italia: istituzioni, imprese e mercato del lavoro",
         "authors": [
           "S Sacchi"
         ],
-        "publication_summary": "S Sacchi - researchgate.net",
-        "type": "Pdf"
+        "publication_summary": "S Sacchi - 2026 - torrossa.com",
+        "type": ""
       },
-      "citation_id": "citation:421405ea91297771d3585efb3a632f32acd176f97cbeb6ac6d60fe6d60d2f85e"
+      "citation_id": "citation:421405ea91297771d3585efb3a632f32acd176f97cbeb6ac6d60fe6d60d2f85e",
+      "history": [
+        {
+          "replaced_on": "2026-12-06",
+          "previous_id": "scholar:qb_dl6AAAAAJ:TFP_iSt0sucC:rz95qhrnRzAJ",
+          "previous_raw_title": "Trasformazione digitale e intelligenza artificiale in Italia",
+          "previous_source_record": {
+            "result_id": "rz95qhrnRzAJ",
+            "cluster_id": "3479003338882236335",
+            "rank": 235,
+            "url": "https://www.researchgate.net/profile/Gregorio-Buzzelli/publication/416311759_FORMAZIONE_E_IA_L'ECOSISTEMA_ITALIANO_DELLA_FORMAZIONE_E_LE_PROPOSTE_DI_POLICY_POSSIBILI/links/6ad60220e807b426879a221e/FORMAZIONE-E-IA-LECOSISTEMA-ITALIANO-DELLA-FORMAZIONE-E-LE-PROPOSTE-DI-POLICY-POSSIBILI.pdf",
+            "title": "Trasformazione digitale e intelligenza artificiale in Italia",
+            "authors": [
+              "S Sacchi"
+            ],
+            "publication_summary": "S Sacchi - researchgate.net",
+            "type": "Pdf"
+          },
+          "note": "Scholar replaced this result with a new record for the same work."
+        }
+      ]
     },
     {
       "id": "scholar:qb_dl6AAAAAJ:TFP_iSt0sucC:mGpcfYU-pwQJ",
@@ -98816,14 +99170,15 @@
       "reviewed_on": "2026-11-29",
       "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
       "raw_title": "How Developers Experience Debugging Unfamiliar Codebases with Code Tours Generated and Evaluated by Local LLMs",
-      "disposition": "accepted",
+      "disposition": "ignored",
       "citing_work_id": "doi:10.1016/j.infsof.2026.108408",
-      "citation_id": "citation:ad89374d9178cc705ebc1be78e1705e06f274867dd848d6aa4dafb13a4379ff2",
       "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0950584926003976#preview-section-references",
       "evidence": {
         "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950584926003976#preview-section-references",
         "locator": "ScienceDirect journal pre-proof bibliography"
-      }
+      },
+      "reason_code": "promoted_to_scholar",
+      "related_citation_id": "citation:ad89374d9178cc705ebc1be78e1705e06f274867dd848d6aa4dafb13a4379ff2"
     },
     {
       "id": "researchgate:weekly-2026-11-29:3",
@@ -98831,14 +99186,15 @@
       "reviewed_on": "2026-11-29",
       "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
       "raw_title": "Understanding AI Assistance in Professional Software Engineering: An Interview Study of Development Practices and Workflows",
-      "disposition": "accepted",
+      "disposition": "ignored",
       "citing_work_id": "doi:10.1007/978-3-032-45954-1_13",
-      "citation_id": "citation:e7d7d66adbc4d15c8c2b446a6d02c9de2f1c5c202bf624d551c806c1dc4557af",
       "source_url": "https://link.springer.com/chapter/10.1007/978-3-032-45954-1_13#ref-CR24",
       "evidence": {
         "url": "https://link.springer.com/chapter/10.1007/978-3-032-45954-1_13#ref-CR24",
         "locator": "Springer proceedings chapter, reference 24"
-      }
+      },
+      "reason_code": "promoted_to_scholar",
+      "related_citation_id": "citation:e7d7d66adbc4d15c8c2b446a6d02c9de2f1c5c202bf624d551c806c1dc4557af"
     },
     {
       "id": "scholar:qb_dl6AAAAAJ:TFP_iSt0sucC:3GUKET0UAjkJ",
@@ -98922,6 +99278,303 @@
       "evidence": {
         "url": "https://arxiv.org/pdf/2611.30247#page=5"
       }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:isC4tDSrTZIC:0F7q9LblvcUJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-06T23:03:20.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "arxiv:2612.02985",
+      "cited_work_id": "cluster:15993444050702760686",
+      "raw_title": "LinearSpec: Drafting from the Target's Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models",
+      "source_record": {
+        "result_id": "0F7q9LblvcUJ",
+        "cluster_id": null,
+        "rank": 61,
+        "url": "https://arxiv.org/abs/2612.02985",
+        "title": "LinearSpec: Drafting from the Target's Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models",
+        "authors": [
+          "H Wang",
+          "SQ Zhang",
+          "S Li"
+        ],
+        "publication_summary": "H Wang, SQ Zhang, S Li - arXiv preprint arXiv:2612.02985, 2026 - arxiv.org",
+        "type": ""
+      },
+      "citation_id": "citation:03063b09b5bbe1c271ad4b4c94a9abd1d0273c14056912c0c88e50bd03b4f525",
+      "evidence": {
+        "url": "https://arxiv.org/abs/2612.02985",
+        "locator": "Accepted on Google Scholar; full-text reference not checked"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:Wp0gIr-vW9MC:gRlqMEjHcwQJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-06T23:03:23.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "result:gRlqMEjHcwQJ",
+      "cited_work_id": "doi:10.1145/3524842.3528447",
+      "raw_title": "An End-to-End MLOps Framework for Automating Machine Learning Workflows in Vehicle Insurance Systems",
+      "source_record": {
+        "result_id": "gRlqMEjHcwQJ",
+        "cluster_id": null,
+        "rank": 69,
+        "url": "https://ieeexplore.ieee.org/abstract/document/11800323/",
+        "title": "An End-to-End MLOps Framework for Automating Machine Learning Workflows in Vehicle Insurance Systems",
+        "authors": [
+          "H Kishore"
+        ],
+        "publication_summary": "H Kishore - 2026 2nd International Conference on Next-Gen …, 2026 - ieeexplore.ieee.org",
+        "type": ""
+      },
+      "citation_id": "citation:212fc9bca5473dd8760117c98b7370c3501325fc030d299af08f1f4749d50807",
+      "evidence": {
+        "url": "https://ieeexplore.ieee.org/abstract/document/11800323/",
+        "locator": "Accepted on Google Scholar; full-text reference not checked"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:TFP_iSt0sucC:INfF4U_pMBsJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-06T23:03:36.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.1016/j.infsof.2026.108408",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "How developers experience debugging unfamiliar codebases with code tours generated and evaluated by local LLMS",
+      "source_record": {
+        "result_id": "INfF4U_pMBsJ",
+        "cluster_id": "1959322367205693216",
+        "rank": 94,
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950584926003976",
+        "title": "How developers experience debugging unfamiliar codebases with code tours generated and evaluated by local LLMS",
+        "authors": [
+          "M Balfroid",
+          "J Albert",
+          "D Aliti",
+          "X Devroey"
+        ],
+        "publication_summary": "M Balfroid, J Albert, D Aliti, X Devroey… - Information and Software …, 2026 - Elsevier",
+        "type": ""
+      },
+      "citation_id": "citation:ad89374d9178cc705ebc1be78e1705e06f274867dd848d6aa4dafb13a4379ff2",
+      "evidence": {
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0950584926003976#preview-section-references",
+        "locator": "ScienceDirect journal pre-proof bibliography"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:TFP_iSt0sucC:7Zlr0-_T8VsJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-06T23:03:39.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "cluster:6625309553836399085",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "\" Trusting the Pipeline, Not the AI\": Agency and Adoption in AI-Assisted Software Development",
+      "source_record": {
+        "result_id": "7Zlr0-_T8VsJ",
+        "cluster_id": "6625309553836399085",
+        "rank": 130,
+        "url": "https://dl.gi.de/server/api/core/bitstreams/34118b88-65eb-4c3c-b721-1249abb836ae/content",
+        "title": "\" Trusting the Pipeline, Not the AI\": Agency and Adoption in AI-Assisted Software Development",
+        "authors": [
+          "DH Scholl",
+          "D Lammert",
+          "S Betz",
+          "J Pfeffer"
+        ],
+        "publication_summary": "DH Scholl, D Lammert, S Betz, J Pfeffer - Proc. 1st Symposium on Artificial …, 2026 - dl.gi.de",
+        "type": "Pdf"
+      },
+      "citation_id": "citation:40202c644cafdc5441a796d1078b18ef7296c0b314ac8ac1fbbac1b12ca650dc",
+      "evidence": {
+        "url": "https://dl.gi.de/server/api/core/bitstreams/34118b88-65eb-4c3c-b721-1249abb836ae/content",
+        "locator": "Reference 21"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:TFP_iSt0sucC:4eXepBcGPRwJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-06T23:03:45.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.1007/978-3-032-45954-1_13",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "Understanding AI Assistance in Professional Software Engineering: An Interview Study of Development Practices and Workflows",
+      "source_record": {
+        "result_id": "4eXepBcGPRwJ",
+        "cluster_id": null,
+        "rank": 156,
+        "url": "https://link.springer.com/chapter/10.1007/978-3-032-45954-1_13",
+        "title": "Understanding AI Assistance in Professional Software Engineering: An Interview Study of Development Practices and Workflows",
+        "authors": [
+          "MY Hristova",
+          "RG Scaramuzza",
+          "CE Popovici"
+        ],
+        "publication_summary": "MY Hristova, RG Scaramuzza, CE Popovici… - … Conference on Product …, 2026 - Springer",
+        "type": ""
+      },
+      "citation_id": "citation:e7d7d66adbc4d15c8c2b446a6d02c9de2f1c5c202bf624d551c806c1dc4557af",
+      "evidence": {
+        "url": "https://link.springer.com/chapter/10.1007/978-3-032-45954-1_13#ref-CR24",
+        "locator": "Springer proceedings chapter, reference 24"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:TFP_iSt0sucC:h5YlkEQUTS4J",
+      "source": "google_scholar",
+      "observed_at": "2026-12-06T23:03:46.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "cluster:3336345183660119687",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "Empirical Investigation of Transparency in AI Supply Chain",
+      "source_record": {
+        "result_id": "h5YlkEQUTS4J",
+        "cluster_id": "3336345183660119687",
+        "rank": 184,
+        "url": "https://tesidottorato.depositolegale.it/handle/20.500.14242/386666",
+        "title": "Empirical Investigation of Transparency in AI Supply Chain",
+        "authors": [
+          "F Pepe"
+        ],
+        "publication_summary": "F Pepe - 2026 - tesidottorato.depositolegale.it",
+        "type": ""
+      },
+      "citation_id": "citation:ea92c8900c9d637c664c6387973a6c0399712bf1d4bf2c353de7549c9b4e6fcc",
+      "evidence": {
+        "url": "https://tesidottorato.depositolegale.it/bitstream/20.500.14242/386666/4/Tesi_PhD_Federica_Pepe.pdf",
+        "locator": "Bibliography, reference 253"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:TFP_iSt0sucC:DbKA09UhFaAJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-06T23:03:46.000Z",
+      "disposition": "excluded",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "Software Engineering: An Interview Study",
+      "related_citation_id": "citation:e7d7d66adbc4d15c8c2b446a6d02c9de2f1c5c202bf624d551c806c1dc4557af",
+      "reason_code": "duplicate_version",
+      "reason": "Truncated Google Books record of the PROFES 2026 interview study (same proceedings, page 199, authors Popovici, Burelli, Tell). The Springer chapter result is counted.",
+      "source_record": {
+        "scholar_result_id": "DbKA09UhFaAJ",
+        "scholar_cluster_id": null,
+        "title": "Software Engineering: An Interview Study",
+        "authors": [
+          "CE Popovici",
+          "P Burelli",
+          "P Tell"
+        ],
+        "publication_summary": "CE Popovici, P Burelli, P Tell - Product-Focused Software …, 2026 - books.google.com",
+        "scholar_result_type": null,
+        "url": "https://books.google.com/books?hl=en&lr=&id=q0A1EgAAQBAJ&oi=fnd&pg=PA199&ots=4ycPOEoL9H&sig=Wx5Ur-rwTdEV7CfQX-bGnwK2O8E",
+        "doi": null,
+        "snapshot_rank": 193,
+        "review_id": "W2026-12-06-X1",
+        "category": "duplicate_version",
+        "reason": "Truncated Google Books record of the PROFES 2026 interview study (same proceedings, page 199, authors Popovici, Burelli, Tell). The Springer chapter result is counted."
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:YsMSGLbcyi4C:Sma7OI--DfoJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-06T23:03:50.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "cluster:18018267206520628810",
+      "cited_work_id": "qb_dl6AAAAAJ:YsMSGLbcyi4C",
+      "raw_title": "Особенности абляции германия бихроматическими наносекундными лазерными импульсами в воздушной и жидкой средах",
+      "source_record": {
+        "result_id": "Sma7OI--DfoJ",
+        "cluster_id": "18018267206520628810",
+        "rank": 26,
+        "url": "https://www.mathnet.ru/rus/phts10671",
+        "title": "Особенности абляции германия бихроматическими наносекундными лазерными импульсами в воздушной и жидкой средах",
+        "authors": [
+          "ВЕ Рогалин",
+          "ВЮ Железнов",
+          "АИ Иванова"
+        ],
+        "publication_summary": "ВЕ Рогалин, ВЮ Железнов, АИ Иванова… - Физика и техника …, 2026 - mathnet.ru",
+        "type": ""
+      },
+      "citation_id": "citation:ad84a54f3c3aeb47e773c4122605447ec22d8cfc65528b480e7107fb117681c9",
+      "evidence": {
+        "url": "https://www.mathnet.ru/rus/phts10671",
+        "locator": "Accepted on Google Scholar; reference list not available online"
+      }
+    },
+    {
+      "id": "researchgate:weekly-2026-12-06:1",
+      "source": "researchgate",
+      "reviewed_on": "2026-12-06",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "Pemanfaatan AI dalam pengembangan aplikasi pendataan umat berbasis Android offline di APMR",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.24071/usdb.v4.608",
+      "citation_id": "citation:bddac60645752772fd440ee53eb3d1328e2cd2a7dc4a06a278be80be8cfec125",
+      "source_url": "https://econference.usd.ac.id/index.php/USDB/article/view/608",
+      "evidence": {
+        "url": "https://econference.usd.ac.id/index.php/USDB/article/view/608",
+        "locator": "Publisher bibliography cites the arXiv version of the target paper, arXiv:2406.07765."
+      }
+    },
+    {
+      "id": "researchgate:weekly-2026-12-06:2",
+      "source": "researchgate",
+      "reviewed_on": "2026-12-06",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "AI-Assisted Code Generation in Regulated Enterprises: Evidence, Trade-Offs, and a Risk-Tiered Governance Framework",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.28991/HIJ-2026-07-04-024",
+      "citation_id": "citation:ead178b69ceff5a015d50627055ae7270421119ccf802c00e4612a3d60278d5c",
+      "source_url": "https://hightechjournal.org/index.php/HIJ/article/view/2171",
+      "evidence": {
+        "url": "https://hightechjournal.org/index.php/HIJ/article/view/2171",
+        "locator": "Publisher bibliography, reference 2, DOI 10.1016/j.infsof.2024.107610."
+      }
+    },
+    {
+      "id": "researchgate:weekly-2026-12-06:3",
+      "source": "researchgate",
+      "reviewed_on": "2026-12-06",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "Transforming Engineering Education with AI Coding Assistants: Effects on Student Self-Efficacy, Knowledge Sharing, and Collaboration Intentions",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.3390/higheredu5040157",
+      "citation_id": "citation:1e59fcda4975b9951d078527ff3b207afb779a703d274d7149f62d67fafdcdd1",
+      "source_url": "https://www.mdpi.com/2813-4346/5/4/157#references",
+      "evidence": {
+        "url": "https://www.mdpi.com/2813-4346/5/4/157#references",
+        "locator": "Publisher bibliography, reference 21, DOI 10.1016/j.infsof.2024.107610."
+      }
+    },
+    {
+      "id": "researchgate:weekly-2026-12-06:4",
+      "source": "researchgate",
+      "reviewed_on": "2026-12-06",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "Data Analysis in High Dimensions",
+      "disposition": "accepted",
+      "citing_work_id": "researchgate:418797935",
+      "citation_id": "citation:92f494cbb593f84ff1348ffb230c2b86e607ba13572b5ab753ab3653ed432dcc",
+      "source_url": "https://www.researchgate.net/publication/418797935_Data_Analysis_in_High_Dimensions",
+      "evidence": {
+        "url": "https://www.researchgate.net/publication/418797935_Data_Analysis_in_High_Dimensions",
+        "locator": "User-supplied PDF, section 2.2 (reference 3) and bibliography on printed page 17 (PDF page 20), DOI 10.1016/j.infsof.2024.107610."
+      }
+    },
+    {
+      "id": "researchgate:weekly-2026-12-06:5",
+      "source": "researchgate",
+      "reviewed_on": "2026-12-06",
+      "cited_work_id": "cluster:9673792353976424599",
+      "raw_title": "A Survey of Deep Learning Based Software Refactoring",
+      "disposition": "ignored",
+      "citing_work_id": "cluster:11680607150041893916",
+      "evidence": {
+        "url": "https://arxiv.org/abs/2404.19226"
+      },
+      "reason_code": "already_counted_on_scholar",
+      "related_citation_id": "citation:141793367dca6bab708f2a033a31c8acb078c9b88ae58ee2e5ff563dbf8a8c2d"
     }
   ]
 }
