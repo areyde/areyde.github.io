@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: 'WorldSkills Russia in Laser Technologies 🛠️'
+title: 'WorldSkills Russia in Laser Technologies'
 description: "My results when participating in WorldSkills Russia, in the Laser Technologies trade."
 permalink: /worldskills/
 author_profile: true

@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: 'Translation of "Pathologic" 🎭'
+title: 'Translation of "Pathologic"'
 description: "Credits for translating the game Pathologic from Russian to English."
 permalink: /pathologic/
 author_profile: true

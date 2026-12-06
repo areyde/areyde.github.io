@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: 'What does "Areyde" mean? ⚜️'
+title: 'What does "Areyde" mean?'
 description: "History of the name Areyde."
 permalink: /areyde/
 author_profile: true

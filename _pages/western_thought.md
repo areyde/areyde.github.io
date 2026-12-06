@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: 'The timeline of Western philosophy 🏛️'
+title: 'The timeline of Western philosophy'
 description: "A visual timeline of Western philosophy, with major philosophers organized by historical era and philosophical school."
 permalink: /western_philosophy/
 author_profile: true

@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: 'Summer camps 🏕️'
+title: 'Summer camps'
 description: "My work in summer camps."
 permalink: /summer_camps/
 author_profile: true

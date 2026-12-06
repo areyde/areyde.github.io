@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: 'Редактура книг ✂️'
+title: 'Редактура книг'
 description: "Редактура книг ветерану войн."
 permalink: /editorship/
 language: ru

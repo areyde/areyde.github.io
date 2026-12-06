@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: 'Записки ✍'
+title: 'Записки'
 description: "Короткие эссе по философии, написанные Ярославом Голубевым."
 permalink: /notes/
 language: ru
