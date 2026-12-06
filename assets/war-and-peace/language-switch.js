@@ -29,6 +29,21 @@
     let language = 'ru';
     article.lang = language;
 
+    // Reserve room for the longer of the two headings, so the map does not move when the language changes.
+    const reserveHeadingHeight = () => {
+      const current = heading.textContent;
+      heading.style.minHeight = '';
+      const heights = [russian.heading, english.heading].map(text => {
+        heading.textContent = text;
+        return heading.getBoundingClientRect().height;
+      });
+      heading.textContent = current;
+      heading.style.minHeight = `${Math.max(...heights)}px`;
+    };
+    reserveHeadingHeight();
+    window.addEventListener('resize', reserveHeadingHeight);
+    document.fonts?.ready.then(reserveHeadingHeight);
+
     choices.addEventListener('click', event => {
       const next = event.target.closest('button[data-war-language]')?.dataset.warLanguage;
       if (!next || next === language) return;

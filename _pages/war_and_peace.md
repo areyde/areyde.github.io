@@ -10,19 +10,25 @@ author_profile: true
 {% include base_path %}
 
 <div class="war-page-controls">
-  <p><i data-war-copy="ru">Внимание: на схеме есть спойлеры к роману!</i><i data-war-copy="en" lang="en" hidden>Spoiler warning: this map reveals plot details!</i></p>
+  <p class="war-copy-stack"><i data-war-copy="ru">Внимание: на схеме есть спойлеры!</i><i data-war-copy="en" lang="en" hidden>Warning: the map contains spoilers!</i></p>
   <div class="war-language-switch" role="group" aria-label="Язык страницы / Page language">
     <button type="button" data-war-language="ru" lang="ru" aria-pressed="true">Русский</button>
     <button type="button" data-war-language="en" lang="en" aria-pressed="false">English</button>
   </div>
 </div>
 
-<p data-war-copy="ru">Передвигайтесь по карте, приближайте её и кликайте на персонажей, чтобы подсветить их связи, и используйте кнопку «<em>Подробные описания связей</em>» для развёрнутых текстуальных пояснений. Схемой удобнее пользоваться в режиме на весь экран.</p>
-<p data-war-copy="en" lang="en" hidden>Drag the map to move around, zoom in, and select a character to highlight their connections. Select <em>Relationship details</em> for more detailed written explanations. The map is easiest to use in the expanded view.</p>
+<div class="war-copy-stack">
+<p data-war-copy="ru">Двигайте и приближайте карту, нажмите на персонажа, чтобы увидеть его связи, а кнопка «<em>Подробные описания связей</em>» объяснит каждую. Удобнее смотреть на весь экран.</p>
+<p data-war-copy="en" lang="en" hidden>Drag and zoom the map, select a character to see their connections, and use <em>Relationship details</em> for an explanation of each one. The map is easiest to explore in the expanded view.</p>
+</div>
 
 <style>
   .war-page-controls { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: .85em; }
   .war-page-controls p { margin: 0; color: #8a0000; }
+  /* Both language versions share one grid cell, so switching never changes the height above the map. */
+  .war-copy-stack { display: grid; }
+  .war-copy-stack > [data-war-copy] { grid-area: 1 / 1; }
+  .war-copy-stack > [data-war-copy][hidden] { display: block; visibility: hidden; }
   .war-language-switch { display: inline-flex; flex: 0 0 auto; padding: 3px; border: 1px solid #d9d5c8; border-radius: 8px; background: #f5efe3; }
   .war-language-switch button { border: 0; border-radius: 5px; padding: .43em .85em; min-height: 36px; background: transparent; color: #38352c; font: inherit; font-size: .82em; cursor: pointer; }
   .war-language-switch button[aria-pressed="true"] { background: #fff; box-shadow: 0 1px 3px #35302024; font-weight: 700; }
