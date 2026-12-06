@@ -8,14 +8,14 @@
 <main class="workspace">
   <section class="center" aria-label="Интерактивная карта">
     <div class="tools">
-      <button id="showSearch" class="search-button" type="button" aria-expanded="false" aria-controls="catalogPanel"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"><circle cx="6.8" cy="6.8" r="4.2"/><path d="m10 10 3.5 3.5"/></svg>Найти персонажа</button>
+      <button id="showSearch" class="search-button" type="button" aria-label="Найти персонажа" aria-expanded="false" aria-controls="catalogPanel"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"><circle cx="6.8" cy="6.8" r="4.2"/><path d="m10 10 3.5 3.5"/></svg><span class="search-label">Найти персонажа</span></button>
       <details id="relation" class="color-filter"></details>
-      <div id="totals" class="totals" aria-live="polite"></div>
+      <div id="totals" class="totals desktop-only" aria-live="polite"></div>
       <div class="navigation" role="group" aria-label="Навигация по графу">
-        <button type="button" id="minus" aria-label="Уменьшить">−</button>
-        <button type="button" id="plus" aria-label="Увеличить">+</button>
-        <button type="button" id="fit">По размеру</button>
-        <button type="button" id="fullscreen" class="panel-action" aria-pressed="false">Открыть на весь экран</button>
+        <button type="button" id="minus" class="desktop-only" aria-label="Уменьшить">−</button>
+        <button type="button" id="plus" class="desktop-only" aria-label="Увеличить">+</button>
+        <button type="button" id="fit" class="desktop-only">По размеру</button>
+        <button type="button" id="fullscreen" class="panel-action" aria-pressed="false"><span class="desktop-only">Открыть на весь экран</span><span class="compact-only">На весь экран</span></button>
       </div>
       <aside id="catalogPanel" class="catalog" aria-label="Поиск персонажей" hidden>
         <label class="sr" for="search">Поиск по имени</label>
@@ -26,14 +26,20 @@
       </aside>
     </div>
     <div class="stage" id="stage">
-      <svg id="scene" tabindex="0" role="group" aria-label="Граф персонажей" xmlns="http://www.w3.org/2000/svg"></svg>
+      <div class="map-canvas">
+        <svg id="scene" tabindex="0" role="group" aria-label="Граф персонажей" xmlns="http://www.w3.org/2000/svg"></svg>
+      </div>
       <section id="profilePopup" class="profile-popup" aria-labelledby="profileName" hidden>
         <button type="button" id="closeProfile" class="close-profile" aria-label="Закрыть карточку">×</button>
         <div id="profileContent"></div>
       </section>
       <div id="edgeTooltip" class="edge-tooltip" role="tooltip" hidden></div>
     </div>
-    <div class="statusbar"><span>Передвигайтесь по карте, приближайтесь и кликайте на персонажей. Масштаб меняется колёсиком мыши.</span><button id="showLegend" class="panel-action" type="button">Легенда</button></div>
+    <div class="statusbar">
+      <span class="desktop-only">Передвигайтесь по карте, приближайтесь и кликайте на персонажей. Масштаб меняется колёсиком мыши.</span>
+      <span class="touch-hint compact-only">Коснитесь персонажа, чтобы увидеть связи.</span>
+      <button id="showLegend" class="panel-action" type="button">Легенда</button>
+    </div>
   </section>
   <aside id="details" class="details" tabindex="0" aria-label="Выбранная карточка"></aside>
 </main>
@@ -51,6 +57,7 @@
 <dialog id="legend">
   <form method="dialog"><button type="submit" class="legend-close" aria-label="Закрыть">×</button></form>
   <h2>Легенда</h2>
+  <p id="compactTotals" class="muted compact-only" aria-live="polite"></p>
   <h3>Категории персонажей</h3>
   <div id="legendCategories" class="legend-grid"></div>
   <h3>Типы связей</h3>

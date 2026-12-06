@@ -44,7 +44,8 @@ let selected = nodes.has(initial) ? initial : 'p210';
 let connectionPerson;
 let camera = { x: 0, y: 0, width: 1, height: 1 };
 let fitOnResize = true;
-let drag;
+const pointers = new Map();
+let gesture;
 let suppressClick = false;
 let profileOpen = nodes.has(initial);
 const popup = $('profilePopup');
@@ -663,7 +664,9 @@ function renderScene() {
   const peopleWord = { one: 'персонаж', few: 'персонажа', many: 'персонажей' };
   const linksWord = { one: 'связь', few: 'связи', many: 'связей' };
   const totals = `${people} ${peopleWord[pluralRules.select(people)]} · ${links} ${linksWord[pluralRules.select(links)]}`;
-  if ($('totals').textContent !== totals) $('totals').textContent = totals;
+  for (const id of ['totals', 'compactTotals']) {
+    if ($(id).textContent !== totals) $(id).textContent = totals;
+  }
 }
 
 function updateCamera() {
@@ -702,9 +705,13 @@ function focusSelected() {
   updateCamera();
 }
 
+function limitViewWidth(width) {
+  return Math.min(10000, Math.max(55, width));
+}
+
 function zoom(factor, anchorX = .5, anchorY = .5) {
   fitOnResize = false;
-  const width = Math.min(10000, Math.max(55, camera.width * factor));
+  const width = limitViewWidth(camera.width * factor);
   const height = camera.height * width / camera.width;
   camera.x += (camera.width - width) * anchorX;
   camera.y += (camera.height - height) * anchorY;
@@ -770,7 +777,8 @@ function expandMap(expanded) {
     }
   }
   fullscreenButton.setAttribute('aria-pressed', String(expanded));
-  fullscreenButton.textContent = expanded ? 'Свернуть карту' : 'Открыть на весь экран';
+  fullscreenButton.querySelector('.desktop-only').textContent = expanded ? 'Свернуть карту' : 'Открыть на весь экран';
+  fullscreenButton.querySelector('.compact-only').textContent = expanded ? 'Свернуть карту' : 'На весь экран';
   fullscreenButton.focus({ preventScroll: true });
 }
 fullscreenButton.addEventListener('click', () => {
@@ -783,14 +791,17 @@ document.addEventListener('keydown', event => {
 });
 
 const toolbar = document.querySelector('.tools');
+const statusbar = document.querySelector('.statusbar');
 frameHost?.style.setProperty('--map-ratio', graph.layout.height / graph.layout.width);
-new ResizeObserver(() => {
+const panelResize = new ResizeObserver(() => {
   const height = toolbar.offsetHeight;
   toolbar.parentElement.style.setProperty('--panel-height', `${height}px`);
   if (frameHost && !frameHost.classList.contains('is-expanded')) {
-    frameHost.style.setProperty('--map-bars', `${2 * height}px`);
+    frameHost.style.setProperty('--map-bars', `${height + statusbar.offsetHeight}px`);
   }
-}).observe(toolbar);
+});
+panelResize.observe(toolbar);
+panelResize.observe(statusbar);
 
 function closeProfile() {
   profileOpen = false;
@@ -813,7 +824,7 @@ const stage = $('stage');
 stage.addEventListener('pointermove', event => {
   const hit = event.target.closest('[data-edge-hit]');
   const edge = edgesById.get(hit?.dataset.edgeHit);
-  edgeTooltip.hidden = !edge || Boolean(drag) || event.pointerType === 'touch';
+  edgeTooltip.hidden = !edge || Boolean(gesture) || event.pointerType === 'touch';
   if (edgeTooltip.hidden) return;
   if (edgeTooltip.textContent !== edge.note) edgeTooltip.textContent = edge.note;
   const frame = stage.getBoundingClientRect();
@@ -842,37 +853,69 @@ scene.addEventListener('wheel', event => {
   zoom(Math.exp(Math.max(-.3, Math.min(.3, pixels * .0016))),
     (event.clientX - rect.left) / rect.width, (event.clientY - rect.top) / rect.height);
 }, { passive: false });
+function gesturePoint() {
+  const [first, second] = pointers.values();
+  if (!second) return { x: first.x, y: first.y, distance: 1 };
+  return { x: (first.x + second.x) / 2, y: (first.y + second.y) / 2,
+    distance: Math.max(1, Math.hypot(first.x - second.x, first.y - second.y)) };
+}
+
+function startGesture() {
+  gesture = { point: gesturePoint(), view: { ...camera } };
+}
+
+function captureGesture() {
+  suppressClick = true;
+  for (const id of pointers.keys()) scene.setPointerCapture(id);
+  scene.classList.add('dragging');
+}
+
 scene.addEventListener('pointerdown', event => {
-  if (event.button !== 0 || !event.isPrimary) return;
-  suppressClick = false;
-  drag = { id: event.pointerId, x: event.clientX, y: event.clientY,
-    left: camera.x, top: camera.y, moved: false };
+  if (event.button !== 0 || (event.pointerType !== 'touch' && (!event.isPrimary || pointers.size))) return;
+  if (!pointers.size) suppressClick = false;
+  pointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+  if (pointers.size <= 2) startGesture();
+  if (pointers.size > 1) captureGesture();
 });
 scene.addEventListener('pointermove', event => {
-  if (!drag || drag.id !== event.pointerId) return;
-  const dx = event.clientX - drag.x;
-  const dy = event.clientY - drag.y;
-  if (!drag.moved && Math.hypot(dx, dy) < 5) return;
-  if (!drag.moved) {
-    scene.setPointerCapture(drag.id);
-    scene.classList.add('dragging');
-    drag.moved = true;
-    fitOnResize = false;
+  if (!pointers.has(event.pointerId)) return;
+  pointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+  const point = gesturePoint();
+  const { point: start, view } = gesture;
+  if (!suppressClick) {
+    if (Math.hypot(point.x - start.x, point.y - start.y) < 5) return;
+    captureGesture();
   }
-  camera.x = drag.left - dx * camera.width / scene.clientWidth;
-  camera.y = drag.top - dy * camera.height / scene.clientHeight;
+  fitOnResize = false;
+  const rect = scene.getBoundingClientRect();
+  const width = limitViewWidth(view.width * start.distance / point.distance);
+  const height = view.height * width / view.width;
+  // Keep the same point of the map under the finger or the midpoint of the pinch.
+  camera.x = view.x + (start.x - rect.left) * view.width / rect.width - (point.x - rect.left) * width / rect.width;
+  camera.y = view.y + (start.y - rect.top) * view.height / rect.height - (point.y - rect.top) * height / rect.height;
+  camera.width = width;
+  camera.height = height;
   updateCamera();
 });
-function stopDrag(event) {
-  if (!drag || drag.id !== event.pointerId) return;
-  suppressClick = drag.moved;
-  drag = undefined;
+
+function finishPointer(event) {
+  if (!pointers.delete(event.pointerId)) return;
+  if (pointers.size) {
+    startGesture();
+    return;
+  }
+  gesture = undefined;
   scene.classList.remove('dragging');
 }
-scene.addEventListener('pointerup', stopDrag);
-scene.addEventListener('pointercancel', stopDrag);
-scene.addEventListener('lostpointercapture', stopDrag);
-scene.addEventListener('pointerleave', event => { if (!drag?.moved) stopDrag(event); });
+
+scene.addEventListener('pointerup', finishPointer);
+scene.addEventListener('pointercancel', finishPointer);
+scene.addEventListener('lostpointercapture', event => {
+  if (event.target === scene) finishPointer(event);
+});
+scene.addEventListener('pointerleave', event => {
+  if (event.pointerType === 'mouse' && !suppressClick) finishPointer(event);
+});
 scene.addEventListener('keydown', event => {
   const item = event.target.closest('[data-node]');
   const shift = .13;
