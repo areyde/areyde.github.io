@@ -15,5 +15,6 @@ main:
   - title: "Travels"
     url: /travels/
 
-  - title: 'Everything else'
+  - title: 'Everything'
     url: /everything/
+    pinned: true  # always shown on the right of the header

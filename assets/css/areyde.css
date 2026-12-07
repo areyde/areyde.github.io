@@ -129,3 +129,236 @@
   outline: 2px solid var(--site-accent);
   outline-offset: 1px;
 }
+
+/* ==========================================================================
+   Site header: the Я mark on the left, as many sections as fit in the
+   middle, and "Everything else" always on the right.
+   ========================================================================== */
+
+.site-header {
+  background: var(--site-paper-tint);
+  border-bottom: 1px solid var(--site-line);
+}
+
+.site-header .site-header__inner {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 0.75em 1em;
+}
+
+.site-header .site-header__inner::before,
+.site-header .site-header__inner::after {
+  display: none;
+}
+
+.site-header a {
+  text-decoration: none;
+}
+
+/* The site mark: the same framed Я as the favicon (/images/main.png). */
+.site-header__home {
+  flex: 0 0 auto;
+  display: block;
+  line-height: 0;
+}
+
+.site-header .site-mark {
+  display: block;
+  width: 2.2rem;
+  height: 2.2rem;
+  max-width: none;
+  transition: box-shadow 0.15s ease;
+}
+
+.site-header__home:hover .site-mark {
+  box-shadow: 0 0 0 3px var(--site-sand-strong);
+}
+
+/* Sections: items that do not fit wrap onto a second row, which is clipped. */
+.site-header__nav {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 2.4rem;
+  overflow: hidden;
+}
+
+.site-header__nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1.6rem;
+  margin: 0;
+  padding: 0 0.2rem;
+  list-style: none;
+}
+
+.site-header__nav li {
+  display: flex;
+  align-items: center;
+  height: 2.4rem;
+  margin: 0;
+}
+
+.site-header__nav a {
+  padding: 0.2rem 0;
+  border-bottom: 2px solid transparent;
+  color: var(--site-ink-soft);
+  font-size: 0.9rem;
+  white-space: nowrap;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.site-header__nav a:hover {
+  color: var(--site-link);
+}
+
+.site-header__nav a[aria-current="page"] {
+  border-bottom-color: var(--site-link);
+  color: var(--site-ink);
+}
+
+/* "Everything else" is always there, on the right. */
+.site-header__all {
+  flex: 0 0 auto;
+  margin-left: auto;
+  padding: 0.4rem 0.9rem;
+  border-radius: 0.3rem;
+  background: var(--site-sand);
+  color: var(--site-link);
+  font-size: 0.9rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background-color 0.15s ease;
+}
+
+.site-header__all:hover,
+.site-header__all[aria-current="page"] {
+  background: var(--site-sand-strong);
+}
+
+.site-header a:focus-visible {
+  outline: 2px solid var(--site-accent);
+  outline-offset: 3px;
+}
+
+/* Variant: a white header with a line only as wide as the content. */
+.site-header--plain {
+  background: transparent;
+  border-bottom: 0;
+}
+
+.site-header--plain .site-header__inner {
+  position: relative;
+}
+
+.site-header--plain .site-header__inner::after {
+  content: "";
+  display: block;
+  position: absolute;
+  right: 1em;
+  bottom: 0;
+  left: 1em;
+  border-bottom: 1px solid var(--site-line);
+}
+
+/* On phones: only the mark and "Everything else". */
+@media (max-width: 600px) {
+  .site-header .site-header__inner {
+    padding: 0.6em 1em;
+  }
+
+  .site-header__nav {
+    display: none;
+  }
+}
+
+/* The theme's script hides the profile links below 1025px, which was meant for
+   the old "Details" button; on desktop widths they should always be visible. */
+@media (min-width: 925px) {
+  .sidebar .author__urls {
+    display: block !important;
+  }
+}
+
+/* ==========================================================================
+   Author card on narrow screens: instead of a "Details" drop-down, the
+   contact and profile links are shown right away as a row of icons.
+   ========================================================================== */
+
+@media (max-width: 924px) {
+  .sidebar [itemtype$="Person"] {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.7rem 0.8rem;
+  }
+
+  .sidebar .author__avatar {
+    display: block;
+    width: 44px;
+  }
+
+  .sidebar .author__content {
+    display: block;
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 0;
+  }
+
+  .sidebar .author__bio {
+    margin: 0.3em 0 0;
+    color: var(--site-muted);
+  }
+
+  .sidebar .author__urls-wrapper {
+    display: block;
+    flex: 1 1 100%;
+  }
+
+  /* The theme's script hides this list on narrow screens; keep it visible. */
+  .sidebar .author__urls {
+    position: static;
+    display: flex !important;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    box-shadow: none;
+    z-index: auto;
+  }
+
+  .sidebar .author__urls::before,
+  .sidebar .author__urls::after,
+  .sidebar .author__urls li:not(:has(a)) {
+    display: none;
+  }
+
+  .sidebar .author__urls li {
+    margin: 0 !important;
+  }
+
+  .sidebar .author__urls a {
+    display: grid;
+    place-items: center;
+    width: 1.85rem;
+    height: 1.85rem;
+    margin: 0;
+    padding: 0;
+    border-radius: 50%;
+    background: var(--site-sand);
+    color: var(--site-accent-strong);
+    font-size: 0;
+  }
+
+  .sidebar .author__urls a:hover {
+    background: var(--site-sand-strong);
+    text-decoration: none;
+  }
+
+  .sidebar .author__urls a i {
+    color: inherit;
+    font-size: 0.95rem;
+  }
+}

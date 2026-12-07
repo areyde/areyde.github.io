@@ -1,23 +1,37 @@
 {% include base_path %}
 
-<div class="masthead">
-  <div class="masthead__inner-wrap">
-    <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
-        <button><div class="navicon"></div></button>
-        <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ base_path }}/">{{ site.title }}</a></li>
-          {% for link in site.data.navigation.main %}
-            {% if link.url contains 'http' %}
-              {% assign domain = '' %}
-              {% else %}
-              {% assign domain = base_path %}
-            {% endif %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
-          {% endfor %}
-        </ul>
-        <ul class="hidden-links hidden"></ul>
-      </nav>
-    </div>
+<header class="masthead site-header">
+  <div class="masthead__inner-wrap site-header__inner">
+    <a class="site-header__home" href="{{ base_path }}/" title="{{ site.title }}" aria-label="{{ site.title }}: home page"><img class="site-mark" src="{{ base_path }}/images/main.png" alt="" width="40" height="40"></a>
+    <nav class="site-header__nav" aria-label="Sections">
+      <ul>
+        {% for link in site.data.navigation.main %}
+          {% unless link.pinned %}
+            {% if link.url contains 'http' %}{% assign domain = '' %}{% else %}{% assign domain = base_path %}{% endif %}
+            {% assign url_start = page.url | slice: 0, link.url.size %}
+            <li><a href="{{ domain }}{{ link.url }}"{% if url_start == link.url %} aria-current="page"{% endif %}>{{ link.title }}</a></li>
+          {% endunless %}
+        {% endfor %}
+      </ul>
+    </nav>
+    {% for link in site.data.navigation.main %}
+      {% if link.pinned %}
+        <a class="site-header__all" href="{{ base_path }}{{ link.url }}"{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link.title }}</a>
+      {% endif %}
+    {% endfor %}
   </div>
-</div>
+</header>
+<script>
+  // Sections that do not fit are clipped by the header; keep them out of the keyboard order too.
+  (() => {
+    const list = document.querySelector('.site-header__nav ul');
+    if (!list) return;
+    const update = () => {
+      const top = list.firstElementChild?.offsetTop;
+      for (const item of list.children) item.inert = item.offsetTop !== top;
+    };
+    update();
+    addEventListener('resize', update);
+    document.fonts?.ready.then(update);
+  })();
+</script>
