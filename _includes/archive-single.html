@@ -28,26 +28,26 @@
 
     {% if post.collection == 'publications' or post.collection == 'publicationsphysics' or post.collection == 'publicationsphilosophy' %}
       {% if post.status == "preprint" %}
-      <h3 class="archive__item-title" itemprop="headline" style="line-height: 150%; margin-bottom:-18px">
+      <h3 class="archive__item-title archive__item-title--entry" itemprop="headline">
         {% if post.link %}
-        [{{ post.counter_id }}] <a href="{{ post.link }}" style="color:#992017;">{{ title }}</a> <a href="{{ base_path }}{{ post.url }}" style="color:#992017;" rel="permalink"><i class="fa fa-link" aria-hidden="true" title="permalink"></i><span class="sr-only">Permalink</span></a>
+        [{{ post.counter_id }}] <a href="{{ post.link }}">{{ title }}</a> <a href="{{ base_path }}{{ post.url }}" rel="permalink"><i class="fa fa-link" aria-hidden="true" title="permalink"></i><span class="sr-only">Permalink</span></a>
         {% else %}
-        [{{ post.counter_id }}] <a href="{{ base_path }}{{ post.url }}" style="color:#992017;" rel="permalink">{{ title }}</a>
+        [{{ post.counter_id }}] <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a>
         {% endif %}
 
       </h3>
       {% else %}
-      <h3 class="archive__item-title" itemprop="headline" style="line-height: 150%; margin-bottom:-18px;">
+      <h3 class="archive__item-title archive__item-title--entry" itemprop="headline">
         {% if post.link %}
-        [{{ post.counter_id }}] <a href="{{ post.link }}" style="color:#992017;">{{ title }}</a> <a href="{{ base_path }}{{ post.url }}" rel="permalink"><i class="fa fa-link" aria-hidden="true" title="permalink"></i><span class="sr-only">Permalink</span></a>
+        [{{ post.counter_id }}] <a href="{{ post.link }}">{{ title }}</a> <a href="{{ base_path }}{{ post.url }}" rel="permalink"><i class="fa fa-link" aria-hidden="true" title="permalink"></i><span class="sr-only">Permalink</span></a>
         {% else %}
-        [{{ post.counter_id }}] <a href="{{ base_path }}{{ post.url }}" style="color:#992017;" rel="permalink">{{ title }}</a>
+        [{{ post.counter_id }}] <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a>
         {% endif %}
 
       </h3>
       {% endif %}
     {% else %}
-      <h3 class="archive__item-title" itemprop="headline" style="line-height: 150%; margin-bottom:-18px;">
+      <h3 class="archive__item-title archive__item-title--entry" itemprop="headline">
         {% if post.link %}
         <a href="{{ post.link }}">{{ title }}</a> <a href="{{ base_path }}{{ post.url }}" rel="permalink"><i class="fa fa-link" aria-hidden="true" title="permalink"></i><span class="sr-only">Permalink</span></a>
         {% else %}
@@ -64,17 +64,17 @@
           <p> {{ post.type }}, <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%month, %Y" }} </p>
         {% elsif post.collection == 'publications' or post.collection == 'publicationsphysics' or post.collection == 'publicationsphilosophy' %}
           {% if post.status == "accepted" %}
-          <p style="padding-top:0; margin-bottom:9px;"> {{ post.authors }} <br>
-            <b>{{ post.date | default: "1900-01-01" | date: "%B, %Y" }}</b>. Accepted to {{ post.venue }}{% if post.level %} <span style="color:#888888;">({{ post.level }})</span>{% endif %}{% if post.language %}<span style="color:#888888;">, in </span><span style="color:#888888; font-weight: bold;">{{ post.language }}</span>{% endif %}. <span style="color:#ad7f00;"><b>{{ post.award }}</b></span></p>
+          <p class="archive__item-meta"> {{ post.authors }} <br>
+            <b>{{ post.date | default: "1900-01-01" | date: "%B, %Y" }}</b>. Accepted to {{ post.venue }}{% if post.level %} <span class="site-muted">({{ post.level }})</span>{% endif %}{% if post.language %}<span class="site-muted">, in </span><span class="site-muted" style="font-weight: bold;">{{ post.language }}</span>{% endif %}. <span class="site-award"><b>{{ post.award }}</b></span></p>
           {% elsif post.status == "preprint" %}
-          <p style="padding-top:0; margin-bottom:9px;"> {{ post.authors }} <br>
+          <p class="archive__item-meta"> {{ post.authors }} <br>
             <b>{{ post.date | default: "1900-01-01" | date: "%B, %Y" }}</b>. Published on {{ post.venue }}.</p>
           {% elsif post.status == "thesis" %}
-          <p style="padding-top:0; margin-bottom:9px;"> {{ post.authors }} <br>
-            <b>{{ post.date | default: "1900-01-01" | date: "%B, %Y" }}</b>. {{ post.degree }}, defended at {{ post.venue }} under {{ post.advisor }}{% if post.language %}<span style="color:#888888;">, in </span><span style="color:#888888; font-weight: bold;">{{ post.language }}</span>{% endif %}.</p>
+          <p class="archive__item-meta"> {{ post.authors }} <br>
+            <b>{{ post.date | default: "1900-01-01" | date: "%B, %Y" }}</b>. {{ post.degree }}, defended at {{ post.venue }} under {{ post.advisor }}{% if post.language %}<span class="site-muted">, in </span><span class="site-muted" style="font-weight: bold;">{{ post.language }}</span>{% endif %}.</p>
           {% else %}
-          <p style="padding-top:0; margin-bottom:9px;"> {{ post.authors }} <br>
-            <b>{{ post.date | default: "1900-01-01" | date: "%B, %Y" }}</b>. Published in {{ post.venue }}{% if post.level %} <span style="color:#888888;">({{ post.level }})</span>{% endif %}{% if post.j1 == 'true' %}, presented at {{ post.j1venue }} <span style="color:#888888;">({{ post.j1level }})</span>{% endif %}{% if post.language %}<span style="color:#888888;">, in </span><span style="color:#888888; font-weight: bold;">{{ post.language }}</span>{% endif %}. <span style="color:#ad7f00;"><b>{{ post.award }}</b></span></p>
+          <p class="archive__item-meta"> {{ post.authors }} <br>
+            <b>{{ post.date | default: "1900-01-01" | date: "%B, %Y" }}</b>. Published in {{ post.venue }}{% if post.level %} <span class="site-muted">({{ post.level }})</span>{% endif %}{% if post.j1 == 'true' %}, presented at {{ post.j1venue }} <span class="site-muted">({{ post.j1level }})</span>{% endif %}{% if post.language %}<span class="site-muted">, in </span><span class="site-muted" style="font-weight: bold;">{{ post.language }}</span>{% endif %}. <span class="site-award"><b>{{ post.award }}</b></span></p>
           {% endif %}
 
           {% if post.status == "preprint" %}
@@ -109,7 +109,7 @@
         {% elsif post.collection == 'tools' or post.collection == 'datasets' %}
 
           {% if post.tag %}
-          <p style="padding-top:0; margin-bottom:9px;">{{ post.tag }}</p>
+          <p class="archive__item-meta">{{ post.tag }}</p>
           {% endif %}
           {% if post.tool %}
           <a class="btn--research" href="{{ post.tool }}">Tool</a>
@@ -130,7 +130,7 @@
           <a class="btn--research" href="{{ post.github }}">GitHub</a>
           {% endif %}
           {% if post.award %}
-          <p style="padding-top:0; padding-bottom:0; margin-top:-2px;"><span style="color:#ad7f00;"><b>{{ post.award }}</b></span></p>
+          <p class="archive__item-award"><span class="site-award"><b>{{ post.award }}</b></span></p>
           {% endif %}
 
         {% elsif post.date %}

@@ -154,20 +154,19 @@
   /* research page buttons */
   &--research {
     display: inline-block;
-    margin-bottom: 0.25em;
-    padding: 0.125em 0.25em;
+    margin: 0 0.3em 0.3em 0;
+    padding: 0.1em 0.45em;
     color: $link-color;
     text-align: center;
     text-decoration: none !important;
-    border: 1px solid;
-    border-color: $link-color;
+    border: 1px solid mix(#fff, $link-color, 45%);
     border-radius: $border-radius;
     background-color: #fff !important;
     cursor: pointer;
 
     &:hover {
-      color: #fff;
-      background-color: $link-color !important;
+      border-color: $link-color;
+      background-color: #f6f1e8 !important; // --site-sand
     }
   }
 

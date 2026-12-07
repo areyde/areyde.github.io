@@ -26,9 +26,55 @@
   --site-accent: #6b4833;
   --site-accent-strong: #52382b;
   --site-warning: #8a0000;
+  --site-award: #8f6a00;        /* awards and distinctions */
 
   --site-shadow: rgba(40, 33, 30, 0.18);
   --site-radius: 8px;
+}
+
+/* Secondary text: notes, venue ranks, languages. */
+.site-muted {
+  color: var(--site-muted);
+}
+
+/* Awards and distinctions next to a publication or a project. */
+.site-award {
+  color: var(--site-award);
+}
+
+/* A row of small links, e.g. jumps to the sections of a page. */
+.site-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 1em 0 1.3em;
+}
+
+.site-chips__label {
+  margin-right: 0.15rem;
+  font-weight: 700;
+}
+
+.site-chips a {
+  display: block;
+  padding: 0.3rem 0.7rem;
+  border-radius: 0.25rem;
+  background: var(--site-sand);
+  color: var(--site-accent);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.site-chips a:hover {
+  background: var(--site-sand-strong);
+}
+
+@media (max-width: 600px) {
+  .site-chips__label {
+    flex-basis: 100%;
+  }
 }
 
 /* A short warning above the content, e.g. about spoilers or explicit lyrics. */
