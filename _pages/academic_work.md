@@ -17,12 +17,12 @@ author_profile: true
 <h2 class="site-highlights__title">Highlights</h2>
 
 <div class="site-highlights site-highlights--three">
-  <div class="site-highlight"><span class="site-highlight__label">Organization</span><span class="site-highlight__text">Co-creator and the General Chair of the <a href="https://ide-workshop.github.io/">IDE Workshop</a></span></div>
+  <div class="site-highlight"><span class="site-highlight__label">Organization</span><span class="site-highlight__text">Co-creator and the General Chair of the <a href="https://ide-workshop.github.io/">IDE Workshop</a>, which became a recurring venue at ICSE</span></div>
   <div class="site-highlight"><span class="site-highlight__label">Reviewing</span><span class="site-highlight__text">PC member at ICSE, FSE, ASE, MSR, CHASE, reviewing for TSE, TOSEM, EMSE, JSS, IST</span></div>
   <div class="site-highlight"><span class="site-highlight__label">Awards</span><span class="site-highlight__text">ACM SIGSOFT Distinguished Paper, Best Tool Demo, Distinguished Reviewer</span></div>
-  <div class="site-highlight"><span class="site-highlight__label">Teaching</span><span class="site-highlight__text">Gave classes at <a href="https://constructor.university/">Constructor University</a> and <a href="https://english.spbu.ru/">Saint Petersburg State University</a>, advised for an <a href="https://plugins.jetbrains.com/plugin/27941-data-visualization-in-python">in-IDE course</a></span></div>
+  <div class="site-highlight"><span class="site-highlight__label">Teaching</span><span class="site-highlight__text">Gave classes at <a href="https://constructor.university/">Constructor University</a> and <a href="https://english.spbu.ru/">SPSU</a>, advised for an <a href="https://plugins.jetbrains.com/plugin/27941-data-visualization-in-python">in-IDE course</a></span></div>
   <div class="site-highlight"><span class="site-highlight__label">Mentorship</span><span class="site-highlight__text">Managed the <i>School of Laser Technologies</i> for highschoolers at <a href="https://en.itmo.ru/">ITMO University</a></span></div>
-  <div class="site-highlight"><span class="site-highlight__label">Representation</span><span class="site-highlight__text">Represented Russian students at the 2016 <a href="https://areyde.com/brics/">THE BRICS &amp; Emerging Economies Universities Summit</a></span></div>
+  <div class="site-highlight"><span class="site-highlight__label">Representation</span><span class="site-highlight__text">Represented Russian students at the 2016 <a href="https://areyde.com/brics/">THE BRICS &amp; EE Universities Summit</a></span></div>
 </div>
 
 <nav class="site-chips" aria-label="Sections">
