@@ -22,8 +22,8 @@ author_profile: true
 </div>
 
 <div class="war-copy-stack">
-<p data-lang-copy="ru">Двигайте и приближайте карту, нажмите на персонажа, чтобы увидеть его связи, а кнопка «<em>Подробные описания связей</em>» объяснит каждую. Удобнее смотреть на весь экран.</p>
-<p data-lang-copy="en" lang="en" hidden>Drag and zoom the map, select a character to see their connections, and use <em>Relationship details</em> for an explanation of each one. The map is easiest to explore in the expanded view.</p>
+<p data-lang-copy="ru">Двигайте и приближайте карту, нажмите на персонажа, чтобы увидеть его связи, а кнопка «<em>Подробные описания связей</em>» объяснит каждую. <span class="war-wide-only">Удобнее смотреть на весь экран.</span><span class="war-narrow-only">На телефоне карта тоже работает и разворачивается на весь экран, но удобнее всего смотреть её на компьютере.</span></p>
+<p data-lang-copy="en" lang="en" hidden>Drag and zoom the map, select a character to see their connections, and use <em>Relationship details</em> for an explanation of each one. <span class="war-wide-only">The map is easiest to explore in the expanded view.</span><span class="war-narrow-only">It works on phones too and can be expanded to full screen, but the map is best explored on a computer.</span></p>
 </div>
 
 <style>
@@ -40,7 +40,10 @@ author_profile: true
   .war-language-switch button { border: 0; border-radius: 5px; padding: .43em .85em; min-height: 36px; background: transparent; color: #38352c; font: inherit; font-size: .82em; cursor: pointer; }
   .war-language-switch button[aria-pressed="true"] { background: #fff; box-shadow: 0 1px 3px #35302024; font-weight: 700; }
   .war-language-switch button:focus-visible { outline: 2px solid #864526; outline-offset: 1px; }
+  .war-narrow-only { display: none; }
   @media (max-width: 660px) {
+    .war-wide-only { display: none; }
+    .war-narrow-only { display: inline; }
     .war-page-controls { flex-direction: column; align-items: stretch; }
     .war-language-switch { order: -1; width: 100%; }
     .war-language-switch button { flex: 1 1 50%; min-height: 42px; }
