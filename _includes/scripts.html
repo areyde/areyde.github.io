@@ -1,4 +1,27 @@
 <script src="{{ base_path }}/assets/js/main.min.js"></script>
 
+<script>
+  // Sticky header: tell the CSS how tall it is, and let the sidebar stick only if it fits in the window.
+  (() => {
+    const root = document.documentElement;
+    const header = document.querySelector('.site-header');
+    const sidebar = document.querySelector('.sidebar.sticky');
+    const update = () => {
+      if (header) root.style.setProperty('--site-header-height', header.offsetHeight + 'px');
+      if (sidebar) {
+        sidebar.classList.remove('sidebar--unstuck');
+        const top = parseFloat(getComputedStyle(sidebar).top) || 0;
+        sidebar.classList.toggle('sidebar--unstuck', sidebar.offsetHeight + top > window.innerHeight);
+      }
+    };
+    update();
+    addEventListener('resize', update);
+    document.fonts?.ready.then(update);
+    // The theme's smooth-scroll plugin does not know about the sticky header; the browser does.
+    if (window.jQuery) jQuery(() => jQuery('a').off('click.smoothscroll'));
+  })();
+</script>
+
+
 {% include analytics.html %}
 {% include /comments-providers/scripts.html %}

@@ -412,6 +412,39 @@ a.site-highlight.site-highlight--stat:hover {
   outline-offset: 3px;
 }
 
+/* The header stays at the top of the window while the page scrolls.
+   --site-header-height is measured by a script in _includes/scripts.html. */
+.site-header.masthead {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+}
+
+/* Jumps to a section (#…) stop below the header, not under it. */
+html {
+  scroll-padding-top: calc(var(--site-header-height, 4.5rem) + 1rem);
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* The desktop sidebar sticks just below the header, at the same distance as
+   before scrolling, so it does not jump. If it is taller than the window, it
+   scrolls with the page instead, so its last links are never cut off. */
+@media (min-width: 925px) {
+  .sidebar.sticky {
+    top: calc(var(--site-header-height, 4.5rem) + 2em);
+  }
+
+  .sidebar.sticky.sidebar--unstuck {
+    position: static;
+  }
+}
+
 /* Variant: a white header with a line only as wide as the content. */
 .site-header--plain {
   background: transparent;
