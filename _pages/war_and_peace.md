@@ -29,6 +29,9 @@ author_profile: true
   .war-copy-stack { display: grid; }
   .war-copy-stack > [data-war-copy] { grid-area: 1 / 1; }
   .war-copy-stack > [data-war-copy][hidden] { display: block; visibility: hidden; }
+  .war-copy-stack, .war-copy-stack > [data-war-copy], .archive .page__title { transition: none; }
+  div.war-copy-stack { margin: 1em 0 1.3em; }
+  div.war-copy-stack > p { margin: 0; }
   .war-language-switch { display: inline-flex; flex: 0 0 auto; padding: 3px; border: 1px solid #d9d5c8; border-radius: 8px; background: #f5efe3; }
   .war-language-switch button { border: 0; border-radius: 5px; padding: .43em .85em; min-height: 36px; background: transparent; color: #38352c; font: inherit; font-size: .82em; cursor: pointer; }
   .war-language-switch button[aria-pressed="true"] { background: #fff; box-shadow: 0 1px 3px #35302024; font-weight: 700; }
