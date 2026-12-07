@@ -52,7 +52,9 @@ const pointers = new Map();
 let gesture;
 let suppressClick = false;
 let profileOpen = nodes.has(initial);
+let profileCollapsed = false;
 const popup = $('profilePopup');
+const collapseButton = $('collapseProfile');
 const edgeTooltip = $('edgeTooltip');
 const frameSurface = window.frameElement?.closest('.war-map-surface');
 const frameHost = frameSurface?.closest('.war-map-preview');
@@ -395,6 +397,13 @@ function updateProfilePosition() {
   const anchor = scene.querySelector(`[data-node="${selected}"] > rect`);
   if (popup.hidden || !anchor) return;
   const stage = $('stage').getBoundingClientRect();
+  if (profileCollapsed) {
+    popup.style.visibility = '';
+    popup.style.width = '';
+    popup.style.left = '8px';
+    popup.style.top = `${stage.height - popup.offsetHeight - 8}px`;
+    return;
+  }
   const node = anchor.getBoundingClientRect();
   const left = node.left - stage.left;
   const right = node.right - stage.left;
@@ -429,6 +438,17 @@ function updateProfile() {
   updateProfilePosition();
 }
 
+function setProfileCollapsed(collapsed) {
+  profileCollapsed = collapsed;
+  popup.classList.toggle('is-collapsed', collapsed);
+  collapseButton.setAttribute('aria-expanded', String(!collapsed));
+  const label = collapseButton.dataset[collapsed ? 'expandLabel' : 'collapseLabel'];
+  collapseButton.setAttribute('aria-label', label);
+  collapseButton.title = label;
+  popup.scrollTop = 0;
+  updateProfilePosition();
+}
+
 function appendConnections(panel, heading, edges) {
   panel.append(html('h3', `${heading} · ${edges.length}`));
   if (!edges.length) return;
@@ -449,6 +469,7 @@ function appendConnections(panel, heading, edges) {
 function select(id, recenter = true) {
   const node = nodes.get(id);
   if (!node) return;
+  if (profileOpen && id === selected && profileCollapsed) setProfileCollapsed(false);
   selected = id;
   profileOpen = true;
   try {
@@ -815,12 +836,17 @@ panelResize.observe(statusbar);
 function closeProfile() {
   profileOpen = false;
   popup.hidden = true;
+  setProfileCollapsed(false);
   renderDetails();
   renderScene();
   scene.focus({ preventScroll: true });
 }
 
 $('closeProfile').addEventListener('click', closeProfile);
+collapseButton.addEventListener('click', () => setProfileCollapsed(!profileCollapsed));
+popup.addEventListener('click', event => {
+  if (profileCollapsed && event.target.closest('h2')) setProfileCollapsed(false);
+});
 $('stage').addEventListener('keydown', event => {
   if (event.key === 'Escape' && !popup.hidden) {
     event.preventDefault();

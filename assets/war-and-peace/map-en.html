@@ -31,7 +31,10 @@
         <svg id="scene" tabindex="0" role="group" aria-label="Character map" xmlns="http://www.w3.org/2000/svg"></svg>
       </div>
       <section id="profilePopup" class="profile-popup" aria-labelledby="profileName" hidden>
-        <button type="button" id="closeProfile" class="close-profile" aria-label="Close character card">×</button>
+        <div class="profile-actions">
+          <button type="button" id="collapseProfile" class="profile-action" aria-controls="profileContent" aria-expanded="true" aria-label="Collapse character card" title="Collapse character card" data-collapse-label="Collapse character card" data-expand-label="Expand character card"><svg class="icon-collapse" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3.5 12.5h9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><svg class="icon-expand" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="3.25" y="3.25" width="9.5" height="9.5" rx="1" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+          <button type="button" id="closeProfile" class="profile-action" aria-label="Close character card" title="Close character card">×</button>
+        </div>
         <div id="profileContent"></div>
       </section>
       <div id="edgeTooltip" class="edge-tooltip" role="tooltip" hidden></div>
