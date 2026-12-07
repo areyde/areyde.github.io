@@ -195,13 +195,25 @@ a.site-highlight.site-highlight--stat:hover {
   background: var(--site-sand);
 }
 
+/* The big number and its caption on one line. The number is exactly as tall
+   as two lines of tile text, so the tile is as high as its neighbours. */
+.site-highlight__stat {
+  display: flex;
+  align-items: baseline;
+  gap: 0.45rem;
+}
+
 .site-highlight__number {
   display: block;
   color: var(--site-link);
-  font-size: 1.7rem;
+  font-size: calc(2 * 1.35 * 0.92rem);  /* two lines of .site-highlight__text */
   font-weight: 700;
-  line-height: 1.1;
+  line-height: 1;
   font-variant-numeric: tabular-nums;
+}
+
+.site-highlight__stat .site-highlight__text {
+  white-space: nowrap;
 }
 
 @container (max-width: 46rem) {
