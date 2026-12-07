@@ -13,10 +13,6 @@ author_profile: true
 
 {% include base_path %}
 
-<p>This page aims to list in a convenient manner all the artifacts of my software engineering research that can be directly reused.
-This includes various datasets (for training models or for studying further), benchmarks for evaluation, and tools for different
-aspects of software engineering research.</p>
-
 <h2>Datasets & Benchmarks</h2>
 
 <p>With the advent of AI, benchmarks left the halls of academia and became mainstream in all conversations about technology.
