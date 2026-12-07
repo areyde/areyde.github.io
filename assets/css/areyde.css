@@ -178,9 +178,9 @@
   min-width: 0;
 }
 
-/* A highlight that is a number, e.g. citations: the whole tile is a link. */
+/* A highlight that is a number, e.g. citations: the whole tile is a link.
+   It looks like the other tiles and only darkens slightly on hover. */
 .site-highlight.site-highlight--stat {
-  background: var(--site-sand);
   color: var(--site-ink);
   text-decoration: none;
   transition: background-color 0.15s ease;
@@ -192,7 +192,7 @@
 }
 
 a.site-highlight.site-highlight--stat:hover {
-  background: var(--site-sand-strong);
+  background: var(--site-sand);
 }
 
 .site-highlight__number {
