@@ -272,6 +272,25 @@
   }
 }
 
+/* Author card on desktop: avatar, name and motto centred over the column. */
+@media (min-width: 925px) {
+  .sidebar .author__avatar img {
+    display: block;
+    margin: 0 auto;
+  }
+
+  .sidebar .author__name,
+  .sidebar .author__bio {
+    text-align: center;
+  }
+
+  /* The motto ends with "。", whose ink sits in the left part of its square;
+     the indent shifts the line so that the visible characters are centred. */
+  .sidebar .author__bio {
+    text-indent: 0.6em;
+  }
+}
+
 /* The theme's script hides the profile links below 1025px, which was meant for
    the old "Details" button; on desktop widths they should always be visible. */
 @media (min-width: 925px) {
@@ -315,11 +334,15 @@
     flex: 1 1 100%;
   }
 
-  /* The theme's script hides this list on narrow screens; keep it visible. */
+  /* The theme's script hides this list on narrow screens; keep it visible.
+     One row of equal circles: they share the width of a phone screen and stop
+     growing at 2.6rem on wider screens. */
   .sidebar .author__urls {
     position: static;
-    display: flex !important;
-    flex-wrap: wrap;
+    display: grid !important;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 2.6rem);
+    justify-content: start;
     gap: 0.3rem;
     margin: 0;
     padding: 0;
@@ -336,18 +359,23 @@
   }
 
   .sidebar .author__urls li {
+    position: relative;
+    aspect-ratio: 1;
+    min-width: 0;
     margin: 0 !important;
   }
 
   /* Flex rather than grid: the hidden link text would otherwise take a grid row
      of its own and push the icon up. */
   .sidebar .author__urls a {
+    position: absolute;
+    inset: 0;
     display: flex;
     align-items: center;
     justify-content: center;
     line-height: 1;
-    width: 1.85rem;
-    height: 1.85rem;
+    width: auto;
+    height: auto;
     margin: 0;
     padding: 0;
     border-radius: 50%;
@@ -363,7 +391,7 @@
 
   .sidebar .author__urls a i {
     color: inherit;
-    font-size: 0.95rem;
+    font-size: 1.05rem;
     line-height: 1;
   }
 }
