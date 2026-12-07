@@ -3,13 +3,11 @@
 {
   const choices = document.querySelector('.war-language-switch');
   const article = choices?.closest('.archive');
-  const heading = article?.querySelector('.page__title');
   const map = article?.querySelector('.war-map-preview');
   const frame = map?.querySelector('iframe');
   const original = article?.querySelector('.war-map-history img');
-  if (frame && heading && original) {
+  if (frame && original) {
     const russian = {
-      heading: heading.textContent,
       title: document.title,
       frameSource: frame.getAttribute('src'),
       frameTitle: frame.title,
@@ -18,7 +16,6 @@
       imageAlt: original.alt,
     };
     const english = {
-      heading: 'Character map of Leo Tolstoy’s War and Peace',
       title: 'War and Peace character map — Yaroslav Golubev',
       frameSource: '/assets/war-and-peace/map-en.html',
       frameTitle: 'Interactive character map of War and Peace',
@@ -29,27 +26,9 @@
     let language = 'ru';
     article.lang = language;
 
-    // Reserve room for the longer of the two headings, so the map does not move when the language changes.
-    const reserveHeadingHeight = () => {
-      const current = heading.textContent;
-      heading.style.minHeight = '';
-      const heights = [russian.heading, english.heading].map(text => {
-        heading.textContent = text;
-        return heading.getBoundingClientRect().height;
-      });
-      heading.textContent = current;
-      heading.style.minHeight = `${Math.max(...heights)}px`;
-    };
-    reserveHeadingHeight();
-    window.addEventListener('resize', reserveHeadingHeight);
-    document.fonts?.ready.then(reserveHeadingHeight);
-
-    choices.addEventListener('click', event => {
-      const next = event.target.closest('button[data-war-language]')?.dataset.warLanguage;
-      if (!next || next === language) return;
+    const show = next => {
       language = next;
       const copy = next === 'en' ? english : russian;
-      heading.textContent = copy.heading;
       article.lang = next;
       document.documentElement.lang = next;
       document.title = copy.title;
@@ -57,12 +36,29 @@
       original.alt = copy.imageAlt;
       map.setAttribute('aria-label', copy.mapLabel);
       frame.title = copy.frameTitle;
-      for (const part of article.querySelectorAll('[data-war-copy]')) part.hidden = part.dataset.warCopy !== next;
+      for (const part of article.querySelectorAll('[data-lang-copy]')) part.hidden = part.dataset.langCopy !== next;
       for (const button of choices.querySelectorAll('button')) {
         button.setAttribute('aria-pressed', String(button.dataset.warLanguage === next));
       }
-      const selected = frame.contentWindow?.location.hash || '';
+      // Keep the selected character when the map is reloaded in the other language.
+      let selected = '';
+      try {
+        selected = frame.contentWindow?.location.hash || '';
+      } catch {}
       frame.src = copy.frameSource + selected;
+    };
+
+    // ?lang=en opens the English version, so it can be linked to directly.
+    if (new URLSearchParams(location.search).get('lang') === 'en') show('en');
+
+    choices.addEventListener('click', event => {
+      const next = event.target.closest('button[data-war-language]')?.dataset.warLanguage;
+      if (!next || next === language) return;
+      show(next);
+      const address = new URL(location.href);
+      if (next === 'en') address.searchParams.set('lang', 'en');
+      else address.searchParams.delete('lang');
+      history.replaceState(history.state, '', address);
     });
   }
 }

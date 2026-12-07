@@ -17,7 +17,7 @@ layout: default
 
   <div class="archive">
     {% unless page.header.overlay_color or page.header.overlay_image %}
-      <h1 class="page__title">{{ page.title }}</h1>
+      <h1 class="page__title">{% if page.title_en %}<span data-lang-copy="ru">{{ page.title }}</span><span data-lang-copy="en" lang="en" hidden>{{ page.title_en }}</span>{% else %}{{ page.title }}{% endif %}</h1>
     {% endunless %}
     {{ content }}
   </div>
