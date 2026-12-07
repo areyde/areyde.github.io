@@ -204,10 +204,6 @@ a.site-highlight.site-highlight--stat:hover {
   font-variant-numeric: tabular-nums;
 }
 
-.site-highlight--stat .site-highlight__text {
-  font-weight: 400;
-}
-
 @container (max-width: 46rem) {
   .site-highlight {
     flex-basis: calc((100% - 0.75rem) / 2);
