@@ -6,6 +6,7 @@ seo_title: 'Схема героев «Войны и мира» · War and Peace 
 description: 'Схема (карта) героев романа Л. Н. Толстого «Война и мир»: все персонажи и связи между ними на одной большой схеме.'
 seo_description: 'Схема (карта) героев романа Л. Н. Толстого «Война и мир»: все персонажи и связи между ними на одной большой схеме. An interactive map of all the characters in Leo Tolstoy’s War and Peace and how they are connected.'
 locale_alternates: [en_US]
+og_image: /images/war_and_peace_og.jpg
 permalink: /war_and_peace/
 language: ru
 author_profile: true

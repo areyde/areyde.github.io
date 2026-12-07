@@ -4,19 +4,13 @@ title: '«Дети». Музыкальные эксперименты'
 description: "Альбом музыки, записанной Ярославом Голубевым с друзьями в 2017–2019 годах."
 language: ru
 permalink: /music/
+og_image: /images/album_cover.jpg
 author_profile: true
 ---
 
 {% include base_path %}
 
-Мы с моим другом всегда очень любили побренчать что-нибудь на укулеле и попеть какой-нибудь фолк, благо музыкальные вкусы у нас были очень похожие.
-В 2017 году этот процесс стал чуть более системным после того, как мы целенаправленно провели мой день рождения, записывая всякие песни, а потом смонтировали и выложили это в интернет.
-В течение двух лет после этого мы регулярно так собирались различными составами, играли, пели, веселились и оформляли это в альбомы — в общей сложности, целых четыре штуки. 
-Кроме того, в качестве подарков своим самым близким людям я записал пару собственных песен более серьёзно и старательно.
-
-В 2019 году всё это как-то естественным образом прекратилось. На прощание с этой эпохой я собрал в один финальный альбом все самые лучшие песни, что мы записали, — самые весёлые, бесшабашные, а также те, где мы хоть немного попадаем в ноты.
-Альбом я назвал «Дети» — по одной из песен, но ещё и потому, что именно детьми мы тогда и были. Взрослая жизнь мне кажется намного более интересной, но я совершенно очарован нашим юношеским задором, энергией и уверенностью в себе. 
-Внизу страницы представлена подробная информация о том, кто, когда и как в этом участвовал, но главное — вот сама наша музыка.
+Плоды музыкальных экспериментов меня и моих друзей в 2017–2019 годах, собранные в один альбом, с обложкой, нарисованной мелками прямо на обоях. Дети!
 
 <span style="color: #8a0000"><i>Внимание: в некоторых песнях достаточно много мата! Как молоды мы были...</i></span>
 
@@ -28,10 +22,11 @@ author_profile: true
 
 .album-player {
   margin: 1.5rem 0 2rem;
-  border: 1px solid #e5e5e5;
+  border: 1px solid #ded6ca;
   border-radius: 8px;
   overflow: hidden;
-  background: #fff;
+  background: #fffdf9;
+  color: #2b2824;
 }
 
 .album-header {
@@ -39,7 +34,8 @@ author_profile: true
   grid-template-columns: 200px minmax(0, 1fr);
   gap: 1.5rem;
   padding: 1.25rem;
-  border-bottom: 1px solid #eaeaea;
+  border-bottom: 1px solid #ded6ca;
+  background: #faf6ef;
 }
 
 .album-cover {
@@ -49,7 +45,7 @@ author_profile: true
   height: auto;
   margin: 0;
   border-radius: 5px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 2px 8px rgba(40, 33, 30, 0.18);
 }
 
 .album-info {
@@ -67,7 +63,7 @@ author_profile: true
 
 .album-meta {
   margin-bottom: 1rem;
-  color: #7a8288;
+  color: #7d7268;
   font-size: 0.9rem;
 }
 
@@ -79,7 +75,7 @@ author_profile: true
 .album-now-label {
   display: block;
   margin-bottom: 0.15rem;
-  color: #7a8288;
+  color: #7d7268;
   font-size: 0.7rem;
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -93,7 +89,7 @@ author_profile: true
 #album-now-lineup {
   display: block;
   margin-top: 0.1rem;
-  color: #7a8288;
+  color: #7d7268;
   font-size: 0.8rem;
 }
 
@@ -105,13 +101,15 @@ author_profile: true
 }
 
 .album-control-button {
+  display: inline-grid;
+  place-items: center;
   width: 40px;
   height: 40px;
   padding: 0;
-  border: 1px solid #ddd;
+  border: 1px solid #ded6ca;
   border-radius: 50%;
-  background: #f5f5f5;
-  color: #333;
+  background: #f4eee6;
+  color: #52382b;
   cursor: pointer;
   font: inherit;
   font-size: 1rem;
@@ -119,20 +117,32 @@ author_profile: true
 }
 
 .album-control-button:hover {
-  background: #e9e9e9;
+  background: #ebe0d3;
+}
+
+.album-player svg {
+  display: block;
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
 }
 
 .album-play-button {
   width: 46px;
   height: 46px;
-  background: #3f4245;
-  color: #fff;
-  border-color: #3f4245;
+  background: #52382b;
+  color: #fffdf9;
+  border-color: #52382b;
   font-size: 1.15rem;
 }
 
+.album-play-button svg {
+  width: 20px;
+  height: 20px;
+}
+
 .album-play-button:hover {
-  background: #222;
+  background: #3e2a20;
 }
 
 .album-volume-control {
@@ -143,15 +153,19 @@ author_profile: true
 }
 
 .album-volume-button {
+  display: inline-grid;
+  place-items: center;
   border: 0;
   padding: 0.3rem;
   background: transparent;
+  color: #52382b;
   cursor: pointer;
   font-size: 1rem;
 }
 
 #album-volume {
   width: 75px;
+  accent-color: #6b4833;
 }
 
 .album-seek-row {
@@ -160,7 +174,7 @@ author_profile: true
   align-items: center;
   gap: 0.6rem;
   font-size: 0.75rem;
-  color: #666;
+  color: #7d7268;
   font-variant-numeric: tabular-nums;
 }
 
@@ -168,11 +182,11 @@ author_profile: true
   width: 100%;
   margin: 0;
   cursor: pointer;
-  accent-color: #555;
+  accent-color: #6b4833;
 }
 
 .album-side + .album-side {
-  border-top: 1px solid #ddd;
+  border-top: 1px solid #ded6ca;
 }
 
 .album-side-heading {
@@ -180,8 +194,8 @@ author_profile: true
   justify-content: space-between;
   align-items: baseline;
   padding: 0.7rem 1rem;
-  background: #fafafa;
-  border-bottom: 1px solid #ededed;
+  background: #f4eee6;
+  border-bottom: 1px solid #e6ddd0;
 }
 
 .album-side-title {
@@ -191,7 +205,7 @@ author_profile: true
 }
 
 .album-side-stats {
-  color: #888;
+  color: #7d7268;
   font-size: 0.72rem;
   font-variant-numeric: tabular-nums;
 }
@@ -211,8 +225,8 @@ author_profile: true
 
 .album-columns {
   padding: 0.55rem 1rem;
-  color: #777;
-  border-bottom: 1px solid #ededed;
+  color: #7d7268;
+  border-bottom: 1px solid #e6ddd0;
   font-size: 0.67rem;
   text-transform: uppercase;
   letter-spacing: 0.025em;
@@ -222,8 +236,8 @@ author_profile: true
   width: 100%;
   padding: 0.65rem 1rem;
   border: 0;
-  border-bottom: 1px solid #f0f0f0;
-  background: #fff;
+  border-bottom: 1px solid #efe8de;
+  background: #fffdf9;
   color: inherit;
   text-align: left;
   cursor: pointer;
@@ -236,11 +250,11 @@ author_profile: true
 }
 
 .album-track:hover {
-  background: #f8f8f8;
+  background: #f9f4ec;
 }
 
 .album-track.is-active {
-  background: #f1f2f3;
+  background: #f2ebe1;
 }
 
 .album-track.is-active .track-title {
@@ -248,15 +262,22 @@ author_profile: true
 }
 
 .track-number {
-  color: #888;
-  text-align: center;
+  display: grid;
+  justify-items: center;
+  color: #8b8076;
   font-variant-numeric: tabular-nums;
+}
+
+.album-player .track-number svg {
+  width: 12px;
+  height: 12px;
+  color: #6b4833;
 }
 
 .track-lineup,
 .track-original {
   min-width: 0;
-  color: #555;
+  color: #5d554e;
   overflow-wrap: anywhere;
 }
 
@@ -276,7 +297,7 @@ author_profile: true
 
 .track-duration {
   text-align: right;
-  color: #555;
+  color: #5d554e;
   font-variant-numeric: tabular-nums;
 }
 
@@ -327,7 +348,7 @@ author_profile: true
   .track-mobile-meta {
     display: block;
     margin-top: 0.12rem;
-    color: #888;
+    color: #7d7268;
     font-size: 0.7rem;
     font-weight: 400;
   }
@@ -336,6 +357,21 @@ author_profile: true
     padding-left: 0.8rem;
     padding-right: 0.8rem;
   }
+}
+
+.album-history {
+  margin: 0 0 1.8em;
+}
+
+.album-history summary {
+  cursor: pointer;
+  font-weight: 700;
+  padding: 0.45em 0;
+  border-bottom: 1px solid #dddcd0;
+}
+
+.album-history > p:first-of-type {
+  margin-top: 1em;
 }
 
 .album-cover-standalone {
@@ -388,7 +424,7 @@ author_profile: true
           id="album-prev"
           aria-label="Предыдущий трек"
           title="Предыдущий трек"
-        >⏮</button>
+        ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h2.2v14H6zM19 5.6v12.8L9.6 12z"/></svg></button>
 
         <button
           type="button"
@@ -396,7 +432,7 @@ author_profile: true
           id="album-play"
           aria-label="Играть"
           title="Играть"
-        >▶</button>
+        ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6L18.8 12z"/></svg></button>
 
         <button
           type="button"
@@ -404,7 +440,7 @@ author_profile: true
           id="album-next"
           aria-label="Следующий трек"
           title="Следующий трек"
-        >⏭</button>
+        ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.8 5H18v14h-2.2zM5 5.6v12.8L14.4 12z"/></svg></button>
 
         <div class="album-volume-control">
           <button
@@ -413,7 +449,7 @@ author_profile: true
             id="album-mute"
             aria-label="Выключить звук"
             title="Выключить звук"
-          >🔊</button>
+          ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 9h4L13 4.5v15L7.5 15h-4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.6 5.8a8.8 8.8 0 0 1 0 12.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
 
           <input
             type="range"
@@ -812,6 +848,34 @@ src="/music/Дети — полный альбом.mp3">
 
   let currentIndex = 0;
 
+  const ICONS = {
+    play: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6L18.8 12z"/></svg>',
+    pause: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.8 5h3.6v14H6.8zM13.6 5h3.6v14h-3.6z"/></svg>',
+    volume: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 9h4L13 4.5v15L7.5 15h-4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.6 5.8a8.8 8.8 0 0 1 0 12.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
+    muted: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 9h4L13 4.5v15L7.5 15h-4z"/><path d="m16.5 9.5 5 5m0-5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>'
+  };
+
+  /*
+   * Some browsers (notably Safari on iOS) do not load the file until
+   * playback starts, and may ignore a seek made before that. Remember
+   * the position and apply it once the metadata is available.
+   */
+  let pendingSeek = null;
+
+  function seekAudio(time) {
+    if (audio.readyState >= 1) {
+      audio.currentTime = time;
+      return;
+    }
+
+    pendingSeek = time;
+
+    try {
+      audio.currentTime = time;
+    } catch (error) {
+    }
+  }
+
   function parseTime(value) {
     const parts = value.trim().split(":").map(Number);
 
@@ -919,7 +983,7 @@ src="/music/Дети — полный альбом.mp3">
 
       if (index === currentIndex) {
         track.classList.add("is-active");
-        number.textContent = "▶";
+        number.innerHTML = ICONS.play;
         track.setAttribute("aria-current", "true");
       } else {
         track.classList.remove("is-active");
@@ -959,7 +1023,7 @@ src="/music/Дети — полный альбом.mp3">
 
   function updatePlayState() {
     if (audio.paused) {
-      playButton.textContent = "▶";
+      playButton.innerHTML = ICONS.play;
       playButton.setAttribute("aria-label", "Играть");
       playButton.setAttribute("title", "Играть");
 
@@ -967,7 +1031,7 @@ src="/music/Дети — полный альбом.mp3">
         navigator.mediaSession.playbackState = "paused";
       }
     } else {
-      playButton.textContent = "⏸";
+      playButton.innerHTML = ICONS.pause;
       playButton.setAttribute("aria-label", "Пауза");
       playButton.setAttribute("title", "Пауза");
 
@@ -980,7 +1044,7 @@ src="/music/Дети — полный альбом.mp3">
   function updateMuteState() {
     const muted = audio.muted || audio.volume === 0;
 
-    muteButton.textContent = muted ? "🔇" : "🔊";
+    muteButton.innerHTML = muted ? ICONS.muted : ICONS.volume;
 
     muteButton.setAttribute(
       "aria-label",
@@ -1069,7 +1133,7 @@ src="/music/Дети — полный альбом.mp3">
      * This is the entire trick:
      * same MP3, same <audio>, only the playback position changes.
      */
-    audio.currentTime = trackStart(index);
+    seekAudio(trackStart(index));
 
     currentTime.textContent = "0:00";
     trackLength.textContent =
@@ -1095,7 +1159,7 @@ src="/music/Дети — полный альбом.mp3">
 
   function previousTrack(autoplay) {
     if (localTime() > 3) {
-      audio.currentTime = trackStart(currentIndex);
+      seekAudio(trackStart(currentIndex));
 
       if (autoplay) {
         playAudio();
@@ -1167,8 +1231,9 @@ src="/music/Дети — полный альбом.mp3">
     const wanted =
       (Number(seek.value) / 1000) * duration;
 
-    audio.currentTime =
-      trackStart(currentIndex) + wanted;
+    seekAudio(
+      trackStart(currentIndex) + wanted
+    );
   });
 
   volume.addEventListener("input", function () {
@@ -1186,6 +1251,11 @@ src="/music/Дети — полный альбом.mp3">
   audio.addEventListener("pause", updatePlayState);
 
   audio.addEventListener("loadedmetadata", function () {
+    if (pendingSeek !== null) {
+      audio.currentTime = pendingSeek;
+      pendingSeek = null;
+    }
+
     trackLength.textContent =
       formatTime(trackDuration(currentIndex));
 
@@ -1193,6 +1263,10 @@ src="/music/Дети — полный альбом.mp3">
   });
 
   audio.addEventListener("timeupdate", function () {
+    if (pendingSeek !== null) {
+      return;
+    }
+
     /*
      * Detect crossing a song boundary.
      *
@@ -1249,24 +1323,26 @@ src="/music/Дети — полный альбом.mp3">
   setMediaAction("seekbackward", function (details) {
     const amount = details.seekOffset || 10;
 
-    audio.currentTime =
+    seekAudio(
       trackStart(currentIndex) +
       Math.max(
         0,
         localTime() - amount
-      );
+      )
+    );
   });
 
   setMediaAction("seekforward", function (details) {
     const amount = details.seekOffset || 10;
     const duration = trackDuration(currentIndex);
 
-    audio.currentTime =
+    seekAudio(
       trackStart(currentIndex) +
       Math.min(
         duration,
         localTime() + amount
-      );
+      )
+    );
   });
 
   setMediaAction("seekto", function (details) {
@@ -1293,7 +1369,7 @@ src="/music/Дети — полный альбом.mp3">
     ) {
       audio.fastSeek(absolute);
     } else {
-      audio.currentTime = absolute;
+      seekAudio(absolute);
     }
   });
 
@@ -1308,42 +1384,58 @@ src="/music/Дети — полный альбом.mp3">
 })();
 </script>
 
-<h2>История записи</h2>
+<details class="album-history">
+  <summary>История создания</summary>
 
-* **Апрель 2017**. На мой день рождения мы записали альбом **«77/78»**. С него взяты _«Метель»_ и _«Twist and Shout»_.
-* **Ноябрь 2017**. Я записал _«Крюкообразность»_ (зачем-то).
-* **Январь 2018**. На Новый год мы записали альбом **«Славься, Отечество!»**. С него взяты _«Across the Universe»_ и _«Всё идёт по плану»_.
-* **Март 2018**. В подарок Паше на день рождения я записал _«Песню про всё (Песню про Пашу)»_. На праздновании самого дня рождения мы записали _«And I Love Her»_ и _«Give Peace a Chance»_.
-* **Июль 2018**. На квартире сестры Паши мы записали альбом **«Лиговский, 53»**. С него взяты _«Лето»_, _«Сельва»_ и _«Алюминиевые огурцы»_.
-* **Январь 2019**. В подарок Елизавете я записал, неожиданно, _«Елизавету»_.
-* **Апрель 2019**. На мой день рождения мы записали **«Советский альбом»**. С него взяты _«Папа, твой сын никем не хочет быть»_, _«Марш советских танкистов»_ и _«Дети»_.
+  <p>Мы с моим другом всегда очень любили побренчать что-нибудь на укулеле и попеть какой-нибудь фолк, благо музыкальные вкусы у нас были очень похожие.
+  В 2017 году этот процесс стал чуть более системным после того, как мы целенаправленно провели мой день рождения, записывая всякие песни, а потом смонтировали и выложили это в интернет.
+  В течение двух лет после этого мы регулярно так собирались различными составами, играли, пели, веселились и оформляли это в альбомы — в общей сложности, целых четыре штуки.
+  Кроме того, в качестве подарков своим самым близким людям я записал пару собственных песен более серьёзно и старательно.</p>
 
-<h2>Обложка</h2>
+  <p>В 2019 году всё это как-то естественным образом прекратилось. На прощание с этой эпохой я собрал в один финальный альбом все самые лучшие песни, что мы записали, — самые весёлые, бесшабашные, а также те, где мы хоть немного попадаем в ноты.
+  Альбом я назвал «Дети» — по одной из песен, но ещё и потому, что именно детьми мы тогда и были. Взрослая жизнь мне кажется намного более интересной, но я совершенно очарован нашим юношеским задором, энергией и уверенностью в себе.</p>
 
-Обложки для всех наших предыдущих альбомов я дизайнил сам, как попало. Но для собрания всего _лучшего_ нужно было что-то _особенное_. Был всего один человек, который мог мне помочь. 
-Замечательная Елизавета (та самая, которой посвящена песня) пришла ко мне домой и нарисовала обложку прямо на моих обоях, мелками.
+  <h3>Порядок записи</h3>
 
-<img src="/images/album_cover.jpg" class="album-cover-standalone" title="Обложка альбома «Дети»" alt="Обложка альбома «Дети», которую мы нарисовали на обоях моей квартиры.">
+  <ul>
+    <li><strong>Апрель 2017</strong>. На мой день рождения мы записали альбом <strong>«77/78»</strong>. С него взяты <em>«Метель»</em> и <em>«Twist and Shout»</em>.</li>
+    <li><strong>Ноябрь 2017</strong>. Я записал <em>«Крюкообразность»</em> (зачем-то).</li>
+    <li><strong>Январь 2018</strong>. На Новый год мы записали альбом <strong>«Славься, Отечество!»</strong>. С него взяты <em>«Across the Universe»</em> и <em>«Всё идёт по плану»</em>.</li>
+    <li><strong>Март 2018</strong>. В подарок Паше на день рождения я записал <em>«Песню про всё (Песню про Пашу)»</em>. На праздновании самого дня рождения мы записали <em>«And I Love Her»</em> и <em>«Give Peace a Chance»</em>.</li>
+    <li><strong>Июль 2018</strong>. На квартире сестры Паши мы записали альбом <strong>«Лиговский, 53»</strong>. С него взяты <em>«Лето»</em>, <em>«Сельва»</em> и <em>«Алюминиевые огурцы»</em>.</li>
+    <li><strong>Январь 2019</strong>. В подарок Елизавете я записал, неожиданно, <em>«Елизавету»</em>.</li>
+    <li><strong>Апрель 2019</strong>. На мой день рождения мы записали <strong>«Советский альбом»</strong>. С него взяты <em>«Папа, твой сын никем не хочет быть»</em>, <em>«Марш советских танкистов»</em> и <em>«Дети»</em>.</li>
+  </ul>
 
-Жизнь всех нас давно разбросала по самым разным занятиям и странам, но обложка всё так же держится в моём родительском доме, заставленная столом.
+  <h3>Обложка</h3>
 
-<h2>Участники записи</h2>
+  <p>Обложки для всех наших предыдущих альбомов я дизайнил сам, как попало. Но для собрания всего <em>лучшего</em> нужно было что-то <em>особенное</em>. Был всего один человек, который мог мне помочь.
+  Замечательная Елизавета (та самая, которой посвящена песня) пришла ко мне домой и нарисовала обложку прямо на моих обоях, мелками.</p>
 
-Несмотря на то, что песни записывались в разное время и в разных составах, а на некоторых записях на пьянках, мягко говоря, трудно понять, что вообще происходит, я всегда старался вести точные заметки (хотя бы на утро) и никого не забывать. 
-Есть некая юношеская романтика в том, как много всего и как искренне мы туда намешали!
+  <img src="/images/album_cover.jpg" class="album-cover-standalone" title="Обложка альбома «Дети»" alt="Обложка альбома «Дети», которую мы нарисовали на обоях моей квартиры.">
 
-* **Ярослав** — вокал (1–4, 6–15), бэк-вокал (5), укулеле (3–7, 9, 10, 12–14), дарбука (1, 2, 7, 13), акустическая гитара (1, 8, 15), художественный свист (7, 13), маракасы (3), студия (1–6, 8–12, 14, 15), запись, монтаж.
-* **Павел** — вокал (2, 4–6, 9, 10, 12, 14), бэк-вокал (3, 7, 13), укулеле (2, 6, 10, 12, 14), акустическая гитара (3, 5, 7, 9, 13), клаве (3), дарбука (4), бубен (4), студия (7, 13).
-* **Александр I** — вокал (2, 4, 6, 10, 14), акустическая гитара (2, 4, 6, 10, 12, 14).
-* **Ася** — бэк-вокал (2, 4, 6, 10, 12, 14), маракасы (4, 6, 12), техническая помощь (6, 10, 12, 14).
-* **Елизавета** — вокал (9, 11), бэк-вокал (5), орехи (5, 9), дизайн обложки.
-* **Александр II** — бэк-вокал (5, 9), дарбука (5, 9).
-* **Елена** — бэк-вокал (5, 9).
-* **Иван** — вокал (12), бэк-вокал (6), дарбука (6).
-* **Илья** — вокал (12), бэк-вокал (6), маракасы (6, 12).
-* **Андрей** — вокал (12), бэк-вокал (6), классическая гитара (12).
-* **Михаил** — бэк-вокал (6, 12), маракасы (6, 12).
-* **Александра** — бэк-вокал (6, 12).
-* **Дарина** — бэк-вокал (6, 12).
-* **Птицы (жёлтая и зелёная)** — бэк-вокал (7, 13).
-* **[Камин](https://www.youtube.com/watch?v=mmBEZ3x-QRo)** — бэк-вокал (6, 12).
+  <p>Жизнь всех нас давно разбросала по самым разным занятиям и странам, но обложка всё так же держится в моём родительском доме, заставленная столом.</p>
+
+  <h3>Участники записи</h3>
+
+  <p>Несмотря на то, что песни записывались в разное время и в разных составах, а на некоторых записях на пьянках, мягко говоря, трудно понять, что вообще происходит, я всегда старался вести точные заметки (хотя бы на утро) и никого не забывать.
+  Есть некая юношеская романтика в том, как много всего и как искренне мы туда намешали!</p>
+
+  <ul>
+    <li><strong>Ярослав</strong> — вокал (1–4, 6–15), бэк-вокал (5), укулеле (3–7, 9, 10, 12–14), дарбука (1, 2, 7, 13), акустическая гитара (1, 8, 15), художественный свист (7, 13), маракасы (3), студия (1–6, 8–12, 14, 15), запись, монтаж.</li>
+    <li><strong>Павел</strong> — вокал (2, 4–6, 9, 10, 12, 14), бэк-вокал (3, 7, 13), укулеле (2, 6, 10, 12, 14), акустическая гитара (3, 5, 7, 9, 13), клаве (3), дарбука (4), бубен (4), студия (7, 13).</li>
+    <li><strong>Александр I</strong> — вокал (2, 4, 6, 10, 14), акустическая гитара (2, 4, 6, 10, 12, 14).</li>
+    <li><strong>Ася</strong> — бэк-вокал (2, 4, 6, 10, 12, 14), маракасы (4, 6, 12), техническая помощь (6, 10, 12, 14).</li>
+    <li><strong>Елизавета</strong> — вокал (9, 11), бэк-вокал (5), орехи (5, 9), дизайн обложки.</li>
+    <li><strong>Александр II</strong> — бэк-вокал (5, 9), дарбука (5, 9).</li>
+    <li><strong>Елена</strong> — бэк-вокал (5, 9).</li>
+    <li><strong>Иван</strong> — вокал (12), бэк-вокал (6), дарбука (6).</li>
+    <li><strong>Илья</strong> — вокал (12), бэк-вокал (6), маракасы (6, 12).</li>
+    <li><strong>Андрей</strong> — вокал (12), бэк-вокал (6), классическая гитара (12).</li>
+    <li><strong>Михаил</strong> — бэк-вокал (6, 12), маракасы (6, 12).</li>
+    <li><strong>Александра</strong> — бэк-вокал (6, 12).</li>
+    <li><strong>Дарина</strong> — бэк-вокал (6, 12).</li>
+    <li><strong>Птицы (жёлтая и зелёная)</strong> — бэк-вокал (7, 13).</li>
+    <li><strong><a href="https://www.youtube.com/watch?v=mmBEZ3x-QRo">Камин</a></strong> — бэк-вокал (6, 12).</li>
+  </ul>
+</details>
