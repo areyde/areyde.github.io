@@ -635,8 +635,9 @@ html {
 /* The theme pins the footer to the bottom of the page (position: absolute)
    and keeps a fixed 9em of room for it, which was made for the old, taller
    footer. Keep exactly its height (measured by a script in scripts.html)
-   plus a small gap instead. */
-body {
+   plus a small gap instead. Only on pages that have this footer: the map
+   pages inside iframes load this file too and must not get the gap. */
+body:has(> .page__footer) {
   padding-bottom: calc(var(--site-footer-height, 4.5rem) + 2em);
 }
 
