@@ -48,6 +48,9 @@
       {% if author.uri %}
         <li><a href="{{ author.uri }}"><i class="fas fa-fw fa-link" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].website_label | default: "Website" }}</a></li>
       {% endif %}
+      {% if author.linkedin %}
+      <li><a href="https://www.linkedin.com/in/{{ author.linkedin }}"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i>&nbsp&nbspLinkedIn</a></li>
+      {% endif %}
       {% if author.twitter %}
       <li><a href="https://twitter.com/{{ author.twitter }}"><i class="fab fa-fw fa-twitter" aria-hidden="true"></i>&nbsp&nbspTwitter</a></li>
       {% endif %}
@@ -59,9 +62,6 @@
       {% endif %}
       {% if author.google_plus %}
       <li><a href="https://plus.google.com/+{{ author.google_plus }}"><i class="fab fa-fw fa-google-plus" aria-hidden="true"></i>&nbsp&nbspGoogle+</a></li>
-      {% endif %}
-      {% if author.linkedin %}
-      <li><a href="https://www.linkedin.com/in/{{ author.linkedin }}"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i>&nbsp&nbspLinkedIn</a></li>
       {% endif %}
       {% if author.xing %}
       <li><a href="https://www.xing.com/profile/{{ author.xing }}"><i class="fab fa-fw fa-xing-square" aria-hidden="true"></i>&nbsp&nbspXING</a></li>

@@ -22,6 +22,15 @@
   })();
 </script>
 
+<script>
+  // "To the top" in the footer: scroll up and put the keyboard focus back at the start of the page.
+  document.querySelector('[data-scroll-top]')?.addEventListener('click', () => {
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: still ? 'auto' : 'smooth' });
+    document.querySelector('.site-header__home')?.focus({ preventScroll: true });
+  });
+</script>
+
 
 {% include analytics.html %}
 {% include /comments-providers/scripts.html %}

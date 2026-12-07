@@ -599,3 +599,148 @@ html {
     line-height: 1;
   }
 }
+
+/* ==========================================================================
+   Site footer: one line as tall as the header, in the same colours.
+   Profiles on the left, the credits in the middle, "To the top" on the
+   right, under "Everything".
+   ========================================================================== */
+
+.page__footer {
+  margin-top: 3em;
+  background: var(--site-paper-tint);
+  border-top: 1px solid var(--site-line);
+  color: var(--site-muted);
+}
+
+/* The footer line borrows the header's container (masthead__inner-wrap),
+   so both are equally wide and "To the top" sits right under "Everything". */
+.page__footer footer {
+  max-width: none;
+  margin-top: 0;
+  padding: 0;
+}
+
+/* Same height as the header: its 2.4rem row plus the padding. */
+.page__footer .site-footer {
+  min-height: calc(2.4rem + 1.5em);
+  padding: 0.75em 1em;
+}
+
+.site-footer::before,
+.site-footer::after {
+  display: none;
+}
+
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 1.5rem;
+  row-gap: 0.35rem;
+}
+
+.site-footer__social {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 1.1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-footer__social li {
+  margin: 0;
+}
+
+.page__footer .site-footer__social a {
+  color: var(--site-ink-soft);
+  font-size: 0.9rem;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.page__footer .site-footer__social a:hover {
+  color: var(--site-link);
+  text-decoration: none;
+}
+
+.page__footer .site-footer__social .fab {
+  color: inherit;
+}
+
+.site-footer__copyright {
+  flex: 1 1 22rem;
+  margin: 0;
+  color: var(--site-muted);
+  font-size: 0.75rem;
+  line-height: 1.45;
+}
+
+.page__footer .site-footer__copyright a {
+  color: var(--site-ink-soft);
+  text-decoration: underline;
+  text-decoration-color: var(--site-line);
+  text-underline-offset: 0.15em;
+}
+
+.page__footer .site-footer__copyright a:hover {
+  color: var(--site-link);
+  text-decoration-color: currentColor;
+}
+
+/* Looks like "Everything" in the header, so the two read as a pair. */
+.site-footer__top {
+  flex: 0 0 auto;
+  margin-left: auto;
+  padding: 0.4rem 0.9rem;
+  border: 0;
+  border-radius: 0.3rem;
+  background: var(--site-sand);
+  color: var(--site-link);
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.site-footer__top:hover {
+  background: var(--site-sand-strong);
+}
+
+.page__footer a:focus-visible,
+.site-footer__top:focus-visible {
+  outline: 2px solid var(--site-accent);
+  outline-offset: 3px;
+}
+
+/* On phones the profiles become icons, and the credits take their own line
+   under them and the button. */
+@media (max-width: 600px) {
+  .site-footer__label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  .page__footer .site-footer__social a {
+    font-size: 1.15rem;
+  }
+
+  .page__footer .site-footer {
+    min-height: calc(2.4rem + 1.2em);
+    padding: 0.6em 1em;
+  }
+
+  .site-footer__copyright {
+    order: 3;
+    flex-basis: 100%;
+  }
+}
