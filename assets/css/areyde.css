@@ -81,15 +81,25 @@
 /* A list by year: the years in their own column, the entries wrapping next to them. */
 .site-timeline {
   display: grid;
-  grid-template-columns: 5.5rem minmax(0, 1fr);
-  gap: 0.45rem 1rem;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 0.45rem 1.1rem;
   margin: 0 0 1.3em;
 }
 
+/* A span of years is written in three short lines (2017 / – / 2018),
+   so it is no wider than a single year. */
 .site-timeline dt {
   margin: 0;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+/* Keep the three lines of a span tight, so it reads as one label; the padding
+   keeps its first line level with the first line of the entry. */
+.site-timeline dt:has(br) {
+  padding: 0.2em 0 0.3em;
+  line-height: 1.1;
 }
 
 .site-timeline dd {
@@ -117,12 +127,31 @@
     row-gap: 0.1rem;
   }
 
+  .site-timeline dt {
+    text-align: left;
+  }
+
+  /* One column on phones: a span of years fits on one line again. */
+  .site-timeline dt br {
+    display: none;
+  }
+
+  .site-timeline dt:has(br) {
+    padding: 0;
+    line-height: inherit;
+  }
+
   .site-timeline dd {
     margin-bottom: 0.55rem;
   }
 }
 
 /* A row of small highlight tiles at the top of a page. */
+.site-highlights__title {
+  margin: 1.1em 0 0.6em;
+  color: var(--site-link);
+}
+
 .site-highlights {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));

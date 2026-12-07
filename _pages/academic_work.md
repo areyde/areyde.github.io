@@ -14,6 +14,8 @@ author_profile: true
   .archive .site-chips + h2 { margin-top: 1em; }
 </style>
 
+<h2 class="site-highlights__title">Highlights</h2>
+
 <div class="site-highlights">
   <div class="site-highlight"><span class="site-highlight__label">Organization</span><span class="site-highlight__text">Co-creator and the General Chair of the <a href="https://ide-workshop.github.io/">IDE Workshop</a></span></div>
   <div class="site-highlight"><span class="site-highlight__label">Reviewing</span><span class="site-highlight__text">ICSE, FSE, ASE / TSE, TOSEM, EMSE</span></div>
@@ -149,9 +151,9 @@ author_profile: true
   <dd>Invited one-time lecturer in the <i>"Scientific Computing"</i> course at <a href="https://constructor.university/">Constructor University</a>.</dd>
   <dt>2022</dt>
   <dd><ul><li>Co-lecturer and assistant in the <i>"Basics of Machine Learning"</i> course at <a href="https://239.ru/">Saint Petersburg Lyceum 239</a> and <a href="http://www.school.ioffe.ru/">Saint Petersburg School of Physics and Engineering</a>.</li><li>Co-lecturer and assistant in the <i>"Structures and Algorithms for Computer Data Processing"</i> course at <a href="https://english.spbu.ru/">Saint Petersburg State University</a>.</li></ul></dd>
-  <dt>2017–2020</dt>
+  <dt>2017<br>–<br>2020</dt>
   <dd>Organizer, lecturer, and scientific advisor in the <i>School of Laser Technologies</i> at <a href="https://en.itmo.ru/">ITMO University</a>.</dd>
-  <dt>2014–2020</dt>
+  <dt>2014<br>–<br>2020</dt>
   <dd>Invited lecturer at <a href='http://s526.spb.ru/'>my local school</a>, reading lecture courses and popularizing various subjects to students, including classical Russian literature, linguistics, laser physics, and computer science.</dd>
 </dl>
 
@@ -193,8 +195,8 @@ author_profile: true
 <h2 id="miscellaneous">Miscellaneous</h2>
 
 <dl class="site-timeline">
-  <dt>2017–2018</dt>
+  <dt>2017<br>–<br>2018</dt>
   <dd>For short periods of time, worked as an assistant and an engineer in the <a href="https://en.itmo.ru/en/department/516/International_Research_Laboratory_for_Micro-_and_Nanotechnology_Lasers.htm">International Laboratory of Laser Micro- and Nanotechnologies</a> at <a href="https://en.itmo.ru/">ITMO University</a>, mostly helping with the writing of academic papers.</dd>
-  <dt>2016–2017</dt>
+  <dt>2016<br>–<br>2017</dt>
   <dd>Briefly worked as a secretary in the <a href="https://int.itmo.ru/en/departments/structure/17">International Students office</a> at <a href="https://en.itmo.ru/">ITMO University</a>. As part of this, participated in the meeting of <a href="https://en.itmo.ru/en/page/249/The_International_Council.htm">ITMO University’s International Council</a>, as well as the <a href="https://areyde.com/brics/">THE BRICS & Emerging Economies Universities Summit</a> as a representative of Russian students.</dd>
 </dl>
