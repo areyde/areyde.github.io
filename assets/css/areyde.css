@@ -606,8 +606,15 @@ html {
    right, under "Everything".
    ========================================================================== */
 
+/* The theme pins the footer to the bottom of the page (position: absolute)
+   and keeps a fixed 9em of room for it, which was made for the old, taller
+   footer. Keep exactly its height (measured by a script in scripts.html)
+   plus a small gap instead. */
+body {
+  padding-bottom: calc(var(--site-footer-height, 4.5rem) + 2em);
+}
+
 .page__footer {
-  margin-top: 3em;
   background: var(--site-paper-tint);
   border-top: 1px solid var(--site-line);
   color: var(--site-muted);
