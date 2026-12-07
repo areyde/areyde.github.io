@@ -23,11 +23,13 @@ author_profile: true
 
 <h2 class="site-highlights__title">Highlights</h2>
 
-<div class="site-highlights">
+<div class="site-highlights site-highlights--three">
   <div class="site-highlight"><span class="site-highlight__label">Papers</span><span class="site-highlight__text">{{ count_a_star }} papers at A*-level and {{ count_a }} papers at A-level conferences, {{ count_q1 }} papers in Q1 journals</span></div>
-  <div class="site-highlight"><span class="site-highlight__label">Impact</span><span class="site-highlight__text">Our 2025 <a href="https://arxiv.org/abs/2406.07765">study about how AI assistants are used</a> has 250+ citations</span></div>
   <div class="site-highlight"><span class="site-highlight__label">Awards</span><span class="site-highlight__text">ACM SIGSOFT Distinguished Paper, Best Tool Demo</span></div>
   <a class="site-highlight site-highlight--stat" href="https://scholar.google.com/citations?user=qb_dl6AAAAAJ&hl=en"><span class="site-highlight__label">Google Scholar</span><span class="site-highlight__number">{{ site.data.citations.total }}</span><span class="site-highlight__text">citations, h-index {{ site.data.citations.h_index }}</span></a>
+  <div class="site-highlight"><span class="site-highlight__label">Impact</span><span class="site-highlight__text">Our 2025 <a href="https://arxiv.org/abs/2406.07765">study about how AI assistants are used</a> has 250+ citations</span></div>
+  <div class="site-highlight"><span class="site-highlight__label">Scale</span><span class="site-highlight__text">Largest <a href="https://arxiv.org/abs/2107.07357">academic survey on software refactoring</a></span></div>
+  <div class="site-highlight"><span class="site-highlight__label">Humanities</span><span class="site-highlight__text">My <a href="https://areyde.com/files/bachelor2.pdf">thesis about relativity in the <i>Zhuangzi</i></a> (in Russian)</span></div>
 </div>
 
 <nav class="site-chips" aria-label="Fields of study">
