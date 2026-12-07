@@ -641,6 +641,19 @@ body:has(> .page__footer) {
   padding-bottom: calc(var(--site-footer-height, 4.5rem) + 2em);
 }
 
+/* That 2em is the whole gap above the footer, the same as the gap between
+   the header and the page title or photo. So the content itself ends without
+   a bottom margin: neither the page's main block nor its last element
+   (scripts and styles at the end do not count). */
+#main > .archive:last-child {
+  margin-bottom: 0;
+}
+
+#main > .archive:last-child > :nth-last-child(1 of :not(script, style)),
+#main .page__content > :nth-last-child(1 of :not(script, style)) {
+  margin-bottom: 0;
+}
+
 .page__footer {
   background: var(--site-paper-tint);
   border-top: 1px solid var(--site-line);
