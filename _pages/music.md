@@ -12,7 +12,7 @@ author_profile: true
 
 Плоды музыкальных экспериментов меня и моих друзей в 2017–2019 годах, собранные в один альбом, с обложкой, нарисованной мелками прямо на обоях. Дети!
 
-<span style="color: #8a0000"><i>Внимание: в некоторых песнях достаточно много мата! Как молоды мы были...</i></span>
+<p class="site-warning">Внимание: в некоторых песнях достаточно много мата! Как молоды мы были...</p>
 
 <style>
 .album-player,
@@ -22,11 +22,11 @@ author_profile: true
 
 .album-player {
   margin: 1.5rem 0 2rem;
-  border: 1px solid #ded6ca;
-  border-radius: 8px;
+  border: 1px solid var(--site-line);
+  border-radius: var(--site-radius);
   overflow: hidden;
-  background: #fffdf9;
-  color: #2b2824;
+  background: var(--site-paper);
+  color: var(--site-ink);
 }
 
 .album-header {
@@ -34,8 +34,8 @@ author_profile: true
   grid-template-columns: 200px minmax(0, 1fr);
   gap: 1.5rem;
   padding: 1.25rem;
-  border-bottom: 1px solid #ded6ca;
-  background: #faf6ef;
+  border-bottom: 1px solid var(--site-line);
+  background: var(--site-paper-tint);
 }
 
 .album-cover {
@@ -45,7 +45,7 @@ author_profile: true
   height: auto;
   margin: 0;
   border-radius: 5px;
-  box-shadow: 0 2px 8px rgba(40, 33, 30, 0.18);
+  box-shadow: 0 2px 8px var(--site-shadow);
 }
 
 .album-info {
@@ -63,7 +63,7 @@ author_profile: true
 
 .album-meta {
   margin-bottom: 1rem;
-  color: #7d7268;
+  color: var(--site-muted);
   font-size: 0.9rem;
 }
 
@@ -75,7 +75,7 @@ author_profile: true
 .album-now-label {
   display: block;
   margin-bottom: 0.15rem;
-  color: #7d7268;
+  color: var(--site-muted);
   font-size: 0.7rem;
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -89,7 +89,7 @@ author_profile: true
 #album-now-lineup {
   display: block;
   margin-top: 0.1rem;
-  color: #7d7268;
+  color: var(--site-muted);
   font-size: 0.8rem;
 }
 
@@ -106,10 +106,10 @@ author_profile: true
   width: 40px;
   height: 40px;
   padding: 0;
-  border: 1px solid #ded6ca;
+  border: 1px solid var(--site-line);
   border-radius: 50%;
-  background: #f4eee6;
-  color: #52382b;
+  background: var(--site-sand);
+  color: var(--site-accent-strong);
   cursor: pointer;
   font: inherit;
   font-size: 1rem;
@@ -117,7 +117,7 @@ author_profile: true
 }
 
 .album-control-button:hover {
-  background: #ebe0d3;
+  background: var(--site-sand-strong);
 }
 
 .album-player svg {
@@ -130,9 +130,9 @@ author_profile: true
 .album-play-button {
   width: 46px;
   height: 46px;
-  background: #52382b;
-  color: #fffdf9;
-  border-color: #52382b;
+  background: var(--site-accent-strong);
+  color: var(--site-paper);
+  border-color: var(--site-accent-strong);
   font-size: 1.15rem;
 }
 
@@ -158,14 +158,14 @@ author_profile: true
   border: 0;
   padding: 0.3rem;
   background: transparent;
-  color: #52382b;
+  color: var(--site-accent-strong);
   cursor: pointer;
   font-size: 1rem;
 }
 
 #album-volume {
   width: 75px;
-  accent-color: #6b4833;
+  accent-color: var(--site-accent);
 }
 
 .album-seek-row {
@@ -174,7 +174,7 @@ author_profile: true
   align-items: center;
   gap: 0.6rem;
   font-size: 0.75rem;
-  color: #7d7268;
+  color: var(--site-muted);
   font-variant-numeric: tabular-nums;
 }
 
@@ -182,11 +182,11 @@ author_profile: true
   width: 100%;
   margin: 0;
   cursor: pointer;
-  accent-color: #6b4833;
+  accent-color: var(--site-accent);
 }
 
 .album-side + .album-side {
-  border-top: 1px solid #ded6ca;
+  border-top: 1px solid var(--site-line);
 }
 
 .album-side-heading {
@@ -194,8 +194,8 @@ author_profile: true
   justify-content: space-between;
   align-items: baseline;
   padding: 0.7rem 1rem;
-  background: #f4eee6;
-  border-bottom: 1px solid #e6ddd0;
+  background: var(--site-sand);
+  border-bottom: 1px solid var(--site-line);
 }
 
 .album-side-title {
@@ -205,7 +205,7 @@ author_profile: true
 }
 
 .album-side-stats {
-  color: #7d7268;
+  color: var(--site-muted);
   font-size: 0.72rem;
   font-variant-numeric: tabular-nums;
 }
@@ -225,8 +225,8 @@ author_profile: true
 
 .album-columns {
   padding: 0.55rem 1rem;
-  color: #7d7268;
-  border-bottom: 1px solid #e6ddd0;
+  color: var(--site-muted);
+  border-bottom: 1px solid var(--site-line-soft);
   font-size: 0.67rem;
   text-transform: uppercase;
   letter-spacing: 0.025em;
@@ -236,8 +236,8 @@ author_profile: true
   width: 100%;
   padding: 0.65rem 1rem;
   border: 0;
-  border-bottom: 1px solid #efe8de;
-  background: #fffdf9;
+  border-bottom: 1px solid var(--site-line-soft);
+  background: var(--site-paper);
   color: inherit;
   text-align: left;
   cursor: pointer;
@@ -250,11 +250,11 @@ author_profile: true
 }
 
 .album-track:hover {
-  background: #f9f4ec;
+  background: var(--site-paper-tint);
 }
 
 .album-track.is-active {
-  background: #f2ebe1;
+  background: var(--site-sand);
 }
 
 .album-track.is-active .track-title {
@@ -264,20 +264,20 @@ author_profile: true
 .track-number {
   display: grid;
   justify-items: center;
-  color: #8b8076;
+  color: var(--site-muted);
   font-variant-numeric: tabular-nums;
 }
 
 .album-player .track-number svg {
   width: 12px;
   height: 12px;
-  color: #6b4833;
+  color: var(--site-accent);
 }
 
 .track-lineup,
 .track-original {
   min-width: 0;
-  color: #5d554e;
+  color: var(--site-ink-soft);
   overflow-wrap: anywhere;
 }
 
@@ -297,7 +297,7 @@ author_profile: true
 
 .track-duration {
   text-align: right;
-  color: #5d554e;
+  color: var(--site-ink-soft);
   font-variant-numeric: tabular-nums;
 }
 
@@ -348,7 +348,7 @@ author_profile: true
   .track-mobile-meta {
     display: block;
     margin-top: 0.12rem;
-    color: #7d7268;
+    color: var(--site-muted);
     font-size: 0.7rem;
     font-weight: 400;
   }
@@ -357,17 +357,6 @@ author_profile: true
     padding-left: 0.8rem;
     padding-right: 0.8rem;
   }
-}
-
-.album-history {
-  margin: 0 0 1.8em;
-}
-
-.album-history summary {
-  cursor: pointer;
-  font-weight: 700;
-  padding: 0.45em 0;
-  border-bottom: 1px solid #dddcd0;
 }
 
 .album-history > p:first-of-type {
@@ -1384,7 +1373,7 @@ src="/music/Дети — полный альбом.mp3">
 })();
 </script>
 
-<details class="album-history">
+<details class="album-history site-story">
   <summary>История создания</summary>
 
   <p>Мы с моим другом всегда очень любили побренчать что-нибудь на укулеле и попеть какой-нибудь фолк, благо музыкальные вкусы у нас были очень похожие.

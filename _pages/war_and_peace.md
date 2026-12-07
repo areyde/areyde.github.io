@@ -16,7 +16,7 @@ author_profile: true
 
 <div class="war-page-controls">
   <p class="war-copy-stack"><i data-lang-copy="ru">Внимание: на схеме есть спойлеры!</i><i data-lang-copy="en" lang="en" hidden>Warning: the map contains spoilers!</i></p>
-  <div class="war-language-switch" role="group" aria-label="Язык страницы / Page language">
+  <div class="war-language-switch site-switch" role="group" aria-label="Язык страницы / Page language">
     <button type="button" data-war-language="ru" lang="ru" aria-pressed="true">Русский</button>
     <button type="button" data-war-language="en" lang="en" aria-pressed="false">English</button>
   </div>
@@ -29,7 +29,7 @@ author_profile: true
 
 <style>
   .war-page-controls { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: .85em; }
-  .war-page-controls p { margin: 0; color: #8a0000; }
+  .war-page-controls p { margin: 0; color: var(--site-warning); }
   /* Both language versions share one grid cell, so switching never changes the height above the map. */
   .war-copy-stack, .archive > .page__title { display: grid; }
   .war-copy-stack > [data-lang-copy], .archive > .page__title > [data-lang-copy] { grid-area: 1 / 1; }
@@ -37,10 +37,6 @@ author_profile: true
   .war-copy-stack, .war-copy-stack > [data-lang-copy], .archive > .page__title, .archive > .page__title > [data-lang-copy] { transition: none; }
   div.war-copy-stack { margin: 1em 0 1.3em; }
   div.war-copy-stack > p { margin: 0; }
-  .war-language-switch { display: inline-flex; flex: 0 0 auto; padding: 3px; border: 1px solid #d9d5c8; border-radius: 8px; background: #f5efe3; }
-  .war-language-switch button { border: 0; border-radius: 5px; padding: .43em .85em; min-height: 36px; background: transparent; color: #38352c; font: inherit; font-size: .82em; cursor: pointer; }
-  .war-language-switch button[aria-pressed="true"] { background: #fff; box-shadow: 0 1px 3px #35302024; font-weight: 700; }
-  .war-language-switch button:focus-visible { outline: 2px solid #864526; outline-offset: 1px; }
   .war-narrow-only { display: none; }
   @media (max-width: 660px) {
     .war-wide-only { display: none; }
@@ -52,13 +48,11 @@ author_profile: true
 
   .war-map-preview { position: relative; padding-bottom: calc((100% - 2px) * var(--map-ratio, .704) + var(--map-bars, 110px) + 2px); margin: 0 0 1.8em; }
   .war-map-surface { position: absolute; inset: 0; }
-  .war-map-surface iframe { box-sizing: border-box; display: block; width: 100%; height: 100%; border: 1px solid #dddcd0; border-radius: 8px; background: #faf8f1; }
+  .war-map-surface iframe { box-sizing: border-box; display: block; width: 100%; height: 100%; border: 1px solid var(--site-line); border-radius: var(--site-radius); background: var(--site-paper-tint); }
   html:has(.war-map-preview.is-expanded) { overflow: hidden; }
   html:has(.war-map-preview.is-expanded) .masthead { visibility: hidden; }
   .war-map-preview.is-expanded .war-map-surface { position: fixed; inset: 0; z-index: 10000; width: 100%; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; overflow: hidden; }
   .war-map-preview.is-expanded iframe { border: 0; border-radius: 0; }
-  .war-map-history { margin: 0 0 1.8em; }
-  .war-map-history summary { cursor: pointer; font-weight: 700; padding: .45em 0; border-bottom: 1px solid #dddcd0; }
   .war-map-history p { margin-top: 1em; }
   .war-map-history img { display: block; max-width: 100%; height: auto; }
 </style>
@@ -68,7 +62,7 @@ author_profile: true
   </div>
 </section>
 
-<details class="war-map-history">
+<details class="war-map-history site-story">
   <summary><span data-lang-copy="ru">История создания</span><span data-lang-copy="en" lang="en" hidden>How the map was made</span></summary>
   <p data-lang-copy="ru">То, что вы видите выше, — плод переработки моего школьного проекта 2013 года. Тогда, в десятом классе, я обожал этот роман — особенно его масштаб — и хотел как-то наглядно его выразить.
   Пока я читал его, я честно выписывал всех новых уникальных именованных персонажей и связи между ними ручкой на форзац книги, испортив таким образом все четыре тома.

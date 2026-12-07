@@ -4,7 +4,7 @@
   <nav class="library__index" aria-label="Library subjects">
     <ul role="list">
       {% for subject in site.data.library %}
-      <li><a href="#{{ subject.id }}">{{ subject.name | escape }}</a></li>
+      <li><a class="library__subject--{{ subject.id }}" href="#{{ subject.id }}">{{ subject.name | escape }}</a></li>
       {% endfor %}
     </ul>
   </nav>

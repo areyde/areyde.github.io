@@ -1,0 +1,84 @@
+/*
+ * Shared look of the site's warm, paper-like pages
+ * (Library, Music, War and Peace).
+ *
+ * New pages should take their colours from these variables
+ * instead of defining their own.
+ */
+
+:root {
+  /* Surfaces, from lightest to darkest */
+  --site-paper: #fffdf9;        /* cards, players, popups */
+  --site-paper-tint: #fbf8f2;   /* toolbars, headers, panel backgrounds */
+  --site-sand: #f6f1e8;         /* chips, switches, table headings */
+  --site-sand-strong: #eee7dc;  /* hover and selected states */
+
+  /* Lines */
+  --site-line: #e3dbcf;         /* borders */
+  --site-line-soft: #efe9df;    /* dividers inside lists */
+
+  /* Text */
+  --site-ink: #2b2824;
+  --site-ink-soft: #5d554e;     /* secondary text */
+  --site-muted: #6f665d;        /* captions, counters, small print */
+
+  /* Accents */
+  --site-accent: #6b4833;
+  --site-accent-strong: #52382b;
+  --site-warning: #8a0000;
+
+  --site-shadow: rgba(40, 33, 30, 0.18);
+  --site-radius: 8px;
+}
+
+/* A short warning above the content, e.g. about spoilers or explicit lyrics. */
+.site-warning {
+  color: var(--site-warning);
+  font-style: italic;
+}
+
+/* A collapsible "how this was made" panel at the bottom of a page. */
+.site-story {
+  margin: 0 0 1.8em;
+}
+
+.site-story > summary {
+  cursor: pointer;
+  font-weight: 700;
+  padding: 0.45em 0;
+  border-bottom: 1px solid var(--site-line);
+}
+
+/* A segmented switch, e.g. between languages. */
+.site-switch {
+  display: inline-flex;
+  flex: 0 0 auto;
+  padding: 3px;
+  border: 1px solid var(--site-line);
+  border-radius: var(--site-radius);
+  background: var(--site-sand);
+}
+
+.site-switch button {
+  border: 0;
+  border-radius: 5px;
+  padding: 0.43em 0.85em;
+  min-height: 36px;
+  background: transparent;
+  color: var(--site-ink-soft);
+  font: inherit;
+  font-size: 0.82em;
+  cursor: pointer;
+}
+
+.site-switch button[aria-pressed="true"] {
+  background: var(--site-paper);
+  color: var(--site-ink);
+  box-shadow: 0 1px 3px var(--site-shadow);
+  font-weight: 700;
+}
+
+.site-switch button:focus-visible {
+  outline: 2px solid var(--site-accent);
+  outline-offset: 1px;
+}

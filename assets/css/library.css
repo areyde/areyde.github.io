@@ -1,8 +1,11 @@
 .library {
-  --library-ink: #2b2824;
-  --library-muted: #5d554e;
-  --library-line: #ded6ca;
-  --library-paper: #fffdf9;
+  --library-ink: var(--site-ink);
+  --library-muted: var(--site-ink-soft);
+  --library-line: var(--site-line);
+  --library-paper: var(--site-paper);
+  /* Philosophy; the other subjects override these below. */
+  --library-accent: #6b4833;
+  --library-mat: #f5efe6;
   color: var(--library-ink);
 }
 
@@ -30,21 +33,19 @@
   display: block;
   padding: .38rem .7rem;
   border-radius: .25rem;
-  background: #f4eee6;
-  color: #52382b;
+  background: var(--library-mat);
+  color: var(--library-accent);
   font-size: .875rem;
   font-weight: 600;
   text-decoration: none;
 }
 
 .library .library__index a:hover {
-  background: #ebe0d3;
+  background: color-mix(in srgb, var(--library-mat) 86%, var(--library-accent));
   text-decoration: underline;
 }
 
 .library__subject {
-  --library-accent: #6b4833;
-  --library-mat: #f2ebe1;
   margin-top: 2.65rem;
 }
 
@@ -93,7 +94,7 @@
 
 .library .library__entry:focus-visible,
 .library .library__index a:focus-visible {
-  outline: 2px solid #704522;
+  outline: 2px solid var(--site-accent);
   outline-offset: 3px;
 }
 
