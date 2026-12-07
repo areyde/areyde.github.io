@@ -21,7 +21,7 @@ author_profile: true
   <div class="site-highlight"><span class="site-highlight__label">Reviewing</span><span class="site-highlight__text">PC member at ICSE, FSE, ASE, MSR, CHASE, reviewing for TSE, TOSEM, EMSE, JSS, IST</span></div>
   <div class="site-highlight"><span class="site-highlight__label">Awards</span><span class="site-highlight__text">ACM SIGSOFT Distinguished Paper, Best Tool Demo, Distinguished Reviewer</span></div>
   <div class="site-highlight"><span class="site-highlight__label">Teaching</span><span class="site-highlight__text">Gave classes at Constructor University and SPSU, advised for an <a href="https://plugins.jetbrains.com/plugin/27941-data-visualization-in-python">in-IDE course</a></span></div>
-  <div class="site-highlight"><span class="site-highlight__label">Mentorship</span><span class="site-highlight__text">Managed the <i>School of Laser Technologies</i> for highschoolers at ITMO University</span></div>
+  <div class="site-highlight"><span class="site-highlight__label">Mentorship</span><span class="site-highlight__text">Managed the School of Laser Technologies for highschoolers at ITMO University</span></div>
   <div class="site-highlight"><span class="site-highlight__label">Representation</span><span class="site-highlight__text">Represented Russian students at the 2016 <a href="https://areyde.com/brics/">THE BRICS &amp; EE Universities Summit</a></span></div>
 </div>
 
