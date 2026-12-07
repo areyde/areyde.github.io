@@ -339,9 +339,13 @@
     margin: 0 !important;
   }
 
+  /* Flex rather than grid: the hidden link text would otherwise take a grid row
+     of its own and push the icon up. */
   .sidebar .author__urls a {
-    display: grid;
-    place-items: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
     width: 1.85rem;
     height: 1.85rem;
     margin: 0;
@@ -360,5 +364,6 @@
   .sidebar .author__urls a i {
     color: inherit;
     font-size: 0.95rem;
+    line-height: 1;
   }
 }

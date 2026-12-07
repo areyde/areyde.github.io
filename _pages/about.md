@@ -10,7 +10,7 @@ redirect_from:
 
 My name is Yaroslav Golubev, I am a research administrator and a data analyst at
 [JetBrains Research](https://research.jetbrains.org/), led by [Dr. Timofey Bryksin](https://jzuken.github.io/). 
-I also enjoy philosophy, linguistics, history, Chinese language and culture, and writing poetry. Feel free to [drop me a line](mailto:yaroslav.golubev[at]jetbrains.com)!
+I also enjoy philosophy, linguistics, history, Chinese language and culture, and writing poetry. Feel free to [drop me a line](mailto:yarogolubev@gmail.com)!
 
 <h2 style="margin-top: -5px;">Background & Education</h2>
 
