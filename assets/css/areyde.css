@@ -163,10 +163,31 @@
 }
 
 .site-highlights {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  container-type: inline-size;
+  display: flex;
+  flex-wrap: wrap;
   gap: 0.75rem;
   margin: 0 0 1.2rem;
+}
+
+/* Four tiles in a row, two when there is not enough room, one on a phone:
+   never three with one left over. */
+.site-highlight {
+  box-sizing: border-box;
+  flex: 1 1 calc((100% - 3 * 0.75rem) / 4);
+  min-width: 0;
+}
+
+@container (max-width: 46rem) {
+  .site-highlight {
+    flex-basis: calc((100% - 0.75rem) / 2);
+  }
+}
+
+@container (max-width: 23rem) {
+  .site-highlight {
+    flex-basis: 100%;
+  }
 }
 
 .site-highlight {
