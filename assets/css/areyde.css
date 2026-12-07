@@ -25,6 +25,7 @@
   /* Accents */
   --site-accent: #6b4833;
   --site-accent-strong: #52382b;
+  --site-link: #8b4513;         /* links: a saturated wood brown, distinct from the text */
   --site-warning: #8a0000;
   --site-award: #8f6a00;        /* awards and distinctions */
 
@@ -61,7 +62,7 @@
   padding: 0.3rem 0.7rem;
   border-radius: 0.25rem;
   background: var(--site-sand);
-  color: var(--site-accent);
+  color: var(--site-link);
   font-size: 0.875rem;
   font-weight: 600;
   text-decoration: none;
