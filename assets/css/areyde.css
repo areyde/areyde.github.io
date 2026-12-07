@@ -178,6 +178,36 @@
   min-width: 0;
 }
 
+/* A highlight that is a number, e.g. citations: the whole tile is a link. */
+.site-highlight.site-highlight--stat {
+  background: var(--site-sand);
+  color: var(--site-ink);
+  text-decoration: none;
+  transition: background-color 0.15s ease;
+}
+
+.archive a.site-highlight--stat,
+.archive a.site-highlight--stat:hover {
+  text-decoration: none;
+}
+
+a.site-highlight.site-highlight--stat:hover {
+  background: var(--site-sand-strong);
+}
+
+.site-highlight__number {
+  display: block;
+  color: var(--site-link);
+  font-size: 1.7rem;
+  font-weight: 700;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.site-highlight--stat .site-highlight__text {
+  font-weight: 400;
+}
+
 @container (max-width: 46rem) {
   .site-highlight {
     flex-basis: calc((100% - 0.75rem) / 2);
@@ -187,6 +217,11 @@
 @container (max-width: 23rem) {
   .site-highlight {
     flex-basis: 100%;
+  }
+
+  /* On a phone the number comes first. */
+  .site-highlight--stat {
+    order: -1;
   }
 }
 

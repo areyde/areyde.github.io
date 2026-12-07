@@ -8,7 +8,27 @@ author_profile: true
 
 {% include base_path %}
 
-<p class="publication-note"><i><b>C</b> — Conference papers. <b>J</b> — Journal papers. <b>T</b> — Theses. <b>P</b> — Pre-prints.</i></p>
+{% comment %} Numbers for the highlights come from the publications themselves, so they stay current. {% endcomment %}
+{% assign count_a_star = 0 %}
+{% assign count_a = 0 %}
+{% assign count_q1 = 0 %}
+{% assign all_publications = site.publications | concat: site.publicationsphilosophy | concat: site.publicationsphysics %}
+{% for publication in all_publications %}
+  {% assign kind = publication.counter_id | slice: 0 %}
+  {% comment %} Journal-first papers presented at conferences are journal papers (J), so they only count as journals. {% endcomment %}
+  {% if kind == "C" and publication.level == "A*" %}{% assign count_a_star = count_a_star | plus: 1 %}
+  {% elsif kind == "C" and publication.level == "A" %}{% assign count_a = count_a | plus: 1 %}
+  {% elsif kind == "J" and publication.level == "Q1" %}{% assign count_q1 = count_q1 | plus: 1 %}{% endif %}
+{% endfor %}
+
+<h2 class="site-highlights__title">Highlights</h2>
+
+<div class="site-highlights">
+  <div class="site-highlight"><span class="site-highlight__label">Papers</span><span class="site-highlight__text">{{ count_a_star }} papers at A*-level and {{ count_a }} papers at A-level conferences, {{ count_q1 }} papers in Q1 journals</span></div>
+  <div class="site-highlight"><span class="site-highlight__label">Impact</span><span class="site-highlight__text">Our 2025 <a href="https://arxiv.org/abs/2511.06362">study about AI assistants</a> has 250+ citations</span></div>
+  <div class="site-highlight"><span class="site-highlight__label">Awards</span><span class="site-highlight__text">ACM SIGSOFT Distinguished Paper, Best Tool Demo</span></div>
+  <a class="site-highlight site-highlight--stat" href="https://scholar.google.com/citations?user=qb_dl6AAAAAJ&hl=en"><span class="site-highlight__label">Google Scholar</span><span class="site-highlight__number">{{ site.data.citations.total }}</span><span class="site-highlight__text">citations, h-index {{ site.data.citations.h_index }}</span></a>
+</div>
 
 <nav class="site-chips" aria-label="Fields of study">
   <span class="site-chips__label">Fields of study:</span>
@@ -16,8 +36,6 @@ author_profile: true
   <a href="#humanities">Humanities</a>
   <a href="#physics">Laser Technologies</a>
 </nav>
-
-<p class="publication-note"><i><a href="https://scholar.google.com/citations?user=qb_dl6AAAAAJ&hl=en">Google Scholar</a> says these publications have <b>{{ site.data.citations.total }}</b> citations. Cool!</i></p>
 
 <p class="publication-note"><i>If you are interested in reusable artifacts from my publications, I have a dedicated list of <a href="https://areyde.com/datasets_and_tools/">datasets, benchmarks, and tools</a>.</i></p>
 
