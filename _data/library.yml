@@ -286,6 +286,11 @@
   shelves:
   - name: Overviews
     books:
+    - title: L'Ésotérisme
+      author: Antoine Faivre
+      url: https://www.amazon.com/dp/1438433786
+      details: PUF, 1992, 127 p.
+      cover: faivre_lesoterisme.webp
     - title: Was ist Esoterik? Kleine Geschichte des geheimen Wissens
       author: Kocku von Stuckrad
       url: https://www.amazon.com/Western-Esotericism-History-Secret-Knowledge/dp/1845530349
