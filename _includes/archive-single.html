@@ -30,18 +30,18 @@
       {% if post.status == "preprint" %}
       <h3 class="archive__item-title archive__item-title--entry" itemprop="headline">
         {% if post.link %}
-        [{{ post.counter_id }}] <a href="{{ post.link }}">{{ title }}</a> <a href="{{ base_path }}{{ post.url }}" rel="permalink"><i class="fa fa-link" aria-hidden="true" title="permalink"></i><span class="sr-only">Permalink</span></a>
+        <span class="archive__item-id">[{{ post.counter_id }}]</span> <a href="{{ post.link }}">{{ title }}</a> <a href="{{ base_path }}{{ post.url }}" rel="permalink"><i class="fa fa-link" aria-hidden="true" title="permalink"></i><span class="sr-only">Permalink</span></a>
         {% else %}
-        [{{ post.counter_id }}] <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a>
+        <span class="archive__item-id">[{{ post.counter_id }}]</span> <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a>
         {% endif %}
         {% if post.key %}<span class="archive__item-key">Key paper</span>{% endif %}
       </h3>
       {% else %}
       <h3 class="archive__item-title archive__item-title--entry" itemprop="headline">
         {% if post.link %}
-        [{{ post.counter_id }}] <a href="{{ post.link }}">{{ title }}</a> <a href="{{ base_path }}{{ post.url }}" rel="permalink"><i class="fa fa-link" aria-hidden="true" title="permalink"></i><span class="sr-only">Permalink</span></a>
+        <span class="archive__item-id">[{{ post.counter_id }}]</span> <a href="{{ post.link }}">{{ title }}</a> <a href="{{ base_path }}{{ post.url }}" rel="permalink"><i class="fa fa-link" aria-hidden="true" title="permalink"></i><span class="sr-only">Permalink</span></a>
         {% else %}
-        [{{ post.counter_id }}] <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a>
+        <span class="archive__item-id">[{{ post.counter_id }}]</span> <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a>
         {% endif %}
         {% if post.key %}<span class="archive__item-key">Key paper</span>{% endif %}
       </h3>
@@ -64,49 +64,32 @@
           <p> {{ post.type }}, <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%month, %Y" }} </p>
         {% elsif post.collection == 'publications' or post.collection == 'publicationsphysics' or post.collection == 'publicationsphilosophy' %}
           <p class="archive__item-meta">{{ post.authors }}</p>
-          {% comment %} The facts about a publication as small quiet tags: when, where, what level. {% endcomment %}
+          {% comment %}
+            One row under the authors: where it was published (with its level) and the
+            citations on the left, the links on the right. On phones the links go
+            to a second line. The date and the journal-first venue (j1venue) stay in
+            the front matter but are not shown: the year is already in the list.
+          {% endcomment %}
           {% assign venue_name = post.venue | split: "<b>" | last | split: "</b>" | first %}
-          <ul class="archive__item-facts">
-            <li>{{ post.date | default: "1900-01-01" | date: "%B %Y" }}</li>
-            {% if post.status == "accepted" %}<li>Accepted</li>{% endif %}
-            {% if post.status == "thesis" %}<li>{{ post.degree }}</li>{% endif %}
-            <li class="archive__item-venue">{{ venue_name }}</li>
-            {% if post.status == "preprint" %}<li>Preprint</li>{% endif %}
-            {% if post.level and post.status != "preprint" and post.status != "thesis" %}<li>{{ post.level }}</li>{% endif %}
-            {% if post.j1 == 'true' %}{% assign j1_name = post.j1venue | split: "<b>" | last | split: "</b>" | first %}<li>Presented at {{ j1_name }}{% if post.j1level %} ({{ post.j1level }}){% endif %}</li>{% endif %}
-            {% if post.status == "thesis" and post.advisor %}<li>Advisor: {{ post.advisor }}</li>{% endif %}
-            {% if post.language %}<li>In {{ post.language }}</li>{% endif %}
-          </ul>
-
-          {% if post.status == "preprint" %}
-          {% assign color = "btn--research" %}
-          {% else %}
-          {% assign color = "btn--research" %}
-          {% endif %}
-
-          {% if post.paperurl %}
-          {% if post.status == "thesis" %}
-          <a class="{{ color }}" href="{{ post.paperurl }}">Text</a>
-          {% else %}
-          <a class="{{ color }}" href="{{ post.paperurl }}">Paper</a>
-          {% endif %}
-          {% endif %}
-          {% if post.pdf %}
-          <a class="{{ color }}" href="{{ post.pdf }}">Pre-print</a>
-          {% endif %}
-          {% if post.data %}
-          <a class="{{ color }}" href="{{ post.data }}">Data</a>
-          {% endif %}
-          {% if post.tool %}
-          <a class="{{ color }}" href="{{ post.tool }}">Tool</a>
-          {% endif %}
-          {% if post.github %}
-          <a class="{{ color }}" href="{{ post.github }}">GitHub</a>
-          {% endif %}
-          {% if post.video %}
-          <a class="{{ color }}" href="{{ post.video }}">Video</a>
-          {% endif %}
-          {% include publication-citations.html publication=post view="count" %}
+          <div class="archive__item-row">
+            <div class="archive__item-facts">
+              {% if post.status == "thesis" %}<span>{{ post.degree }}</span>{% endif %}
+              <span class="archive__item-venue">{{ venue_name }}{% if post.level and post.status != "preprint" and post.status != "thesis" %} ({{ post.level }}){% endif %}</span>
+              {% if post.status == "accepted" %}<span>Accepted</span>{% endif %}
+              {% if post.status == "preprint" %}<span>Preprint</span>{% endif %}
+              {% if post.status == "thesis" and post.advisor %}<span>Advisor: {{ post.advisor }}</span>{% endif %}
+              {% if post.language %}<span>In {{ post.language }}</span>{% endif %}
+              {% include publication-citations.html publication=post view="count" %}
+            </div>
+            <div class="archive__item-links">
+              {% if post.paperurl %}<a class="btn--research" href="{{ post.paperurl }}">{% if post.status == "thesis" %}Text{% else %}Paper{% endif %}</a>{% endif %}
+              {% if post.pdf %}<a class="btn--research" href="{{ post.pdf }}">Pre-print</a>{% endif %}
+              {% if post.data %}<a class="btn--research" href="{{ post.data }}">Data</a>{% endif %}
+              {% if post.tool %}<a class="btn--research" href="{{ post.tool }}">Tool</a>{% endif %}
+              {% if post.github %}<a class="btn--research" href="{{ post.github }}">GitHub</a>{% endif %}
+              {% if post.video %}<a class="btn--research" href="{{ post.video }}">Video</a>{% endif %}
+            </div>
+          </div>
           {% if post.award and post.award != "" %}
           <p class="archive__item-award"><span class="site-award"><b>{{ post.award }}</b></span></p>
           {% endif %}

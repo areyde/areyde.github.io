@@ -42,17 +42,17 @@ author_profile: true
 
 <h2 id="se">Software Engineering & AI</h2>
 
-{% assign software_publications = site.publications | sort: "date" %}
-{% assign previous_publication_year = "" %}
-{% comment %} The year of the publications in view stays pinned while scrolling: on the left of the list on desktop, as a thin bar under the header on phones (see .publication-timeline in areyde.css). {% endcomment %}
+{% assign software_publications = site.publications | sort: "date" | reverse %}
+{% assign publication_years = software_publications | group_by_exp: "post", "post.date | date: '%Y'" %}
+{% comment %} The publications by year. The year stays pinned while its entries are in view: in a column on the right on desktop, with a thin line running along its entries, and as a bar under the header on phones (see .publication-timeline in areyde.css). {% endcomment %}
 <div class="publication-timeline">
-{% for post in software_publications reversed %}
-  {% assign publication_year = post.date | date: "%Y" %}
-  {% if publication_year != previous_publication_year %}
-<h3 class="publication-year"><span>{{ publication_year }}</span></h3>
-    {% assign previous_publication_year = publication_year %}
-  {% endif %}
+{% for year in publication_years %}
+<section class="publication-year-group">
+<h3 class="publication-year"><span>{{ year.name }}</span></h3>
+{% for post in year.items %}
   {% include archive-single.html %}
+{% endfor %}
+</section>
 {% endfor %}
 </div>
 

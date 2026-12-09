@@ -168,7 +168,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
-  margin: 0 0 1.2rem;
+  margin: 1.2rem 0;  /* as far from the page title as from what follows */
 }
 
 /* Four tiles in a row, two when there is not enough room, one on a phone:
@@ -342,50 +342,80 @@ a.site-highlight.site-highlight--stat:hover {
   margin-top: 0.2em;
 }
 
-/* Publication entries: the title a touch larger than the rest, and the
-   facts (when, where, what level) as small quiet tags, filled and without
-   a border, so they do not look like the outlined link buttons under them. */
+/* Publication entries: the title a touch larger than the rest, its number
+   ([C43]) in regular weight. Under the authors, one row: the venue with its
+   level and the citations on the left, the links on the right; on phones the
+   links go to a second line. The venue tag is the size of a link button but
+   filled and without a border, so the two do not look alike. */
 .archive__item h3.archive__item-title--entry {
   font-size: 1.08rem;
+}
+
+.archive__item-id {
+  font-weight: 400;
+}
+
+.archive__item-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 1rem;
+  margin: -0.15rem 0 0.4rem;
 }
 
 .archive__item-facts {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.3rem;
-  margin: 0 0 0.55rem;
-  padding: 0;
-  list-style: none;
+  align-items: center;
+  gap: 0.3rem 0.65rem;
+  min-width: 0;
 }
 
-.archive__item-facts li {
-  margin: 0;
-  padding: 0.05rem 0.5rem;
-  border-radius: 0.25rem;
+.archive__item-facts > span {
+  display: inline-block;
+  padding: 0.1em 0.45em;
+  border: 1px solid transparent;
+  border-radius: 4px;
   background: var(--site-sand);
   color: var(--site-ink-soft);
-  font-size: 0.8rem;
-  line-height: 1.55;
 }
 
-.archive__item-facts .archive__item-venue {
+.archive__item-facts > .archive__item-venue {
   color: var(--site-ink);
-  font-weight: 600;
 }
 
 /* Inside a key paper the tile is already tinted: the tags step one shade up. */
-.archive__item--key .archive__item-facts li {
+.archive__item--key .archive__item-facts > span {
   background: var(--site-sand-strong);
 }
 
-.archive__item-meta + .archive__item-facts {
-  margin-top: -0.2rem;
+.archive__item-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3em;
+  margin-left: auto;
 }
 
-/* The years of the publication list. The year of the entries in view stays
-   pinned while scrolling, and the next one slides over it.
+.archive__item-links .btn--research {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .archive__item-links {
+    flex-basis: 100%;
+    margin-left: 0;
+  }
+}
+
+/* The publications by year (one section per year). The year stays pinned
+   while its entries are in view.
    Desktop: in a column on the right, ending at the same right edge as the
-   highlights and "Everything"; the entries keep their left edge. */
+   highlights and "Everything", with a thin line running down along the
+   year's entries; the entries keep their left edge. */
+.publication-year-group {
+  position: relative;
+}
+
 .publication-timeline .publication-year {
   position: sticky;
   z-index: 2;
@@ -420,14 +450,25 @@ a.site-highlight.site-highlight--stat:hover {
     top: 2rem;  /* level with the first title of the year */
     left: 100%;
     width: 5.5rem;
-    padding-bottom: 0.4rem;
+    padding: 0.2rem 0 0.45rem;
     font-size: 1.15rem;
-    text-align: right;
+    text-align: center;
+  }
+
+  /* The line runs down the middle of the column, from the year to the end
+     of its entries; the year, on the page colour, sits on it. */
+  .publication-year-group::after {
+    content: "";
+    position: absolute;
+    top: 2.4rem;
+    bottom: 0.4rem;
+    left: calc(100% + 2.75rem);
+    border-left: 1px solid var(--site-line);
   }
 }
 
 /* Phones and tablets: a bar across the whole screen under the header, on
-   the page's own background, which the next year's bar replaces. */
+   the page's own background; the next year's bar takes its place. */
 @media (max-width: 924px) {
   .publication-timeline .publication-year {
     top: var(--site-header-height, 3.5rem);
@@ -437,12 +478,11 @@ a.site-highlight.site-highlight--stat:hover {
   .publication-timeline .publication-year span {
     padding: 0.45rem 1rem;  /* the page's own side padding, so the year lines up with the text */
     border-bottom: 1px solid var(--site-line);
-    background: var(--site-page);
     color: var(--site-ink-soft);
     font-size: 1.1rem;
   }
 
-  .publication-timeline .publication-year:first-child {
+  .publication-year-group:first-child .publication-year {
     margin-top: 0;
   }
 }
