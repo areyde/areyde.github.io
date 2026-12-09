@@ -1,0 +1,30 @@
+{%- comment -%}
+  A large line icon for a highlight tile, included with name="papers" and so on.
+  One colour (currentColor), drawn on a 24x24 grid; areyde.css places it on the right of the tile.
+{%- endcomment -%}
+<svg class="site-highlight__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+{%- case include.name -%}
+{%- when "papers" -%}
+<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h5M10 15h5M10 18h3"/>
+{%- when "awards" -%}
+<path d="M8.5 3 11 9.6M15.5 3 13 9.6"/><circle cx="12" cy="15" r="5.5"/><path d="m12 12.4.9 1.8 2 .3-1.45 1.4.35 2-1.8-.95-1.8.95.35-2-1.45-1.4 2-.3z"/>
+{%- when "scholar" -%}
+<path d="M4 20h16"/><path d="M7 16.5v-4M12 16.5V6M17 16.5V9.5"/>
+{%- when "impact" -%}
+<path d="m3 17 6-6 4 4 7-7"/><path d="M14.5 8H20v5.5"/>
+{%- when "scale" -%}
+<path d="M12 3.5 3 8l9 4.5L21 8z"/><path d="m3 12 9 4.5 9-4.5"/><path d="m3 16 9 4.5 9-4.5"/>
+{%- when "humanities" -%}
+<path d="M7 4h10a2 2 0 0 1 2 2v11"/><path d="M7 4a2 2 0 0 0-2 2v1.5h4V6a2 2 0 0 0-2-2z"/><path d="M9 7.5V18a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-1h-9v1a2 2 0 0 1-2 2"/><path d="M12 9h4M12 12h4"/>
+{%- when "organization" -%}
+<circle cx="9" cy="8" r="3"/><path d="M3.5 19.5a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.4"/><path d="M15.6 14.1A4.6 4.6 0 0 1 21 18.6"/>
+{%- when "reviewing" -%}
+<path d="M12 21H6V3h8l4 4v3.5"/><path d="M14 3v4h4"/><path d="M9 11h4M9 14h2"/><circle cx="16.5" cy="16.5" r="3"/><path d="m18.7 18.7 2.3 2.3"/>
+{%- when "teaching" -%}
+<path d="m2.5 9 9.5-4.5L21.5 9 12 13.5z"/><path d="M6.5 11.2v4.6c3 2.4 8 2.4 11 0v-4.6"/><path d="M21.5 9v5.5"/>
+{%- when "mentorship" -%}
+<path d="M12 21v-8.5"/><path d="M12 12.5C12 8.6 9.3 6 5 6c0 4 2.8 6.5 7 6.5z"/><path d="M12 15c0-3.9 2.7-6.5 7-6.5 0 4-2.8 6.5-7 6.5z"/>
+{%- when "representation" -%}
+<circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.4 2.6 3.6 5.6 3.6 9s-1.2 6.4-3.6 9c-2.4-2.6-3.6-5.6-3.6-9S9.6 5.6 12 3z"/>
+{%- endcase -%}
+</svg>
