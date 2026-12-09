@@ -142,7 +142,8 @@ author_profile: true
 }
 
 .album-play-button:hover {
-  background: #3e2a20;
+  /* a shade further from the page: darker in the light theme, lighter in the dark */
+  background: color-mix(in srgb, var(--site-accent-strong) 65%, var(--site-ink));
 }
 
 .album-volume-control {

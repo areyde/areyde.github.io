@@ -193,3 +193,35 @@ body.map-expanded { display: grid; grid-template-rows: minmax(0, 1fr); height: 1
 @media (max-width: 350px) {
   .search-button .search-label { display: none; }
 }
+
+/* Dark theme (data-theme="dark" on <html>, set from the page around the map).
+   Surfaces and text follow the site colours; the map itself gets dark
+   regions, and the pastel character cards are toned down a little so they
+   do not glare. Portraits are left as they are. */
+html[data-theme="dark"] { color-scheme: dark; --green: #3d6b59; }
+html[data-theme="dark"] .stage { background: #262628; }
+html[data-theme="dark"] .map-region { fill: #2e322d; stroke: #454c43; }
+html[data-theme="dark"] .map-region.main { fill: #34312a; stroke: #4e4838; }
+html[data-theme="dark"] .map-region.peace { fill: #322f2c; stroke: #4b4640; }
+html[data-theme="dark"] .map-region-title { fill: #bdb6ad; }
+html[data-theme="dark"] .map-guide { stroke: #c9d2c2; }
+html[data-theme="dark"] .graph-node > rect { filter: brightness(0.86) saturate(0.9); }
+html[data-theme="dark"] .edge-tooltip,
+html[data-theme="dark"] .profile-popup { border-color: var(--line); box-shadow: 0 9px 26px #0009; }
+html[data-theme="dark"] .catalog,
+html[data-theme="dark"] .filter-options,
+html[data-theme="dark"] .connection-dialog { box-shadow: 0 12px 30px #0009; }
+html[data-theme="dark"] .swatch { border-color: #8b928a; }
+html[data-theme="dark"] .detail-list li + li { border-top-color: var(--line); }
+html[data-theme="dark"] .historical-mark,
+html[data-theme="dark"] .profile-status.historical { color: #c9a6cb; }
+html[data-theme="dark"] .death-mark,
+html[data-theme="dark"] .profile-death { color: #f08a84; }
+html[data-theme="dark"] .review-note { color: #e0a882; }
+html[data-theme="dark"] .connection-button:hover { background: #4a7f6a; }
+html[data-theme="dark"] dialog::backdrop { background: #000a; }
+/* Text on the pastel character cards stays dark. */
+html[data-theme="dark"] .connection-anchor .character-profile,
+html[data-theme="dark"] .connection-row .connection-peer { color: #1f1d1a; border-color: #5c5a52; }
+html[data-theme="dark"] .character-profile a { color: #93c9b1; }
+html[data-theme="dark"] .connection-anchor .character-profile a { color: #2b473c; }

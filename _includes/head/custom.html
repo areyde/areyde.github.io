@@ -22,6 +22,23 @@
 <meta name="msapplication-TileImage" content="/images/main.png">
 <meta name="msapplication-config" content="/images/main.png">
 <meta name="theme-color" content="#ffffff">
+<script>
+  /* Dark theme: set before the page is drawn, so it does not flash.
+     Light is the default; the switch in the header stores the choice.
+     Other open pages of the site (and the War and Peace map inside its
+     frame) follow when the choice changes.
+     (Block comments only: the pages are minified into one line.) */
+  (() => {
+    const apply = theme => {
+      const dark = theme === 'dark';
+      if (dark) document.documentElement.dataset.theme = 'dark';
+      else delete document.documentElement.dataset.theme;
+      document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#28282a' : '#ffffff');
+    };
+    try { apply(localStorage.getItem('areyde-theme')); } catch (error) {}
+    addEventListener('storage', event => { if (event.key === 'areyde-theme') apply(event.newValue); });
+  })();
+</script>
 <link rel="stylesheet" href="{{ base_path }}/assets/css/academicons.css"/>
 <link rel="stylesheet" href="{{ base_path }}/assets/css/areyde.css">
 

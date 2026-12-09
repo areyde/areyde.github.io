@@ -26,6 +26,49 @@
     if (window.jQuery) jQuery(() => jQuery('a').off('click.smoothscroll'));
   })();
 
+  /* The theme switch in the header: flips the dark theme, remembers the
+     choice, and passes it to the War and Peace map inside its frame.
+     In the dark, a tap on the sad face next to it opens a note (on desktop
+     the note also shows on hover, in CSS). */
+  (() => {
+    const root = document.documentElement;
+    const box = document.querySelector('.site-theme');
+    const toggle = box?.querySelector('.site-theme__switch');
+    const sad = box?.querySelector('.site-theme__sad');
+    if (!toggle) return;
+    const isDark = () => root.dataset.theme === 'dark';
+    const close = () => {
+      box.classList.remove('is-open');
+      sad?.setAttribute('aria-expanded', 'false');
+    };
+    const sync = () => {
+      toggle.setAttribute('aria-checked', String(isDark()));
+      if (!isDark()) close();
+    };
+    toggle.addEventListener('click', () => {
+      const dark = !isDark();
+      for (const doc of [document, ...[...document.querySelectorAll('iframe')].map(frame => {
+        try { return frame.contentDocument; } catch (error) { return null; }
+      })]) {
+        if (!doc) continue;
+        if (dark) doc.documentElement.dataset.theme = 'dark';
+        else delete doc.documentElement.dataset.theme;
+      }
+      document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#28282a' : '#ffffff');
+      try { localStorage.setItem('areyde-theme', dark ? 'dark' : 'light'); } catch (error) {}
+      sync();
+    });
+    sad?.addEventListener('click', () => {
+      const open = !box.classList.contains('is-open');
+      box.classList.toggle('is-open', open);
+      sad.setAttribute('aria-expanded', String(open));
+    });
+    document.addEventListener('click', event => { if (!box.contains(event.target)) close(); });
+    document.addEventListener('keydown', event => { if (event.key === 'Escape') close(); });
+    addEventListener('storage', event => { if (event.key === 'areyde-theme') sync(); });
+    sync();
+  })();
+
   /* "To the top" in the footer: scroll up and put the keyboard focus back at the start of the page. */
   document.querySelector('[data-scroll-top]')?.addEventListener('click', () => {
     const still = matchMedia('(prefers-reduced-motion: reduce)').matches;

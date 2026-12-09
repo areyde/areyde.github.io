@@ -132,7 +132,7 @@
   aspect-ratio: 2 / 3;
   overflow: hidden;
   padding: 16% .55rem .4rem .72rem;
-  background: linear-gradient(90deg, #0003 6%, transparent 6.5%), var(--library-accent);
+  background: linear-gradient(90deg, #0003 6%, transparent 6.5%), var(--library-cloth, var(--library-accent));
   color: #fff9ed;
   font: .78rem/1.25 Georgia, serif;
   -webkit-box-orient: vertical;
@@ -173,4 +173,22 @@
 
 @media (max-width: 19rem) {
   .library .library__shelf { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Dark theme: light accents on dark mats. The cloth covers keep their
+   original deep colours, as real books would. */
+html[data-theme="dark"] .library { --library-cloth: #6b4833; --library-accent: #d3ae8f; --library-mat: #36302b; }
+html[data-theme="dark"] .library__subject--history { --library-cloth: #7a4636; --library-accent: #dfa591; --library-mat: #3a2e2a; }
+html[data-theme="dark"] .library__subject--linguistics { --library-cloth: #355f55; --library-accent: #93c4b5; --library-mat: #29332f; }
+html[data-theme="dark"] .library__subject--religious-studies { --library-cloth: #69516d; --library-accent: #c8abcd; --library-mat: #332c35; }
+html[data-theme="dark"] .library__subject--esotericism { --library-cloth: #414e70; --library-accent: #a9b5da; --library-mat: #2b2f3a; }
+html[data-theme="dark"] .library__subject--other { --library-cloth: #526040; --library-accent: #b7c79e; --library-mat: #2f3329; }
+
+html[data-theme="dark"] .library__mat {
+  background: radial-gradient(ellipse at 45% 20%, #ffffff12, transparent 80%), var(--library-mat);
+}
+
+html[data-theme="dark"] .library .library__cover,
+html[data-theme="dark"] .library__cloth {
+  box-shadow: 2px 5px 9px #0008;
 }

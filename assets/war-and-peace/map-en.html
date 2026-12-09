@@ -4,6 +4,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>War and Peace — character map</title>
 <link rel="stylesheet" href="/assets/css/areyde.css">
+<script>
+  /* Dark theme: set before the page is drawn, so it does not flash.
+     Light is the default; the switch in the header stores the choice.
+     This map follows the choice of the page around it. */
+  (() => {
+    const apply = theme => {
+      const dark = theme === 'dark';
+      if (dark) document.documentElement.dataset.theme = 'dark';
+      else delete document.documentElement.dataset.theme;
+      document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#28282a' : '#ffffff');
+    };
+    try { apply(localStorage.getItem('areyde-theme')); } catch (error) {}
+    addEventListener('storage', event => { if (event.key === 'areyde-theme') apply(event.newValue); });
+  })();
+</script>
 <link rel="stylesheet" href="map.css">
 <body class="embedded">
 <main class="workspace">

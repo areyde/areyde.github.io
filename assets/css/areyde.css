@@ -896,3 +896,341 @@ body:has(> .page__footer) {
     flex-basis: 100%;
   }
 }
+
+/* ==========================================================================
+   Dark theme. Light is the default; the switch in the header sets
+   data-theme="dark" on <html> and remembers the choice (see the scripts in
+   _includes/head/custom.html and _includes/scripts.html).
+
+   The page itself is a mid-dark grey, and everything that is a tinted
+   surface in the light theme (header, footer, tiles, chips, cards, players)
+   becomes a darker grey. Brown accents turn into a warm light tan, so links
+   stay distinct from the text. Images are left as they are.
+   ========================================================================== */
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+
+  --site-page: #333335;         /* the page itself */
+  --site-paper: #2a2a2c;        /* cards, players, popups */
+  --site-paper-tint: #28282a;   /* header, footer, tiles, toolbars */
+  --site-sand: #222224;         /* chips, switches, buttons */
+  --site-sand-strong: #1c1c1e;  /* hover and selected states */
+
+  --site-line: #4a4a4e;
+  --site-line-soft: #3e3e42;
+
+  --site-ink: #ebe7e1;
+  --site-ink-soft: #cbc5bd;
+  --site-muted: #a8a097;
+
+  --site-accent: #c9a585;
+  --site-accent-strong: #dcbd9f;
+  --site-link: #e3aa76;
+  --site-warning: #f2887d;
+  --site-award: #e2bd58;
+
+  --site-shadow: rgba(0, 0, 0, 0.45);
+
+  background-color: var(--site-page);
+}
+
+/* What the theme (main.css) colours directly. */
+html[data-theme="dark"] body {
+  background-color: var(--site-page);
+  color: var(--site-ink-soft);
+}
+
+html[data-theme="dark"] a {
+  color: var(--site-link);
+}
+
+html[data-theme="dark"] ::selection {
+  background: var(--site-accent);
+  color: #1c1c1e;
+}
+
+html[data-theme="dark"] h1,
+html[data-theme="dark"] h2,
+html[data-theme="dark"] h3,
+html[data-theme="dark"] h4,
+html[data-theme="dark"] h5,
+html[data-theme="dark"] h6,
+html[data-theme="dark"] .page__title,
+html[data-theme="dark"] .author__name,
+html[data-theme="dark"] strong,
+html[data-theme="dark"] b {
+  color: var(--site-ink);
+}
+
+html[data-theme="dark"] .site-highlights__title {
+  color: var(--site-link);
+}
+
+html[data-theme="dark"] hr,
+html[data-theme="dark"] .page__content h2,
+html[data-theme="dark"] .archive__subtitle,
+html[data-theme="dark"] .publication-year,
+html[data-theme="dark"] .page__share,
+html[data-theme="dark"] .page__related {
+  border-color: var(--site-line);
+}
+
+html[data-theme="dark"] blockquote {
+  border-left-color: var(--site-line);
+  color: var(--site-ink-soft);
+}
+
+html[data-theme="dark"] code,
+html[data-theme="dark"] div.highlighter-rouge,
+html[data-theme="dark"] figure.highlight,
+html[data-theme="dark"] .notice,
+html[data-theme="dark"] .notice--primary,
+html[data-theme="dark"] .notice--info,
+html[data-theme="dark"] .notice--warning,
+html[data-theme="dark"] .notice--success,
+html[data-theme="dark"] .notice--danger,
+html[data-theme="dark"] .toc,
+html[data-theme="dark"] .well {
+  border-color: var(--site-line);
+  background: var(--site-paper);
+  color: var(--site-ink-soft);
+  box-shadow: none;
+}
+
+html[data-theme="dark"] table,
+html[data-theme="dark"] th,
+html[data-theme="dark"] td,
+html[data-theme="dark"] thead {
+  border-color: var(--site-line);
+}
+
+html[data-theme="dark"] thead {
+  background: var(--site-sand);
+}
+
+html[data-theme="dark"] figcaption,
+html[data-theme="dark"] .page__meta,
+html[data-theme="dark"] .footnote,
+html[data-theme="dark"] .footnotes,
+html[data-theme="dark"] .archive__subtitle,
+html[data-theme="dark"] .publication-year,
+html[data-theme="dark"] .publication-note,
+html[data-theme="dark"] .author__bio,
+html[data-theme="dark"] .author__languages {
+  color: var(--site-muted);
+}
+
+html[data-theme="dark"] .archive__item .publication-citation-count,
+html[data-theme="dark"] .author__urls,
+html[data-theme="dark"] .author__urls a,
+html[data-theme="dark"] label,
+html[data-theme="dark"] form legend {
+  color: var(--site-ink-soft);
+}
+
+html[data-theme="dark"] .author__urls {
+  border-color: var(--site-line);
+  background: transparent;
+  box-shadow: none;
+}
+
+html[data-theme="dark"] .author__urls::before,
+html[data-theme="dark"] .author__urls::after {
+  display: none;
+}
+
+html[data-theme="dark"] .author__avatar img {
+  border-color: var(--site-line);
+}
+
+/* The theme sets these buttons' background with !important. */
+html[data-theme="dark"] .btn--research,
+html[data-theme="dark"] .btn--researchpreprint {
+  border-color: #6d5a49;
+  background-color: transparent !important;
+  color: var(--site-link);
+}
+
+html[data-theme="dark"] .btn--research:hover,
+html[data-theme="dark"] .btn--researchpreprint:hover {
+  border-color: var(--site-link);
+  background-color: var(--site-sand) !important;
+  color: var(--site-link);
+}
+
+html[data-theme="dark"] .page__taxonomy-item,
+html[data-theme="dark"] .pagination li a,
+html[data-theme="dark"] .pagination--pager {
+  border-color: var(--site-line);
+  color: var(--site-ink-soft);
+}
+
+html[data-theme="dark"] input,
+html[data-theme="dark"] textarea,
+html[data-theme="dark"] select {
+  border-color: var(--site-line);
+  background: var(--site-paper);
+  color: var(--site-ink);
+  box-shadow: none;
+}
+
+/* The Я mark is a black drawing on white: in the dark it is drawn in light. */
+html[data-theme="dark"] .site-mark {
+  filter: invert(0.92);
+}
+
+/* ==========================================================================
+   The theme switch in the header, left of "Everything", and the sad face
+   that appears next to it in the dark.
+   ========================================================================== */
+
+.site-header .site-header__inner {
+  position: relative;  /* the note under the sad face is placed against it */
+}
+
+.site-theme {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 0.6rem;
+  margin-left: auto;
+  margin-right: -0.5rem;  /* a little closer to "Everything" than the usual gap */
+}
+
+.site-theme + .site-header__all {
+  margin-left: 0;
+}
+
+.site-theme button {
+  display: inline-flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--site-ink-soft);
+  font: inherit;
+  cursor: pointer;
+}
+
+.site-theme button:focus-visible {
+  outline: 2px solid var(--site-accent);
+  outline-offset: 3px;
+  border-radius: 999px;
+}
+
+.site-theme__track {
+  position: relative;
+  display: block;
+  width: 3.1rem;
+  height: 1.7rem;
+  border: 1px solid var(--site-line);
+  border-radius: 999px;
+  background: var(--site-sand-strong);
+  transition: background-color 0.2s ease;
+}
+
+.site-theme__track svg {
+  position: absolute;
+  top: 50%;
+  width: 0.95rem;
+  height: 0.95rem;
+  margin-top: -0.475rem;
+  color: var(--site-muted);
+}
+
+.site-theme__sun {
+  left: 0.35rem;
+}
+
+.site-theme__moon {
+  right: 0.35rem;
+}
+
+/* The knob covers the icon of the current theme and shows the other one. */
+.site-theme__knob {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: calc(1.7rem - 6px);
+  height: calc(1.7rem - 6px);
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 3px var(--site-shadow);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+html[data-theme="dark"] .site-theme__knob {
+  transform: translateX(1.4rem);
+  background: #d9d4cd;
+}
+
+.site-theme__sad {
+  display: none !important;
+}
+
+html[data-theme="dark"] .site-theme__sad {
+  display: inline-flex !important;
+}
+
+.site-theme__sad svg {
+  width: 1.65rem;
+  height: 1.65rem;
+}
+
+/* The note comes out from under the face: on hover or keyboard focus on
+   desktop, on a tap on phones (the script toggles .is-open). */
+.site-theme__note {
+  position: absolute;
+  z-index: 40;
+  top: calc(100% + 0.35rem);
+  right: 1em;
+  width: min(23rem, calc(100vw - 2rem));
+  margin: 0;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--site-line);
+  border-radius: var(--site-radius);
+  background: var(--site-paper);
+  box-shadow: 0 12px 30px var(--site-shadow);
+  color: var(--site-ink);
+  font-size: 0.85rem;
+  line-height: 1.5;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-0.35rem) scale(0.97);
+  transform-origin: top right;
+  transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s;
+  pointer-events: none;
+}
+
+@media (hover: hover) {
+  html[data-theme="dark"] .site-theme__sad:hover + .site-theme__note {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+}
+
+html[data-theme="dark"] .site-theme__sad:focus-visible + .site-theme__note,
+html[data-theme="dark"] .site-theme.is-open .site-theme__note {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  pointer-events: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-theme__track,
+  .site-theme__knob,
+  .site-theme__note {
+    transition: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .site-theme {
+    gap: 0.5rem;
+    margin-right: -0.6rem;
+  }
+}
