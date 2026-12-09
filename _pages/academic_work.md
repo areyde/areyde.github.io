@@ -83,7 +83,7 @@ author_profile: true
   <dd><a href="https://www.springer.com/journal/11082">Opt. Quantum Electron.</a></dd>
 </dl>
 
-<h3>PhD Theses</h3>
+<h3>Help with PhD Theses</h3>
 
 <p class="site-muted"><i>I never earned a PhD because I never really specialized, instead trying out as many different things as possible. Since 2022, I mostly helped others with their research, and as part of that, helped two amazing people with their PhDs. By "helped", I mean writing up and publishing the papers that ended up comprising their theses; the research was entirely theirs. These theses therefore constitute two multi-year threads of research that are dear to my heart, and that are now officially over.</i></p>
 

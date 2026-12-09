@@ -330,6 +330,13 @@ a.site-highlight.site-highlight--stat:hover {
   }
 }
 
+/* An award under the buttons of a dataset or a tool: as far below the
+   buttons as the buttons are below the description (the buttons' own
+   bottom margin is 0.3em, so 0.2em more makes the same 9px). */
+.archive__item-award {
+  margin-top: 0.2em;
+}
+
 /* Key papers in the publication list (key: true in the front matter):
    the entry becomes a tile like the highlights, with a brown stripe on the
    left and a "Key paper" label after the title. */
