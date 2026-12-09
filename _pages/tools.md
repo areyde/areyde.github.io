@@ -13,8 +13,6 @@ author_profile: true
 
 {% include base_path %}
 
-<h2 class="site-highlights__title">Highlights</h2>
-
 <div class="site-highlights site-highlights--three">
   <div class="site-highlight">{% include highlight-icon.html name="code" %}<span class="site-highlight__label">Benchmark / AI for Coding</span><span class="site-highlight__text"><a href="{{ base_path }}/datasets/long-code-arena">Long Code Arena</a>: six benchmarks for long-context code models</span></div>
   <div class="site-highlight">{% include highlight-icon.html name="visualization" %}<span class="site-highlight__label">Benchmark / Visualization</span><span class="site-highlight__text"><a href="{{ base_path }}/datasets/pandas-plot-bench">PandasPlotBench</a>: 175 human-curated tasks on plotting with LLMs</span></div>

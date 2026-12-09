@@ -8,6 +8,7 @@
 
 :root {
   /* Surfaces, from lightest to darkest */
+  --site-page: #ffffff;         /* the page itself */
   --site-paper: #fffdf9;        /* cards, players, popups */
   --site-paper-tint: #fbf8f2;   /* toolbars, headers, panel backgrounds */
   --site-sand: #f6f1e8;         /* chips, switches, table headings */
@@ -339,6 +340,108 @@ a.site-highlight.site-highlight--stat:hover {
    bottom margin is 0.3em, so 0.2em more makes the same 9px). */
 .archive__item-award {
   margin-top: 0.2em;
+}
+
+/* Publication entries: the title a touch larger than the rest, and the
+   facts (when, where, what level) as small quiet tags, filled and without
+   a border, so they do not look like the outlined link buttons under them. */
+.archive__item h3.archive__item-title--entry {
+  font-size: 1.08rem;
+}
+
+.archive__item-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin: 0 0 0.55rem;
+  padding: 0;
+  list-style: none;
+}
+
+.archive__item-facts li {
+  margin: 0;
+  padding: 0.05rem 0.5rem;
+  border-radius: 0.25rem;
+  background: var(--site-sand);
+  color: var(--site-ink-soft);
+  font-size: 0.8rem;
+  line-height: 1.55;
+}
+
+.archive__item-facts .archive__item-venue {
+  color: var(--site-ink);
+  font-weight: 600;
+}
+
+/* Inside a key paper the tile is already tinted: the tags step one shade up. */
+.archive__item--key .archive__item-facts li {
+  background: var(--site-sand-strong);
+}
+
+.archive__item-meta + .archive__item-facts {
+  margin-top: -0.2rem;
+}
+
+/* The years of the publication list. The year of the entries in view stays
+   pinned while scrolling, and the next one slides over it.
+   Desktop: in the margin to the left of the list, level with the first title
+   of the year; the years before it end with a thin line. */
+.publication-timeline .publication-year {
+  position: sticky;
+  z-index: 2;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  text-align: left;
+}
+
+.publication-timeline .publication-year span {
+  display: block;
+  background: var(--site-page);
+  color: var(--site-muted);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (min-width: 925px) {
+  .publication-timeline .publication-year {
+    top: calc(var(--site-header-height, 4.5rem) - 1rem);
+    height: 0;
+    overflow: visible;
+  }
+
+  .publication-timeline .publication-year span {
+    position: absolute;
+    top: 2rem;  /* the top margin of the first title */
+    right: calc(100% + 1.4rem);
+    padding-bottom: 0.4rem;
+  }
+
+  .publication-timeline .list__item:has(+ .publication-year) {
+    padding-bottom: 1.2em;
+    border-bottom: 1px solid var(--site-line-soft);
+  }
+}
+
+/* Phones and tablets: a thin bar under the header, which the next year's
+   bar replaces. */
+@media (max-width: 924px) {
+  .publication-timeline .publication-year {
+    top: var(--site-header-height, 3.5rem);
+    margin-top: 1.2em;
+  }
+
+  .publication-timeline .publication-year span {
+    padding: 0.35rem 0;
+    border-bottom: 1px solid var(--site-line);
+    font-size: 0.9rem;
+  }
+
+  .publication-timeline .publication-year:first-child {
+    margin-top: 0;
+  }
 }
 
 /* Key papers in the publication list (key: true in the front matter):

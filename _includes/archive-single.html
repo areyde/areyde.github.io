@@ -63,19 +63,20 @@
         {% if post.collection == 'teaching' %}
           <p> {{ post.type }}, <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%month, %Y" }} </p>
         {% elsif post.collection == 'publications' or post.collection == 'publicationsphysics' or post.collection == 'publicationsphilosophy' %}
-          {% if post.status == "accepted" %}
-          <p class="archive__item-meta"> {{ post.authors }} <br>
-            <b>{{ post.date | default: "1900-01-01" | date: "%B, %Y" }}</b>. Accepted to {{ post.venue }}{% if post.level %} <span class="site-muted">({{ post.level }})</span>{% endif %}{% if post.language %}<span class="site-muted">, in </span><span class="site-muted" style="font-weight: bold;">{{ post.language }}</span>{% endif %}. <span class="site-award"><b>{{ post.award }}</b></span></p>
-          {% elsif post.status == "preprint" %}
-          <p class="archive__item-meta"> {{ post.authors }} <br>
-            <b>{{ post.date | default: "1900-01-01" | date: "%B, %Y" }}</b>. Published on {{ post.venue }}.</p>
-          {% elsif post.status == "thesis" %}
-          <p class="archive__item-meta"> {{ post.authors }} <br>
-            <b>{{ post.date | default: "1900-01-01" | date: "%B, %Y" }}</b>. {{ post.degree }}, defended at {{ post.venue }} under {{ post.advisor }}{% if post.language %}<span class="site-muted">, in </span><span class="site-muted" style="font-weight: bold;">{{ post.language }}</span>{% endif %}.</p>
-          {% else %}
-          <p class="archive__item-meta"> {{ post.authors }} <br>
-            <b>{{ post.date | default: "1900-01-01" | date: "%B, %Y" }}</b>. Published in {{ post.venue }}{% if post.level %} <span class="site-muted">({{ post.level }})</span>{% endif %}{% if post.j1 == 'true' %}, presented at {{ post.j1venue }} <span class="site-muted">({{ post.j1level }})</span>{% endif %}{% if post.language %}<span class="site-muted">, in </span><span class="site-muted" style="font-weight: bold;">{{ post.language }}</span>{% endif %}. <span class="site-award"><b>{{ post.award }}</b></span></p>
-          {% endif %}
+          <p class="archive__item-meta">{{ post.authors }}</p>
+          {% comment %} The facts about a publication as small quiet tags: when, where, what level. {% endcomment %}
+          {% assign venue_name = post.venue | split: "<b>" | last | split: "</b>" | first %}
+          <ul class="archive__item-facts">
+            <li>{{ post.date | default: "1900-01-01" | date: "%B %Y" }}</li>
+            {% if post.status == "accepted" %}<li>Accepted</li>{% endif %}
+            {% if post.status == "thesis" %}<li>{{ post.degree }}</li>{% endif %}
+            <li class="archive__item-venue">{{ venue_name }}</li>
+            {% if post.status == "preprint" %}<li>Preprint</li>{% endif %}
+            {% if post.level and post.status != "preprint" and post.status != "thesis" %}<li>{{ post.level }}</li>{% endif %}
+            {% if post.j1 == 'true' %}{% assign j1_name = post.j1venue | split: "<b>" | last | split: "</b>" | first %}<li>Presented at {{ j1_name }}{% if post.j1level %} ({{ post.j1level }}){% endif %}</li>{% endif %}
+            {% if post.status == "thesis" and post.advisor %}<li>Advisor: {{ post.advisor }}</li>{% endif %}
+            {% if post.language %}<li>In {{ post.language }}</li>{% endif %}
+          </ul>
 
           {% if post.status == "preprint" %}
           {% assign color = "btn--research" %}
@@ -106,6 +107,9 @@
           <a class="{{ color }}" href="{{ post.video }}">Video</a>
           {% endif %}
           {% include publication-citations.html publication=post view="count" %}
+          {% if post.award and post.award != "" %}
+          <p class="archive__item-award"><span class="site-award"><b>{{ post.award }}</b></span></p>
+          {% endif %}
         {% elsif post.collection == 'tools' or post.collection == 'datasets' %}
 
           {% if post.tag %}

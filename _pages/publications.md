@@ -21,8 +21,6 @@ author_profile: true
   {% elsif kind == "J" and publication.level == "Q1" %}{% assign count_q1 = count_q1 | plus: 1 %}{% endif %}
 {% endfor %}
 
-<h2 class="site-highlights__title">Highlights</h2>
-
 <div class="site-highlights site-highlights--three">
   <div class="site-highlight">{% include highlight-icon.html name="papers" %}<span class="site-highlight__label">Papers</span><span class="site-highlight__text">{{ count_a_star | plus: count_a }} papers at A*- and A-level conferences, {{ count_q1 }} papers in Q1 journals</span></div>
   <div class="site-highlight">{% include highlight-icon.html name="awards" %}<span class="site-highlight__label">Awards</span><span class="site-highlight__text">SIGSOFT Distinguished Paper @ MSR, Best Tool Demo @ ICSME</span></div>
@@ -32,6 +30,8 @@ author_profile: true
   <div class="site-highlight">{% include highlight-icon.html name="humanities" %}<span class="site-highlight__label">Humanities</span><span class="site-highlight__text">My <a href="https://areyde.com/files/bachelor2.pdf">thesis about the concept of relativity in the <i>Zhuangzi</i></a> (in Russian)</span></div>
 </div>
 
+<p class="publication-note"><i>If you are interested in reusable artifacts from my publications, I have a dedicated list of <a href="https://areyde.com/datasets_and_tools/">datasets, benchmarks, and tools</a>.</i></p>
+
 <nav class="site-chips" aria-label="Fields of study">
   <span class="site-chips__label">Fields of study:</span>
   <a href="#se">Software Engineering & AI</a>
@@ -39,21 +39,22 @@ author_profile: true
   <a href="#physics">Laser Technologies</a>
 </nav>
 
-<p class="publication-note"><i>If you are interested in reusable artifacts from my publications, I have a dedicated list of <a href="https://areyde.com/datasets_and_tools/">datasets, benchmarks, and tools</a>.</i></p>
-
 
 <h2 id="se">Software Engineering & AI</h2>
 
 {% assign software_publications = site.publications | sort: "date" %}
 {% assign previous_publication_year = "" %}
+{% comment %} The year of the publications in view stays pinned while scrolling: on the left of the list on desktop, as a thin bar under the header on phones (see .publication-timeline in areyde.css). {% endcomment %}
+<div class="publication-timeline">
 {% for post in software_publications reversed %}
   {% assign publication_year = post.date | date: "%Y" %}
   {% if publication_year != previous_publication_year %}
-<h3 class="publication-year">{{ publication_year }}</h3>
+<h3 class="publication-year"><span>{{ publication_year }}</span></h3>
     {% assign previous_publication_year = publication_year %}
   {% endif %}
   {% include archive-single.html %}
 {% endfor %}
+</div>
 
 <h2 id="humanities">Humanities</h2>
 

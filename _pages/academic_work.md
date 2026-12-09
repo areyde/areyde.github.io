@@ -14,8 +14,6 @@ author_profile: true
   .archive .site-chips + h2 { margin-top: 1em; }
 </style>
 
-<h2 class="site-highlights__title">Highlights</h2>
-
 <div class="site-highlights site-highlights--three">
   <div class="site-highlight">{% include highlight-icon.html name="organization" %}<span class="site-highlight__label">Organization</span><span class="site-highlight__text">Co-creator and General Chair of the <a href="https://ide-workshop.github.io/">IDE Workshop</a>, now recurring at ICSE</span></div>
   <div class="site-highlight">{% include highlight-icon.html name="reviewing" %}<span class="site-highlight__label">Reviewing</span><span class="site-highlight__text">PC at ICSE, FSE, ASE, MSR, CHASE, reviews for TSE, TOSEM, EMSE, JSS, IST</span></div>
