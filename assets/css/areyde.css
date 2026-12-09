@@ -384,8 +384,8 @@ a.site-highlight.site-highlight--stat:hover {
 
 /* The years of the publication list. The year of the entries in view stays
    pinned while scrolling, and the next one slides over it.
-   Desktop: in the margin to the left of the list, level with the first title
-   of the year; the years before it end with a thin line. */
+   Desktop: in a column on the right, ending at the same right edge as the
+   highlights and "Everything"; the entries keep their left edge. */
 .publication-timeline .publication-year {
   position: sticky;
   z-index: 2;
@@ -399,13 +399,16 @@ a.site-highlight.site-highlight--stat:hover {
   display: block;
   background: var(--site-page);
   color: var(--site-muted);
-  font-size: 1rem;
   font-weight: 700;
   line-height: 1.5;
   font-variant-numeric: tabular-nums;
 }
 
 @media (min-width: 925px) {
+  .publication-timeline {
+    padding-right: 5.5rem;
+  }
+
   .publication-timeline .publication-year {
     top: calc(var(--site-header-height, 4.5rem) - 1rem);
     height: 0;
@@ -414,29 +417,29 @@ a.site-highlight.site-highlight--stat:hover {
 
   .publication-timeline .publication-year span {
     position: absolute;
-    top: 2rem;  /* the top margin of the first title */
-    right: calc(100% + 1.4rem);
+    top: 2rem;  /* level with the first title of the year */
+    left: 100%;
+    width: 5.5rem;
     padding-bottom: 0.4rem;
-  }
-
-  .publication-timeline .list__item:has(+ .publication-year) {
-    padding-bottom: 1.2em;
-    border-bottom: 1px solid var(--site-line-soft);
+    font-size: 1.15rem;
+    text-align: right;
   }
 }
 
-/* Phones and tablets: a thin bar under the header, which the next year's
-   bar replaces. */
+/* Phones and tablets: a bar across the whole screen under the header, like
+   the header itself, which the next year's bar replaces. */
 @media (max-width: 924px) {
   .publication-timeline .publication-year {
     top: var(--site-header-height, 3.5rem);
-    margin-top: 1.2em;
+    margin: 1.2em calc(50% - 50vw) 0;
   }
 
   .publication-timeline .publication-year span {
-    padding: 0.35rem 0;
+    padding: 0.45rem 1rem;  /* the page's own side padding, so the year lines up with the text */
     border-bottom: 1px solid var(--site-line);
-    font-size: 0.9rem;
+    background: var(--site-paper-tint);
+    color: var(--site-ink-soft);
+    font-size: 1.1rem;
   }
 
   .publication-timeline .publication-year:first-child {
@@ -458,17 +461,6 @@ a.site-highlight.site-highlight--stat:hover {
 
 .archive__item--key > .archive__item-title {
   margin-top: 0;
-}
-
-/* On wide screens the tile reaches out into the margin, so its text stays
-   in line with the other entries. */
-@media (min-width: 57.8125em) {
-  .archive__item--key {
-    margin-right: -1em;
-    margin-left: -1em;
-    padding-right: calc(1em - 1px);
-    padding-left: calc(1em - 3px);
-  }
 }
 
 .archive__item-key {
