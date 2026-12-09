@@ -2,6 +2,7 @@
 title: "Full Line Code Completion: Bringing AI to Desktop"
 authors: '<i>Anton Semenkin, Vitaliy Bibaev, Yaroslav Sokolov, Kirill Krylov, Alexey Kalina, Anna Khannanova, Danila Savenkov, Darya Rovdo, Igor Davidenko, Kirill Karnaukhov, Maxim Vakhrushev, Mikhail Kostyukov, Mikhail Podvitskii, Petr Surkov, Yaroslav Golubev, Nikita Povarov, and Timofey Bryksin</i>'
 status: "published"
+key: true
 collection: publications
 permalink: /publications/2025-05-02-full-line-code-completion
 date: 2025-05-02

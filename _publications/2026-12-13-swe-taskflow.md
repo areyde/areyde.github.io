@@ -2,6 +2,7 @@
 title: "Coding-Agent Benchmarks Should Match Their Users' Task Flows"
 authors: '<i>Igor Slinko, Yaroslav Golubev, and Sergey Titov</i>'
 status: "published"
+key: true
 collection: publications
 permalink: /publications/2026-12-13-swe-taskflow
 date: 2026-12-13
