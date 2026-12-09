@@ -426,8 +426,8 @@ a.site-highlight.site-highlight--stat:hover {
   }
 }
 
-/* Phones and tablets: a bar across the whole screen under the header, like
-   the header itself, which the next year's bar replaces. */
+/* Phones and tablets: a bar across the whole screen under the header, on
+   the page's own background, which the next year's bar replaces. */
 @media (max-width: 924px) {
   .publication-timeline .publication-year {
     top: var(--site-header-height, 3.5rem);
@@ -437,7 +437,7 @@ a.site-highlight.site-highlight--stat:hover {
   .publication-timeline .publication-year span {
     padding: 0.45rem 1rem;  /* the page's own side padding, so the year lines up with the text */
     border-bottom: 1px solid var(--site-line);
-    background: var(--site-paper-tint);
+    background: var(--site-page);
     color: var(--site-ink-soft);
     font-size: 1.1rem;
   }
