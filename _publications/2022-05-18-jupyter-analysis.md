@@ -3,6 +3,7 @@ title: "A Large-Scale Comparison of Python Code in Jupyter Notebooks and Scripts
 authors: '<i>Konstantin Grotov, Sergey Titov, Vladimir Sotnikov, Yaroslav Golubev, and Timofey Bryksin</i>'
 status: "published"
 collection: publications
+key: true
 permalink: /publications/2022-05-18-jupyter-analysis
 date: 2022-05-18
 venue: "the proceedings of <b>MSR'22</b>"

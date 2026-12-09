@@ -2,6 +2,7 @@
 title: "A Study of Potential Code Borrowing and License Violations in Java Projects on GitHub"
 authors: '<i>Yaroslav Golubev, Maria Eliseeva, Nikita Povarov, and Timofey Bryksin</i>'
 collection: publications
+key: true
 permalink: /publications/2020-06-29-license-violations
 date: 2020-06-29
 venue: "the proceedings of <b>MSR'20</b>"

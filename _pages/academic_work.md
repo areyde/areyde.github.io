@@ -18,7 +18,7 @@ author_profile: true
 
 <div class="site-highlights site-highlights--three">
   <div class="site-highlight">{% include highlight-icon.html name="organization" %}<span class="site-highlight__label">Organization</span><span class="site-highlight__text">Co-creator and General Chair of the <a href="https://ide-workshop.github.io/">IDE Workshop</a>, now recurring at ICSE</span></div>
-  <div class="site-highlight">{% include highlight-icon.html name="reviewing" %}<span class="site-highlight__label">Reviewing</span><span class="site-highlight__text">PC at ICSE, FSE, ASE, MSR, CHASE; reviews for TSE, TOSEM, EMSE, JSS, IST</span></div>
+  <div class="site-highlight">{% include highlight-icon.html name="reviewing" %}<span class="site-highlight__label">Reviewing</span><span class="site-highlight__text">PC at ICSE, FSE, ASE, MSR, CHASE, reviews for TSE, TOSEM, EMSE, JSS, IST</span></div>
   <div class="site-highlight">{% include highlight-icon.html name="awards" %}<span class="site-highlight__label">Awards</span><span class="site-highlight__text">SIGSOFT Distinguished Paper, Best Tool Demo, Distinguished Reviewer</span></div>
   <div class="site-highlight">{% include highlight-icon.html name="teaching" %}<span class="site-highlight__label">Teaching</span><span class="site-highlight__text">Gave classes at Constructor University and SPSU, advised for an <a href="https://plugins.jetbrains.com/plugin/27941-data-visualization-in-python">in-IDE course</a></span></div>
   <div class="site-highlight">{% include highlight-icon.html name="mentorship" %}<span class="site-highlight__label">Mentorship</span><span class="site-highlight__text">Managed the ITMO School of Laser Technologies for highschoolers</span></div>

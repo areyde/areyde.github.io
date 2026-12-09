@@ -3,6 +3,7 @@ title: "Analyzing the Quality of Submissions in Online Programming Courses"
 authors: '<i>Maria Tigina, Anastasiia Birillo, Yaroslav Golubev, Hieke Keuning, Nikolay Vyahhi, and Timofey Bryksin</i>'
 status: "published"
 collection: publications
+key: true
 permalink: /publications/2023-05-14-code-quality-analysis
 date: 2023-05-14
 venue: "the proceedings of <b>ICSE'23</b>"

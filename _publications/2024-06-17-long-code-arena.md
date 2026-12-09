@@ -3,6 +3,7 @@ title: "Long Code Arena: a Set of Benchmarks for Long-Context Code Models"
 authors: '<i>Egor Bogomolov, Aleksandra Eliseeva, Timur Galimzyanov, Evgeniy Glukhov, Anton Shapkin, Maria Tigina, Yaroslav Golubev, Alexander Kovrigin, Arie van Deursen, Maliheh Izadi, and Timofey Bryksin</i>'
 status: "preprint"
 collection: publications
+key: true
 permalink: /publications/2024-06-17-long-code-arena
 date: 2024-06-17
 venue: "<b>arXiv</b>"

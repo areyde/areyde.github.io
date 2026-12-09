@@ -3,6 +3,7 @@ title: "Evolving with AI: A Longitudinal Analysis of Developer Logs"
 authors: '<i>Agnia Sergeyuk, Eric Huang, Dariia Karaeva, Anastasiia Serova, Yaroslav Golubev, and Iftekhar Ahmed</i>'
 status: "published"
 collection: publications
+key: true
 permalink: /publications/2026-04-18-ai-longitudinal-logs
 date: 2026-04-18
 venue: "the proceedings of <b>ICSE'26</b>"

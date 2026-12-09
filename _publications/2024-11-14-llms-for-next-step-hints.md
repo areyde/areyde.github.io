@@ -3,6 +3,7 @@ title: "One Step at a Time: Combining LLMs and Static Analysis to Generate Next-
 authors: '<i>Anastasiia Birillo, Elizaveta Artser, Anna Potriasaeva, Ilya Vlasov, Katsiaryna Dzialets, Yaroslav Golubev, Igor Gerasimov, Hieke Keuning, and Timofey Bryksin</i>'
 status: "published"
 collection: publications
+key: true
 permalink: /publications/2024-11-14-llms-for-next-step-hints
 date: 2024-11-14
 venue: "the proceedings of <b>Koli Calling</b>"

@@ -3,6 +3,7 @@ title: "Everything You Need to Know About CS Education: Open Results from A Surv
 authors: '<i>Katsiaryna Dzialets, Aleksandra Makeeva, Ilya Vlasov, Anna Potriasaeva, Aleksey Rostovskiy, Yaroslav Golubev, and Anastasiia Birillo</i>'
 status: "published"
 collection: publications
+key: true
 permalink: /publications/2025-10-25-cs-education-survey
 date: 2025-10-25
 paperurl: 'https://doi.org/10.1145/3736181.3747133'
