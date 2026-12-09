@@ -205,6 +205,34 @@ a.site-highlight.site-highlight--stat:hover {
   height: calc(2 * 1.35 * 0.92rem);  /* two lines of .site-highlight__text */
 }
 
+/* A large one-colour line icon on the right, centred top to bottom;
+   the tile keeps room for it (see padding-right in .site-highlight). */
+.site-highlight__icon {
+  position: absolute;
+  top: 50%;
+  right: 0.8rem;
+  width: 2.7rem;
+  height: 2.7rem;
+  transform: translateY(-50%);
+  color: var(--site-accent);
+  opacity: 0.55;
+  stroke-width: 1.3;
+  pointer-events: none;
+}
+
+/* When the tiles are taller than two lines, keep the number centred
+   in the space under the label. */
+.site-highlight.site-highlight--stat {
+  display: flex;
+  flex-direction: column;
+}
+
+.site-highlight--stat .site-highlight__stat {
+  flex: 1 0 auto;
+  height: auto;
+  min-height: calc(2 * 1.35 * 0.92rem);
+}
+
 .site-highlight__number {
   display: block;
   color: var(--site-link);
@@ -252,7 +280,8 @@ a.site-highlight.site-highlight--stat:hover {
 }
 
 .site-highlight {
-  padding: 0.75rem 0.95rem;
+  position: relative;
+  padding: 0.75rem 4.1rem 0.75rem 0.95rem;  /* right: room for the icon */
   border: 1px solid var(--site-line);
   border-radius: var(--site-radius);
   background: var(--site-paper-tint);
@@ -273,6 +302,75 @@ a.site-highlight.site-highlight--stat:hover {
   font-size: 0.92rem;
   font-weight: 600;
   line-height: 1.35;
+}
+
+/* Desktop (three tiles in a row): a slightly larger icon, and the citations
+   number two lines tall with its caption in two lines beside it. */
+@container (min-width: 34.01rem) {
+  .site-highlights--three .site-highlight {
+    padding-right: 4.8rem;
+  }
+
+  .site-highlights--three .site-highlight__icon {
+    right: 0.85rem;
+    width: 3.3rem;
+    height: 3.3rem;
+  }
+
+  .site-highlights--three .site-highlight__number {
+    font-size: calc(2 * 1.35 * 0.92rem);  /* two lines of .site-highlight__text */
+  }
+
+  .site-highlights--three .site-highlight__stat .site-highlight__line {
+    display: block;
+  }
+
+  .site-highlights--three .site-highlight__comma {
+    display: none;
+  }
+}
+
+/* Key papers in the publication list (key: true in the front matter):
+   the entry becomes a tile like the highlights, with a brown stripe on the
+   left and a "Key paper" label after the title. */
+.archive__item--key {
+  margin-top: 2em;  /* the gap that the title's own top margin gives other entries */
+  padding: 0.8em 1em 0.85em;
+  border: 1px solid var(--site-line);
+  border-left: 3px solid var(--site-link);
+  border-radius: var(--site-radius);
+  background: var(--site-paper-tint);
+}
+
+.archive__item--key > .archive__item-title {
+  margin-top: 0;
+}
+
+/* On wide screens the tile reaches out into the margin, so its text stays
+   in line with the other entries. */
+@media (min-width: 57.8125em) {
+  .archive__item--key {
+    margin-right: -1em;
+    margin-left: -1em;
+    padding-right: calc(1em - 1px);
+    padding-left: calc(1em - 3px);
+  }
+}
+
+.archive__item-key {
+  display: inline-block;
+  margin-left: 0.45rem;
+  padding: 0.12rem 0.5rem;
+  border-radius: 0.3rem;
+  background: var(--site-sand-strong);
+  color: var(--site-link);
+  font-size: 0.66em;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  vertical-align: 0.15em;
+  white-space: nowrap;
 }
 
 /* A short warning above the content, e.g. about spoilers or explicit lyrics. */
