@@ -2,10 +2,7 @@
 layout: archive
 title: 'Схема героев романа «Война и мир»'
 title_en: 'Character map of Leo Tolstoy’s War and Peace'
-seo_title: 'Схема героев «Войны и мира» · War and Peace character map'
-description: 'Схема (карта) героев романа Л. Н. Толстого «Война и мир»: все персонажи и связи между ними на одной большой схеме.'
-seo_description: 'Схема (карта) героев романа Л. Н. Толстого «Война и мир»: все персонажи и связи между ними на одной большой схеме. An interactive map of all the characters in Leo Tolstoy’s War and Peace and how they are connected.'
-locale_alternates: [en_US]
+description: 'Интерактивная схема (карта) героев романа Л. Н. Толстого «Война и мир»: все персонажи и связи между ними на одной большой схеме.'
 og_image: /images/war_and_peace_og.jpg
 permalink: /war_and_peace/
 language: ru
