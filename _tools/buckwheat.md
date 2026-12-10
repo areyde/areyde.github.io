@@ -3,6 +3,7 @@ title: "Buckwheat"
 description: "A multi-language tokenizer for extracting identifiers from source code."
 collection: tools
 permalink: /tools/buckwheat
+publication: '/publications/2020-09-21-sosed'
 redirect_from:
   - /tool/buckwheat
   - /tool/buckwheat/

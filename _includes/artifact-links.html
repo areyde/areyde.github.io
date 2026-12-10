@@ -1,0 +1,34 @@
+{% comment %}
+  The buttons of a dataset, benchmark or tool (on the "Datasets & Tools" page,
+  archive-single.html, and on its own page, _layouts/single.html).
+  The links come from the publication named in `publication` (its permalink),
+  so they stay the same as the paper's: the main link first and highlighted
+  (Data for datasets and benchmarks, Tool for tools), then the rest in the
+  same order as on the publication: Paper, Pre-print, Code, Data, Tool,
+  Video, Slides, Poster. The entry's own `data` or `tool` overrides the
+  paper's main link (a dataset that is one of several from the paper); an
+  entry without a publication uses its own fields.
+  Parameter: item (the dataset or tool).
+{% endcomment %}
+{%- assign artifact = include.item -%}
+{%- assign artifact_source = artifact -%}
+{%- if artifact.publication -%}
+  {%- assign artifact_paper = site.publications | where: "permalink", artifact.publication | first -%}
+  {%- if artifact_paper -%}{%- assign artifact_source = artifact_paper -%}{%- endif -%}
+{%- endif -%}
+{%- if artifact.collection == "datasets" -%}
+  {%- assign artifact_main = "Data" -%}
+  {%- assign artifact_main_url = artifact.data | default: artifact_source.data -%}
+{%- else -%}
+  {%- assign artifact_main = "Tool" -%}
+  {%- assign artifact_main_url = artifact.tool | default: artifact_source.tool -%}
+{%- endif -%}
+{% if artifact_main_url %}<a class="btn--research btn--research-main" href="{{ artifact_main_url }}">{{ artifact_main }}</a>{% endif %}
+{% if artifact_source.paperurl %}<a class="btn--research" href="{{ artifact_source.paperurl }}">Paper</a>{% endif %}
+{% if artifact_source.pdf %}<a class="btn--research" href="{{ artifact_source.pdf }}">Pre-print</a>{% endif %}
+{% if artifact_source.code %}<a class="btn--research" href="{{ artifact_source.code }}">Code</a>{% endif %}
+{% if artifact_main != "Data" and artifact_source.data %}<a class="btn--research" href="{{ artifact_source.data }}">Data</a>{% endif %}
+{% if artifact_main != "Tool" and artifact_source.tool %}<a class="btn--research" href="{{ artifact_source.tool }}">Tool</a>{% endif %}
+{% if artifact_source.video %}<a class="btn--research" href="{{ artifact_source.video }}">Video</a>{% endif %}
+{% if artifact_source.slides %}<a class="btn--research" href="{{ artifact_source.slides }}">Slides</a>{% endif %}
+{% if artifact_source.poster %}<a class="btn--research" href="{{ artifact_source.poster }}">Poster</a>{% endif %}

@@ -100,24 +100,7 @@ layout: default
           <a class="{{ color }}" href="{{ page.poster }}">Poster</a>
           {% endif %}
         {% elsif page.collection == 'tools' or page.collection == 'datasets' %}
-          {% if page.tool %}
-          <a class="btn--research" href="{{ page.tool }}">Tool</a>
-          {% endif %}
-          {% if page.data %}
-          <a class="btn--research" href="{{ page.data }}">Data</a>
-          {% endif %}
-          {% if page.video %}
-          <a class="btn--research" href="{{ page.video }}">Video</a>
-          {% endif %}
-          {% if page.paperurl %}
-          <a class="btn--research" href="{{ page.paperurl }}">Paper</a>
-          {% endif %}
-          {% if page.pdf %}
-          <a class="btn--research" href="{{ page.pdf }}">Paper pre-print</a>
-          {% endif %}
-          {% if page.github %}
-          <a class="btn--research" href="{{ page.github }}">GitHub</a>
-          {% endif %}
+          {% include artifact-links.html item=page %}
         {% endif %}
       </header>
       {% endunless %}
@@ -135,8 +118,8 @@ layout: default
 <!--        {% include page__taxonomy.html %}-->
 <!--      </footer>-->
 
-      {% comment %} Publications end with their citing works: no sharing buttons and no previous / next. {% endcomment %}
-      {% unless is_publication %}
+      {% comment %} Publications, datasets and tools need no sharing buttons and no previous / next. {% endcomment %}
+      {% unless is_publication or page.collection == 'tools' or page.collection == 'datasets' %}
       {% if page.share %}{% include social-share.html %}{% endif %}
 
       {% include post_pagination.html %}

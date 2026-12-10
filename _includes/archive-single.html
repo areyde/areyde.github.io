@@ -100,24 +100,7 @@
           {% if post.tag %}
           <p class="archive__item-meta">{{ post.tag }}</p>
           {% endif %}
-          {% if post.tool %}
-          <a class="btn--research" href="{{ post.tool }}">Tool</a>
-          {% endif %}
-          {% if post.data %}
-          <a class="btn--research" href="{{ post.data }}">Data</a>
-          {% endif %}
-          {% if post.video %}
-          <a class="btn--research" href="{{ post.video }}">Video</a>
-          {% endif %}
-          {% if post.paperurl %}
-          <a class="btn--research" href="{{ post.paperurl }}">Paper</a>
-          {% endif %}
-          {% if post.pdf %}
-          <a class="btn--research" href="{{ post.pdf }}">Paper pre-print</a>
-          {% endif %}
-          {% if post.github %}
-          <a class="btn--research" href="{{ post.github }}">GitHub</a>
-          {% endif %}
+          {% include artifact-links.html item=post %}
           {% if post.award %}
           <p class="archive__item-award"><span class="site-award"><b>{{ post.award }}</b></span></p>
           {% endif %}

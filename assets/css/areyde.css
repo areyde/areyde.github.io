@@ -492,6 +492,19 @@ a.site-highlight.site-highlight--stat:hover {
   margin: 0;
 }
 
+/* Datasets and tools: their main link (Data or Tool) comes first, tinted
+   like the chips and highlight tiles, with a brown border. */
+.btn--research.btn--research-main {
+  border-color: var(--site-link);
+  background-color: var(--site-sand-strong) !important;
+  color: var(--site-link);
+}
+
+.btn--research.btn--research-main:hover {
+  border-color: var(--site-accent-strong);
+  background-color: #e6dccd !important;
+}
+
 /* Phones: the links on their own line; the lines of tags and links as far
    apart as the authors are from the first tag. */
 @media (max-width: 600px) {
@@ -1317,6 +1330,16 @@ html[data-theme="dark"] .btn--researchpreprint:hover {
   border-color: var(--site-link);
   background-color: var(--site-sand) !important;
   color: var(--site-link);
+}
+
+html[data-theme="dark"] .btn--research.btn--research-main {
+  border-color: var(--site-link);
+  background-color: var(--site-sand-strong) !important;
+  color: var(--site-link);
+}
+
+html[data-theme="dark"] .btn--research.btn--research-main:hover {
+  background-color: var(--site-sand) !important;
 }
 
 html[data-theme="dark"] .page__taxonomy-item,
