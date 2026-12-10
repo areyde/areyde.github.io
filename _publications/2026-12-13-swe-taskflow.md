@@ -6,6 +6,7 @@ collection: publications
 permalink: /publications/2026-12-13-swe-taskflow
 date: 2026-12-13
 venue: "the proceedings of <b>IAEval'26</b>"
+poster: 'https://areyde.com/files/iaeval2026/poster.pdf'
 counter_id: 'C43'
 paperurl: 'https://openreview.net/forum?id=CrddFd6F5l'
 pdf: 'https://arxiv.org/abs/2610.09633'

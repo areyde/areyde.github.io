@@ -96,6 +96,9 @@ layout: default
           {% if page.slides %}
           <a class="{{ color }}" href="{{ page.slides }}">Slides</a>
           {% endif %}
+          {% if page.poster %}
+          <a class="{{ color }}" href="{{ page.poster }}">Poster</a>
+          {% endif %}
         {% elsif page.collection == 'tools' or page.collection == 'datasets' %}
           {% if page.tool %}
           <a class="btn--research" href="{{ page.tool }}">Tool</a>
