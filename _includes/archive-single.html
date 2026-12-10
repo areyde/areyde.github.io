@@ -71,12 +71,17 @@
             the front matter but are not shown: the year is already in the list.
           {% endcomment %}
           {% assign venue_name = post.venue | split: "<b>" | last | split: "</b>" | first %}
+          {% case venue_name %}
+            {% when "Journal of Systems and Software" %}{% assign venue_name = "JSS" %}
+            {% when "Information and Software Technology" %}{% assign venue_name = "IST" %}
+            {% when "Optical and Quantum Electronics" %}{% assign venue_name = "OQE" %}
+            {% when "Applied Surface Science" %}{% assign venue_name = "Appl. Surf. Sci." %}
+          {% endcase %}
           <div class="archive__item-row">
             <div class="archive__item-facts">
               {% if post.status == "thesis" %}<span>{{ post.degree }}</span>{% endif %}
-              <span class="archive__item-venue">{{ venue_name }}{% if post.level and post.status != "preprint" and post.status != "thesis" %} ({{ post.level }}){% endif %}</span>
+              <span class="archive__item-venue"><b>{{ venue_name }}</b>{% if post.level and post.status != "preprint" and post.status != "thesis" %} ({{ post.level }}){% endif %}</span>
               {% if post.status == "accepted" %}<span>Accepted</span>{% endif %}
-              {% if post.status == "preprint" %}<span>Preprint</span>{% endif %}
               {% if post.status == "thesis" and post.advisor %}<span>Advisor: {{ post.advisor }}</span>{% endif %}
               {% if post.language %}<span>In {{ post.language }}</span>{% endif %}
               {% include publication-citations.html publication=post view="count" %}

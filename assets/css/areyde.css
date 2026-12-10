@@ -384,6 +384,10 @@ a.site-highlight.site-highlight--stat:hover {
   color: var(--site-ink);
 }
 
+.archive__item-venue b {
+  font-weight: 700;
+}
+
 /* Inside a key paper the tile is already tinted: the tags step one shade up. */
 .archive__item--key .archive__item-facts > span {
   background: var(--site-sand-strong);
@@ -485,6 +489,16 @@ a.site-highlight.site-highlight--stat:hover {
   .publication-year-group:first-child .publication-year {
     margin-top: 0;
   }
+}
+
+/* Every entry of a publication list has the same side borders and padding
+   as a key paper, only invisible: so all entries line up, and a key paper
+   is simply outlined. */
+.publication-timeline .archive__item:not(.archive__item--key) {
+  border: 1px solid transparent;
+  border-left-width: 3px;
+  padding-right: 1em;
+  padding-left: 1em;
 }
 
 /* Key papers in the publication list (key: true in the front matter):

@@ -42,28 +42,12 @@ author_profile: true
 
 <h2 id="se">Software Engineering & AI</h2>
 
-{% assign software_publications = site.publications | sort: "date" | reverse %}
-{% assign publication_years = software_publications | group_by_exp: "post", "post.date | date: '%Y'" %}
-{% comment %} The publications by year. The year stays pinned while its entries are in view: in a column on the right on desktop, with a thin line running along its entries, and as a bar under the header on phones (see .publication-timeline in areyde.css). {% endcomment %}
-<div class="publication-timeline">
-{% for year in publication_years %}
-<section class="publication-year-group">
-<h3 class="publication-year"><span>{{ year.name }}</span></h3>
-{% for post in year.items %}
-  {% include archive-single.html %}
-{% endfor %}
-</section>
-{% endfor %}
-</div>
+{% include publication-timeline.html publications=site.publications %}
 
 <h2 id="humanities">Humanities</h2>
 
-{% for post in site.publicationsphilosophy reversed %}
-{% include archive-single.html %}
-{% endfor %}
+{% include publication-timeline.html publications=site.publicationsphilosophy %}
 
 <h2 id="physics">Laser Technologies</h2>
 
-{% for post in site.publicationsphysics reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+{% include publication-timeline.html publications=site.publicationsphysics %}
