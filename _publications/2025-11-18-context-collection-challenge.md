@@ -6,6 +6,7 @@ collection: publications
 permalink: /publications/2025-11-18-context-collection-challenge
 date: 2025-11-18
 venue: "the proceedings of <b>Context Collection Workshop</b>"
+code: 'https://github.com/JetBrains-Research/ase2025-starter-kit'
 slides: 'https://docs.google.com/presentation/d/1Bpj8McopqUBfuIK-gWUWcwwnKuszTTFOrrtd9LoXpc0'
 counter_id: 'C38'
 pdf: 'https://arxiv.org/abs/2510.04349'

@@ -7,7 +7,7 @@ permalink: /publications/2025-07-01-koala-poster
 date: 2025-07-01
 venue: "the proceedings of <b>ITiCSE'25</b>"
 pdf: "https://www.researchgate.net/publication/391076087_KOALA_Customizable_IDE_Data_Collection_Tool"
-tool: 'https://github.com/JetBrains-Research/tasktracker-3'
+tool: 'https://github.com/JetBrains-Research/KOALA'
 paperurl: "https://doi.org/10.1145/3724389.3730770"
 level: 'A'
 slides: 'https://docs.google.com/presentation/d/188LTQTcxgRcrGv6buux0DLNFpcF1Fieu6w5DU_iWfXA'

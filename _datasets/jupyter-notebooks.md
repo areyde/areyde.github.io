@@ -7,7 +7,7 @@ redirect_from:
   - /dataset/jupyter-notebooks
   - /dataset/jupyter-notebooks/
 paperurl: 'https://doi.org/10.1145/3524842.3528447'
-data: 'https://zenodo.org/records/6555157'
+data: 'https://doi.org/10.5281/zenodo.6383114'
 pdf: 'https://arxiv.org/abs/2203.16718'
 tag: 'A dataset of 847,881 properly-licensed Jupyter notebooks.'
 award: '🏆 ACM SIGSOFT Distinguished Paper Award 🏆'

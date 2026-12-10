@@ -7,7 +7,7 @@ date: 2021-03-11
 venue: "the proceedings of <b>SANER'21</b>"
 paperurl: 'https://doi.org/10.1109/SANER50967.2021.00053'
 pdf: 'https://arxiv.org/abs/2002.05204'
-data: 'https://zenodo.org/record/4279694'
+code: 'https://zenodo.org/record/4279694'
 video: 'https://www.youtube.com/watch?v=wTGBprWqurw'
 slides: 'https://docs.google.com/presentation/d/15RyZxsFe0WZX2kZs4VFha0bZ4oMoZQOSoQVBVGAil5A'
 counter_id: 'C6'

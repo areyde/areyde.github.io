@@ -81,14 +81,14 @@ layout: default
           {% if page.pdf %}
           <a class="{{ color }}" href="{{ page.pdf }}">Pre-print</a>
           {% endif %}
+          {% if page.code %}
+          <a class="{{ color }}" href="{{ page.code }}">Code</a>
+          {% endif %}
           {% if page.data %}
           <a class="{{ color }}" href="{{ page.data }}">Data</a>
           {% endif %}
           {% if page.tool %}
           <a class="{{ color }}" href="{{ page.tool }}">Tool</a>
-          {% endif %}
-          {% if page.github %}
-          <a class="{{ color }}" href="{{ page.github }}">GitHub</a>
           {% endif %}
           {% if page.video %}
           <a class="{{ color }}" href="{{ page.video }}">Video</a>

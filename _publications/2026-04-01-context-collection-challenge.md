@@ -8,6 +8,7 @@ date: 2026-04-01
 venue: "<b>ACM SIGSOFT Software Engineering Notes</b>"
 paperurl: "https://doi.org/10.1145/3800646.3800652"
 pdf: 'https://arxiv.org/abs/2510.04349'
+code: 'https://github.com/JetBrains-Research/ase2025-starter-kit'
 data: 'https://zenodo.org/records/16964765'
 slides: 'https://docs.google.com/presentation/d/1Bpj8McopqUBfuIK-gWUWcwwnKuszTTFOrrtd9LoXpc0'
 counter_id: 'J5'

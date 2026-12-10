@@ -10,7 +10,7 @@ venue: "the proceedings of <b>MSR'22</b>"
 paperurl: 'https://doi.org/10.1145/3524842.3528447'
 pdf: 'https://arxiv.org/abs/2203.16718'
 tool: 'https://github.com/JetBrains-Research/Matroskin'
-data: 'https://zenodo.org/record/6383115'
+data: 'https://doi.org/10.5281/zenodo.6383114'
 counter_id: 'C17'
 level: 'A'
 award: '🏆 ACM SIGSOFT Distinguished Paper Award 🏆'
