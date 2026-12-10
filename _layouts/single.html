@@ -50,7 +50,7 @@ layout: default
           {% endcomment %}
           <p class="page__publication-authors">{{ page.authors }}</p>
           <div class="archive__item-row page__publication-facts">
-            {% include publication-facts.html item=page date=true key=true %}
+            {% include publication-facts.html item=page date=true key=true citations=true %}
           </div>
           {% if page.award and page.award != "" %}
           <p class="archive__item-award"><span class="site-award"><b>{{ page.award }}</b></span></p>
