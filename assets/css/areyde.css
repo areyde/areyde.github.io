@@ -342,6 +342,12 @@ a.site-highlight.site-highlight--stat:hover {
   margin-top: 0.2em;
 }
 
+/* In a publication the award is the last line: below it, the same small
+   space as below the venue and the links, not a paragraph's margin. */
+.archive__item-row + .archive__item-award {
+  margin-bottom: 0.4rem;
+}
+
 /* Publication entries: the title a touch larger than the rest, its number
    ([C43]) in regular weight. Under the authors, one row: the venue with its
    level and the citations on the left, the links on the right; on phones the
@@ -428,6 +434,11 @@ a.site-highlight.site-highlight--stat:hover {
   transform: translateX(-50%);
 }
 
+/* The citations: as far from the tags as the tags are from each other. */
+.archive__item-facts > .publication-citation-count {
+  margin-left: 0;
+}
+
 /* The venue's name in bold, its level in grey. */
 .archive__item-facts > .archive__item-venue {
   color: var(--site-muted);
@@ -454,7 +465,15 @@ a.site-highlight.site-highlight--stat:hover {
   margin: 0;
 }
 
+/* Phones: the links on their own line; the lines of tags and links as far
+   apart as the authors are from the first tag. */
 @media (max-width: 600px) {
+  .archive__item-row,
+  .archive__item-facts,
+  .archive__item-links {
+    row-gap: 0.5625rem;
+  }
+
   .archive__item-links {
     flex-basis: 100%;
     margin-left: 0;
