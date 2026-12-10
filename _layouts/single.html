@@ -100,7 +100,9 @@ layout: default
           <a class="{{ color }}" href="{{ page.poster }}">Poster</a>
           {% endif %}
         {% elsif page.collection == 'tools' or page.collection == 'datasets' %}
+          <div class="page__artifact-links">
           {% include artifact-links.html item=page %}
+          </div>
         {% endif %}
       </header>
       {% endunless %}

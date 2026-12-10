@@ -493,16 +493,21 @@ a.site-highlight.site-highlight--stat:hover {
 }
 
 /* Datasets and tools: their main link (Data or Tool) comes first, tinted
-   like the chips and highlight tiles, with a brown border. */
+   like the highlight tiles, with a brown border. */
 .btn--research.btn--research-main {
   border-color: var(--site-link);
-  background-color: var(--site-sand-strong) !important;
+  background-color: var(--site-paper-tint) !important;  /* the highlight tiles */
   color: var(--site-link);
 }
 
 .btn--research.btn--research-main:hover {
-  border-color: var(--site-accent-strong);
-  background-color: #e6dccd !important;
+  background-color: var(--site-sand) !important;
+}
+
+/* A dataset's or tool's own page: the buttons on their own line under the
+   description, whether or not the description is a paragraph. */
+.page__artifact-links {
+  margin-top: 0.8em;
 }
 
 /* Phones: the links on their own line; the lines of tags and links as far
@@ -1334,7 +1339,7 @@ html[data-theme="dark"] .btn--researchpreprint:hover {
 
 html[data-theme="dark"] .btn--research.btn--research-main {
   border-color: var(--site-link);
-  background-color: var(--site-sand-strong) !important;
+  background-color: var(--site-paper-tint) !important;
   color: var(--site-link);
 }
 
