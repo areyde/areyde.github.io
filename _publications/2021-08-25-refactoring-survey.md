@@ -1,5 +1,6 @@
 ---
 title: "One Thousand and One Stories: A Large-Scale Survey of Software Refactoring"
+description: "A survey of 1,183 users of IntelliJ-based IDEs on how they refactor code, which refactorings they use, and why they avoid IDE tools."
 authors: '<i>Yaroslav Golubev, Zarina Kurbatova, Eman Abdullah AlOmar, Timofey Bryksin, and Mohamed Wiem Mkaouer</i>'
 status: "published"
 key: true

@@ -1,5 +1,6 @@
 ---
 title: "Challenge on Optimization of Context Collection for Code Completion at ASE 2025"
+description: "The ASE 2025 challenge on collecting context from code repositories to improve code completion in Python and Kotlin, with its dataset and results."
 authors: '<i>Dmitry Ustalov, Egor Bogomolov, Alexander Bezzubov, Yaroslav Golubev, Evgeniy Glukhov, Georgii Levtsov, and Vladimir Kovalenko</i>'
 status: "published"
 collection: publications

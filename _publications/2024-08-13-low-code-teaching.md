@@ -1,5 +1,6 @@
 ---
 title: "Using a Low-Code Environment to Teach Programming in the Era of LLMs"
+description: "Teaching programming in a low-code environment of code generation, developing students' coding, decomposition, and prompting skills."
 authors: '<i>Anna Potriasaeva, Katsiaryna Dzialets, Yaroslav Golubev, and Anastasiia Birillo</i>'
 status: "published"
 collection: publications

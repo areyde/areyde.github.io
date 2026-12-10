@@ -1,5 +1,6 @@
 ---
 title: "Unsupervised Learning of General-Purpose Embeddings for Code Changes"
+description: "Unsupervised pre-training of general-purpose code change embeddings, evaluated on applying code changes and on commit message generation."
 authors: '<i>Mikhail Pravilov, Egor Bogomolov, Yaroslav Golubev, and Timofey Bryksin</i>'
 status: "published"
 collection: publications

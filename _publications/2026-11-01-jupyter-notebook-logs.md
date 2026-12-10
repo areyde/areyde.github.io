@@ -1,5 +1,6 @@
 ---
 title: "Observing Fine-Grained Changes in Jupyter Notebooks During Development Time"
+description: "A toolset for collecting fine-grained changes in Jupyter notebooks, the JuNE dataset of over 100 hours of work, and its analysis."
 authors: '<i>Sergey Titov, Konstantin Grotov, Cristina Sarasua, Yaroslav Golubev, Dhivyabharathi Ramasamy, Alberto Bacchelli, Abraham Bernstein, and Timofey Bryksin</i>'
 status: "published"
 collection: publications

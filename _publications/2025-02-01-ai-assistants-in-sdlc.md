@@ -1,5 +1,6 @@
 ---
 title: "Using AI-Based Coding Assistants in Practice: State of Affairs, Perceptions, and Ways Forward"
+description: "A survey of 481 developers on how they use AI coding assistants across software development activities and what they want to improve."
 authors: '<i>Agnia Sergeyuk, Yaroslav Golubev, Timofey Bryksin, and Iftekhar Ahmed</i>'
 status: "published"
 key: true

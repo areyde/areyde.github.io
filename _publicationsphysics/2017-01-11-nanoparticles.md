@@ -1,5 +1,6 @@
 ---
 title: "Evolution of Thin Silver Films Under Exposure to Laser Pulses In the Air"
+description: "How thin silver films turn into nanoparticles under excimer laser pulses in the air, and how this depends on the number of pulses."
 authors: '<i>Eduard Ageev, Ilnur Aminov, Mikhail Baranov, Yaroslav Golubev, Galina Odintsova, and Pavel Varlamov</i>'
 collection: publications
 permalink: /publications/2017-01-11-nanoparticles

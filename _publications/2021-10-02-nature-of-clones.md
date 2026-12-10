@@ -1,5 +1,6 @@
 ---
 title: "On the Nature of Code Cloning in Open-Source Java Projects"
+description: "A large-scale study of code cloning in over 23 thousand open-source Java projects, on the level of both files and methods."
 authors: '<i>Yaroslav Golubev and Timofey Bryksin</i>'
 status: "published"
 collection: publications

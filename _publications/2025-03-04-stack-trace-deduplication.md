@@ -1,5 +1,6 @@
 ---
 title: "Stack Trace Deduplication: Faster, More Accurately, and in More Realistic Scenarios"
+description: "Stack trace deduplication models compared in realistic industrial scenarios, a faster and more accurate new model, and the SlowOps dataset."
 authors: '<i>Egor Shibaev, Denis Sushentsev, Yaroslav Golubev, and Aleksandr Khvorov</i>'
 status: "published"
 collection: publications

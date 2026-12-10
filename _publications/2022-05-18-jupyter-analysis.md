@@ -1,5 +1,6 @@
 ---
 title: "A Large-Scale Comparison of Python Code in Jupyter Notebooks and Scripts"
+description: "A comparison of structural and stylistic features of Python code in Jupyter notebooks and in regular scripts, based on 847,881 notebooks."
 authors: '<i>Konstantin Grotov, Sergey Titov, Vladimir Sotnikov, Yaroslav Golubev, and Timofey Bryksin</i>'
 status: "published"
 collection: publications

@@ -1,5 +1,6 @@
 ---
 title: "Recommendation of Move Method Refactoring Using Path-Based Representation of Code"
+description: "Recommending Move Method refactorings with code2vec, a path-based representation of code, instead of metrics and manual thresholds."
 authors: '<i>Zarina Kurbatova, Ivan Veselov, Yaroslav Golubev, and Timofey Bryksin</i>'
 collection: publications
 permalink: /publications/2020-06-27-recommending-move-methods

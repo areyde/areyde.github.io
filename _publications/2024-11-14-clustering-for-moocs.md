@@ -1,11 +1,12 @@
 ---
 title: "Clustering MOOC Programming Solutions to Diversify Their Presentation to Students"
+description: "Clustering student solutions to programming tasks in a MOOC to show students a more diverse set of solutions, with our tool Rhubarb."
 authors: '<i>Elizaveta Artser, Anastasiia Birillo, Yaroslav Golubev, Maria Tigina, Hieke Keuning, Nikolay Vyahhi, and Timofey Bryksin</i>'
 status: "published"
 collection: publications
 permalink: /publications/2024-11-14-clustering-for-moocs
 date: 2024-11-14
-venue: "the proceedings of <b>Koli Calling</b>"
+venue: "the proceedings of <b>Koli'24</b>"
 paperurl: 'https://doi.org/10.1145/3699538.3699548'
 pdf: 'https://arxiv.org/abs/2403.19398'
 code: 'https://zenodo.org/records/8259494'

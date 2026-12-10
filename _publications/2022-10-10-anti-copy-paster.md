@@ -1,5 +1,6 @@
 ---
 title: "AntiCopyPaster: Extracting Code Duplicates As Soon As They Are Introduced in the IDE"
+description: "AntiCopyPaster, an IntelliJ IDEA plugin that notices pasted code duplicates and suggests extracting them into a method right away."
 authors: '<i>Eman Abdullah AlOmar, Anton Ivanov, Zarina Kurbatova, Yaroslav Golubev, Mohamed Wiem Mkaouer, Ali Ouni, Timofey Bryksin, Le Nguyen, Amit Kini, and Aditya Thakur</i>'
 status: "published"
 collection: publications

@@ -1,5 +1,6 @@
 ---
 title: "Evolving with AI: A Longitudinal Analysis of Developer Logs"
+description: "How two years of using AI assistants changed the work of 800 developers, combining fine-grained IDE telemetry with a survey."
 authors: '<i>Agnia Sergeyuk, Eric Huang, Dariia Karaeva, Anastasiia Serova, Yaroslav Golubev, and Iftekhar Ahmed</i>'
 status: "published"
 collection: publications

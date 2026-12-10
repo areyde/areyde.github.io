@@ -52,7 +52,7 @@ Here, I collected all my posters and short talks from such conferences.</i></p>
         <span class="physics-talk__meta">Presented on July 3rd, 2019, at <a href="https://flamn.itmo.ru/">FLAMN'19</a>.</span>
       </li>
       <li>
-        <a class="physics-talk__title" href="https://www.spsl.nsc.ru/FullText/konfe/FLAMN-19.pdf#page=167">Photocatalytic Properties of TiO2 and TiO2-Ag Nanoparticles Synthesized by Pulsed Laser Ablation in Liquid</a>
+        <a class="physics-talk__title" href="https://www.spsl.nsc.ru/FullText/konfe/FLAMN-19.pdf#page=167">Photocatalytic Properties of TiO<sub>2</sub> and TiO<sub>2</sub>-Ag Nanoparticles Synthesized by Pulsed Laser Ablation in Liquid</a>
         <span class="physics-talk__authors">Andrey Samokhvalov, Mikhail Lukiantcev, Yaroslav Golubev, Valeria Sedova, and Dmitriy Pankin</span>
         <span class="physics-talk__meta">Presented on July 3rd, 2019, at <a href="https://flamn.itmo.ru/">FLAMN'19</a>.</span>
       </li>
@@ -110,7 +110,7 @@ Here, I collected all my posters and short talks from such conferences.</i></p>
   <dd>
     <ul class="physics-talks">
       <li>
-        <a class="physics-talk__title" href="https://areyde.com/files/cys2014/abstract.pdf">Applying Fabry–Pérot interferometer in the Sensory Element of a Static Gravimeter</a>
+        <a class="physics-talk__title" href="https://areyde.com/files/cys2014/abstract.pdf">Applying Fabry–Pérot Interferometer in the Sensory Element of a Static Gravimeter</a>
         <span class="physics-talk__authors">Yaroslav Golubev, Timur Efimov, and Anastasiya Smirnova</span>
         <span class="physics-talk__meta">Presented on April 10th, 2014, at <a href="https://kmu.itmo.ru/static/English/54/English">CYS'14</a> <span class="archive__item-flag" data-tip="In Russian"><svg viewBox="0 0 9 6" role="img" aria-label="In Russian"><rect width="9" height="2" fill="#eeeeee"/><rect y="2" width="9" height="2" fill="#018de9"/><rect y="4" width="9" height="2" fill="#db0d20"/></svg></span></span>
       </li>

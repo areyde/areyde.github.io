@@ -1,5 +1,6 @@
 ---
 title: "Just-in-time Code Duplicates Extraction"
+description: "Recommending Extract Method refactorings for code duplicates without interrupting the developer, with machine and deep learning models."
 authors: '<i>Eman Abdullah AlOmar, Anton Ivanov, Zarina Kurbatova, Yaroslav Golubev, Mohamed Wiem Mkaouer, Ali Ouni, Timofey Bryksin, Le Nguyen, Amit Kini, and Aditya Thakur</i>'
 status: "published"
 collection: publications

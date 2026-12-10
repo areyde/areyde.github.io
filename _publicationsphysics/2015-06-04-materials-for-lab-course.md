@@ -1,5 +1,6 @@
 ---
 title: "Studying the Properties of Materials Used in Modern Electronic Components and Radio Parts as Part of a Laboratory Course in Solid State Physics"
+description: "Lab work on the properties of materials used in modern electronic components, designed for a solid state physics course with fewer class hours (in Russian)."
 authors: '<i>Yaroslav Golubev, Svetlana Kurashova, and Pavel Svetlichniy</i>'
 status: "published"
 collection: publications

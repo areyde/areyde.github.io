@@ -1,5 +1,6 @@
 ---
 title: "Synthesizing Selenium Nanomaterials with Antibacterial Properties Using Laser Ablation in Liquid"
+description: "My Master's thesis about synthesizing selenium nanomaterials with antibacterial properties by laser ablation in liquid (in Russian)."
 authors: '<i>Yaroslav Golubev</i>'
 status: "thesis"
 collection: publications

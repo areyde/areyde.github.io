@@ -1,5 +1,6 @@
 ---
 title: "KOALA: Customizable IDE Data Collection Tool"
+description: "KOALA, a configurable tool that collects code snapshots and IDE interactions of students solving programming tasks in JetBrains IDEs."
 authors: '<i>Daniil Karol, Elizaveta Artser, Ilya Vlasov, Yaroslav Golubev, Hieke Keuning, and Anastasiia Birillo</i>'
 status: "published"
 collection: publications

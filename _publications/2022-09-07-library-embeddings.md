@@ -1,5 +1,6 @@
 ---
 title: "So Much in So Little: Creating Lightweight Embeddings of Python Libraries"
+description: "Lightweight embeddings of Python libraries built from the requirements.txt files of 7,132 projects, and their use for recommending libraries."
 authors: '<i>Yaroslav Golubev, Egor Bogomolov, Egor Bulychev, and Timofey Bryksin</i>'
 status: "preprint"
 collection: publications

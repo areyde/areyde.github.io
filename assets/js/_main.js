@@ -57,8 +57,9 @@ $(document).ready(function(){
     $(".author__urls-wrapper button").toggleClass("open");
   });
 
-  // init smooth scroll
-  $("a").smoothScroll({offset: -20});
+  // Smooth scrolling to #anchors is done in CSS (scroll-behavior and
+  // scroll-padding-top in areyde.css), which also keeps the target below the
+  // sticky header; the jQuery plugin would scroll it under the header.
 
   // add lightbox class to all image links
   $("a[href$='.jpg'],a[href$='.jpeg'],a[href$='.JPG'],a[href$='.png'],a[href$='.gif']").addClass("image-popup");

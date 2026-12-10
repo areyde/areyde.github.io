@@ -1,5 +1,6 @@
 ---
 title: "A Study of Potential Code Borrowing and License Violations in Java Projects on GitHub"
+description: "A study of code borrowing between popular Java projects on GitHub and the license violations it may cause, on the level of code fragments."
 authors: '<i>Yaroslav Golubev, Maria Eliseeva, Nikita Povarov, and Timofey Bryksin</i>'
 collection: publications
 key: true

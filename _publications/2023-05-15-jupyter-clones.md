@@ -1,5 +1,6 @@
 ---
 title: "Optimizing Duplicate Size Thresholds in IDEs"
+description: "Transferring an optimal clone size threshold from Python scripts to Jupyter notebooks by comparing their clone distributions."
 authors: '<i>Konstantin Grotov, Sergey Titov, Alexandr Suhinin, Yaroslav Golubev, and Timofey Bryksin</i>'
 status: "published"
 collection: publications

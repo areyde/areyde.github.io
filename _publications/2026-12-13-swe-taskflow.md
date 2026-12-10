@@ -1,5 +1,6 @@
 ---
 title: "Coding-Agent Benchmarks Should Match Their Users' Task Flows"
+description: "Real developer sessions with coding agents differ from benchmark tasks; SWE-TaskFlow transforms benchmarks to match these task flows."
 authors: '<i>Igor Slinko, Yaroslav Golubev, and Sergey Titov</i>'
 status: "published"
 collection: publications

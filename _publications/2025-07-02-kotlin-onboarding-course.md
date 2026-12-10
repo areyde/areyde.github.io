@@ -1,5 +1,6 @@
 ---
 title: "Blending Project-Based and in-IDE Learning: The Kotlin Onboarding Course for Enhanced Programming Skills"
+description: "The Kotlin Onboarding course, which combines project-based and in-IDE learning for students who learn Kotlin as a second language."
 authors: '<i>Anastasiia Birillo, Ilya Vlasov, and Yaroslav Golubev</i>'
 status: "published"
 collection: publications

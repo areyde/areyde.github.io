@@ -1,5 +1,6 @@
 ---
 title: "Understanding Student Interaction with AI-Powered Next-Step Hints: Strategies and Challenges"
+description: "A study of how students interact with AI-powered next-step hints in an in-IDE course, based on detailed logs of 34 students."
 authors: '<i>Anastasiia Birillo, Aleksei Rostovskii, Yaroslav Golubev, and Hieke Keuning</i>'
 status: "published"
 collection: publications

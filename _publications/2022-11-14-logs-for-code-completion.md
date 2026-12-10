@@ -1,5 +1,6 @@
 ---
 title: "All You Need Is Logs: Improving Code Completion by Learning from Anonymous IDE Usage Logs"
+description: "Improving code completion ranking in an IDE by training a model on anonymous completion usage logs collected from real users."
 authors: '<i>Vitaliy Bibaev, Alexey Kalina, Vadim Lomshakov, Yaroslav Golubev, Alexander Bezzubov, Nikita Povarov, and Timofey Bryksin</i>'
 status: "published"
 collection: publications

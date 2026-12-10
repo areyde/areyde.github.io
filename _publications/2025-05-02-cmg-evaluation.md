@@ -1,5 +1,6 @@
 ---
 title: "Towards Realistic Evaluation of Commit Message Generation by Matching Online and Offline Settings"
+description: "Matching offline metrics with online user acceptance to evaluate commit message generation realistically, based on expert-labeled edits."
 authors: '<i>Petr Tsvetkov, Aleksandra Eliseeva, Danny Dig, Alexander Bezzubov, Yaroslav Golubev, Timofey Bryksin, and Yaroslav Zharov</i>'
 status: "published"
 collection: publications

@@ -1,5 +1,6 @@
 ---
 title: "Predicting Tags for Programming Tasks by Combining Textual And Source Code Data"
+description: "Predicting tags for competitive programming tasks by combining their problem statements with the code of their solutions."
 authors: '<i>Artyom Lobanov, Egor Bogomolov, Yaroslav Golubev, Mikhail Mirzayanov, and Timofey Bryksin</i>'
 status: "preprint"
 collection: publications

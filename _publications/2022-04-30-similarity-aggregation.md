@@ -1,5 +1,6 @@
 ---
 title: "Aggregation of Stack Trace Similarities for Crash Report Deduplication"
+description: "A new approach to crash report deduplication that aggregates the similarities of a stack trace to all reports in a group, tested at JetBrains."
 authors: '<i>Nikolay Karasov, Aleksandr Khvorov, Roman Vasiliev, Yaroslav Golubev, and Timofey Bryksin</i>'
 status: "preprint"
 collection: publications

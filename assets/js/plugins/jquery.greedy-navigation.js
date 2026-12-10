@@ -14,6 +14,12 @@ var breaks = [];
 
 function updateNav() {
 
+  // The custom masthead has no #site-nav: nothing to update (without this
+  // check the function recursed forever and stopped the rest of main.min.js).
+  if (!$nav.length) {
+    return;
+  }
+
   var availableSpace = $btn.hasClass('hidden') ? $nav.width() : $nav.width() - $btn.width() - 30;
 
   // The visible list is overflowing the nav

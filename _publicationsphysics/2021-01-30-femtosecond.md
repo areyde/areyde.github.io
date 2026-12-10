@@ -1,5 +1,6 @@
 ---
 title: "Dynamic All-Optical Control In Ultrashort Double-Pulse Laser Ablation"
+description: "Double-pulse femtosecond laser ablation of aluminum, where the delay between pulses raises the ablation threshold by 60–70%."
 authors: '<i>Sergey Kudryashov, Andrey Samokhvalov, Yaroslav Golubev, Dmitry Ivanov, Martin Garcia, Vadim Veiko, Baerbel Rethfeld, and Vladimir Mikhailovskii</i>'
 collection: publications
 key: true

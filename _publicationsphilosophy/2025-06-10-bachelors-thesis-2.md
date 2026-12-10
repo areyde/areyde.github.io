@@ -1,5 +1,6 @@
 ---
 title: "Relativism in the Zhuangzi"
+description: "My Bachelor's thesis in Philosophy about the concept of relativism in the Zhuangzi, an ancient Chinese Daoist text (in Russian)."
 authors: '<i>Yaroslav Golubev</i>'
 status: "thesis"
 collection: publications

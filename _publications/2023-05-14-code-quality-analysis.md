@@ -1,5 +1,6 @@
 ---
 title: "Analyzing the Quality of Submissions in Online Programming Courses"
+description: "An analysis of code quality issues in more than 2 million Java and Python submissions on the JetBrains Academy platform."
 authors: '<i>Maria Tigina, Anastasiia Birillo, Yaroslav Golubev, Hieke Keuning, Nikolay Vyahhi, and Timofey Bryksin</i>'
 status: "published"
 collection: publications

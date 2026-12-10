@@ -1,5 +1,6 @@
 ---
 title: "Everything You Need to Know About CS Education: Open Results from A Survey of More Than 18,000 Participants"
+description: "Open results of a survey of more than 18,000 learners from 173 countries on everything related to computer science education."
 authors: '<i>Katsiaryna Dzialets, Aleksandra Makeeva, Ilya Vlasov, Anna Potriasaeva, Aleksey Rostovskiy, Yaroslav Golubev, and Anastasiia Birillo</i>'
 status: "published"
 collection: publications

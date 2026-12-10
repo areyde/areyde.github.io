@@ -1,5 +1,6 @@
 ---
 title: "Finding Important Stack Frames in Large Systems"
+description: "A feature that highlights potentially important frames in stack traces, deployed in JetBrains' internal tool for processing bug reports."
 authors: '<i>Aleksandr Khvorov, Yaroslav Golubev, and Denis Sushentsev</i>'
 status: "published"
 collection: publications

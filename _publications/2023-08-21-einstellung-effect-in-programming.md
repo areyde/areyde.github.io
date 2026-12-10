@@ -1,9 +1,12 @@
 ---
 title: "Overcoming the Mental Set Effect in Programming Problem Solving"
+description: "A study of the mental set (Einstellung) effect in programming and two ways of overcoming it, including an unusual code editor color scheme."
 authors: '<i>Agnia Sergeyuk, Sergey Titov, Yaroslav Golubev, and Timofey Bryksin</i>'
 status: "published"
 collection: publications
-permalink: /publications/2023-08-21
+permalink: /publications/2023-08-21-einstellung-effect-in-programming
+redirect_from:
+  - /publications/2023-08-21
 date: 2023-08-21
 venue: "the proceedings of <b>PPIG'23</b>"
 level: 'Workshop'

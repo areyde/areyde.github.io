@@ -1,5 +1,6 @@
 ---
 title: "Infrastructure in Code: Towards Developer-Friendly Cloud Applications"
+description: "Infrastructure in Code, the concept of deducing cloud infrastructure from the application code itself, and our framework that implements it."
 authors: '<i>Vladislav Tankov, Dmitriy Valchuk, Yaroslav Golubev, and Timofey Bryksin</i>'
 collection: publications
 status: "published"

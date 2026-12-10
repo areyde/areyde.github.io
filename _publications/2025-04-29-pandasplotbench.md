@@ -1,5 +1,6 @@
 ---
 title: "Drawing Pandas: A Benchmark for LLMs in Generating Plotting Code"
+description: "PandasPlotBench, a human-curated benchmark of 175 tasks for evaluating how well LLMs generate plotting code for tabular data."
 authors: '<i>Timur Galimzyanov, Sergey Titov, Yaroslav Golubev, and Egor Bogomolov</i>'
 status: "published"
 collection: publications

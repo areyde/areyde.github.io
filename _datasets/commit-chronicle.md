@@ -3,7 +3,7 @@ title: "CommitChronicle"
 description: "A large-scale, diverse multilingual dataset for commit message generation and completion: more than 10 million carefully filtered commits."
 collection: datasets
 permalink: /datasets/commit-chronicle
-publication: '/publications/2023-09-11'
+publication: '/publications/2023-09-11-commit-message-completion'
 redirect_from:
   - /dataset/commit-chronicle
   - /dataset/commit-chronicle/

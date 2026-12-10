@@ -1,5 +1,6 @@
 ---
 title: "Studying the Influence of Double-pulse Femtosecond Laser Irradiation on the Surface of Metals"
+description: "My Bachelor's thesis in Applied Physics about the influence of double femtosecond laser pulses on the surface of metals (in Russian)."
 authors: '<i>Yaroslav Golubev</i>'
 status: "thesis"
 collection: publications

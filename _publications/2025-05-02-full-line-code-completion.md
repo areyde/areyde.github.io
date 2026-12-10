@@ -1,5 +1,6 @@
 ---
 title: "Full Line Code Completion: Bringing AI to Desktop"
+description: "How we built Full Line Code Completion, a multi-token code completion feature for JetBrains IDEs that runs fully on the user's device."
 authors: '<i>Anton Semenkin, Vitaliy Bibaev, Yaroslav Sokolov, Kirill Krylov, Alexey Kalina, Anna Khannanova, Danila Savenkov, Darya Rovdo, Igor Davidenko, Kirill Karnaukhov, Maxim Vakhrushev, Mikhail Kostyukov, Mikhail Podvitskii, Petr Surkov, Yaroslav Golubev, Nikita Povarov, and Timofey Bryksin</i>'
 status: "published"
 key: true

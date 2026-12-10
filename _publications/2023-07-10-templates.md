@@ -1,5 +1,6 @@
 ---
 title: "Detecting Code Quality Issues in Pre-written Templates of Programming Tasks in Online Courses"
+description: "An algorithm for detecting code quality issues in the pre-written templates of online programming tasks, tested on 415 Java tasks."
 authors: '<i>Anastasiia Birillo, Elizaveta Artser, Yaroslav Golubev, Maria Tigina, Hieke Keuning, Nikolay Vyahhi, and Timofey Bryksin</i>'
 status: "published"
 collection: publications
