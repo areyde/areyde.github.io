@@ -380,6 +380,54 @@ a.site-highlight.site-highlight--stat:hover {
   color: var(--site-ink-soft);
 }
 
+/* The language of a paper in Russian: a small flag. */
+.archive__item-facts > .archive__item-flag {
+  display: inline-flex;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+.archive__item-flag svg {
+  display: block;
+  width: 1.35em;
+  height: 0.9em;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px var(--site-line);
+}
+
+/* A small popup on hover: what the ID's letter means, what the flag means. */
+.archive__item-id[data-tip],
+.archive__item-flag[data-tip] {
+  position: relative;
+  cursor: help;
+}
+
+.archive__item-id[data-tip]:hover::after,
+.archive__item-flag[data-tip]:hover::after {
+  content: attr(data-tip);
+  position: absolute;
+  bottom: calc(100% + 0.35rem);
+  left: 0;
+  z-index: 5;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  background: var(--site-ink);
+  color: var(--site-page);
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 0;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.archive__item-flag[data-tip]:hover::after {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
 /* The venue's name in bold, its level in grey. */
 .archive__item-facts > .archive__item-venue {
   color: var(--site-muted);
@@ -413,10 +461,12 @@ a.site-highlight.site-highlight--stat:hover {
   }
 }
 
-/* The publications by year (one section per year). The year stays pinned
-   while its entries are in view.
-   Desktop: written sideways (bottom to top) in a narrow column on the left
-   of the entries, on a thin line running down along the year's entries. */
+/* The publications by year (one section per year).
+   Desktop: the year is written sideways (bottom to top) in a narrow column
+   on the left, level with the middle of its first entry (a script in
+   scripts.html sets --publication-year-offset). A year with several entries
+   stays pinned while they are in view, on a thin line running along them;
+   a year with one entry just stays next to it. */
 .publication-year-group {
   position: relative;
 }
@@ -440,23 +490,27 @@ a.site-highlight.site-highlight--stat:hover {
 }
 
 @media (min-width: 925px) {
-  /* The column: the year (1.6rem) plus room for the key papers' band,
-     which reaches 1rem to the left of the text. */
-  .publication-timeline {
-    padding-left: 3rem;
+  .publication-year-group {
+    display: flex;
+    align-items: flex-start;
   }
 
+  /* The column: the year (1.6rem), then a gap with room for the key papers'
+     band, which reaches 1rem to the left of the text. */
   .publication-timeline .publication-year {
-    top: calc(var(--site-header-height, 4.5rem) - 1rem);
-    height: 0;
-    overflow: visible;
+    flex: none;
+    top: calc(var(--site-header-height, 4.5rem) + 1rem);
+    width: 1.6rem;
+    margin-top: var(--publication-year-offset, 2rem);
+  }
+
+  .publication-year-items {
+    flex: 1;
+    min-width: 0;
+    margin-left: 1.4rem;
   }
 
   .publication-timeline .publication-year span {
-    position: absolute;
-    top: 2rem;  /* level with the first title of the year */
-    right: calc(100% + 1.4rem);
-    width: 1.6rem;
     padding: 0.4rem 0;
     font-size: 1.15rem;
     line-height: 1.6rem;
@@ -465,14 +519,18 @@ a.site-highlight.site-highlight--stat:hover {
     transform: rotate(180deg);
   }
 
+  .publication-timeline .publication-year-group--single .publication-year {
+    position: static;
+  }
+
   /* The line runs down the middle of the year, from the year to the end of
      its entries; the year, on the page colour, sits on it. */
-  .publication-year-group::after {
+  .publication-year-group:not(.publication-year-group--single)::after {
     content: "";
     position: absolute;
-    top: 2.4rem;
+    top: calc(var(--publication-year-offset, 2rem) + 1rem);
     bottom: 0.4rem;
-    left: -2.2rem;
+    left: 0.8rem;
     border-left: 1px solid var(--site-line);
   }
 }

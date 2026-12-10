@@ -75,6 +75,32 @@
     window.scrollTo({ top: 0, behavior: still ? 'auto' : 'smooth' });
     document.querySelector('.site-header__home')?.focus({ preventScroll: true });
   });
+
+  /* Publication years on desktop: start each year level with the middle of
+     its first entry (the CSS reads --publication-year-offset). */
+  (() => {
+    const groups = document.querySelectorAll('.publication-year-group');
+    if (!groups.length) return;
+    const place = () => groups.forEach(group => {
+      const year = group.querySelector('.publication-year');
+      const entry = group.querySelector('.archive__item');
+      if (!year || !entry || getComputedStyle(group).display !== 'flex') {
+        group.style.removeProperty('--publication-year-offset');
+        return;
+      }
+      const box = entry.getBoundingClientRect();
+      const offset = box.top - group.getBoundingClientRect().top + (box.height - year.offsetHeight) / 2;
+      group.style.setProperty('--publication-year-offset', Math.max(0, Math.round(offset)) + 'px');
+    });
+    place();
+    addEventListener('load', place);
+    addEventListener('resize', place);
+    document.fonts?.ready.then(place);
+    if (window.ResizeObserver) {
+      const watch = new ResizeObserver(place);
+      groups.forEach(group => watch.observe(group.querySelector('.publication-year-items') || group));
+    }
+  })();
 </script>
 
 

@@ -27,23 +27,31 @@
     {% endif %}
 
     {% if post.collection == 'publications' or post.collection == 'publicationsphysics' or post.collection == 'publicationsphilosophy' %}
+      {% assign id_kind = post.counter_id | slice: 0 %}
+      {% case id_kind %}
+        {% when "J" %}{% assign id_tip = "Journal paper" %}
+        {% when "C" %}{% assign id_tip = "Conference paper" %}
+        {% when "P" %}{% assign id_tip = "Pre-print" %}
+        {% when "T" %}{% assign id_tip = "Thesis" %}
+        {% else %}{% assign id_tip = nil %}
+      {% endcase %}
       {% if post.status == "preprint" %}
       <h3 class="archive__item-title archive__item-title--entry" itemprop="headline">
         {% if post.link %}
-        <span class="archive__item-id">[{{ post.counter_id }}]</span> <a href="{{ post.link }}">{{ title }}</a> <a href="{{ base_path }}{{ post.url }}" rel="permalink"><i class="fa fa-link" aria-hidden="true" title="permalink"></i><span class="sr-only">Permalink</span></a>
+        <span class="archive__item-id"{% if id_tip %} data-tip="{{ id_tip }}"{% endif %}>[{{ post.counter_id }}]</span> <a href="{{ post.link }}">{{ title }}</a> <a href="{{ base_path }}{{ post.url }}" rel="permalink"><i class="fa fa-link" aria-hidden="true" title="permalink"></i><span class="sr-only">Permalink</span></a>
         {% else %}
-        <span class="archive__item-id">[{{ post.counter_id }}]</span> <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a>
+        <span class="archive__item-id"{% if id_tip %} data-tip="{{ id_tip }}"{% endif %}>[{{ post.counter_id }}]</span> <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a>
         {% endif %}
-        {% if post.key %}<span class="archive__item-key">Key paper</span>{% endif %}
+        {% if post.key %}<span class="archive__item-key">{{ post.key_label | default: "Key paper" }}</span>{% endif %}
       </h3>
       {% else %}
       <h3 class="archive__item-title archive__item-title--entry" itemprop="headline">
         {% if post.link %}
-        <span class="archive__item-id">[{{ post.counter_id }}]</span> <a href="{{ post.link }}">{{ title }}</a> <a href="{{ base_path }}{{ post.url }}" rel="permalink"><i class="fa fa-link" aria-hidden="true" title="permalink"></i><span class="sr-only">Permalink</span></a>
+        <span class="archive__item-id"{% if id_tip %} data-tip="{{ id_tip }}"{% endif %}>[{{ post.counter_id }}]</span> <a href="{{ post.link }}">{{ title }}</a> <a href="{{ base_path }}{{ post.url }}" rel="permalink"><i class="fa fa-link" aria-hidden="true" title="permalink"></i><span class="sr-only">Permalink</span></a>
         {% else %}
-        <span class="archive__item-id">[{{ post.counter_id }}]</span> <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a>
+        <span class="archive__item-id"{% if id_tip %} data-tip="{{ id_tip }}"{% endif %}>[{{ post.counter_id }}]</span> <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a>
         {% endif %}
-        {% if post.key %}<span class="archive__item-key">Key paper</span>{% endif %}
+        {% if post.key %}<span class="archive__item-key">{{ post.key_label | default: "Key paper" }}</span>{% endif %}
       </h3>
       {% endif %}
     {% else %}
@@ -84,8 +92,8 @@
               {% if post.status == "thesis" %}<span>{{ post.degree }}</span>{% endif %}
               <span class="archive__item-venue"><b>{{ venue_name }}</b>{% if post.level and post.status != "preprint" and post.status != "thesis" %} ({{ post.level }}){% endif %}</span>
               {% if post.status == "accepted" %}<span>Accepted</span>{% endif %}
-              {% if post.status == "thesis" and post.advisor %}<span>Advisor: {{ post.advisor }}</span>{% endif %}
-              {% if post.language %}<span>In {{ post.language }}</span>{% endif %}
+              {% if post.status == "thesis" and post.advisor %}<span>Adv.: {{ post.advisor }}</span>{% endif %}
+              {% if post.language == "Russian" %}<span class="archive__item-flag" data-tip="In Russian"><svg viewBox="0 0 9 6" role="img" aria-label="In Russian"><rect width="9" height="2" fill="#ffffff"/><rect y="2" width="9" height="2" fill="#0039a6"/><rect y="4" width="9" height="2" fill="#d52b1e"/></svg></span>{% elsif post.language %}<span>In {{ post.language }}</span>{% endif %}
               {% include publication-citations.html publication=post view="count" %}
             </div>
             <div class="archive__item-links">

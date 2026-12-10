@@ -1,18 +1,22 @@
 {% comment %}
   A list of publications by year: include it with publications=site.publications.
-  The year stays pinned while its entries are in view: in a column on the right
-  on desktop, with a thin line running along its entries, and as a bar under
-  the header on phones (see .publication-timeline in areyde.css).
+  On desktop the year is written sideways in a column on the left, level with
+  the middle of its first entry; when the year has several entries, it stays
+  pinned while they are in view, on a thin line running along them. On phones
+  it is a bar under the header (see .publication-timeline in areyde.css and
+  the script in scripts.html).
 {% endcomment %}
 {% assign timeline_posts = include.publications | sort: "date" | reverse %}
 {% assign timeline_years = timeline_posts | group_by_exp: "post", "post.date | date: '%Y'" %}
 <div class="publication-timeline">
 {% for year in timeline_years %}
-<section class="publication-year-group">
+<section class="publication-year-group{% if year.items.size == 1 %} publication-year-group--single{% endif %}">
 <h3 class="publication-year"><span>{{ year.name }}</span></h3>
+<div class="publication-year-items">
 {% for post in year.items %}
   {% include archive-single.html %}
 {% endfor %}
+</div>
 </section>
 {% endfor %}
 </div>
