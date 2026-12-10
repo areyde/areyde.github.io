@@ -10,6 +10,7 @@ pdf: "https://www.researchgate.net/publication/391076087_KOALA_Customizable_IDE_
 tool: 'https://github.com/JetBrains-Research/tasktracker-3'
 paperurl: "https://doi.org/10.1145/3724389.3730770"
 level: 'A'
+slides: 'https://docs.google.com/presentation/d/188LTQTcxgRcrGv6buux0DLNFpcF1Fieu6w5DU_iWfXA'
 counter_id: 'C34'
 abstract: "<p><b>Abstract</b>. Collecting data from students solving programming tasks is valuable for both researchers and educators. Such data can be used to analyze student behavior, identify errors and misconceptions, and for many other purposes. In this work, we propose KOALA, a configurable tool to collect student data using JetBrains IDEs. This tool collects code snapshots and IDE interactions, converts them into the ProgSnap2 format, and provides visualization analysis.</p>"
 ---

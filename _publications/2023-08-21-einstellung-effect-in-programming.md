@@ -8,6 +8,7 @@ date: 2023-08-21
 venue: "the proceedings of <b>PPIG'23</b>"
 level: 'Workshop'
 pdf: 'https://arxiv.org/abs/2307.06673'
+slides: 'https://docs.google.com/presentation/d/1A2RYXg0Q4gtDLqHY4TTKU8CpG_Vx6jWznfqNpIu4LBg'
 counter_id: 'C24'
 paperurl: 'https://www.ppig.org/files/2023-PPIG-34th--proceedings.pdf#page=23'
 data: 'https://zenodo.org/record/5893501'

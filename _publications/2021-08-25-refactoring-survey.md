@@ -9,7 +9,8 @@ date: 2021-08-25
 venue: "the proceedings of <b>ESEC/FSE'21</b>"
 pdf: 'https://arxiv.org/abs/2107.07357'
 data: 'https://zenodo.org/record/4923175'
-video: 'https://www.youtube.com/watch?v=51WTxJdm9-M'
+video: 'https://www.youtube.com/watch?v=51WTxJdm9-M'
+slides: 'https://docs.google.com/presentation/d/13pOG4a2Em6D_pxc-DhdzCLr8-pNdlWbs'
 paperurl: 'https://doi.org/10.1145/3468264.3473924'
 counter_id: 'C8'
 level: 'A*'

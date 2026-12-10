@@ -93,6 +93,9 @@ layout: default
           {% if page.video %}
           <a class="{{ color }}" href="{{ page.video }}">Video</a>
           {% endif %}
+          {% if page.slides %}
+          <a class="{{ color }}" href="{{ page.slides }}">Slides</a>
+          {% endif %}
         {% elsif page.collection == 'tools' or page.collection == 'datasets' %}
           {% if page.tool %}
           <a class="btn--research" href="{{ page.tool }}">Tool</a>

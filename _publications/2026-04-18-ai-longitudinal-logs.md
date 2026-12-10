@@ -7,6 +7,7 @@ key: true
 permalink: /publications/2026-04-18-ai-longitudinal-logs
 date: 2026-04-18
 venue: "the proceedings of <b>ICSE'26</b>"
+slides: 'https://docs.google.com/presentation/d/1b-YWj9Jq0pCgxH_ZdcDeIsUvtnYWQungikdoQHDU11s'
 counter_id: 'C42'
 level: 'A*'
 pdf: 'https://arxiv.org/abs/2601.10258'
