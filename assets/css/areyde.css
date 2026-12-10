@@ -439,6 +439,33 @@ a.site-highlight.site-highlight--stat:hover {
   margin-left: 0;
 }
 
+/* The "Key paper" label among the tags (on a publication's own page). */
+.archive__item-facts > .archive__item-key {
+  margin-left: 0;
+  padding: 0.12rem 0.5rem;
+  border: 0;
+  background: var(--site-sand-strong);
+  color: var(--site-link);
+}
+
+/* A publication's own page: the authors, the tags, the award, then the
+   abstract. */
+.page__publication-authors {
+  margin-bottom: 0.6rem;
+}
+
+.page__publication-facts {
+  margin: 0 0 1.3rem;
+}
+
+.page__publication-facts:has(+ .archive__item-award) {
+  margin-bottom: 0.4rem;
+}
+
+.page__publication-facts + .archive__item-award {
+  margin-bottom: 1.3rem;
+}
+
 /* The venue's name in bold, its level in grey. */
 .archive__item-facts > .archive__item-venue {
   color: var(--site-muted);

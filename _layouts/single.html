@@ -23,6 +23,7 @@ layout: default
     {% if page.date %}<meta itemprop="datePublished" content="{{ page.date | date: "%B %d, %Y" }}">{% endif %}
     {% if page.modified %}<meta itemprop="dateModified" content="{{ page.modified | date: "%B %d, %Y" }}">{% endif %}
 
+    {% if page.collection == 'publications' or page.collection == 'publicationsphysics' or page.collection == 'publicationsphilosophy' %}{% assign is_publication = true %}{% else %}{% assign is_publication = false %}{% endif %}
     <div class="page__inner-wrap">
       {% unless page.header.overlay_color or page.header.overlay_image %}
       <header>
@@ -33,7 +34,7 @@ layout: default
         {% if page.modified %}
         <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ page.modified | date: "%Y-%m-%d" }}">{{ page.modified | date: "%B %d, %Y" }}</time></p>
         {% endif %}
-        {% if page.collection == 'tools' or page.collection == 'datasets %}
+        {% if page.collection == 'tools' or page.collection == 'datasets' %}
         {% if page.award %}
         <p><span class="site-award"><b>{{ page.award }}</b></span></p>
         {% endif %}
@@ -41,19 +42,18 @@ layout: default
 
         {% if page.collection == 'teaching' %}
         <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
-        {% elsif page.venue and page.date %}
-          {% if page.status == "accepted" %}
-          <p> {{ page.authors }} </p>
-            <p><b>{{ page.date | default: "1900-01-01" | date: "%B, %Y" }}</b>. Accepted to {{ page.venue }}{% if page.level %} <span class="site-muted">({{ page.level }})</span>{% endif %}{% if page.language %}<span class="site-muted">, in </span><span class="site-muted" style="font-weight: bold;">{{ page.language }}</span>{% endif %}. <span class="site-award"><b>{{ page.award }}</b></span></p>
-          {% elsif page.status == "preprint" %}
-          <p> {{ page.authors }} </p>
-          <p><b>{{ page.date | default: "1900-01-01" | date: "%B, %Y" }}</b>. Published on {{ page.venue }}.</p>
-          {% elsif page.status == "thesis" %}
-          <p class="archive__item-meta"> {{ page.authors }} <br>
-            <b>{{ page.date | default: "1900-01-01" | date: "%B, %Y" }}</b>. {{ page.degree }}, defended at {{ page.venue }} under {{ page.advisor }}{% if page.language %}<span class="site-muted">, in </span><span class="site-muted" style="font-weight: bold;">{{ page.language }}</span>{% endif %}.</p>
-          {% else %}
-          <p> {{ page.authors }} </p>
-           <p><b>{{ page.date | default: "1900-01-01" | date: "%B, %Y" }}</b>. Published in {{ page.venue }}{% if page.level %} <span class="site-muted">({{ page.level }})</span>{% else %}{% endif %}{% if page.j1 == 'true' %}, presented at {{ page.j1venue }} <span class="site-muted">({{ page.j1level }})</span>{% endif %}{% if page.language %}<span class="site-muted">, in </span><span class="site-muted" style="font-weight: bold;">{{ page.language }}</span>{% endif %}. <span class="site-award"><b>{{ page.award }}</b></span></p>
+        {% elsif is_publication and page.venue %}
+          {% comment %}
+            A publication: the authors, then the same tags as on the publication
+            lists (publication-facts.html), with the month and year added, the
+            "Key paper" label for a key paper, and the award under them.
+          {% endcomment %}
+          <p class="page__publication-authors">{{ page.authors }}</p>
+          <div class="archive__item-row page__publication-facts">
+            {% include publication-facts.html item=page date=true key=true %}
+          </div>
+          {% if page.award and page.award != "" %}
+          <p class="archive__item-award"><span class="site-award"><b>{{ page.award }}</b></span></p>
           {% endif %}
         {% elsif page.date %}
         <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | default: "1900-01-01" | date: "%B %d, %Y" }}</time></p>
@@ -64,7 +64,7 @@ layout: default
         {{ page.abstract }}
         {% endif %}
 
-        {% if page.collection == 'publications' or page.collection == 'publicationsphysics' or post.collection == 'publicationsphilosophy' %}
+        {% if is_publication %}
           {% if page.status == "preprint" %}
           {% assign color = "btn--research" %}
           {% else %}
@@ -129,9 +129,12 @@ layout: default
 <!--        {% include page__taxonomy.html %}-->
 <!--      </footer>-->
 
+      {% comment %} Publications end with their citing works: no sharing buttons and no previous / next. {% endcomment %}
+      {% unless is_publication %}
       {% if page.share %}{% include social-share.html %}{% endif %}
 
       {% include post_pagination.html %}
+      {% endunless %}
     </div>
 
     {% if site.comments.provider and page.comments %}

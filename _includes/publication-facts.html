@@ -1,0 +1,30 @@
+{% comment %}
+  The facts of a publication as tags: on the publication lists (one entry of
+  archive-single.html) and at the top of the publication's own page
+  (_layouts/single.html), so the two look the same.
+  Parameters: item (the publication); date=true for its month and year (on
+  its own page, where there is no year above it); key=true for the "Key
+  paper" label of a key paper (key_label in the front matter overrides the
+  wording); citations=true for the number of citations.
+  The venue is the bold part of `venue`, a few journals shortened.
+{% endcomment %}
+{%- assign publication_facts_item = include.item -%}
+{%- assign venue_name = publication_facts_item.venue | split: "<b>" | last | split: "</b>" | first -%}
+{%- case venue_name -%}
+  {%- when "Journal of Systems and Software" -%}{%- assign venue_name = "JSS" -%}
+  {%- when "Information and Software Technology" -%}{%- assign venue_name = "IST" -%}
+  {%- when "Optical and Quantum Electronics" -%}{%- assign venue_name = "OQE" -%}
+  {%- when "Applied Surface Science" -%}{%- assign venue_name = "Appl. Surf. Sci." -%}
+  {%- when "ACM SIGSOFT Software Engineering Notes" -%}{%- assign venue_name = "ACM SEN" -%}
+  {%- when "Context Collection Workshop" -%}{%- assign venue_name = "Context Collection" -%}
+{%- endcase -%}
+<div class="archive__item-facts">
+  {% if include.date %}<span>{{ publication_facts_item.date | date: "%B %Y" }}</span>{% endif %}
+  {% if publication_facts_item.status == "thesis" %}<span>{{ publication_facts_item.degree }}</span>{% endif %}
+  <span class="archive__item-venue"><b>{{ venue_name }}</b>{% if publication_facts_item.level and publication_facts_item.status != "preprint" and publication_facts_item.status != "thesis" %} ({{ publication_facts_item.level }}){% endif %}</span>
+  {% if publication_facts_item.status == "accepted" %}<span>Accepted</span>{% endif %}
+  {% if publication_facts_item.status == "thesis" and publication_facts_item.advisor %}<span>Adv.: {{ publication_facts_item.advisor }}</span>{% endif %}
+  {% if publication_facts_item.language == "Russian" %}<span class="archive__item-flag" data-tip="In Russian"><svg viewBox="0 0 9 6" role="img" aria-label="In Russian"><rect width="9" height="2" fill="#eeeeee"/><rect y="2" width="9" height="2" fill="#018de9"/><rect y="4" width="9" height="2" fill="#db0d20"/></svg></span>{% elsif publication_facts_item.language %}<span>In {{ publication_facts_item.language }}</span>{% endif %}
+  {% if include.key and publication_facts_item.key %}<span class="archive__item-key">{{ publication_facts_item.key_label | default: "Key paper" }}</span>{% endif %}
+  {% if include.citations %}{% include publication-citations.html publication=item view="count" %}{% endif %}
+</div>

@@ -77,25 +77,10 @@
             citations on the left, the links on the right. On phones the links go
             to a second line. The date and the journal-first venue (j1venue) stay in
             the front matter but are not shown: the year is already in the list.
+            The tags come from publication-facts.html.
           {% endcomment %}
-          {% assign venue_name = post.venue | split: "<b>" | last | split: "</b>" | first %}
-          {% case venue_name %}
-            {% when "Journal of Systems and Software" %}{% assign venue_name = "JSS" %}
-            {% when "Information and Software Technology" %}{% assign venue_name = "IST" %}
-            {% when "Optical and Quantum Electronics" %}{% assign venue_name = "OQE" %}
-            {% when "Applied Surface Science" %}{% assign venue_name = "Appl. Surf. Sci." %}
-            {% when "ACM SIGSOFT Software Engineering Notes" %}{% assign venue_name = "ACM SEN" %}
-            {% when "Context Collection Workshop" %}{% assign venue_name = "Context Collection" %}
-          {% endcase %}
           <div class="archive__item-row">
-            <div class="archive__item-facts">
-              {% if post.status == "thesis" %}<span>{{ post.degree }}</span>{% endif %}
-              <span class="archive__item-venue"><b>{{ venue_name }}</b>{% if post.level and post.status != "preprint" and post.status != "thesis" %} ({{ post.level }}){% endif %}</span>
-              {% if post.status == "accepted" %}<span>Accepted</span>{% endif %}
-              {% if post.status == "thesis" and post.advisor %}<span>Adv.: {{ post.advisor }}</span>{% endif %}
-              {% if post.language == "Russian" %}<span class="archive__item-flag" data-tip="In Russian"><svg viewBox="0 0 9 6" role="img" aria-label="In Russian"><rect width="9" height="2" fill="#eeeeee"/><rect y="2" width="9" height="2" fill="#018de9"/><rect y="4" width="9" height="2" fill="#db0d20"/></svg></span>{% elsif post.language %}<span>In {{ post.language }}</span>{% endif %}
-              {% include publication-citations.html publication=post view="count" %}
-            </div>
+            {% include publication-facts.html item=post citations=true %}
             <div class="archive__item-links">
               {% if post.paperurl %}<a class="btn--research" href="{{ post.paperurl }}">{% if post.status == "thesis" %}Text{% else %}Paper{% endif %}</a>{% endif %}
               {% if post.pdf %}<a class="btn--research" href="{{ post.pdf }}">Pre-print</a>{% endif %}
