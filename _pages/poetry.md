@@ -1,7 +1,7 @@
 ---
 layout: archive
 title: '«О природе». Стихи'
-description: '«О природе» — постоянно обновляемый сборник стихов Ярослава Голубева.'
+description: '«О природе» — постоянно обновляемый сборник стихов.'
 permalink: /poetry/
 language: ru
 author_profile: true

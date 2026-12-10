@@ -293,6 +293,27 @@ defaults:
       layout: talk
       author_profile: true
       share: true
+  # Embedded map files (shown inside their pages): keep out of sitemap.xml
+  - scope:
+      path: "srbija/srbija.html"
+    values:
+      sitemap: false
+  - scope:
+      path: "travels/travels.html"
+    values:
+      sitemap: false
+  - scope:
+      path: "talkmap/map.html"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/war-and-peace/map.html"
+    values:
+      sitemap: false
+  - scope:
+      path: "assets/war-and-peace/map-en.html"
+    values:
+      sitemap: false
 
 # Sass/SCSS
 sass:

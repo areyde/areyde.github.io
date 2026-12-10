@@ -1,7 +1,7 @@
 ---
 layout: archive
 title: "Datasets, benchmarks, & tools"
-description: "Datasets, benchmarks, & tools in software engineering research developed or contributed to by Yaroslav Golubev."
+description: "Datasets, benchmarks, & tools in software engineering research that I contributed to."
 permalink: /datasets_and_tools/
 redirect_from:
   - /tools/

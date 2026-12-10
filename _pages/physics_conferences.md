@@ -1,7 +1,7 @@
 ---
 layout: archive
 title: 'Abstracts on Laser Technologies without publications'
-description: "A list of posters and talks by Yaroslav Golubev that relate to laser physics. These talks did not have full formal proceedings."
+description: "A list of posters and talks that relate to laser physics. These talks did not have full formal proceedings."
 permalink: /physics_conferences/
 author_profile: true
 ---

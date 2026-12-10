@@ -1,7 +1,7 @@
 ---
 layout: archive
 title: '«Дети». Музыкальные эксперименты'
-description: "Альбом музыки, записанной Ярославом Голубевым с друзьями в 2017–2019 годах."
+description: "Фолк-рок альбом, записанный мною с друзьями в 2017–2019 годах."
 language: ru
 permalink: /music/
 og_image: /images/album_cover.jpg
