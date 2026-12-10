@@ -9,6 +9,7 @@ venue: "<b>Information and Software Technology</b>"
 paperurl: 'https://doi.org/10.1016/j.infsof.2023.107169'
 pdf: 'https://arxiv.org/abs/2302.03416'
 level: 'Q1'
+slides: 'https://docs.google.com/presentation/d/12IT5-J4UGJdWywVTVBE2oWBjzKEv6JJP'
 counter_id: 'J3'
 data: 'https://zenodo.org/record/7428835'
 tool: 'https://github.com/JetBrains-Research/anti-copy-paster'
