@@ -380,11 +380,13 @@ a.site-highlight.site-highlight--stat:hover {
   color: var(--site-ink-soft);
 }
 
+/* The venue's name in bold, its level in grey. */
 .archive__item-facts > .archive__item-venue {
-  color: var(--site-ink);
+  color: var(--site-muted);
 }
 
 .archive__item-venue b {
+  color: var(--site-ink);
   font-weight: 700;
 }
 
@@ -413,9 +415,8 @@ a.site-highlight.site-highlight--stat:hover {
 
 /* The publications by year (one section per year). The year stays pinned
    while its entries are in view.
-   Desktop: in a column on the right, ending at the same right edge as the
-   highlights and "Everything", with a thin line running down along the
-   year's entries; the entries keep their left edge. */
+   Desktop: in a column on the left of the entries, with a thin line running
+   down along the year's entries. */
 .publication-year-group {
   position: relative;
 }
@@ -440,7 +441,7 @@ a.site-highlight.site-highlight--stat:hover {
 
 @media (min-width: 925px) {
   .publication-timeline {
-    padding-right: 5.5rem;
+    padding-left: 5.5rem;
   }
 
   .publication-timeline .publication-year {
@@ -452,7 +453,7 @@ a.site-highlight.site-highlight--stat:hover {
   .publication-timeline .publication-year span {
     position: absolute;
     top: 2rem;  /* level with the first title of the year */
-    left: 100%;
+    right: 100%;
     width: 5.5rem;
     padding: 0.2rem 0 0.45rem;
     font-size: 1.15rem;
@@ -466,7 +467,7 @@ a.site-highlight.site-highlight--stat:hover {
     position: absolute;
     top: 2.4rem;
     bottom: 0.4rem;
-    left: calc(100% + 2.75rem);
+    left: -2.75rem;
     border-left: 1px solid var(--site-line);
   }
 }
@@ -491,26 +492,23 @@ a.site-highlight.site-highlight--stat:hover {
   }
 }
 
-/* Every entry of a publication list has the same side borders and padding
-   as a key paper, only invisible: so all entries line up, and a key paper
-   is simply outlined. */
-.publication-timeline .archive__item:not(.archive__item--key) {
-  border: 1px solid transparent;
-  border-left-width: 3px;
-  padding-right: 1em;
-  padding-left: 1em;
-}
-
 /* Key papers in the publication list (key: true in the front matter):
-   the entry becomes a tile like the highlights, with a brown stripe on the
-   left and a "Key paper" label after the title. */
+   no frame, just a band of colour behind the entry and a "Key paper" label
+   after the title. The text stays in line with all other entries; the band
+   reaches a little past it on desktop, and across the whole screen on
+   phones (box-shadow draws it without moving anything). */
 .archive__item--key {
   margin-top: 2em;  /* the gap that the title's own top margin gives other entries */
-  padding: 0.8em 1em 0.85em;
-  border: 1px solid var(--site-line);
-  border-left: 3px solid var(--site-link);
-  border-radius: var(--site-radius);
+  padding: 0.8em 0 0.85em;
   background: var(--site-paper-tint);
+  box-shadow: -1rem 0 0 var(--site-paper-tint), 1rem 0 0 var(--site-paper-tint);
+}
+
+@media (max-width: 924px) {
+  .archive__item--key {
+    box-shadow: 0 0 0 100vmax var(--site-paper-tint);
+    clip-path: inset(0 -100vmax);
+  }
 }
 
 .archive__item--key > .archive__item-title {
