@@ -415,8 +415,8 @@ a.site-highlight.site-highlight--stat:hover {
 
 /* The publications by year (one section per year). The year stays pinned
    while its entries are in view.
-   Desktop: in a column on the left of the entries, with a thin line running
-   down along the year's entries. */
+   Desktop: written sideways (bottom to top) in a narrow column on the left
+   of the entries, on a thin line running down along the year's entries. */
 .publication-year-group {
   position: relative;
 }
@@ -440,8 +440,10 @@ a.site-highlight.site-highlight--stat:hover {
 }
 
 @media (min-width: 925px) {
+  /* The column: the year (1.6rem) plus room for the key papers' band,
+     which reaches 1rem to the left of the text. */
   .publication-timeline {
-    padding-left: 5.5rem;
+    padding-left: 3rem;
   }
 
   .publication-timeline .publication-year {
@@ -453,21 +455,24 @@ a.site-highlight.site-highlight--stat:hover {
   .publication-timeline .publication-year span {
     position: absolute;
     top: 2rem;  /* level with the first title of the year */
-    right: 100%;
-    width: 5.5rem;
-    padding: 0.2rem 0 0.45rem;
+    right: calc(100% + 1.4rem);
+    width: 1.6rem;
+    padding: 0.4rem 0;
     font-size: 1.15rem;
-    text-align: center;
+    line-height: 1.6rem;
+    letter-spacing: 0.04em;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
   }
 
-  /* The line runs down the middle of the column, from the year to the end
-     of its entries; the year, on the page colour, sits on it. */
+  /* The line runs down the middle of the year, from the year to the end of
+     its entries; the year, on the page colour, sits on it. */
   .publication-year-group::after {
     content: "";
     position: absolute;
     top: 2.4rem;
     bottom: 0.4rem;
-    left: -2.75rem;
+    left: -2.2rem;
     border-left: 1px solid var(--site-line);
   }
 }
