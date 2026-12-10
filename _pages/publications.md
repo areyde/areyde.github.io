@@ -33,7 +33,6 @@ author_profile: true
 <p class="publication-note"><i>If you are interested in reusable artifacts from my publications, I have a dedicated list of <a href="https://areyde.com/datasets_and_tools/">datasets, benchmarks, and tools</a>.</i></p>
 
 <nav class="site-chips" aria-label="Fields of study">
-  <span class="site-chips__label">Fields of study:</span>
   <a href="#se">Software Engineering & AI</a>
   <a href="#humanities">Humanities</a>
   <a href="#physics">Laser Technologies</a>
