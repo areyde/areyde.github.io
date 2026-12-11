@@ -1547,16 +1547,6 @@ html[data-theme="dark"] {
   --site-placeholder: #4a4a4e;
 }
 
-/* The poetry pages (the collection and every poem) are set entirely in a
-   serif, all but the site's header, sidebar and footer. Icons keep their
-   own font. */
-.poetry-page,
-.poetry-page *:not(.fa):not([class*="fa-"]),
-.poem-page,
-.poem-page *:not(.fa):not([class*="fa-"]) {
-  font-family: var(--site-serif);
-}
-
 /* The row of years above the list, centred like the years' own lines. */
 .poetry-years-nav {
   justify-content: center;
@@ -1658,10 +1648,8 @@ html[data-theme="dark"] .archive .page__banner-title {
   padding: 0;
   border: 0;
   color: var(--site-ink);
-  font-family: var(--site-serif);
-  font-size: 1.15em;
-  font-style: italic;
-  font-weight: 400;
+  font-size: 1em;
+  font-weight: 700;
   text-align: center;
   text-wrap: balance;
 }
@@ -1755,11 +1743,9 @@ html[data-theme="dark"] .archive .page__banner-title {
   white-space: nowrap;
 }
 
-/* A single poem. The title in the same serif as the poem; room under it. */
+/* A single poem: room under the title. */
 .archive .poem-page__title {
   margin-bottom: 1.4em;
-  font-family: var(--site-serif);
-  font-weight: 400;
 }
 
 /* The poem on the left, as wide as its longest line; the painting on the
@@ -1773,8 +1759,6 @@ html[data-theme="dark"] .archive .page__banner-title {
 .poem {
   flex: 0 1 auto;
   min-width: 0;
-  font-family: var(--site-serif);
-  font-size: 1.02em;
   line-height: 1.6;
 }
 
@@ -1876,10 +1860,6 @@ html[data-theme="dark"] .archive .page__banner-title {
   font-size: 0.75em;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-}
-
-.poem-nav__title {
-  font-family: var(--site-serif);
 }
 
 .poem-nav__link:hover .poem-nav__title {
