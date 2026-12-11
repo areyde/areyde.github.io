@@ -3,15 +3,17 @@ layout: default
 ---
 
 {% comment %}
-  A single poem: the title, the text with the date and the city under it
-  (aligned to the right edge of the text), a painting on the right, and
-  links to the previous and the next poem.
+  A single poem: the title, the dedication if there is one, the text with
+  the date and the city under it (both aligned to the right edge of the
+  text), a painting on the right, and links to the previous and the next
+  poem.
 
   Front matter of a poem:
     layout: poem
     title: '«First line…»'
     date: 2024-08-17
     city: Белград
+    dedication: Дарине      (optional, in the dative: «Посвящается Дарине» above the poem)
     favorite: true          (optional: highlighted in the list on /poetry/)
     painting:               (optional: until it is set, a grey placeholder)
       image: /images/poetry/paintings/rye.jpg
@@ -33,6 +35,7 @@ layout: default
 
     <div class="poem-page__body">
       <div class="poem">
+        {% if page.dedication %}<p class="poem__dedication">Посвящается {{ page.dedication }}</p>{% endif %}
         <div class="poem__text">
 {{ content }}
         </div>

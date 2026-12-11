@@ -3,7 +3,8 @@
   of links to the years above it. Each year
   opens with its line from `poetry_years` in the page's front matter
   (a year without poems keeps its line). Each poem: a round icon cut from
-  its painting (grey until there is one), the title, the date and the city.
+  its painting (grey until there is one), the title, the date, the city
+  and the dedication, if there is one.
   Favourite poems (favorite: true) get a pink band and a label.
 {% endcomment %}
 {% include base_path %}
@@ -22,7 +23,7 @@
       <a class="poem-item__icon" href="{{ base_path }}{{ p.url }}" tabindex="-1" aria-hidden="true">{% if poem_icon %}<img src="{{ base_path }}{{ poem_icon }}" alt="" loading="lazy">{% endif %}</a>
       <div class="poem-item__body">
         <a class="poem-item__title" href="{{ base_path }}{{ p.url }}">{{ p.title }}</a>{% if p.favorite %} <span class="poem-item__favorite">Любимое</span>{% endif %}
-        <span class="poem-item__meta">{{ p.date | date: "%d.%m.%Y" }}{% if p.city %}, {{ p.city }}{% endif %}</span>
+        <span class="poem-item__meta">{{ p.date | date: "%d.%m.%Y" }}{% if p.city %}, {{ p.city }}{% endif %}{% if p.dedication %}, посвящается {{ p.dedication }}{% endif %}</span>
       </div>
     </li>
       {% endif %}

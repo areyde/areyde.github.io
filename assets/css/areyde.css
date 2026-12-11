@@ -1767,6 +1767,15 @@ html[data-theme="dark"] .archive .page__banner-title {
   margin: 0 0 1.2em;
 }
 
+/* The dedication: above the first line, on the right edge of the text,
+   one line apart from it, in the same style as the date. */
+.poem__dedication {
+  margin: 0 0 1.6em;
+  color: var(--site-ink-soft);
+  font-style: italic;
+  text-align: right;
+}
+
 /* The date and the city: under the last line, on the right edge of the
    text, not of the page. */
 .poem__signature {
