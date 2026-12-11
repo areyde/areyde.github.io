@@ -1,0 +1,32 @@
+{% comment %}
+  Under a poem: the previous (older) and the next (newer) poem, by date.
+{% endcomment %}
+{% include base_path %}
+{% assign poem_nav_poems = site.pages | where: "layout", "poem" | sort: "date" %}
+{% assign poem_nav_index = -1 %}
+{% for p in poem_nav_poems %}
+  {% if p.url == page.url %}{% assign poem_nav_index = forloop.index0 %}{% endif %}
+{% endfor %}
+{% if poem_nav_index >= 0 %}
+  {% assign poem_nav_prev_index = poem_nav_index | minus: 1 %}
+  {% assign poem_nav_next_index = poem_nav_index | plus: 1 %}
+  {% assign poem_nav_last = poem_nav_poems.size | minus: 1 %}
+<nav class="poem-nav" aria-label="Другие стихи">
+  {% if poem_nav_index > 0 %}
+    {% assign p = poem_nav_poems[poem_nav_prev_index] %}
+  <a class="poem-nav__link poem-nav__link--prev" href="{{ base_path }}{{ p.url }}">
+    <span class="poem-nav__label">← Предыдущее</span>
+    <span class="poem-nav__title">{{ p.title }}</span>
+  </a>
+  {% else %}
+  <span class="poem-nav__link poem-nav__link--prev"></span>
+  {% endif %}
+  {% if poem_nav_index < poem_nav_last %}
+    {% assign p = poem_nav_poems[poem_nav_next_index] %}
+  <a class="poem-nav__link poem-nav__link--next" href="{{ base_path }}{{ p.url }}">
+    <span class="poem-nav__label">Следующее →</span>
+    <span class="poem-nav__title">{{ p.title }}</span>
+  </a>
+  {% endif %}
+</nav>
+{% endif %}

@@ -1522,3 +1522,350 @@ html[data-theme="dark"] .site-theme.is-open .site-theme__note {
     margin-right: -0.6rem;
   }
 }
+
+/* ==========================================================================
+   Poetry: the collection (/poetry/) and the pages of single poems
+   (_layouts/poem.html, _includes/poetry-list.html, _includes/poem-*.html).
+   ========================================================================== */
+
+:root {
+  --site-serif: Georgia, "Noto Serif", "PT Serif", "Times New Roman", serif;
+
+  /* Favourite poems: the same idea as key papers, but pink. */
+  --site-rose-tint: #fcf1f4;    /* the band behind a favourite poem */
+  --site-rose: #f7dce5;         /* its label */
+  --site-rose-ink: #a3375c;     /* the label's text */
+
+  --site-placeholder: #e6e4e1;  /* a grey stand-in for a painting not chosen yet */
+}
+
+html[data-theme="dark"] {
+  --site-rose-tint: #3a2f33;
+  --site-rose: #4d3540;
+  --site-rose-ink: #f1a7c0;
+
+  --site-placeholder: #4a4a4e;
+}
+
+/* Emphasis inside italics turns upright, as in print. */
+.archive i em,
+.archive em i {
+  font-style: normal;
+}
+
+/* A page title written over a strip of a painting (title_banner in the
+   front matter). The strip keeps its height and shows the middle of the
+   picture on narrow screens; the title stays centred. */
+.page__banner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: clamp(120px, 21vw, 220px);
+  margin: 0 0 1.6rem;
+  overflow: hidden;
+  border-radius: var(--site-radius);
+  background: #c8a850;  /* the colour of the rye, while the picture loads */
+}
+
+.page__banner-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* A soft shade in the middle, so the white letters read on the bright rye. */
+.page__banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 60% 75% at 50% 50%, rgba(40, 28, 10, 0.38), rgba(40, 28, 10, 0) 75%);
+  pointer-events: none;
+}
+
+.archive .page__banner-title,
+html[data-theme="dark"] .archive .page__banner-title {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  padding: 0 1rem;
+  color: #fff;
+  font-family: var(--site-serif);
+  font-size: clamp(2.1rem, 5.2vw, 3.4rem);
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  line-height: 1.1;
+  text-align: center;
+  text-shadow: 0 1px 2px rgba(30, 20, 5, 0.55), 0 0 18px rgba(30, 20, 5, 0.45);
+}
+
+.page__banner-credit {
+  position: absolute;
+  right: 0.6rem;
+  bottom: 0.35rem;
+  z-index: 1;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.62rem;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+}
+
+/* The epigraphs: a column on the right, about half the page wide (most of
+   it on phones), the lines balanced so they are of similar length. */
+.poetry-epigraphs {
+  max-width: min(27em, 88%);
+  margin: 0 0 1.4em auto;
+  text-align: right;
+}
+
+.epigraph {
+  margin: 0 0 0.9em;
+  text-wrap: balance;
+}
+
+.epigraph__source {
+  display: block;
+  margin-top: 0.2em;
+  color: var(--site-muted);
+  font-size: 0.9em;
+  font-style: italic;
+}
+
+/* A year in the list: its line, then its poems. */
+.poetry-year {
+  margin-top: 2.2em;
+}
+
+.archive .poetry-year__title {
+  margin: 0 0 0.6em;
+  padding: 0;
+  border: 0;
+  color: var(--site-ink);
+  font-family: var(--site-serif);
+  font-size: 1.15em;
+  font-style: italic;
+  font-weight: 400;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.poem-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* One poem: a round icon, the title, and the date and the city under it. */
+.poem-item {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin: 0;
+  padding: 0.45rem 0;
+}
+
+.poem-item__icon {
+  flex: 0 0 auto;
+  width: 52px;
+  height: 52px;
+  overflow: hidden;
+  border-radius: 50%;
+  background: var(--site-placeholder);
+}
+
+.poem-item__icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.poem-item__body {
+  min-width: 0;
+  line-height: 1.35;
+}
+
+.poem-item__title {
+  font-weight: 700;
+}
+
+.poem-item__meta {
+  display: block;
+  margin-top: 0.15em;
+  color: var(--site-muted);
+  font-size: 0.8em;
+}
+
+/* A favourite poem: a pink band behind it (reaching a little past the text
+   on desktop, across the screen on phones) and a pink "Любимое" label. */
+.poem-item--favorite {
+  margin: 0.35rem 0;
+  background: var(--site-rose-tint);
+  box-shadow: -1rem 0 0 var(--site-rose-tint), 1rem 0 0 var(--site-rose-tint);
+}
+
+@media (max-width: 600px) {
+  .poem-item {
+    gap: 0.75rem;
+  }
+
+  .poem-item__icon {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+@media (max-width: 924px) {
+  .poem-item--favorite {
+    box-shadow: 0 0 0 100vmax var(--site-rose-tint);
+    clip-path: inset(0 -100vmax);
+  }
+}
+
+.poem-item__favorite {
+  display: inline-block;
+  margin-left: 0.3rem;
+  padding: 0.12rem 0.5rem;
+  border-radius: 0.3rem;
+  background: var(--site-rose);
+  color: var(--site-rose-ink);
+  font-size: 0.62em;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  vertical-align: 0.2em;
+  white-space: nowrap;
+}
+
+/* A single poem. The title in the same serif as the poem; room under it. */
+.archive .poem-page__title {
+  margin-bottom: 1.4em;
+  font-family: var(--site-serif);
+  font-weight: 400;
+}
+
+/* The poem on the left, as wide as its longest line; the painting on the
+   right. On phones the painting goes under the poem. */
+.poem-page__body {
+  display: flex;
+  align-items: flex-start;
+  gap: 3rem;
+}
+
+.poem {
+  flex: 0 1 auto;
+  min-width: 0;
+  font-family: var(--site-serif);
+  font-size: 1.02em;
+  line-height: 1.6;
+}
+
+.poem__text p {
+  margin: 0 0 1.2em;
+}
+
+/* The date and the city: under the last line, on the right edge of the
+   text, not of the page. */
+.poem__signature {
+  margin: 1.6em 0 0;
+  color: var(--site-ink-soft);
+  font-style: italic;
+  text-align: right;
+}
+
+/* The painting: in the middle of the space the poem leaves free; it stays
+   in view while a long poem scrolls. (display: block: the theme makes every
+   figure a flex row.) */
+.poem-painting {
+  position: sticky;
+  top: calc(var(--site-header-height, 4.5rem) + 1.5rem);
+  display: block;
+  flex: 0 0 clamp(200px, 34%, 330px);
+  margin: 0.3rem auto 0;
+}
+
+/* The frame: a thin wood-brown edge and a pale mount, like in a gallery. */
+.poem-painting__frame {
+  padding: 10px;
+  border: 3px solid var(--site-accent);
+  background: var(--site-paper-tint);
+  box-shadow: 0 2px 8px var(--site-shadow);
+}
+
+.poem-painting__frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border-radius: 0;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12);
+}
+
+.poem-painting__placeholder {
+  aspect-ratio: 4 / 5;
+  background: var(--site-placeholder);
+}
+
+.poem-painting figcaption {
+  margin-top: 0.55rem;
+  color: var(--site-muted);
+  font-size: 0.78rem;
+  line-height: 1.4;
+  text-align: center;
+}
+
+@media (max-width: 767px) {
+  .poem-page__body {
+    flex-direction: column;
+    gap: 1.8rem;
+  }
+
+  .poem {
+    align-self: flex-start;  /* as wide as its lines, so the date stays under them */
+    max-width: 100%;
+  }
+
+  .poem-painting {
+    position: static;
+    width: min(260px, 75%);
+    flex-basis: auto;
+    margin: 0 auto;
+  }
+}
+
+/* Under a poem: the previous and the next one. */
+.poem-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin: 3em 0 1em;
+}
+
+.poem-nav__link {
+  display: flex;
+  flex-direction: column;
+  max-width: 48%;
+  text-decoration: none;
+}
+
+.poem-nav__link--next {
+  margin-left: auto;
+  text-align: right;
+}
+
+.poem-nav__label {
+  color: var(--site-muted);
+  font-size: 0.75em;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.poem-nav__title {
+  font-family: var(--site-serif);
+}
+
+.poem-nav__link:hover .poem-nav__title {
+  text-decoration: underline;
+}

@@ -16,9 +16,20 @@ layout: default
   {% include sidebar.html %}
 
   <div class="archive">
-    {% unless page.header.overlay_color or page.header.overlay_image %}
-      <h1 class="page__title">{% if page.title_en %}<span data-lang-copy="ru">{{ page.title }}</span><span data-lang-copy="en" lang="en" hidden>{{ page.title_en }}</span>{% else %}{{ page.title }}{% endif %}</h1>
-    {% endunless %}
+    {% if page.title_banner %}
+      {% comment %} The title written over a strip of a painting (see title_banner in the page's front matter). {% endcomment %}
+      {% include base_path %}
+      {% assign banner = page.title_banner %}
+      <div class="page__banner">
+        <img class="page__banner-image" src="{{ base_path }}{{ banner.image }}"{% if banner.image_small %} srcset="{{ base_path }}{{ banner.image_small }} 1000w, {{ base_path }}{{ banner.image }} 2000w" sizes="(min-width: 1024px) 1000px, 100vw"{% endif %}{% if banner.position %} style="object-position: {{ banner.position }}"{% endif %} alt="">
+        <h1 class="page__title page__banner-title">{{ banner.text | default: page.title }}</h1>
+        {% if banner.credit %}<span class="page__banner-credit">{{ banner.credit }}</span>{% endif %}
+      </div>
+    {% else %}
+      {% unless page.header.overlay_color or page.header.overlay_image %}
+        <h1 class="page__title">{% if page.title_en %}<span data-lang-copy="ru">{{ page.title }}</span><span data-lang-copy="en" lang="en" hidden>{{ page.title_en }}</span>{% else %}{{ page.title }}{% endif %}</h1>
+      {% endunless %}
+    {% endif %}
     {{ content }}
   </div>
 </div>

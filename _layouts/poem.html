@@ -1,0 +1,50 @@
+---
+layout: default
+---
+
+{% comment %}
+  A single poem: the title, the text with the date and the city under it
+  (aligned to the right edge of the text), a painting on the right, and
+  links to the previous and the next poem.
+
+  Front matter of a poem:
+    layout: poem
+    title: '«First line…»'
+    date: 2024-08-17
+    city: Белград
+    favorite: true          (optional: highlighted in the list on /poetry/)
+    painting:               (optional: until it is set, a grey placeholder)
+      image: /images/poetry/paintings/rye.jpg
+      icon: /images/poetry/icons/rye.jpg    (the round icon in the list)
+      author: Иван Шишкин
+      title: Рожь          (optional)
+      year: 1878
+{% endcomment %}
+
+{% include base_path %}
+
+{% assign ru_months = "января,февраля,марта,апреля,мая,июня,июля,августа,сентября,октября,ноября,декабря" | split: "," %}
+
+<div id="main" role="main">
+  {% include sidebar.html %}
+
+  <article class="archive poem-page">
+    <h1 class="page__title poem-page__title">{{ page.title }}</h1>
+
+    <div class="poem-page__body">
+      <div class="poem">
+        <div class="poem__text">
+{{ content }}
+        </div>
+        {% if page.date %}
+          {% assign month_index = page.date | date: "%-m" | minus: 1 %}
+          <p class="poem__signature">{{ page.date | date: "%-d" }} {{ ru_months[month_index] }} {{ page.date | date: "%Y" }} года{% if page.city %},<br>{{ page.city }}{% endif %}</p>
+        {% endif %}
+      </div>
+
+      {% include poem-painting.html painting=page.painting %}
+    </div>
+
+    {% include poem-nav.html %}
+  </article>
+</div>
