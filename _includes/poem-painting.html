@@ -1,13 +1,23 @@
 {% comment %}
   The painting next to a poem, in a frame, with its title, the artist and
-  the year under it. Without a painting: a grey placeholder of the same size.
+  the year under it. Without a painting: a grey placeholder.
+
+  The frame takes all the room the poem leaves free, up to a height that
+  fits the screen: --painting-ratio (width / height, from the painting's
+  width and height in the front matter) lets the CSS work out which of
+  the two limits it reaches first.
 {% endcomment %}
 {% include base_path %}
 {% assign painting = include.painting %}
-<figure class="poem-painting{% unless painting.image %} poem-painting--empty{% endunless %}">
+{% if painting.image and painting.width and painting.height %}
+  {% assign painting_ratio = painting.width | times: 1.0 | divided_by: painting.height | round: 4 %}
+{% else %}
+  {% assign painting_ratio = 0.8 %}
+{% endif %}
+<figure class="poem-painting{% unless painting.image %} poem-painting--empty{% endunless %}" style="--painting-ratio: {{ painting_ratio }}">
   <div class="poem-painting__frame">
     {% if painting.image %}
-    <img src="{{ base_path }}{{ painting.image }}" alt="{{ painting.author }}{% if painting.title %}. {{ painting.title }}{% endif %}{% if painting.year %}, {{ painting.year }}{% endif %}">
+    <img src="{{ base_path }}{{ painting.image }}"{% if painting.width %} width="{{ painting.width }}" height="{{ painting.height }}"{% endif %} alt="{% if painting.title %}{{ painting.title }}, {% endif %}{{ painting.author }}{% if painting.year %}, {{ painting.year }}{% endif %}">
     {% else %}
     <div class="poem-painting__placeholder" aria-hidden="true"></div>
     {% endif %}

@@ -1748,12 +1748,13 @@ html[data-theme="dark"] .archive .page__banner-title {
   margin-bottom: 1.4em;
 }
 
-/* The poem on the left, as wide as its longest line; the painting on the
-   right. On phones the painting goes under the poem. */
+/* The poem on the left, as wide as its longest line; the painting takes
+   everything to its right, up to the edge of the page. On phones the
+   painting goes under the poem, across the screen. */
 .poem-page__body {
   display: flex;
   align-items: flex-start;
-  gap: 3rem;
+  gap: 3.5rem;
 }
 
 .poem {
@@ -1775,19 +1776,29 @@ html[data-theme="dark"] .archive .page__banner-title {
   text-align: right;
 }
 
-/* The painting: in the middle of the space the poem leaves free; it stays
-   in view while a long poem scrolls. (display: block: the theme makes every
-   figure a flex row.) */
+/* The painting. Its frame is as wide as the free space allows, but never
+   taller than the screen (minus the header and the caption): a wide
+   painting fills the width, a tall one stops at the height and stands in
+   the middle of the space. It stays in view while a long poem scrolls.
+   (display: flex: the theme makes every figure a flex row; here it is a
+   column.) */
 .poem-painting {
+  --painting-frame: 26px;  /* the mount and the edge, both sides together */
+  --painting-max-height: calc(100vh - var(--site-header-height, 4.5rem) - 12rem);
   position: sticky;
   top: calc(var(--site-header-height, 4.5rem) + 1.5rem);
-  display: block;
-  flex: 0 0 clamp(200px, 34%, 330px);
-  margin: 0.3rem auto 0;
+  display: flex;
+  flex: 1 1 16rem;
+  flex-direction: column;
+  align-items: center;
+  min-width: 14rem;
+  margin: 0.3rem 0 0;
 }
 
 /* The frame: a thin wood-brown edge and a pale mount, like in a gallery. */
 .poem-painting__frame {
+  box-sizing: border-box;
+  width: min(100%, calc(var(--painting-max-height) * var(--painting-ratio) + var(--painting-frame)));
   padding: 10px;
   border: 3px solid var(--site-accent);
   background: var(--site-paper-tint);
@@ -1828,10 +1839,11 @@ html[data-theme="dark"] .archive .page__banner-title {
   }
 
   .poem-painting {
+    --painting-max-height: 85vh;
     position: static;
-    width: min(260px, 75%);
+    width: 100%;
+    min-width: 0;
     flex-basis: auto;
-    margin: 0 auto;
   }
 }
 
