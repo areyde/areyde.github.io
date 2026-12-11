@@ -3,6 +3,7 @@ layout: archive
 title: '«О природе»'
 description: '«О природе» — постоянно обновляемый сборник стихов.'
 permalink: /poetry/
+archive_class: poetry-page
 language: ru
 author_profile: true
 og_image: /images/poetry/rye-og.jpg
@@ -10,17 +11,16 @@ title_banner:
   text: О природе
   image: /images/poetry/rye-banner.jpg
   image_small: /images/poetry/rye-banner-1000.jpg
-  position: 45% 55%
-  credit: Иван Шишкин. Рожь, 1878
+  position: 45% 50%
 poetry_years:
   - year: 2026
     note: "2026 год…"
   - year: 2025
-    note: "2025 год был годом красоты и телесности."
+    note: "2025 был годом красоты и телесности."
   - year: 2024
-    note: "2024 год был годом растерянности и пророчества."
+    note: "2024 был годом растерянности и пророчества."
   - year: 2023
-    note: "2023 год был годом возрождения и жизни."
+    note: "2023 был годом возрождения и жизни."
   - year: 2022
     note: "2022 был годом боли и перемен."
   - year: 2021

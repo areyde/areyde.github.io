@@ -1,5 +1,6 @@
 {% comment %}
-  The list of poems on /poetry/, newest first, grouped by year. Each year
+  The list of poems on /poetry/, newest first, grouped by year, with a row
+  of links to the years above it. Each year
   opens with its line from `poetry_years` in the page's front matter
   (a year without poems keeps its line). Each poem: a round icon cut from
   its painting (grey until there is one), the title, the date and the city.
@@ -7,6 +8,9 @@
 {% endcomment %}
 {% include base_path %}
 {% assign poetry_list_poems = site.pages | where: "layout", "poem" | sort: "date" | reverse %}
+<nav class="site-chips poetry-years-nav" aria-label="Годы">
+  {% for year in include.years %}<a href="#year-{{ year.year }}">{{ year.year }}</a>{% endfor %}
+</nav>
 {% for year in include.years %}
   {% assign poetry_list_year = year.year | append: "" %}
   {% capture poetry_list_items %}
@@ -18,7 +22,7 @@
       <a class="poem-item__icon" href="{{ base_path }}{{ p.url }}" tabindex="-1" aria-hidden="true">{% if poem_icon %}<img src="{{ base_path }}{{ poem_icon }}" alt="" loading="lazy">{% endif %}</a>
       <div class="poem-item__body">
         <a class="poem-item__title" href="{{ base_path }}{{ p.url }}">{{ p.title }}</a>{% if p.favorite %} <span class="poem-item__favorite">Любимое</span>{% endif %}
-        <span class="poem-item__meta">{{ p.date | date: "%d.%m.%Y" }}{% if p.city %} · {{ p.city }}{% endif %}</span>
+        <span class="poem-item__meta">{{ p.date | date: "%d.%m.%Y" }}{% if p.city %}, {{ p.city }}{% endif %}</span>
       </div>
     </li>
       {% endif %}

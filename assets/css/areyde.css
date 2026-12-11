@@ -1547,6 +1547,22 @@ html[data-theme="dark"] {
   --site-placeholder: #4a4a4e;
 }
 
+/* The poetry pages (the collection and every poem) are set entirely in a
+   serif, all but the site's header, sidebar and footer. Icons keep their
+   own font. */
+.poetry-page,
+.poetry-page *:not(.fa):not([class*="fa-"]),
+.poem-page,
+.poem-page *:not(.fa):not([class*="fa-"]) {
+  font-family: var(--site-serif);
+}
+
+/* The row of years above the list, centred like the years' own lines. */
+.poetry-years-nav {
+  justify-content: center;
+  margin: 1.8em 0 0;
+}
+
 /* Emphasis inside italics turns upright, as in print. */
 .archive i em,
 .archive em i {

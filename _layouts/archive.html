@@ -15,7 +15,7 @@ layout: default
 <div id="main" role="main">
   {% include sidebar.html %}
 
-  <div class="archive">
+  <div class="archive{% if page.archive_class %} {{ page.archive_class }}{% endif %}">
     {% if page.title_banner %}
       {% comment %} The title written over a strip of a painting (see title_banner in the page's front matter). {% endcomment %}
       {% include base_path %}
