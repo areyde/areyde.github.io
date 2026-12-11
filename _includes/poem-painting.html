@@ -1,6 +1,6 @@
 {% comment %}
-  The painting next to a poem, in a frame, with the artist and the year
-  under it. Without a painting: a grey placeholder of the same size.
+  The painting next to a poem, in a frame, with its title, the artist and
+  the year under it. Without a painting: a grey placeholder of the same size.
 {% endcomment %}
 {% include base_path %}
 {% assign painting = include.painting %}
@@ -13,6 +13,6 @@
     {% endif %}
   </div>
   {% if painting.author %}
-  <figcaption>{{ painting.author }}{% if painting.title %}. <i>{{ painting.title }}</i>{% endif %}{% if painting.year %}, {{ painting.year }}{% endif %}</figcaption>
+  <figcaption>{% if painting.title %}«{{ painting.title }}»<br>{% endif %}{{ painting.author }}{% if painting.year %}, {{ painting.year }}{% endif %}</figcaption>
   {% endif %}
 </figure>
