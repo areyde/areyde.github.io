@@ -1778,9 +1778,11 @@ html[data-theme="dark"] .archive .page__banner-title {
 
 /* The painting. It takes the free space to the right of the poem, but it
    is never taller than the poem with its date (so the page is exactly as
-   long as without it), nor than the screen. Within these limits a wide
-   painting fills the width; a tall one stops at the height and stands in
-   the middle of the space.
+   long as without it), nor than the first screen of the page, with the
+   same room below it as there is above the poem. Within these limits a
+   wide painting fills the width; a tall one stops at the height and stands
+   in the middle of the space. It stays at the top, it does not scroll
+   along with a long poem.
 
    How: the figure is stretched to the poem's height and, being a size
    container, does not make the row any taller itself; cqw and cqh are its
@@ -1791,7 +1793,7 @@ html[data-theme="dark"] .archive .page__banner-title {
 .poem-painting {
   --painting-frame: 26px;      /* the mount and the edge, both sides together */
   --painting-caption: 3.4rem;  /* room for the two lines under the frame */
-  --painting-screen: calc(100vh - var(--site-header-height, 4.5rem) - 6rem);
+  --painting-screen: calc(100vh - var(--site-header-height, 4.5rem) - 7.5rem);
   display: block;
   flex: 1 1 16rem;
   align-self: stretch;
@@ -1801,8 +1803,6 @@ html[data-theme="dark"] .archive .page__banner-title {
 }
 
 .poem-painting__inner {
-  position: sticky;
-  top: calc(var(--site-header-height, 4.5rem) + 1.5rem);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1862,10 +1862,6 @@ html[data-theme="dark"] .archive .page__banner-title {
     min-width: 0;
     flex-basis: auto;
     container-type: normal;
-  }
-
-  .poem-painting__inner {
-    position: static;
   }
 
   .poem-painting__frame {
