@@ -2,10 +2,10 @@
   The painting next to a poem, in a frame, with its title, the artist and
   the year under it. Without a painting: a grey placeholder.
 
-  The frame takes all the room the poem leaves free, up to a height that
-  fits the screen: --painting-ratio (width / height, from the painting's
-  width and height in the front matter) lets the CSS work out which of
-  the two limits it reaches first.
+  The frame takes all the room the poem leaves free, but is never taller
+  than the poem itself (nor than the screen): --painting-ratio (width /
+  height, from the painting's width and height in the front matter) lets
+  the CSS work out which limit it reaches first.
 {% endcomment %}
 {% include base_path %}
 {% assign painting = include.painting %}
@@ -15,6 +15,7 @@
   {% assign painting_ratio = 0.8 %}
 {% endif %}
 <figure class="poem-painting{% unless painting.image %} poem-painting--empty{% endunless %}" style="--painting-ratio: {{ painting_ratio }}">
+  <div class="poem-painting__inner">
   <div class="poem-painting__frame">
     {% if painting.image %}
     <img src="{{ base_path }}{{ painting.image }}"{% if painting.width %} width="{{ painting.width }}" height="{{ painting.height }}"{% endif %} alt="{% if painting.title %}{{ painting.title }}, {% endif %}{{ painting.author }}{% if painting.year %}, {{ painting.year }}{% endif %}">
@@ -25,4 +26,5 @@
   {% if painting.author %}
   <figcaption>{% if painting.title %}«{{ painting.title }}»<br>{% endif %}{{ painting.author }}{% if painting.year %}, {{ painting.year }}{% endif %}</figcaption>
   {% endif %}
+  </div>
 </figure>
