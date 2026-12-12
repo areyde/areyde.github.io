@@ -1124,8 +1124,39 @@ body:has(> .page__footer) {
 }
 
 #main > .archive:last-child > :nth-last-child(1 of :not(script, style)),
-#main .page__content > :nth-last-child(1 of :not(script, style)) {
+#main .page__content > :nth-last-child(1 of :not(script, style)),
+#main .page__inner-wrap > :nth-last-child(1 of :not(script, style)) {
   margin-bottom: 0;
+}
+
+/* When the page ends with a list, its last item's own margin would show
+   through the list as extra room (e.g. on /everything/). */
+#main > .archive:last-child > :nth-last-child(1 of :not(script, style)) > li:last-child,
+#main .page__content > :nth-last-child(1 of :not(script, style)) > li:last-child {
+  margin-bottom: 0;
+}
+
+/* The same for the last entry of a list of publications or datasets, and
+   for the last row of a list of poems, essays or events (unless it has a
+   band of colour, which needs its padding). */
+#main > .archive:last-child > .list__item:nth-last-child(1 of :not(script, style)) .archive__item > :last-child,
+#main > .archive:last-child > .publication-timeline:nth-last-child(1 of :not(script, style)) > .publication-year-group:last-child .list__item:last-child .archive__item > :last-child {
+  margin-bottom: 0;
+}
+
+#main > .archive:last-child > .poem-list:nth-last-child(1 of :not(script, style)) > .poem-item:last-child:not(.poem-item--favorite, .poem-item--role),
+#main > .archive:last-child > :nth-last-child(1 of :not(script, style)) > .poem-list:last-child > .poem-item:last-child:not(.poem-item--favorite, .poem-item--role) {
+  padding-bottom: 0;
+}
+
+/* On desktop, when the sidebar is longer than the page (a short publication,
+   /notes/), the footer follows the sidebar: the same gap there, without the
+   theme's margin under it. On phones that margin parts the card from the page. */
+@media (min-width: 925px) {
+  #main > .sidebar,
+  #main > .sidebar .author__urls > li:last-child {
+    margin-bottom: 0;
+  }
 }
 
 .page__footer {
@@ -1966,7 +1997,25 @@ html[data-theme="dark"] .archive .page__banner-title {
   text-align: center;
 }
 
-@media (max-width: 767px) {
+/* Tablets: the painting still beside the poem, with a narrower gap and a
+   smaller minimum, so that even the longest line (about 26rem) fits. */
+@media (max-width: 767px) and (min-width: 680px) {
+  .poem-page__body {
+    gap: 2.5rem;
+  }
+
+  .poem {
+    max-width: calc(100% - 11rem - 2.5rem);
+  }
+
+  .poem-painting {
+    flex-basis: 13rem;
+    min-width: 11rem;
+  }
+}
+
+/* Phones: the painting under the poem. */
+@media (max-width: 679px) {
   .poem-page__body {
     flex-direction: column;
     gap: 1.8rem;
