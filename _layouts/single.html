@@ -120,7 +120,12 @@ layout: default
 <!--        {% include page__taxonomy.html %}-->
 <!--      </footer>-->
 
-      {% comment %} Publications, datasets and tools need no sharing buttons and no previous / next. {% endcomment %}
+      {% comment %} Publications, datasets and tools need no sharing buttons and no previous / next,
+         only a link back to the whole list (hidden on phones, where it is in the header). {% endcomment %}
+      {% include section-back.html %}
+      {% if section_back_url != "" %}
+      <nav class="poem-nav poem-nav--solo" aria-label="{{ section_back_all }}"><a class="poem-nav__all" href="{{ base_path }}{{ section_back_url }}">{{ section_back_all }}</a></nav>
+      {% endif %}
       {% unless is_publication or page.collection == 'tools' or page.collection == 'datasets' %}
       {% if page.share %}{% include social-share.html %}{% endif %}
 

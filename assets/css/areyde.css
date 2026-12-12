@@ -897,14 +897,41 @@ html {
   border-bottom: 1px solid var(--site-line);
 }
 
-/* On phones: only the mark and "Everything else". */
+/* On a single poem, essay, publication or dataset: "‹ section" right of
+   the Я, on phones only (on wider screens it is under the text). */
+.site-header__back {
+  display: none;
+}
+
+/* On phones: only the mark, the way back and "Everything else". */
 @media (max-width: 600px) {
   .site-header .site-header__inner {
+    gap: 1rem;  /* a little tighter, so that "‹ «О природе»" fits next to the sad face */
     padding: 0.6em 1em;
   }
 
   .site-header__nav {
     display: none;
+  }
+
+  .site-header .site-header__all {
+    padding: 0.4rem 0.75rem;
+  }
+
+  .site-header .site-header__back {
+    display: block;
+    flex: 0 1 auto;
+    min-width: 0;
+    margin-left: -0.25rem;
+    overflow: hidden;
+    color: var(--site-link);
+    font-size: 0.9rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .site-header .site-header__back:hover {
+    text-decoration: underline;
   }
 }
 
@@ -1916,10 +1943,11 @@ html[data-theme="dark"] .archive .page__banner-title {
   }
 }
 
-/* Under a poem: the previous and the next one. */
+/* Under a poem (and an essay): the previous one, the whole list, the next one. */
 .poem-nav {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: start;
   gap: 1.5rem;
   margin: 3em 0 1em;
 }
@@ -1927,13 +1955,51 @@ html[data-theme="dark"] .archive .page__banner-title {
 .poem-nav__link {
   display: flex;
   flex-direction: column;
-  max-width: 48%;
+  grid-column: 1;
   text-decoration: none;
 }
 
 .poem-nav__link--next {
-  margin-left: auto;
+  grid-column: 3;
   text-align: right;
+}
+
+/* "Все стихи": in the middle, in the same small capitals as the labels. */
+.poem-nav__all {
+  grid-column: 2;
+  color: var(--site-muted);
+  font-size: 0.75em;
+  letter-spacing: 0.04em;
+  line-height: 1.6;
+  text-decoration: none;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.poem-nav__all:hover {
+  color: var(--site-link);
+  text-decoration: underline;
+}
+
+/* Under a publication or a dataset only the middle link. */
+.poem-nav--solo {
+  margin-top: 2.5em;
+}
+
+/* On phones the middle link is in the header instead. */
+@media (max-width: 600px) {
+  .poem-nav {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .poem-nav__link--next {
+    grid-column: 2;
+  }
+
+  .poem-nav__all,
+  .poem-nav--solo {
+    display: none;
+  }
 }
 
 .poem-nav__label {

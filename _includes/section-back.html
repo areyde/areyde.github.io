@@ -1,0 +1,30 @@
+{% comment %}
+  Where "back to all" leads from a single page, for the link right of the Я
+  on phones (masthead.html) and the middle link under a poem, an essay, a
+  publication or a dataset on wider screens (poem-nav.html, single.html).
+  Sets section_back_url, section_back_label (short, for the header) and
+  section_back_all (for the link at the bottom); the url stays empty on
+  every other page.
+{% endcomment %}
+{% assign section_back_url = "" %}
+{% if page.layout == "poem" %}
+  {% assign section_back_url = "/poetry/" %}
+  {% assign section_back_label = "«О природе»" %}
+  {% assign section_back_all = "Все стихи" %}
+{% elsif page.layout == "note" %}
+  {% assign section_back_url = "/notes/" %}
+  {% assign section_back_label = "Записки" %}
+  {% assign section_back_all = "Все эссе" %}
+{% elsif page.collection == "publications" or page.collection == "publicationsphilosophy" or page.collection == "publicationsphysics" %}
+  {% case page.collection %}
+    {% when "publicationsphilosophy" %}{% assign section_back_url = "/publications/#humanities" %}
+    {% when "publicationsphysics" %}{% assign section_back_url = "/publications/#physics" %}
+    {% else %}{% assign section_back_url = "/publications/#se" %}
+  {% endcase %}
+  {% assign section_back_label = "Publications" %}
+  {% assign section_back_all = "All publications" %}
+{% elsif page.collection == "datasets" or page.collection == "tools" %}
+  {% assign section_back_url = "/datasets_and_tools/#" | append: page.collection %}
+  {% if page.collection == "tools" %}{% assign section_back_label = "Tools" %}{% else %}{% assign section_back_label = "Datasets" %}{% endif %}
+  {% assign section_back_all = "All datasets & tools" %}
+{% endif %}

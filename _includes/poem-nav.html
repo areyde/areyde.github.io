@@ -2,6 +2,8 @@
   Under a poem: the previous (older) and the next (newer) poem, by date.
   Also under an essay on /notes/: layout="note" sort="url" label="Другие эссе"
   (an essay has no date of its own, only the one in its address).
+  In the middle, a link back to the whole list (section-back.html); on
+  phones it is hidden, as the same link is in the header there.
 {% endcomment %}
 {% include base_path %}
 {% assign poem_nav_layout = include.layout | default: "poem" %}
@@ -25,12 +27,16 @@
   {% else %}
   <span class="poem-nav__link poem-nav__link--prev"></span>
   {% endif %}
+  {% include section-back.html %}
+  <a class="poem-nav__all" href="{{ base_path }}{{ section_back_url }}">{{ section_back_all }}</a>
   {% if poem_nav_index < poem_nav_last %}
     {% assign p = poem_nav_poems[poem_nav_next_index] %}
   <a class="poem-nav__link poem-nav__link--next" href="{{ base_path }}{{ p.url }}">
     <span class="poem-nav__label">Следующее →</span>
     <span class="poem-nav__title">{{ p.title }}</span>
   </a>
+  {% else %}
+  <span class="poem-nav__link poem-nav__link--next"></span>
   {% endif %}
 </nav>
 {% endif %}

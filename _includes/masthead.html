@@ -3,6 +3,8 @@
 <header class="masthead site-header">
   <div class="masthead__inner-wrap site-header__inner">
     <a class="site-header__home" href="{{ base_path }}/" title="{{ site.title }}" aria-label="{{ site.title }}: home page"><img class="site-mark" src="{{ base_path }}/images/main.png" alt="" width="40" height="40"></a>
+    {% include section-back.html %}
+    {% if section_back_url != "" %}<a class="site-header__back" href="{{ base_path }}{{ section_back_url }}">‹&nbsp;{{ section_back_label }}</a>{% endif %}
     <nav class="site-header__nav" aria-label="Sections">
       <ul>
         {% for link in site.data.navigation.main %}
