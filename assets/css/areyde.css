@@ -29,6 +29,8 @@
   --site-link: #8b4513;         /* links: a saturated wood brown, distinct from the text */
   --site-warning: #8a0000;
   --site-award: #8f6a00;        /* awards and distinctions */
+  --site-star: #d2a24a;         /* the star of a key paper */
+  --site-heart: #d8456f;        /* the heart of a favourite poem */
 
   --site-shadow: rgba(40, 33, 30, 0.18);
   --site-radius: 8px;
@@ -404,13 +406,15 @@ a.site-highlight.site-highlight--stat:hover {
 
 /* A small popup on hover: what the ID's letter means, what the flag means. */
 .archive__item-id[data-tip],
-.archive__item-flag[data-tip] {
+.archive__item-flag[data-tip],
+.title-mark[data-tip] {
   position: relative;
   cursor: help;
 }
 
 .archive__item-id[data-tip]:hover::after,
-.archive__item-flag[data-tip]:hover::after {
+.archive__item-flag[data-tip]:hover::after,
+.title-mark[data-tip]:hover::after {
   content: attr(data-tip);
   position: absolute;
   bottom: calc(100% + 0.35rem);
@@ -429,7 +433,8 @@ a.site-highlight.site-highlight--stat:hover {
   pointer-events: none;
 }
 
-.archive__item-flag[data-tip]:hover::after {
+.archive__item-flag[data-tip]:hover::after,
+.title-mark[data-tip]:hover::after {
   left: 50%;
   transform: translateX(-50%);
 }
@@ -439,13 +444,15 @@ a.site-highlight.site-highlight--stat:hover {
   margin-left: 0;
 }
 
-/* The "Key paper" label among the tags (on a publication's own page). */
-.archive__item-facts > .archive__item-key {
+/* The star of a key paper among the tags (on a publication's own page):
+   just the star, without a chip around it. */
+.archive__item-facts > span.title-mark {
   margin-left: 0;
-  padding: 0.12rem 0.5rem;
+  padding: 0;
   border: 0;
-  background: var(--site-sand-strong);
-  color: var(--site-link);
+  background: none;
+  color: var(--site-star);
+  font-size: 1.35em;
 }
 
 /* A publication's own page: the authors, the tags, the award, then the
@@ -620,8 +627,8 @@ a.site-highlight.site-highlight--stat:hover {
 }
 
 /* Key papers in the publication list (key: true in the front matter):
-   no frame, just a band of colour behind the entry and a "Key paper" label
-   after the title. The text stays in line with all other entries; the band
+   no frame, just a band of colour behind the entry and a star after the
+   title. The text stays in line with all other entries; the band
    reaches a little past it on desktop, and across the whole screen on
    phones (box-shadow draws it without moving anything). */
 .archive__item--key {
@@ -642,20 +649,35 @@ a.site-highlight.site-highlight--stat:hover {
   margin-top: 0;
 }
 
-.archive__item-key {
+/* A mark after a title instead of a text label (title-mark.html): a star
+   for a key paper, a heart for a favourite poem. The word itself is in a
+   popup on hover and read out by screen readers. */
+.title-mark {
   display: inline-block;
-  margin-left: 0.45rem;
-  padding: 0.12rem 0.5rem;
-  border-radius: 0.3rem;
-  background: var(--site-sand-strong);
-  color: var(--site-link);
-  font-size: 0.66em;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  line-height: 1.4;
-  text-transform: uppercase;
-  vertical-align: 0.15em;
-  white-space: nowrap;
+  margin-left: 0.15em;
+  line-height: 1;
+  vertical-align: -0.05em;
+}
+
+.title-mark svg {
+  display: block;
+  width: 0.8em;
+  height: 0.8em;
+  fill: currentColor;
+}
+
+.title-mark--star {
+  color: var(--site-star);
+}
+
+.title-mark--heart {
+  color: var(--site-heart);
+}
+
+/* In the large title of a poem's own page the heart stays small. */
+.poem-page__title .title-mark svg {
+  width: 0.6em;
+  height: 0.6em;
 }
 
 /* A short warning above the content, e.g. about spoilers or explicit lyrics. */
@@ -1207,6 +1229,8 @@ html[data-theme="dark"] {
   --site-link: #e3aa76;
   --site-warning: #f2887d;
   --site-award: #e2bd58;
+  --site-star: #e4c271;
+  --site-heart: #ef87a7;
 
   --site-shadow: rgba(0, 0, 0, 0.45);
 
@@ -1533,16 +1557,12 @@ html[data-theme="dark"] .site-theme.is-open .site-theme__note {
 
   /* Favourite poems: the same idea as key papers, but pink. */
   --site-rose-tint: #fcf1f4;    /* the band behind a favourite poem */
-  --site-rose: #f7dce5;         /* its label */
-  --site-rose-ink: #a3375c;     /* the label's text */
 
   --site-placeholder: #e6e4e1;  /* a grey stand-in for a painting not chosen yet */
 }
 
 html[data-theme="dark"] {
   --site-rose-tint: #3a2f33;
-  --site-rose: #4d3540;
-  --site-rose-ink: #f1a7c0;
 
   --site-placeholder: #4a4a4e;
 }
@@ -1551,6 +1571,19 @@ html[data-theme="dark"] {
 .poetry-years-nav {
   justify-content: center;
   margin: 1.8em 0 0;
+}
+
+/* On phones the years wrap into an even grid of four columns, so every row
+   lines up with the one above it instead of being centred on its own. */
+@media (max-width: 600px) {
+  .poetry-years-nav {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .poetry-years-nav a {
+    text-align: center;
+  }
 }
 
 /* Emphasis inside italics turns upright, as in print. */
@@ -1702,7 +1735,7 @@ html[data-theme="dark"] .archive .page__banner-title {
 }
 
 /* A favourite poem: a pink band behind it (reaching a little past the text
-   on desktop, across the screen on phones) and a pink "Любимое" label. */
+   on desktop, across the screen on phones) and a heart after the title. */
 .poem-item--favorite {
   margin: 0.35rem 0;
   background: var(--site-rose-tint);
@@ -1725,22 +1758,6 @@ html[data-theme="dark"] .archive .page__banner-title {
     box-shadow: 0 0 0 100vmax var(--site-rose-tint);
     clip-path: inset(0 -100vmax);
   }
-}
-
-.poem-item__favorite {
-  display: inline-block;
-  margin-left: 0.3rem;
-  padding: 0.12rem 0.5rem;
-  border-radius: 0.3rem;
-  background: var(--site-rose);
-  color: var(--site-rose-ink);
-  font-size: 0.62em;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  line-height: 1.4;
-  text-transform: uppercase;
-  vertical-align: 0.2em;
-  white-space: nowrap;
 }
 
 /* A single poem: room under the title. */

@@ -42,7 +42,7 @@
         {% else %}
         <span class="archive__item-id"{% if id_tip %} data-tip="{{ id_tip }}"{% endif %}>[{{ post.counter_id }}]</span> <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a>
         {% endif %}
-        {% if post.key %}<span class="archive__item-key">{{ post.key_label | default: "Key paper" }}</span>{% endif %}
+        {% if post.key %}{% assign key_tip = post.key_label | default: "Key paper" %}{% include title-mark.html name="star" label=key_tip %}{% endif %}
       </h3>
       {% else %}
       <h3 class="archive__item-title archive__item-title--entry" itemprop="headline">
@@ -51,7 +51,7 @@
         {% else %}
         <span class="archive__item-id"{% if id_tip %} data-tip="{{ id_tip }}"{% endif %}>[{{ post.counter_id }}]</span> <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a>
         {% endif %}
-        {% if post.key %}<span class="archive__item-key">{{ post.key_label | default: "Key paper" }}</span>{% endif %}
+        {% if post.key %}{% assign key_tip = post.key_label | default: "Key paper" %}{% include title-mark.html name="star" label=key_tip %}{% endif %}
       </h3>
       {% endif %}
     {% else %}

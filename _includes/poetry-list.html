@@ -4,7 +4,7 @@
   opens with its line from `poetry_years` in the page's front matter
   (a year without poems keeps its line). Each poem: a round icon cut from
   its painting (grey until there is one), the title, the date and the city.
-  Favourite poems (favorite: true) get a pink band and a label.
+  Favourite poems (favorite: true) get a pink band and a heart.
 {% endcomment %}
 {% include base_path %}
 {% assign poetry_list_poems = site.pages | where: "layout", "poem" | sort: "date" | reverse %}
@@ -21,7 +21,7 @@
     <li class="poem-item{% if p.favorite %} poem-item--favorite{% endif %}">
       <a class="poem-item__icon" href="{{ base_path }}{{ p.url }}" tabindex="-1" aria-hidden="true">{% if poem_icon %}<img src="{{ base_path }}{{ poem_icon }}" alt="" loading="lazy">{% endif %}</a>
       <div class="poem-item__body">
-        <a class="poem-item__title" href="{{ base_path }}{{ p.url }}">{{ p.title }}</a>{% if p.favorite %} <span class="poem-item__favorite">Любимое</span>{% endif %}
+        <a class="poem-item__title" href="{{ base_path }}{{ p.url }}">{{ p.title }}</a>{% if p.favorite %} {% include title-mark.html name="heart" label="Любимое" %}{% endif %}
         <span class="poem-item__meta">{{ p.date | date: "%d.%m.%Y" }}{% if p.city %}, {{ p.city }}{% endif %}</span>
       </div>
     </li>

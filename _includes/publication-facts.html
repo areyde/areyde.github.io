@@ -3,9 +3,9 @@
   archive-single.html) and at the top of the publication's own page
   (_layouts/single.html), so the two look the same.
   Parameters: item (the publication); date=true for its month and year (on
-  its own page, where there is no year above it); key=true for the "Key
-  paper" label of a key paper (key_label in the front matter overrides the
-  wording); citations=true for the number of citations.
+  its own page, where there is no year above it); key=true for the star of
+  a key paper (key_label in the front matter overrides its popup, "Key
+  paper"); citations=true for the number of citations.
   The venue is the bold part of `venue`, a few journals shortened.
 {% endcomment %}
 {%- assign publication_facts_item = include.item -%}
@@ -25,6 +25,6 @@
   {% if publication_facts_item.status == "accepted" %}<span>Accepted</span>{% endif %}
   {% if publication_facts_item.status == "thesis" and publication_facts_item.advisor %}<span>Adv.: {{ publication_facts_item.advisor }}</span>{% endif %}
   {% if publication_facts_item.language == "Russian" %}<span class="archive__item-flag" data-tip="In Russian"><svg viewBox="0 0 9 6" role="img" aria-label="In Russian"><rect width="9" height="2" fill="#eeeeee"/><rect y="2" width="9" height="2" fill="#018de9"/><rect y="4" width="9" height="2" fill="#db0d20"/></svg></span>{% elsif publication_facts_item.language %}<span>In {{ publication_facts_item.language }}</span>{% endif %}
-  {% if include.key and publication_facts_item.key %}<span class="archive__item-key">{{ publication_facts_item.key_label | default: "Key paper" }}</span>{% endif %}
+  {% if include.key and publication_facts_item.key %}{% assign key_tip = publication_facts_item.key_label | default: "Key paper" %}{% include title-mark.html name="star" label=key_tip %}{% endif %}
   {% if include.citations %}{% include publication-citations.html publication=publication_facts_item view="count" %}{% endif %}
 </div>

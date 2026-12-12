@@ -14,7 +14,7 @@ layout: default
     date: 2024-08-17
     city: Белград
     dedication: Дарине      (optional, in the dative: «Посвящается Дарине» above the poem)
-    favorite: true          (optional: highlighted in the list on /poetry/)
+    favorite: true          (optional: a heart after the title, here and in the list on /poetry/)
     painting:               (optional: until it is set, a grey placeholder)
       image: /images/poetry/paintings/rye.jpg
       icon: /images/poetry/icons/rye.jpg    (the round icon in the list)
@@ -31,7 +31,7 @@ layout: default
   {% include sidebar.html %}
 
   <article class="archive poem-page">
-    <h1 class="page__title poem-page__title">{{ page.title }}</h1>
+    <h1 class="page__title poem-page__title">{{ page.title }}{% if page.favorite %} {% include title-mark.html name="heart" label="Любимое" %}{% endif %}</h1>
 
     <div class="poem-page__body">
       <div class="poem">
