@@ -918,6 +918,11 @@ html {
     padding: 0.4rem 0.75rem;
   }
 
+  /* "Everything" as far from the theme switch as from the right edge. */
+  .site-header .site-theme {
+    margin-right: 0;
+  }
+
   .site-header .site-header__back {
     display: block;
     flex: 0 1 auto;
@@ -968,6 +973,11 @@ html {
    ========================================================================== */
 
 @media (max-width: 924px) {
+  /* The card starts as far below the header as the icons are below the photo. */
+  #main:has(> .sidebar) {
+    margin-top: 0.7rem;
+  }
+
   .sidebar [itemtype$="Person"] {
     display: flex;
     flex-wrap: wrap;
