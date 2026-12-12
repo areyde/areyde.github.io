@@ -1,0 +1,13 @@
+{%- comment -%}
+  A title with a mark after it (title-mark.html). The last word and the mark
+  are kept together, so on a narrow screen the mark never ends up alone on a
+  line of its own. text: the title; name and label: as in title-mark.html.
+  A title with markup in it is left whole, with the mark simply after it.
+{%- endcomment -%}
+{%- if include.text contains "<" -%}
+{{ include.text }}{% include title-mark.html name=include.name label=include.label %}
+{%- else -%}
+{%- assign title_mark_words = include.text | split: " " -%}
+{%- for title_mark_word in title_mark_words -%}{%- unless forloop.last -%}{{ title_mark_word }} {% endunless -%}{%- endfor -%}
+<span class="title-mark-glue">{{ title_mark_words | last }}{% include title-mark.html name=include.name label=include.label %}</span>
+{%- endif -%}
