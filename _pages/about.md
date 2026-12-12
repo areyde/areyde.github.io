@@ -28,7 +28,7 @@ While studying there, I was lucky to join JetBrains and fell in love with data s
 
 In 2025, I obtained a Bachelor's degree with honors in <b>Philosophy</b> from [Herzen University](https://en.hspu.org/), with a major in philosophical anthropology.
 I personally focused on religious teachings, Eastern, and especially Chinese philosophy. 
-During this time, I studied the Chinese language and [served as an administrator](https://areyde.com/eastern_studies_and_esotericism/)  in research centers dedicated to Eastern culture and mysticism.
+During this time, I studied the Chinese language and [served as an administrator](https://areyde.com/esotericism_and_eastern_studies/)  in research centers dedicated to Eastern culture and mysticism.
 In 2022, I moved to the lovely Belgrade, Serbia, and thus finished my education remotely.
 
 Since 2025, I am getting a remote Master's degree in <b>Religious Studies</b> from the [Russian Christian Academy for Humanities](https://rhga.ru/?siteLang=en), with a major
