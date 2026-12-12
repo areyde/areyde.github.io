@@ -31,6 +31,7 @@
   --site-award: #8f6a00;        /* awards and distinctions */
   --site-star: #d2a24a;         /* the star of a key paper */
   --site-heart: #d8456f;        /* the heart of a favourite poem */
+  --site-role: #3b74c2;         /* my role at an event (/esotericism_and_eastern_studies/) */
 
   --site-shadow: rgba(40, 33, 30, 0.18);
   --site-radius: 8px;
@@ -680,6 +681,10 @@ a.site-highlight.site-highlight--stat:hover {
   color: var(--site-heart);
 }
 
+.title-mark--person {
+  color: var(--site-role);
+}
+
 
 /* A short warning above the content, e.g. about spoilers or explicit lyrics. */
 .site-warning {
@@ -1269,6 +1274,7 @@ html[data-theme="dark"] {
   --site-award: #e2bd58;
   --site-star: #e4c271;
   --site-heart: #ef87a7;
+  --site-role: #8db6ee;
 
   --site-shadow: rgba(0, 0, 0, 0.45);
 
@@ -1595,12 +1601,14 @@ html[data-theme="dark"] .site-theme.is-open .site-theme__note {
 
   /* Favourite poems: the same idea as key papers, but pink. */
   --site-rose-tint: #fcf1f4;    /* the band behind a favourite poem */
+  --site-blue-tint: #edf3fb;    /* the band behind an event where I had a role */
 
   --site-placeholder: #e6e4e1;  /* a grey stand-in for a painting not chosen yet */
 }
 
 html[data-theme="dark"] {
   --site-rose-tint: #4b3440;
+  --site-blue-tint: #2c3a4f;
 
   --site-placeholder: #4a4a4e;
 }
@@ -2177,4 +2185,34 @@ html[data-theme="dark"] .archive .page__banner-title {
     width: 46px;
     height: 46px;
   }
+}
+
+
+/* ==========================================================================
+   Esotericism and Eastern studies (_pages/esotericism_and_eastern_studies.html):
+   the rows of the poems, with the emblems of АИЭМ and «Ориентир»; an event
+   where I had a role gets a blue band, as a favourite poem gets a pink one.
+   ========================================================================== */
+
+.event-list {
+  margin-top: 1.8em;
+}
+
+.poem-item--role {
+  margin: 0.35rem 0;
+  background: var(--site-blue-tint);
+  box-shadow: -1rem 0 0 var(--site-blue-tint), 1rem 0 0 var(--site-blue-tint);
+}
+
+@media (max-width: 924px) {
+  .poem-item--role {
+    box-shadow: 0 0 0 100vmax var(--site-blue-tint);
+    clip-path: inset(0 -100vmax);
+  }
+}
+
+/* The emblems are black on white: a little lighter in the dark. */
+html[data-theme="dark"] .event-list .poem-item__icon img,
+html[data-theme="dark"] .poetry-year .poem-item__icon img[src*="/esotericism/"] {
+  filter: brightness(0.88);
 }
