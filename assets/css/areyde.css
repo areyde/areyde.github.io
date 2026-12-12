@@ -654,9 +654,14 @@ a.site-highlight.site-highlight--stat:hover {
    popup on hover and read out by screen readers. */
 .title-mark {
   display: inline-block;
-  margin-left: 0.1em;
+  margin-left: 0.3em;
   line-height: 1;
   vertical-align: -0.13em;
+}
+
+/* The last word of a title and its mark, kept on one line. */
+.title-mark-glue {
+  white-space: nowrap;
 }
 
 /* As tall as the letters of the text around it. */
@@ -1558,7 +1563,7 @@ html[data-theme="dark"] .site-theme.is-open .site-theme__note {
 }
 
 html[data-theme="dark"] {
-  --site-rose-tint: #3a2f33;
+  --site-rose-tint: #4b3440;
 
   --site-placeholder: #4a4a4e;
 }

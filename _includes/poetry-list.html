@@ -21,7 +21,7 @@
     <li class="poem-item{% if p.favorite %} poem-item--favorite{% endif %}">
       <a class="poem-item__icon" href="{{ base_path }}{{ p.url }}" tabindex="-1" aria-hidden="true">{% if poem_icon %}<img src="{{ base_path }}{{ poem_icon }}" alt="" loading="lazy">{% endif %}</a>
       <div class="poem-item__body">
-        <a class="poem-item__title" href="{{ base_path }}{{ p.url }}">{{ p.title }}</a>{% if p.favorite %} {% include title-mark.html name="heart" label="Любимое" %}{% endif %}
+        <a class="poem-item__title" href="{{ base_path }}{{ p.url }}">{% if p.favorite %}{% include title-with-mark.html text=p.title name="heart" label="Любимое" %}{% else %}{{ p.title }}{% endif %}</a>
         <span class="poem-item__meta">{{ p.date | date: "%d.%m.%Y" }}{% if p.city %}, {{ p.city }}{% endif %}</span>
       </div>
     </li>
