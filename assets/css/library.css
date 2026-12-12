@@ -49,7 +49,7 @@
   margin-top: 2.65rem;
 }
 
-.library__subject--history { --library-accent: #7a4636; --library-mat: #f4eae3; }
+.library__subject--history { --library-accent: #9a3a2e; --library-mat: #f8e9e5; }  /* brick red, apart from the brown of philosophy */
 .library__subject--linguistics { --library-accent: #355f55; --library-mat: #eaf0e8; }
 .library__subject--religious-studies { --library-accent: #69516d; --library-mat: #f0eaf0; }
 .library__subject--esotericism { --library-accent: #414e70; --library-mat: #e9edf4; }
@@ -178,7 +178,7 @@
 /* Dark theme: light accents on dark mats. The cloth covers keep their
    original deep colours, as real books would. */
 html[data-theme="dark"] .library { --library-cloth: #6b4833; --library-accent: #d3ae8f; --library-mat: #36302b; }
-html[data-theme="dark"] .library__subject--history { --library-cloth: #7a4636; --library-accent: #dfa591; --library-mat: #3a2e2a; }
+html[data-theme="dark"] .library__subject--history { --library-cloth: #9a3a2e; --library-accent: #ec9a8c; --library-mat: #3d2826; }
 html[data-theme="dark"] .library__subject--linguistics { --library-cloth: #355f55; --library-accent: #93c4b5; --library-mat: #29332f; }
 html[data-theme="dark"] .library__subject--religious-studies { --library-cloth: #69516d; --library-accent: #c8abcd; --library-mat: #332c35; }
 html[data-theme="dark"] .library__subject--esotericism { --library-cloth: #414e70; --library-accent: #a9b5da; --library-mat: #2b2f3a; }
