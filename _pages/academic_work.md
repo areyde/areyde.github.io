@@ -83,7 +83,7 @@ author_profile: true
 
 <h3>Help with PhD Theses</h3>
 
-<p class="site-muted">I never earned a PhD because I never really specialized, instead trying out as many different things as possible. Since 2022, I mostly helped others with their research, and as part of that, helped two amazing people with their PhDs. By "helped", I mean writing up and publishing the papers that ended up comprising their theses; the research was entirely theirs. These theses therefore constitute two multi-year threads of research that are dear to my heart, and that are now officially over.</p>
+<p class="site-muted">I never earned a PhD because I never really specialized, instead trying out as many different things as possible. Instead, I was lucky to contribute to two PhDs of my good friends, following their lead and assisting with methodology and write-up. These theses constitute two multi-year threads of research that are dear to my heart, and that are now officially over.</p>
 
 <dl class="site-timeline">
   <dt>2026</dt>
