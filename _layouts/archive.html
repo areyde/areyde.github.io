@@ -27,7 +27,7 @@ layout: default
       </div>
     {% else %}
       {% unless page.header.overlay_color or page.header.overlay_image %}
-        <h1 class="page__title">{% if page.title_en %}<span data-lang-copy="ru">{{ page.title }}</span><span data-lang-copy="en" lang="en" hidden>{{ page.title_en }}</span>{% else %}{{ page.title }}{% endif %}</h1>
+        <h1 class="page__title">{% if page.title_en %}<span data-lang-copy="ru">{{ page.title }}</span><span data-lang-copy="en" lang="en" hidden>{{ page.title_en }}</span>{% elsif page.favorite %}{% include title-with-mark.html text=page.title name="heart" label="Любимое" %}{% else %}{{ page.title }}{% endif %}</h1>
       {% endunless %}
     {% endif %}
     {{ content }}

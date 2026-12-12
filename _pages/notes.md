@@ -5,11 +5,12 @@ description: "Короткие эссе по философии."
 permalink: /notes/
 language: ru
 author_profile: true
+og_image: /images/notes/notes-og.jpg
 title_banner:
   text: Записки
-  # image: /images/notes/banner.jpg          (about 2000 px wide)
-  # image_small: /images/notes/banner-1000.jpg  (the same, 1000 px wide)
-  # position: 50% 50%                        (which part to keep in view)
+  image: /images/notes/banner.jpg
+  image_small: /images/notes/banner-1000.jpg
+  position: 15% 50%
 ---
 
 {% include base_path %}
