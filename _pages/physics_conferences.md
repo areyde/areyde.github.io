@@ -28,9 +28,9 @@ author_profile: true
 
 {% include base_path %}
 
-<p class="site-muted"><i>While doing my Bachelor's and Master's degrees in Laser Technologies at <a href="https://en.itmo.ru/">ITMO University</a>, I participated in various conferences.
+<p class="site-muted">While doing my Bachelor's and Master's degrees in Laser Technologies at <a href="https://en.itmo.ru/">ITMO University</a>, I participated in various conferences.
 Most of them did not have indexed <a href="https://areyde.com/publications/">publications or proceedings</a> per se, they only published books of abstracts.
-Here, I collected all my posters and short talks from such conferences.</i></p>
+Here, I collected all my posters and short talks from such conferences.</p>
 
 <dl class="site-timeline physics-timeline">
   <dt>2020</dt>

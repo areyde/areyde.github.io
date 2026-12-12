@@ -12,7 +12,6 @@ author_profile: true
 {% include base_path %}
 
 <div class="war-page-controls">
-  <p class="war-copy-stack"><i data-lang-copy="ru">Внимание: на схеме есть спойлеры!</i><i data-lang-copy="en" lang="en" hidden>Warning: the map contains spoilers!</i></p>
   <div class="war-language-switch site-switch" role="group" aria-label="Язык страницы / Page language">
     <button type="button" data-war-language="ru" lang="ru" aria-pressed="true">Русский</button>
     <button type="button" data-war-language="en" lang="en" aria-pressed="false">English</button>
@@ -24,15 +23,18 @@ author_profile: true
 <p data-lang-copy="en" lang="en" hidden>Drag and zoom the map, select a character to see their connections, and use <em>Relationship details</em> for an explanation of each one. <span class="war-wide-only">The map is easiest to explore in the expanded view.</span><span class="war-narrow-only">It works on phones too and can be expanded to full screen, but the map is best explored on a computer.</span></p>
 </div>
 
+<p class="war-copy-stack war-warning"><i data-lang-copy="ru">Внимание: на схеме есть спойлеры!</i><i data-lang-copy="en" lang="en" hidden>Warning: the map contains spoilers!</i></p>
+
 <style>
-  .war-page-controls { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: .85em; }
-  .war-page-controls p { margin: 0; color: var(--site-warning); }
+  .war-page-controls { display: flex; align-items: center; justify-content: flex-end; gap: 12px; margin-bottom: .85em; }
+  /* The warning about spoilers, under the paragraph about the map. */
+  .war-warning { margin: 0 0 1.3em; color: var(--site-warning); }
   /* Both language versions share one grid cell, so switching never changes the height above the map. */
   .war-copy-stack, .archive > .page__title { display: grid; }
   .war-copy-stack > [data-lang-copy], .archive > .page__title > [data-lang-copy] { grid-area: 1 / 1; }
   .war-copy-stack > [data-lang-copy][hidden], .archive > .page__title > [data-lang-copy][hidden] { display: block; visibility: hidden; }
   .war-copy-stack, .war-copy-stack > [data-lang-copy], .archive > .page__title, .archive > .page__title > [data-lang-copy] { transition: none; }
-  div.war-copy-stack { margin: 1em 0 1.3em; }
+  div.war-copy-stack { margin: 1em 0 .6em; }
   div.war-copy-stack > p { margin: 0; }
   .war-narrow-only { display: none; }
   @media (max-width: 660px) {

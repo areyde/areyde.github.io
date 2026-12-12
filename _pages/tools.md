@@ -29,8 +29,8 @@ author_profile: true
 
 <h2 id="datasets">Datasets & Benchmarks</h2>
 
-<p class="site-muted"><i>With the advent of AI, benchmarks left the halls of academia and became mainstream in all conversations about technology.
-From the very start, JetBrains Research published everything we were legally allowed to, and because of that, there are quite a few datasets and benchmarks that I had something to do with.</i></p>
+<p class="site-muted">With the advent of AI, benchmarks left the halls of academia and became mainstream in all conversations about technology.
+From the very start, JetBrains Research published everything we were legally allowed to, and because of that, there are quite a few datasets and benchmarks that I had something to do with.</p>
 
 {% for post in site.datasets %}
 {% include archive-single.html %}
@@ -38,9 +38,9 @@ From the very start, JetBrains Research published everything we were legally all
 
 <h2 id="tools">Tools</h2>
 
-<p class="site-muted"><i>In my research, I have personally developed and maintained only one tool: 
+<p class="site-muted">In my research, I have personally developed and maintained only one tool: 
 <a href="https://areyde.com/tools/buckwheat"><b>Buckwheat</b></a>, a multi-language tokenizer for extracting identifiers from source code.
-However, I participated in the development of several other tools or applied them for the analysis of large corpora of code.</i></p>
+However, I participated in the development of several other tools or applied them for the analysis of large corpora of code.</p>
 
 {% for post in site.tools %}
 {% include archive-single.html %}
