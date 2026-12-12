@@ -1,13 +1,13 @@
 ---
 layout: archive
-title: '«Дети». Музыкальные эксперименты'
+title: '«Дети»'
 description: "Фолк-рок альбом, записанный мною с друзьями в 2017–2019 годах."
 language: ru
 permalink: /music/
 og_image: /images/album_cover.jpg
 author_profile: true
 title_banner:
-  text: Дети
+  text: «Дети»
   image: /images/music/lavra-banner.jpg
   image_small: /images/music/lavra-banner-1000.jpg
   position: 15% 50%

@@ -8,7 +8,7 @@ language: ru
 author_profile: true
 og_image: /images/poetry/rye-og.jpg
 title_banner:
-  text: О природе
+  text: «О природе»
   image: /images/poetry/rye-banner.jpg
   image_small: /images/poetry/rye-banner-1000.jpg
   position: 45% 50%
