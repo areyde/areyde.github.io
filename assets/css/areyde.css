@@ -1616,6 +1616,15 @@ html[data-theme="dark"] {
   object-fit: cover;
 }
 
+/* A banner whose painting is not chosen yet: a plain grey strip. */
+.page__banner--empty {
+  background: #b5afa5;
+}
+
+html[data-theme="dark"] .page__banner--empty {
+  background: #4a4a4e;
+}
+
 /* A soft shade in the middle, so the white letters read on the bright rye. */
 .page__banner::after {
   content: "";
@@ -1733,6 +1742,11 @@ html[data-theme="dark"] .archive .page__banner-title {
   margin-top: 0.15em;
   color: var(--site-muted);
   font-size: 0.8em;
+}
+
+/* The list of essays on /notes/ uses the same rows as the poems. */
+.notes-list {
+  margin-top: 1.8em;
 }
 
 /* A favourite poem: a pink band behind it (reaching a little past the text

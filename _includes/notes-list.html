@@ -1,0 +1,25 @@
+{% comment %}
+  The list of essays on /notes/, newest first: every page whose address
+  starts with /notes/ and a date. Each essay: a round icon (grey until there
+  is one), the title, the date taken from the address, and an optional line
+  after it. In an essay's front matter:
+
+    icon: /images/notes/icons/<slug>.jpg   (optional: the round icon, 180x180;
+                                             only for this list, the essay's
+                                             own page shows no picture)
+    list_note: 'интервью ...'               (optional: after the date, may hold a link)
+{% endcomment %}
+{% include base_path %}
+{% assign notes_list = site.pages | where_exp: "p", "p.url contains '/notes/2'" | sort: "url" | reverse %}
+<ul class="poem-list notes-list">
+  {% for p in notes_list %}
+    {% assign note_date = p.url | split: "/" | last %}
+  <li class="poem-item">
+    <a class="poem-item__icon" href="{{ base_path }}{{ p.url }}" tabindex="-1" aria-hidden="true">{% if p.icon %}<img src="{{ base_path }}{{ p.icon }}" alt="" loading="lazy">{% endif %}</a>
+    <div class="poem-item__body">
+      <a class="poem-item__title" href="{{ base_path }}{{ p.url }}">{{ p.title }}</a>
+      <span class="poem-item__meta">{{ note_date | date: "%d.%m.%Y" }}{% if p.list_note %}, {{ p.list_note }}{% endif %}</span>
+    </div>
+  </li>
+  {% endfor %}
+</ul>

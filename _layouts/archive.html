@@ -17,11 +17,11 @@ layout: default
 
   <div class="archive{% if page.archive_class %} {{ page.archive_class }}{% endif %}">
     {% if page.title_banner %}
-      {% comment %} The title written over a strip of a painting (see title_banner in the page's front matter). {% endcomment %}
+      {% comment %} The title written over a strip of a painting (see title_banner in the page's front matter); a plain grey strip until the painting is chosen. {% endcomment %}
       {% include base_path %}
       {% assign banner = page.title_banner %}
-      <div class="page__banner">
-        <img class="page__banner-image" src="{{ base_path }}{{ banner.image }}"{% if banner.image_small %} srcset="{{ base_path }}{{ banner.image_small }} 1000w, {{ base_path }}{{ banner.image }} 2000w" sizes="(min-width: 1024px) 1000px, 100vw"{% endif %}{% if banner.position %} style="object-position: {{ banner.position }}"{% endif %} alt="">
+      <div class="page__banner{% unless banner.image %} page__banner--empty{% endunless %}">
+        {% if banner.image %}<img class="page__banner-image" src="{{ base_path }}{{ banner.image }}"{% if banner.image_small %} srcset="{{ base_path }}{{ banner.image_small }} 1000w, {{ base_path }}{{ banner.image }} 2000w" sizes="(min-width: 1024px) 1000px, 100vw"{% endif %}{% if banner.position %} style="object-position: {{ banner.position }}"{% endif %} alt="">{% endif %}
         <h1 class="page__title page__banner-title">{{ banner.text | default: page.title }}</h1>
         {% if banner.credit %}<span class="page__banner-credit">{{ banner.credit }}</span>{% endif %}
       </div>
