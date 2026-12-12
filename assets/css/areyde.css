@@ -452,7 +452,7 @@ a.site-highlight.site-highlight--stat:hover {
   border: 0;
   background: none;
   color: var(--site-star);
-  font-size: 1.35em;
+  font-size: 1.15em;
 }
 
 /* A publication's own page: the authors, the tags, the award, then the
@@ -654,15 +654,16 @@ a.site-highlight.site-highlight--stat:hover {
    popup on hover and read out by screen readers. */
 .title-mark {
   display: inline-block;
-  margin-left: 0.15em;
+  margin-left: 0.1em;
   line-height: 1;
-  vertical-align: -0.05em;
+  vertical-align: -0.13em;
 }
 
+/* As tall as the letters of the text around it. */
 .title-mark svg {
   display: block;
-  width: 0.8em;
-  height: 0.8em;
+  width: 1em;
+  height: 1em;
   fill: currentColor;
 }
 
@@ -674,11 +675,6 @@ a.site-highlight.site-highlight--stat:hover {
   color: var(--site-heart);
 }
 
-/* In the large title of a poem's own page the heart stays small. */
-.poem-page__title .title-mark svg {
-  width: 0.6em;
-  height: 0.6em;
-}
 
 /* A short warning above the content, e.g. about spoilers or explicit lyrics. */
 .site-warning {
