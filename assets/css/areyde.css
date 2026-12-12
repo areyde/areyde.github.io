@@ -167,7 +167,7 @@
 }
 
 .site-highlights {
-  container-type: inline-size;
+  container: highlights / inline-size;
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
@@ -229,6 +229,7 @@ a.site-highlight.site-highlight--stat:hover {
 .site-highlight.site-highlight--stat {
   display: flex;
   flex-direction: column;
+  container: highlight-stat / inline-size;
 }
 
 .site-highlight--stat .site-highlight__stat {
@@ -250,13 +251,13 @@ a.site-highlight.site-highlight--stat:hover {
   white-space: nowrap;
 }
 
-@container (max-width: 46rem) {
+@container highlights (max-width: 46rem) {
   .site-highlight {
     flex-basis: calc((100% - 0.75rem) / 2);
   }
 }
 
-@container (max-width: 23rem) {
+@container highlights (max-width: 23rem) {
   .site-highlight {
     flex-basis: 100%;
   }
@@ -273,7 +274,7 @@ a.site-highlight.site-highlight--stat:hover {
   flex-basis: calc((100% - 2 * 0.75rem) / 3);
 }
 
-@container (max-width: 34rem) {
+@container highlights (max-width: 34rem) {
   .site-highlights--three .site-highlight {
     flex-basis: 100%;
   }
@@ -310,7 +311,7 @@ a.site-highlight.site-highlight--stat:hover {
 
 /* Desktop (three tiles in a row): a slightly larger icon, and the citations
    number two lines tall with its caption in two lines beside it. */
-@container (min-width: 34.01rem) {
+@container highlights (min-width: 34.01rem) {
   .site-highlights--three .site-highlight {
     padding-right: 4.8rem;
   }
@@ -335,6 +336,31 @@ a.site-highlight.site-highlight--stat:hover {
 
   .site-highlights--three .site-highlight__comma {
     display: none;
+  }
+}
+
+/* A citations tile too narrow for the number and its caption side by side
+   (e.g. three tiles in a row on a tablet): the caption goes under the
+   number, in one line. */
+@container highlight-stat (max-width: 11rem) {
+  .site-highlights--three .site-highlight__stat,
+  .site-highlight__stat {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 0.25rem;
+  }
+
+  .site-highlights--three .site-highlight__stat .site-highlight__line {
+    display: inline;
+  }
+
+  .site-highlights--three .site-highlight__comma {
+    display: inline;
+  }
+
+  .site-highlight__stat .site-highlight__text {
+    white-space: normal;
   }
 }
 
@@ -1166,7 +1192,8 @@ body:has(> .page__footer) {
 }
 
 .site-footer__copyright {
-  flex: 1 1 22rem;
+  flex: 1 1 0;
+  min-width: 0;
   margin: 0;
   color: var(--site-muted);
   font-size: 0.75rem;
@@ -1213,9 +1240,9 @@ body:has(> .page__footer) {
   outline-offset: 3px;
 }
 
-/* On phones the profiles become icons, and the credits take their own line
-   under them and the button. */
-@media (max-width: 600px) {
+/* On tablets and phones the profiles become icons, so the credits have room
+   and "To the top" stays on the same line, at the right. */
+@media (max-width: 1000px) {
   .site-footer__label {
     position: absolute;
     width: 1px;
@@ -1228,7 +1255,10 @@ body:has(> .page__footer) {
   .page__footer .site-footer__social a {
     font-size: 1.15rem;
   }
+}
 
+/* On phones the credits take their own line under the icons and the button. */
+@media (max-width: 600px) {
   .page__footer .site-footer {
     min-height: calc(2.4rem + 1.2em);
     padding: 0.6em 1em;
@@ -1999,8 +2029,10 @@ html[data-theme="dark"] .archive .page__banner-title {
   text-decoration: underline;
 }
 
-/* Under a publication or a dataset only the middle link. */
+/* Under a publication or a dataset only the middle link. The theme floats
+   the text above it, so it must start below that, not squeezed beside it. */
 .poem-nav--solo {
+  clear: both;
   margin-top: 2.5em;
 }
 
