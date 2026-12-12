@@ -1744,6 +1744,12 @@ html[data-theme="dark"] .archive .page__banner-title {
   font-size: 0.8em;
 }
 
+/* An essay (_layouts/note.html): room under the title, as under a poem's;
+   the date and the city at the end on the right, as under a poem. */
+.archive:has(> .note-body) > .page__title {
+  margin-bottom: 1.4em;
+}
+
 /* The list of essays on /notes/ uses the same rows as the poems. */
 .notes-list {
   margin-top: 1.8em;

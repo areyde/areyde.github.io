@@ -1,13 +1,13 @@
 {% comment %}
   The list of essays on /notes/, newest first: every page whose address
   starts with /notes/ and a date. Each essay: a round icon (grey until there
-  is one), the title, the date taken from the address, and an optional line
-  after it. In an essay's front matter:
+  is one), the title, the date taken from the address, the city, and an
+  optional line after them. In an essay's front matter:
 
     icon: /images/notes/icons/<slug>.jpg   (optional: the round icon, 180x180;
                                              only for this list, the essay's
                                              own page shows no picture)
-    list_note: 'интервью ...'               (optional: after the date, may hold a link)
+    list_note: 'интервью ...'               (optional: after the date and the city, may hold a link)
     favorite: true                          (optional: a pink band and a heart, as for poems)
 {% endcomment %}
 {% include base_path %}
@@ -19,7 +19,7 @@
     <a class="poem-item__icon" href="{{ base_path }}{{ p.url }}" tabindex="-1" aria-hidden="true">{% if p.icon %}<img src="{{ base_path }}{{ p.icon }}" alt="" loading="lazy">{% endif %}</a>
     <div class="poem-item__body">
       <a class="poem-item__title" href="{{ base_path }}{{ p.url }}">{% if p.favorite %}{% include title-with-mark.html text=p.title name="heart" label="Любимое" %}{% else %}{{ p.title }}{% endif %}</a>
-      <span class="poem-item__meta">{{ note_date | date: "%d.%m.%Y" }}{% if p.list_note %}, {{ p.list_note }}{% endif %}</span>
+      <span class="poem-item__meta">{{ note_date | date: "%d.%m.%Y" }}{% if p.city %}, {{ p.city }}{% endif %}{% if p.list_note %}, {{ p.list_note }}{% endif %}</span>
     </div>
   </li>
   {% endfor %}

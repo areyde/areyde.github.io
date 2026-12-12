@@ -1,0 +1,29 @@
+---
+layout: archive
+---
+
+{% comment %}
+  An essay on /notes/: the title, the text, and the date and the city under
+  it on the right, as under a poem. The date is taken from the address
+  (permalink: /notes/2025-06-22).
+
+  Front matter of an essay:
+    layout: note
+    title: 'О ностальгии и метамодернизме'
+    description: "..."
+    permalink: /notes/2025-06-22
+    language: ru
+    author_profile: true
+    city: Белград
+    favorite: true          (optional: a heart after the title, here and in the list on /notes/)
+    icon: /images/notes/icons/<slug>.jpg   (optional: the round icon in the list only)
+    list_note: '...'        (optional: after the date and the city in the list)
+{% endcomment %}
+
+{% assign ru_months = "января,февраля,марта,апреля,мая,июня,июля,августа,сентября,октября,ноября,декабря" | split: "," %}
+{% assign note_date = page.url | split: "/" | last %}
+{% assign month_index = note_date | date: "%-m" | minus: 1 %}
+<div class="note-body">
+{{ content }}
+</div>
+<p class="poem__signature">{{ note_date | date: "%-d" }} {{ ru_months[month_index] }} {{ note_date | date: "%Y" }} года{% if page.city %},<br>{{ page.city }}{% endif %}</p>
