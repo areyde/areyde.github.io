@@ -1,8 +1,12 @@
 {% comment %}
   Under a poem: the previous (older) and the next (newer) poem, by date.
+  Also under an essay on /notes/: layout="note" sort="url" label="Другие эссе"
+  (an essay has no date of its own, only the one in its address).
 {% endcomment %}
 {% include base_path %}
-{% assign poem_nav_poems = site.pages | where: "layout", "poem" | sort: "date" %}
+{% assign poem_nav_layout = include.layout | default: "poem" %}
+{% assign poem_nav_sort = include.sort | default: "date" %}
+{% assign poem_nav_poems = site.pages | where: "layout", poem_nav_layout | sort: poem_nav_sort %}
 {% assign poem_nav_index = -1 %}
 {% for p in poem_nav_poems %}
   {% if p.url == page.url %}{% assign poem_nav_index = forloop.index0 %}{% endif %}
@@ -11,7 +15,7 @@
   {% assign poem_nav_prev_index = poem_nav_index | minus: 1 %}
   {% assign poem_nav_next_index = poem_nav_index | plus: 1 %}
   {% assign poem_nav_last = poem_nav_poems.size | minus: 1 %}
-<nav class="poem-nav" aria-label="Другие стихи">
+<nav class="poem-nav" aria-label="{{ include.label | default: "Другие стихи" }}">
   {% if poem_nav_index > 0 %}
     {% assign p = poem_nav_poems[poem_nav_prev_index] %}
   <a class="poem-nav__link poem-nav__link--prev" href="{{ base_path }}{{ p.url }}">

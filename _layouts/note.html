@@ -3,8 +3,8 @@ layout: archive
 ---
 
 {% comment %}
-  An essay on /notes/: the title, the text, and the date and the city under
-  it on the right, as under a poem. The date is taken from the address
+  An essay on /notes/: the title, the text, the date and the city under it
+  on the right, and links to the previous and the next essay, as for a poem. The date is taken from the address
   (permalink: /notes/2025-06-22).
 
   Front matter of an essay:
@@ -17,6 +17,7 @@ layout: archive
     city: Белград
     favorite: true          (optional: a heart after the title, here and in the list on /notes/)
     icon: /images/notes/icons/<slug>.jpg   (optional: the round icon in the list only)
+    og_image: /images/notes/og/<slug>.jpg  (optional: the picture in link previews, 1200x630)
     list_note: '...'        (optional: after the date and the city in the list)
 {% endcomment %}
 
@@ -27,3 +28,5 @@ layout: archive
 {{ content }}
 </div>
 <p class="poem__signature">{{ note_date | date: "%-d" }} {{ ru_months[month_index] }} {{ note_date | date: "%Y" }} года{% if page.city %},<br>{{ page.city }}{% endif %}</p>
+
+{% include poem-nav.html layout="note" sort="url" label="Другие эссе" %}
