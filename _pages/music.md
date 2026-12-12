@@ -6,6 +6,11 @@ language: ru
 permalink: /music/
 og_image: /images/album_cover.jpg
 author_profile: true
+title_banner:
+  text: Дети
+  image: /images/music/lavra-banner.jpg
+  image_small: /images/music/lavra-banner-1000.jpg
+  position: 15% 50%
 ---
 
 {% include base_path %}
