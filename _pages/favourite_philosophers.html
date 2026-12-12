@@ -1,66 +1,192 @@
 ---
 layout: archive
-title: 'My favourite philosophers'
-description: "A tiered list of my favourite philosophers, favoring older, more mystical, and more irrational ones."
-permalink: /favourite_philosophers/
+title: 'Favorite philosophers'
+description: "A tiered list of my favorite philosophers, favoring older, more mystical, and more irrational ones."
+permalink: /favorite_philosophers/
+redirect_from:
+  - /favourite_philosophers/
 author_profile: true
+
+# The tiers, each a list of thinkers in chronological order. A thinker:
+#   name:  the name with its link(s), as HTML
+#   years: the second line
+#   icon:  /images/philosophers/<slug>.jpg (optional: the round picture, 180x180;
+#          until it is set, a grey stand-in in the ring of the tier's metal)
+tiers:
+  - metal: gold
+    numeral: I
+    title: Golden tier
+    thinkers:
+      - name: '<a href="https://en.wikipedia.org/wiki/Heraclitus">Heraclitus</a>'
+        years: 6th–5th century BC
+        icon: /images/philosophers/heraclitus.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Parmenides">Parmenides</a>'
+        years: 6th–5th century BC
+        icon: /images/philosophers/parmenides.jpg
+      - name: 'Ancient <a href="https://en.wikipedia.org/wiki/Taoism">Taoists</a>, esp. <a href="https://en.wikipedia.org/wiki/Zhuang_Zhou">Zhuangzi</a>'
+        years: 6th–3rd century BC
+        icon: /images/philosophers/zhuangzi.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Stoicism">Stoics</a>, esp. <a href="https://en.wikipedia.org/wiki/Stoicism#History">Early Stoics</a> and <a href="https://en.wikipedia.org/wiki/Epictetus">Epictetus</a>'
+        years: 4th century BC – 3rd century CE
+        icon: /images/philosophers/stoics.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Francis_of_Assisi">Francis of Assisi</a>'
+        years: 1181–1226
+        icon: /images/philosophers/francis.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Giordano_Bruno">Giordano Bruno</a>'
+        years: 1548–1600
+        icon: /images/philosophers/bruno.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Baruch_Spinoza">Baruch Spinoza</a>'
+        years: 1632–1677
+        icon: /images/philosophers/spinoza.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Romanticism">Romantics</a>, esp. <a href="https://en.wikipedia.org/wiki/Friedrich_H%C3%B6lderlin">Friedrich Hölderlin</a> and <a href="https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Joseph_Schelling">Friedrich Wilhelm Joseph Schelling</a>'
+        years: 18th–19th century
+        icon: /images/philosophers/romantics.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/S%C3%B8ren_Kierkegaard">Søren Kierkegaard</a>'
+        years: 1813–1855
+        icon: /images/philosophers/kierkegaard.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Fyodor_Dostoevsky">Fyodor Dostoevsky</a>'
+        years: 1821–1881
+        icon: /images/philosophers/dostoevsky.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Friedrich_Nietzsche">Friedrich Nietzsche</a>'
+        years: 1844–1900
+        icon: /images/philosophers/nietzsche.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Lev_Shestov">Lev Shestov</a>'
+        years: 1866–1938
+        icon: /images/philosophers/shestov.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Nikolai_Berdyaev">Nikolai Berdyaev</a>'
+        years: 1874–1948
+        icon: /images/philosophers/berdyaev.jpg
+  - metal: silver
+    numeral: II
+    title: Silver tier
+    thinkers:
+      - name: '<a href="https://en.wikipedia.org/wiki/%C4%80j%C4%ABvika">Ājīvikas</a>'
+        years: 5th–2nd century BC
+        icon: /images/philosophers/ajivikas.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Plato">Plato</a>'
+        years: 427–348 BC
+        icon: /images/philosophers/plato.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Xuanxue">Xuanxue</a>, esp. <a href="https://en.wikipedia.org/wiki/Guo_Xiang">Guo Xiang</a>'
+        years: 3rd–6th century CE
+        icon: /images/philosophers/xuanxue.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Augustine_of_Hippo">Augustine of Hippo</a>'
+        years: 354–430
+        icon: /images/philosophers/augustine.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Chan_Buddhism">Chan Buddhists</a>'
+        years: 6th–13th century
+        icon: /images/philosophers/chan.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Gregory_Palamas">Gregory Palamas</a>'
+        years: 1296–1359
+        icon: /images/philosophers/palamas.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Nicholas_of_Cusa">Nicholas of Cusa</a>'
+        years: 1401–1464
+        icon: /images/philosophers/cusa.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Jakob_B%C3%B6hme">Jakob Böhme</a>'
+        years: 1575–1624
+        icon: /images/philosophers/bohme.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz">Gottfried Wilhelm Leibniz</a>'
+        years: 1646–1716
+        icon: /images/philosophers/leibniz.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/David_Hume">David Hume</a>'
+        years: 1711–1776
+        icon: /images/philosophers/hume.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Arthur_Schopenhauer">Arthur Schopenhauer</a>'
+        years: 1788–1860
+        icon: /images/philosophers/schopenhauer.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Nikolai_Fyodorov_(philosopher)">Nikolai Fyodorov</a>'
+        years: 1829–1903
+        icon: /images/philosophers/fyodorov.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Nikolay_Lossky">Nikolay Lossky</a>'
+        years: 1870–1965
+        icon: /images/philosophers/lossky.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Paul_Feyerabend">Paul Feyerabend</a>'
+        years: 1924–1994
+        icon: /images/philosophers/feyerabend.jpg
+  - metal: bronze
+    numeral: III
+    title: Bronze tier
+    thinkers:
+      - name: '<a href="https://en.wikipedia.org/wiki/Anaxagoras">Anaxagoras</a>'
+        years: 5th century BC
+        icon: /images/philosophers/anaxagoras.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Socrates">Socrates</a>'
+        years: 470–399 BC
+        icon: /images/philosophers/socrates.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Mozi">Mozi</a>'
+        years: 470–391 BC
+        icon: /images/philosophers/mozi.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Origen">Origen</a>'
+        years: 185–253
+        icon: /images/philosophers/origen.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Neoplatonism">Neoplatonists</a>, esp. <a href="https://en.wikipedia.org/wiki/Plotinus">Plotinus</a>'
+        years: 3rd–6th century CE
+        icon: /images/philosophers/plotinus.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Pseudo-Dionysius_the_Areopagite">Pseudo-Dionysius the Areopagite</a>'
+        years: 5th–6th century CE
+        icon: /images/philosophers/dionysius.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Meister_Eckhart">Meister Eckhart</a>'
+        years: 1260–1328
+        icon: /images/philosophers/eckhart.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/William_of_Ockham">William of Ockham</a>'
+        years: 1287–1347
+        icon: /images/philosophers/ockham.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Tommaso_Campanella">Tommaso Campanella</a>'
+        years: 1568–1639
+        icon: /images/philosophers/campanella.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Blaise_Pascal">Blaise Pascal</a>'
+        years: 1623–1662
+        icon: /images/philosophers/pascal.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel">Georg Wilhelm Friedrich Hegel</a>'
+        years: 1770–1831
+        icon: /images/philosophers/hegel.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Lev_Lopatin">Lev Lopatin</a>'
+        years: 1855–1920
+        icon: /images/philosophers/lopatin.jpg
+      - name: '<a href="https://en.wikipedia.org/wiki/Sigmund_Freud">Sigmund Freud</a>'
+        years: 1856–1939
+        icon: /images/philosophers/freud.jpg
 ---
 
-<p>I always really liked to make various kinds of "lists of favourites". While I don't think one should treat them very
+{% include base_path %}
+
+<p>I always really liked to make various kinds of "lists of favorites". While I don't think one should treat them very
 seriously, I do think that they are a useful way of structuring your thought. So while studying philosophy, I kept
-    and updated the list of favourite thinkers that I learned about, mostly to read about them more later by myself.</p>
+and updated the list of favorite thinkers that I learned about, mostly to read about them more later by myself.</p>
 
-<b><span style="color:#E5B80B">Golden</span> tier:</b>
-
-<ul>
-    <li><b><a href="https://en.wikipedia.org/wiki/Heraclitus">Heraclitus</a></b> (6th–5th century BC)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Parmenides">Parmenides</a></b> (6th–5th century BC)</li>
-    <li>ancient <b><a href="https://en.wikipedia.org/wiki/Taoism">Taoists</a></b>, esp. <b><a href="https://en.wikipedia.org/wiki/Zhuang_Zhou">Zhuangzi</a></b> (6th–3rd century BC)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Stoicism">Stoics</a></b>, esp. <b><a href="https://en.wikipedia.org/wiki/Stoicism#History">Early Stoics</a></b> and <b><a href="https://en.wikipedia.org/wiki/Epictetus">Epictetus</a></b> (4th century BC – 3rd century CE)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Francis_of_Assisi">Francis of Assisi</a></b> (1181–1226)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Giordano_Bruno">Giordano Bruno</a></b> (1548–1600)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Baruch_Spinoza">Baruch Spinoza</a></b> (1632–1677)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Romanticism">Romantics</a></b>, esp. <b><a href="https://en.wikipedia.org/wiki/Friedrich_H%C3%B6lderlin">Friedrich Hölderlin</a></b> and <b><a href="https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Joseph_Schelling">Friedrich Wilhelm Joseph Schelling</a></b> (18th–19th century)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/S%C3%B8ren_Kierkegaard">Søren Kierkegaard</a></b> (1813–1855)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Fyodor_Dostoevsky">Fyodor Dostoevsky</a></b> (1821–1881)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Friedrich_Nietzsche">Friedrich Nietzsche</a></b> (1844–1900)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Lev_Shestov">Lev Shestov</a></b> (1866–1938)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Nikolai_Berdyaev">Nikolai Berdyaev</a></b> (1874–1948)</li>
-</ul>
-
-<b><span style="color:#8A8D8F">Silver</span> tier:</b>
-
-<ul>
-    <li><b><a href="https://en.wikipedia.org/wiki/%C4%80j%C4%ABvika">Ājīvikas</a></b> (5th–2nd century BC)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Plato">Plato</a></b> (427–348 BC)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Xuanxue">Xuanxue</a></b>, esp. <b><a href="https://en.wikipedia.org/wiki/Guo_Xiang">Guo Xiang</a></b> (3rd–6th century CE)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Augustine_of_Hippo">Augustine of Hippo</a></b> (354–430)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Chan_Buddhism">Chan Buddhists</a></b> (6th–13th century)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Gregory_Palamas">Gregory Palamas</a></b> (1296–1359)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Nicholas_of_Cusa">Nicholas of Cusa</a></b> (1401–1464)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Jakob_B%C3%B6hme">Jakob Böhme</a></b> (1575–1624)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz">Gottfried Wilhelm Leibniz</a></b> (1646–1716)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/David_Hume">David Hume</a></b> (1711–1776)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Arthur_Schopenhauer">Arthur Schopenhauer</a></b> (1788–1860)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Nikolai_Fyodorov_(philosopher)">Nikolai Fyodorov</a></b> (1829–1903)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Nikolay_Lossky">Nikolay Lossky</a></b> (1870–1965)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Paul_Feyerabend">Paul Feyerabend</a></b> (1924–1994)</li>
-</ul>
-
-<b><span style="color:#CD7F32">Bronze</span> tier:</b>
-
-<ul>
-    <li><b><a href="https://en.wikipedia.org/wiki/Anaxagoras">Anaxagoras</a></b> (5th century BC)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Socrates">Socrates</a></b> (470–399 BC)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Mozi">Mozi</a></b> (470–391 BC)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Origen">Origen</a></b> (185–253)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Neoplatonism">Neoplatonics</a></b>, esp. <b><a href="https://en.wikipedia.org/wiki/Plotinus">Plotinus</a></b> (3rd–6th century CE)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Pseudo-Dionysius_the_Areopagite">Pseudo-Dionysius the Areopagite</a></b> (5th–6th century CE)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Meister_Eckhart">Meister Eckhart</a></b> (1260–1328)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/William_of_Ockham">William of Ockham</a></b> (1287–1347)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Tommaso_Campanella">Tommaso Campanella</a></b> (1568–1639)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Blaise_Pascal">Blaise Pascal</a></b> (1623–1662)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel">Georg Wilhelm Friedrich Hegel</a></b> (1770–1831)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Lev_Lopatin">Lev Lopatin</a></b> (1855–1920)</li>
-    <li><b><a href="https://en.wikipedia.org/wiki/Sigmund_Freud">Sigmund Freud</a></b> (1856–1939)</li>
-</ul>
+{% comment %}
+  Every tier: a medal with its numeral and the tier's name over a line of its
+  metal, then the thinkers in two columns on wide screens, each with a round
+  picture framed in the same metal.
+{% endcomment %}
+{% for tier in page.tiers %}
+<section class="phil-tier phil-tier--{{ tier.metal }}">
+  <h2 class="phil-tier__title">
+    <svg class="phil-medal" viewBox="0 0 40 52" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="phil-medal-{{ tier.metal }}" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" class="phil-medal__light"/>
+          <stop offset="0.5" class="phil-medal__mid"/>
+          <stop offset="1" class="phil-medal__dark"/>
+        </linearGradient>
+      </defs>
+      <path class="phil-medal__ribbon" d="M8 0h8l8 22h-8z"/>
+      <path class="phil-medal__ribbon phil-medal__ribbon--back" d="M32 0h-8l-8 22h8z"/>
+      <circle cx="20" cy="35" r="15" fill="url(#phil-medal-{{ tier.metal }})"/>
+      <circle class="phil-medal__rim" cx="20" cy="35" r="11.5"/>
+      <text class="phil-medal__numeral" x="20" y="39.6" text-anchor="middle">{{ tier.numeral }}</text>
+    </svg>
+    <span>{{ tier.title }}</span>
+  </h2>
+  <ul class="phil-list">
+    {% for t in tier.thinkers %}
+    <li class="phil-item">
+      <span class="phil-item__icon" aria-hidden="true">{% if t.icon %}<img src="{{ base_path }}{{ t.icon }}" alt="" loading="lazy">{% endif %}</span>
+      <span class="phil-item__body">
+        <span class="phil-item__name">{{ t.name }}</span>
+        <span class="phil-item__years">{{ t.years }}</span>
+      </span>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}

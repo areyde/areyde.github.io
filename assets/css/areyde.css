@@ -2022,3 +2022,159 @@ html[data-theme="dark"] .archive .page__banner-title {
 .poem-nav__link:hover .poem-nav__title {
   text-decoration: underline;
 }
+
+
+/* ==========================================================================
+   Favorite philosophers (_pages/favorite_philosophers.html): three tiers,
+   gold, silver and bronze. Each opens with a medal and a line of its metal;
+   every thinker's round picture is framed in the same metal, like a coin.
+   ========================================================================== */
+
+.phil-tier--gold {
+  --metal-light: #f8e39a;
+  --metal-mid: #d6a93f;
+  --metal-dark: #9a6f1e;
+  --metal-ribbon: #8d3b32;
+}
+
+.phil-tier--silver {
+  --metal-light: #f6f7f8;
+  --metal-mid: #bcc2c8;
+  --metal-dark: #7c838b;
+  --metal-ribbon: #3f5873;
+}
+
+.phil-tier--bronze {
+  --metal-light: #f1c094;
+  --metal-mid: #c27c45;
+  --metal-dark: #85491f;
+  --metal-ribbon: #4f6b4a;
+}
+
+.phil-tier {
+  margin-top: 2.6em;
+}
+
+.phil-tier__title {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.7rem;
+  margin: 0 0 1em;
+  padding: 0 0 0.45em;
+  border: 0;
+  font-size: 1.35em;
+  /* the line under the name: the metal, fading out to the right */
+  background: linear-gradient(90deg, var(--metal-mid), var(--metal-light) 45%, transparent) bottom left / 100% 2px no-repeat;
+}
+
+.phil-medal {
+  flex: 0 0 auto;
+  width: 2.6rem;
+  height: auto;
+  overflow: visible;
+}
+
+.phil-medal__light { stop-color: var(--metal-light); }
+.phil-medal__mid { stop-color: var(--metal-mid); }
+.phil-medal__dark { stop-color: var(--metal-dark); }
+
+.phil-medal__ribbon {
+  fill: var(--metal-ribbon);
+}
+
+.phil-medal__ribbon--back {
+  filter: brightness(0.8);
+}
+
+.phil-medal__rim {
+  fill: none;
+  stroke: var(--metal-light);
+  stroke-opacity: 0.7;
+  stroke-width: 1;
+}
+
+.phil-medal__numeral {
+  fill: var(--metal-dark);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+/* Two columns on wide screens, read top to bottom, like the lists before. */
+.phil-list {
+  columns: 2 17rem;
+  column-gap: 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.phil-item {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin: 0;
+  padding: 0.4rem 0;
+  break-inside: avoid;
+}
+
+/* The picture in a ring of the tier's metal. */
+.phil-item__icon {
+  flex: 0 0 auto;
+  width: 52px;
+  height: 52px;
+  padding: 3px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--metal-light), var(--metal-mid) 40%, var(--metal-dark) 65%, var(--metal-light));
+  box-shadow: 0 1px 2px rgba(60, 40, 20, 0.25);
+}
+
+.phil-item__icon::before {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: var(--site-placeholder);
+}
+
+.phil-item__icon:has(img)::before {
+  display: none;
+}
+
+.phil-item__icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.phil-item__body {
+  min-width: 0;
+  line-height: 1.35;
+}
+
+.phil-item__name {
+  display: block;
+  font-weight: 700;
+}
+
+.phil-item__years {
+  display: block;
+  margin-top: 0.15em;
+  color: var(--site-muted);
+  font-size: 0.8em;
+}
+
+@media (max-width: 600px) {
+  .phil-item {
+    gap: 0.75rem;
+  }
+
+  .phil-item__icon {
+    width: 46px;
+    height: 46px;
+  }
+}
