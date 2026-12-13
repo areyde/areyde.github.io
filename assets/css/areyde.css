@@ -1841,6 +1841,7 @@ html[data-theme="dark"] .archive .page__banner-title {
 
 .poem-item__title {
   font-weight: 700;
+  line-height: 1.45;  /* a little air when a long title wraps */
 }
 
 .poem-item__meta {
@@ -2248,6 +2249,7 @@ html[data-theme="dark"] .archive .page__banner-title {
 .phil-item__name {
   display: block;
   font-weight: 700;
+  line-height: 1.45;
 }
 
 .phil-item__years {
@@ -2333,4 +2335,16 @@ html[data-theme="dark"] .poetry-year .poem-item__icon img[src*="/esotericism/"] 
     grid-template-columns: minmax(0, 20rem);
     justify-content: center;
   }
+}
+
+
+/* Headings that wrap onto two lines (on phones above all): the theme sets
+   them almost solid (1 for the page title, 1.2 for the rest); a little air
+   between the lines. */
+.page__title {
+  line-height: 1.22;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  line-height: 1.3;
 }
