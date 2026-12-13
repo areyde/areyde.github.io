@@ -7,6 +7,9 @@
   or a swipe down). The page under it does not scroll while it is open.
   On phones, where the photos already take the whole width one under
   another, it is off and the photos are not clickable at all.
+  The theme's own lightbox (Magnific Popup in main.min.js, which grabs every
+  link to a .jpg) is kept off these links. The site is minified into one
+  line, so the script below may use only block comments.
 {% endcomment %}
 <script>
 (function () {
@@ -41,7 +44,7 @@
     img.src = link.href;
     img.alt = thumb ? thumb.alt : '';
     count.textContent = (current + 1) + ' / ' + links.length;
-    // the neighbours, so that the arrows switch at once
+    /* the neighbours, so that the arrows switch at once */
     [current - 1, current + 1].forEach(function (k) {
       new Image().src = links[(k + links.length) % links.length].href;
     });
@@ -63,9 +66,10 @@
 
   links.forEach(function (link, n) {
     link.addEventListener('click', function (e) {
-      if (narrow.matches) { e.preventDefault(); return; }  // phones: nothing to enlarge
-      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button) return;  // a new tab, as usual
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button) return;  /* a new tab, as usual */
       e.preventDefault();
+      e.stopImmediatePropagation();  /* not the theme's lightbox */
+      if (narrow.matches) return;  /* phones: nothing to enlarge */
       open(n);
     });
   });
@@ -73,9 +77,9 @@
   box.querySelector('.photo-viewer__close').addEventListener('click', close);
   box.querySelector('.photo-viewer__prev').addEventListener('click', function () { show(current - 1); });
   box.querySelector('.photo-viewer__next').addEventListener('click', function () { show(current + 1); });
-  // A click anywhere but on the picture itself (or a button) closes it. The
-  // picture is measured as it is drawn: the img element can be wider or
-  // taller than the picture inside it (object-fit: contain).
+  /* A click anywhere but on the picture itself (or a button) closes it. The */
+  /* picture is measured as it is drawn: the img element can be wider or */
+  /* taller than the picture inside it (object-fit: contain). */
   function onPicture(x, y) {
     var r = img.getBoundingClientRect();
     if (!img.naturalWidth) return false;
@@ -89,7 +93,7 @@
     if (!onPicture(e.clientX, e.clientY)) close();
   });
 
-  // No scrolling of the page under it, with a wheel or a finger.
+  /* No scrolling of the page under it, with a wheel or a finger. */
   box.addEventListener('wheel', function (e) { e.preventDefault(); }, { passive: false });
   box.addEventListener('touchmove', function (e) { e.preventDefault(); }, { passive: false });
 
