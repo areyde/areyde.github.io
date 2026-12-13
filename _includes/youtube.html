@@ -1,0 +1,40 @@
+{% comment %}
+  A YouTube video that loads YouTube only when it is played: until then,
+  just its thumbnail with a play button (a link to the video, so it works
+  without scripts too). A click puts the real player in its place, already
+  playing from the given second. Much lighter than an iframe on the page:
+  the player's megabyte of scripts is not loaded for every visit.
+    {% include youtube.html id="L_BkvQB0yzc" start=458 title="…" %}
+  The site is minified into one line, so the script may use only block comments.
+{% endcomment %}
+{% assign yt_start = include.start | default: 0 %}
+<div class="yt-video">
+<a class="yt-facade" href="https://www.youtube.com/watch?v={{ include.id }}{% if yt_start != 0 %}&amp;t={{ yt_start }}s{% endif %}" data-yt-id="{{ include.id }}" data-yt-start="{{ yt_start }}" data-yt-title="{{ include.title | escape }}">
+  <img class="yt-facade__thumb" src="https://i.ytimg.com/vi/{{ include.id }}/hqdefault.jpg" alt="{{ include.title | escape }}" loading="lazy">
+  <span class="yt-facade__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg></span>
+  <span class="yt-facade__label">Play the video</span>
+</a>
+</div>
+<script>
+(function () {
+  if (window.ytFacadeReady) return;
+  window.ytFacadeReady = true;
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest && e.target.closest('a.yt-facade');
+    if (!link || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button) return;
+    e.preventDefault();
+    var frame = document.createElement('iframe');
+    frame.className = 'yt-facade__frame';
+    frame.src = 'https://www.youtube-nocookie.com/embed/' + link.dataset.ytId +
+      '?autoplay=1&rel=0&start=' + (link.dataset.ytStart || 0);
+    frame.title = link.dataset.ytTitle || 'YouTube video';
+    frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    frame.referrerPolicy = 'strict-origin-when-cross-origin';
+    frame.allowFullscreen = true;
+    var box = document.createElement('div');
+    box.className = 'yt-facade yt-facade--playing';
+    box.appendChild(frame);
+    link.replaceWith(box);
+  });
+})();
+</script>

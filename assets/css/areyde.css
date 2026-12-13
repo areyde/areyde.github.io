@@ -2539,3 +2539,80 @@ html.photo-viewer-open body {
     bottom: 1.45rem;
   }
 }
+
+
+/* ==========================================================================
+   A YouTube video (_includes/youtube.html): its thumbnail with a play button,
+   16:9 and as wide as the text; the real player takes its place on a click.
+   ========================================================================== */
+
+.yt-facade {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin: 1.6em 0 0;
+  overflow: hidden;
+  border-radius: var(--site-radius);
+  background: #000;
+  box-shadow: 0 2px 8px var(--site-shadow);
+  text-decoration: none;
+}
+
+.archive .yt-facade__thumb {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  object-fit: cover;  /* the thumbnail is 4:3 with black bars: they are cut off */
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.yt-facade__play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 4.4rem;
+  height: 4.4rem;
+  border-radius: 50%;
+  background: rgba(22, 18, 14, 0.72);
+  color: #fff;
+  transform: translate(-50%, -50%);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.yt-facade__play svg {
+  width: 2rem;
+  height: 2rem;
+  margin-left: 0.2rem;
+  fill: currentColor;
+}
+
+.yt-facade:hover .yt-facade__play,
+.yt-facade:focus-visible .yt-facade__play {
+  background: var(--site-accent);
+  transform: translate(-50%, -50%) scale(1.06);
+}
+
+.yt-facade:hover .yt-facade__thumb {
+  filter: brightness(0.92);
+}
+
+.yt-facade__label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.yt-facade__frame {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
