@@ -35,7 +35,7 @@ interviews:
 
 {% include base_path %}
 
-In early 2019, I briefly worked at the <a href="https://news.itmo.ru/en/">ITMO University News Portal</a>, where I took five interviews with researchers in very different fields.
+In the early months of 2019, I briefly worked at the <a href="https://news.itmo.ru/en/">ITMO University News Portal</a>, where I took five interviews with researchers in very different fields. They then gradually came out after I already left for JetBrains.
 
 {% comment %}
   The same rows as the essays on /notes/: the researcher's photo in a circle,
