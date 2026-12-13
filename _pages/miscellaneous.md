@@ -25,6 +25,7 @@ author_profile: true
   <li><b><a href="https://areyde.com/poetry/">«О природе»</a></b> — бесконечно обновляемый сборник стихов. <b style="color:#888888;">(2019–...)</b></li>
   <li><b><a href="https://areyde.com/notes/">Записки</a></b> — эссе на случайные темы. <b style="color:#888888;">(2024–...)</b></li>
   <li><b><a href="https://areyde.com/music/">«Дети»</a></b> — музыкальный альбом, записанный с друзьями. <b style="color:#888888;">(2017–2019)</b></li>
+  <li><b><a href="https://areyde.com/photos/">Photography</a></b> — some of my favorite photos that I ever made. <b style="color:#888888;">(2017–...)</b></li>
 </ul>
 
 <b>Languages, philosophy, & humanities:</b>

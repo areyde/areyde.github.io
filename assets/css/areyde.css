@@ -2553,7 +2553,9 @@ html.photo-viewer-open body {
    that on a wide page the two come out about equal with the text still
    about 50 characters wide; on a narrower page (a tablet, or a laptop with
    the author card beside) the text keeps more room and goes on below the
-   picture's level.
+   picture's level. A page can set other shares in the style of
+   .text-picture: --picture-wide and --picture-narrow. With the class
+   text-picture--picture-first the picture comes before the text on phones.
    ========================================================================== */
 
 .text-picture {
@@ -2577,7 +2579,7 @@ html.photo-viewer-open body {
   --painting-caption: 1.65rem; /* room for the line under the frame */
   display: block;              /* the theme makes every figure a flex row */
   flex: none;
-  width: 40%;
+  width: var(--picture-narrow, 40%);
   align-self: stretch;
   margin: 0.3rem 0 0;
   container-type: size;
@@ -2597,7 +2599,7 @@ html.photo-viewer-open body {
 
 @container text-picture (min-width: 48rem) {
   .archive .text-picture__figure {
-    width: 52%;
+    width: var(--picture-wide, 52%);
   }
 }
 
@@ -2624,6 +2626,9 @@ html.photo-viewer-open body {
     width: min(100%, calc(85vh * var(--painting-ratio) + var(--painting-frame)));
     margin: 0 auto;
   }
+  .text-picture--picture-first {
+    flex-direction: column-reverse;
+  }
 }
 
 
@@ -2648,4 +2653,77 @@ html.photo-viewer-open body {
   margin: 0;
   border-radius: 0;
   box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12);
+}
+
+
+/* ==========================================================================
+   Photography (_pages/photos.md): square photos three in a row, each with
+   the place and the year under it, like the captions of the paintings but
+   without frames; on phones one under another. They open in the photo
+   viewer, together with the framed photo at the top of the page.
+   ========================================================================== */
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.4rem 1rem;
+  margin: 2.2em 0 0;
+}
+
+.archive .photo-grid__item {
+  display: block;  /* the theme makes every figure a flex row */
+  margin: 0;
+}
+
+.photo-grid__item .photo-link {
+  display: block;
+  overflow: hidden;
+  border-radius: var(--site-radius);
+  box-shadow: 0 1px 4px var(--site-shadow);
+  cursor: zoom-in;
+}
+
+.archive .photo-grid__item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  margin: 0;
+  object-fit: cover;
+  transition: transform 0.25s ease;
+}
+
+.photo-grid__item .photo-link:hover img {
+  transform: scale(1.02);
+}
+
+.photo-grid__item figcaption {
+  margin-top: 0.55rem;
+  color: var(--site-muted);
+  font-size: 0.78rem;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.text-picture__inner .photo-link {
+  display: block;
+  cursor: zoom-in;
+}
+
+/* On phones one under another; nothing to enlarge, so not clickable
+   (see _includes/photo-viewer.html). */
+@media (max-width: 600px) {
+  .photo-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.6rem;
+  }
+
+  .photo-grid__item .photo-link,
+  .text-picture__inner .photo-link {
+    cursor: default;
+  }
+
+  .photo-grid__item .photo-link:hover img {
+    transform: none;
+  }
 }
