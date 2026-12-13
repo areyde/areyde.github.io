@@ -33,3 +33,6 @@ layout: default
     {{ content }}
   </div>
 </div>
+
+{% comment %} Photos that open larger on a click, with arrows between them (photo_viewer: true). {% endcomment %}
+{% if page.photo_viewer %}{% include photo-viewer.html %}{% endif %}

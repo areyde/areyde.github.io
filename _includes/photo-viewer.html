@@ -1,0 +1,91 @@
+{% comment %}
+  The photo viewer, on pages with photo_viewer: true in the front matter.
+  A click on any link with the class photo-link inside an element with
+  data-photo-viewer opens its picture almost to the whole screen, with
+  arrows to the previous and the next one (also the arrow keys, and a swipe
+  on a phone), a counter, and a cross (also Esc, a click beside the picture,
+  or a swipe down). Without the script the links just open the pictures.
+{% endcomment %}
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-photo-viewer] .photo-link'));
+  if (!links.length) return;
+
+  var box = document.createElement('div');
+  box.className = 'photo-viewer';
+  box.hidden = true;
+  box.setAttribute('role', 'dialog');
+  box.setAttribute('aria-modal', 'true');
+  box.setAttribute('aria-label', 'Photo');
+  box.innerHTML =
+    '<img class="photo-viewer__img" alt="">' +
+    '<button type="button" class="photo-viewer__button photo-viewer__close" aria-label="Close">&times;</button>' +
+    '<button type="button" class="photo-viewer__button photo-viewer__prev" aria-label="Previous photo">&lsaquo;</button>' +
+    '<button type="button" class="photo-viewer__button photo-viewer__next" aria-label="Next photo">&rsaquo;</button>' +
+    '<span class="photo-viewer__count" aria-live="polite"></span>';
+  document.body.appendChild(box);
+
+  var img = box.querySelector('.photo-viewer__img');
+  var count = box.querySelector('.photo-viewer__count');
+  var current = 0;
+  var opener = null;
+  if (links.length < 2) box.classList.add('photo-viewer--single');
+
+  function show(n) {
+    current = (n + links.length) % links.length;
+    var link = links[current];
+    var thumb = link.querySelector('img');
+    img.src = link.href;
+    img.alt = thumb ? thumb.alt : '';
+    count.textContent = (current + 1) + ' / ' + links.length;
+    // the neighbours, so that the arrows switch at once
+    [current - 1, current + 1].forEach(function (k) {
+      new Image().src = links[(k + links.length) % links.length].href;
+    });
+  }
+
+  function open(n) {
+    opener = document.activeElement;
+    show(n);
+    box.hidden = false;
+    document.documentElement.classList.add('photo-viewer-open');
+    box.querySelector('.photo-viewer__close').focus();
+  }
+
+  function close() {
+    box.hidden = true;
+    document.documentElement.classList.remove('photo-viewer-open');
+    if (opener && opener.focus) opener.focus();
+  }
+
+  links.forEach(function (link, n) {
+    link.addEventListener('click', function (e) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button) return;  // a new tab, as usual
+      e.preventDefault();
+      open(n);
+    });
+  });
+
+  box.querySelector('.photo-viewer__close').addEventListener('click', close);
+  box.querySelector('.photo-viewer__prev').addEventListener('click', function () { show(current - 1); });
+  box.querySelector('.photo-viewer__next').addEventListener('click', function () { show(current + 1); });
+  box.addEventListener('click', function (e) { if (e.target === box) close(); });
+
+  document.addEventListener('keydown', function (e) {
+    if (box.hidden) return;
+    if (e.key === 'Escape') close();
+    else if (e.key === 'ArrowLeft') show(current - 1);
+    else if (e.key === 'ArrowRight') show(current + 1);
+  });
+
+  var startX = 0, startY = 0;
+  box.addEventListener('touchstart', function (e) {
+    startX = e.touches[0].clientX; startY = e.touches[0].clientY;
+  }, { passive: true });
+  box.addEventListener('touchend', function (e) {
+    var dx = e.changedTouches[0].clientX - startX, dy = e.changedTouches[0].clientY - startY;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) show(current + (dx < 0 ? 1 : -1));
+    else if (dy > 80 && dy > Math.abs(dx)) close();
+  });
+})();
+</script>

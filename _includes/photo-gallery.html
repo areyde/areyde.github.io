@@ -1,0 +1,21 @@
+{% comment %}
+  A gallery of photos in rows of equal height: page.photos is a list of rows,
+  each a list of photos. A photo:
+    src:   /images/.../name.jpg     (the large one, opened in the viewer)
+    small: /images/.../name-800.jpg (optional: the one shown in the row)
+    ratio: width / height           (the rows are built from it)
+    alt:   what is in it
+  Every photo is a link to its large version; on pages with photo_viewer: true
+  it opens in the viewer instead (_includes/photo-viewer.html).
+  On phones the photos go one under another.
+{% endcomment %}
+{% include base_path %}
+<div class="photo-gallery" data-photo-viewer>
+  {% for row in page.photos %}
+  <div class="photo-row">
+    {% for p in row %}
+    <a class="photo photo-link" href="{{ base_path }}{{ p.src }}" style="--ratio: {{ p.ratio }}"><img src="{{ base_path }}{{ p.small | default: p.src }}" alt="{{ p.alt }}" loading="lazy"></a>
+    {% endfor %}
+  </div>
+  {% endfor %}
+</div>
