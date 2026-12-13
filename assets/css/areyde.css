@@ -2539,3 +2539,113 @@ html.photo-viewer-open body {
     bottom: 1.45rem;
   }
 }
+
+
+/* ==========================================================================
+   Text with a picture on the right (_pages/areyde.md): the picture in the
+   same frame as the paintings by the poems, with a caption under it, and
+   about as tall as the text; on phones it goes after the text.
+
+   The figure is stretched to the text's height and, being a size container,
+   does not make the row any taller itself; the frame is as wide as the
+   figure, or narrower if that would make the picture taller than the text
+   (then it keeps to the right edge). Its share of the row is chosen so
+   that on a wide page the two come out about equal with the text still
+   about 50 characters wide; on a narrower page (a tablet, or a laptop with
+   the author card beside) the text keeps more room and goes on below the
+   picture's level.
+   ========================================================================== */
+
+.text-picture {
+  display: flex;
+  align-items: flex-start;
+  gap: 2.5rem;
+  container: text-picture / inline-size;
+}
+
+.text-picture__text {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.text-picture__text > :last-child {
+  margin-bottom: 0;
+}
+
+.archive .text-picture__figure {
+  --painting-frame: 26px;      /* the mount and the edge, both sides together */
+  --painting-caption: 1.65rem; /* room for the line under the frame */
+  display: block;              /* the theme makes every figure a flex row */
+  flex: none;
+  width: 40%;
+  align-self: stretch;
+  margin: 0.3rem 0 0;
+  container-type: size;
+}
+
+.text-picture__inner {
+  width: min(
+    100cqw,
+    calc((100cqh - var(--painting-caption) - var(--painting-frame)) * var(--painting-ratio) + var(--painting-frame))
+  );
+  margin-left: auto;
+}
+
+.text-picture__inner .poem-painting__frame {
+  width: 100%;
+}
+
+@container text-picture (min-width: 48rem) {
+  .archive .text-picture__figure {
+    width: 52%;
+  }
+}
+
+.text-picture__figure figcaption {
+  margin-top: 0.55rem;
+  color: var(--site-muted);
+  font-size: 0.78rem;
+  line-height: 1.4;
+  text-align: center;
+}
+
+@media (max-width: 679px) {
+  .text-picture {
+    flex-direction: column;
+    gap: 1.8rem;
+  }
+
+  .archive .text-picture__figure {
+    width: 100%;
+    container-type: normal;
+  }
+
+  .text-picture__inner {
+    width: min(100%, calc(85vh * var(--painting-ratio) + var(--painting-frame)));
+    margin: 0 auto;
+  }
+}
+
+
+/* ==========================================================================
+   A picture across the page in the same frame as the paintings by the
+   poems (_pages/pathologic.md).
+   ========================================================================== */
+
+.archive .framed-picture {
+  display: block;  /* the theme makes every figure a flex row */
+  margin: 1.5em 0 0;
+  padding: 10px;
+  border: 3px solid var(--site-accent);
+  background: var(--site-paper-tint);
+  box-shadow: 0 2px 8px var(--site-shadow);
+}
+
+.framed-picture img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border-radius: 0;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12);
+}

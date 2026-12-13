@@ -4,12 +4,12 @@
     "google_scholar": {
       "profile_id": "qb_dl6AAAAAJ",
       "snapshot_at": "2026-11-26T22:10:01.000Z",
-      "last_profile_check_at": "2026-12-06T23:03:16.000Z"
+      "last_profile_check_at": "2026-12-13T19:03:09.000Z"
     },
     "researchgate": {
       "source_sheet_url": "https://docs.google.com/spreadsheets/d/1EzhlDMjJzBeuTbsL7mfTNqHBRWi-SPBzSjyTr-a3bzA/edit?usp=sharing",
       "backlog_reviewed_on": "2026-11-27",
-      "last_batch_reviewed_on": "2026-12-06"
+      "last_batch_reviewed_on": "2026-12-13"
     }
   },
   "model": {
@@ -2700,10 +2700,13 @@
       "year": 2025,
       "venue": "arXiv preprint arXiv …",
       "url": "https://arxiv.org/abs/2512.23327",
-      "alternate_titles": [],
+      "alternate_titles": [
+        "Generative AI adoption in software engineering practice: An international survey"
+      ],
       "identifiers": {
         "doi": [
-          "10.2139/ssrn.6459920"
+          "10.2139/ssrn.6459920",
+          "10.1016/j.jss.2026.113194"
         ],
         "arxiv": [
           "2512.23327"
@@ -16333,7 +16336,7 @@
         "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1460283144889213028,11808157290444034314",
         "authors": "A Eliseeva, Y Sokolov, E Bogomolov, Y Golubev, D Dig, T Bryksin",
         "publication_summary": "[ASE'23 Research] 2023 38th IEEE/ACM International Conference on Automated …, 2023",
-        "reported_citation_count": 69,
+        "reported_citation_count": 71,
         "capture_status": "matched"
       }
     },
@@ -23310,7 +23313,7 @@
         "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3268743020705423081",
         "authors": "E Glukhov, M Conti, E Bogomolov, Y Golubev, A Bezzubov",
         "publication_summary": "[DL4Code'25] arXiv preprint arXiv:2510.12487, 2025",
-        "reported_citation_count": 3,
+        "reported_citation_count": 4,
         "capture_status": "matched"
       }
     },
@@ -29257,7 +29260,7 @@
         "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15993444050702760686,6853660955860687698",
         "authors": "E Bogomolov, A Eliseeva, T Galimzyanov, E Glukhov, A Shapkin, ...",
         "publication_summary": "arXiv preprint arXiv:2406.11612, 2024",
-        "reported_citation_count": 83,
+        "reported_citation_count": 84,
         "capture_status": "matched"
       }
     },
@@ -56741,7 +56744,7 @@
         "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1820434812356595826,16306603803809119627",
         "authors": "A Sergeyuk*, Y Golubev*, T Bryksin, I Ahmed",
         "publication_summary": "[IST] Information and Software Technology 178, 107610, 2025",
-        "reported_citation_count": 256,
+        "reported_citation_count": 261,
         "capture_status": "matched"
       }
     },
@@ -56883,7 +56886,7 @@
         "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12500933415093811239",
         "authors": "S Kudryashov, A Samokhvalov, Y Golubev, D Ivanov, M Garcia, V Veiko, ...",
         "publication_summary": "Applied Surface Science 537, 147940, 2021",
-        "reported_citation_count": 33,
+        "reported_citation_count": 34,
         "capture_status": "matched"
       }
     },
@@ -58919,6 +58922,19 @@
         ],
         "arxiv": [],
         "scholar_clusters": []
+      },
+      "metadata": {
+        "google_scholar": {
+          "title": "Transforming Engineering Education with AI Coding Assistants: Effects on Student Self-Efficacy, Knowledge Sharing, and Collaboration Intentions",
+          "publication_summary": "AO Mathew, A Rishiraj, AK Lingappa - Trends in Higher Education, 2026 - mdpi.com",
+          "result_type": "Html",
+          "resource_urls": [
+            "https://www.mdpi.com/2813-4346/5/4/157"
+          ],
+          "result_ids": [
+            "3c-8kW0hsJ0J"
+          ]
+        }
       }
     },
     {
@@ -58940,6 +58956,244 @@
         "doi": [],
         "arxiv": [],
         "scholar_clusters": []
+      }
+    },
+    {
+      "id": "doi:10.1007/978-981-92-3874-3_21",
+      "title": "Commit Message Generation Service for Web Repositories via Code Analysis and Adversarial Learning",
+      "authors": [
+        "Weihao Xiao",
+        "Lulu Chen",
+        "Zhongxiao Wang",
+        "Haoxin Liu",
+        "Jiayi Wang",
+        "Yueshen Xu",
+        "Rui Li"
+      ],
+      "year": 2026,
+      "venue": "Service Science (CCF 19th International Conference), Communications in Computer and Information Science, pp. 316–331",
+      "url": "https://link.springer.com/chapter/10.1007/978-981-92-3874-3_21",
+      "identifiers": {
+        "doi": [
+          "10.1007/978-981-92-3874-3_21"
+        ],
+        "arxiv": [],
+        "scholar_clusters": []
+      },
+      "alternate_titles": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "Commit Message Generation Service for Web Repositories via Code Analysis and Adversarial Learning",
+          "publication_summary": "W Xiao, L Chen, Z Wang, H Liu, J Wang, Y Xu… - … Conference on Service …, 2026 - Springer",
+          "result_type": null,
+          "resource_urls": [],
+          "result_ids": [
+            "xMWTsrGud5IJ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "result:7_ZWvteBFBMJ",
+      "title": "Automated program repair tool: a lightweight version of Astor framework in Python",
+      "authors": [
+        "W Xu"
+      ],
+      "year": 2026,
+      "venue": "Bachelor's thesis (Treball de final de grau), Universitat Politècnica de Catalunya",
+      "url": "https://upcommons.upc.edu/entities/publication/32a196ed-55d0-4140-bd0f-21c885530d95",
+      "identifiers": {
+        "doi": [],
+        "arxiv": [],
+        "scholar_clusters": []
+      },
+      "alternate_titles": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "Automated program repair tool: a lightweight version of Astor framework in Python",
+          "publication_summary": "W Xu - 2026 - upcommons.upc.edu",
+          "result_type": null,
+          "resource_urls": [
+            "https://upcommons.upc.edu/bitstreams/4120058d-44a6-4dd4-b99a-d93bc36bfa0b/download"
+          ],
+          "result_ids": [
+            "7_ZWvteBFBMJ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "result:xL1C_CCdfiYJ",
+      "title": "EnvFaultBench: Benchmarking LLM Agents on Software Environment-Fault Troubleshooting",
+      "authors": [
+        "S Zhong",
+        "H Shen",
+        "M Liu",
+        "C Pan",
+        "Y Ma"
+      ],
+      "year": 2026,
+      "venue": "The Fortieth Annual Conference on … (OpenReview)",
+      "url": "https://openreview.net/forum?id=1tS0rcwXBg",
+      "identifiers": {
+        "doi": [],
+        "arxiv": [],
+        "scholar_clusters": []
+      },
+      "alternate_titles": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "EnvFaultBench: Benchmarking LLM Agents on Software Environment-Fault Troubleshooting",
+          "publication_summary": "S Zhong, H Shen, M Liu, C Pan, Y Ma - The Fortieth Annual Conference on … - openreview.net",
+          "result_type": null,
+          "resource_urls": [
+            "https://openreview.net/pdf?id=1tS0rcwXBg"
+          ],
+          "result_ids": [
+            "xL1C_CCdfiYJ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "arxiv:2601.00482",
+      "title": "Multi-Agent Coordinated Rename Refactoring",
+      "authors": [
+        "Abhiram Bellur",
+        "Mohammed Raihan Ullah",
+        "Dima Golubenko",
+        "Fraol Batole",
+        "Mohit Kansara",
+        "Masaharu Morimoto",
+        "Kai Ishikawa",
+        "Haifeng Chen",
+        "Yaroslav Zharov",
+        "Timofey Bryksin",
+        "Tien N. Nguyen",
+        "Hridesh Rajan",
+        "Danny Dig"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint arXiv:2601.00482",
+      "url": "https://arxiv.org/abs/2601.00482",
+      "identifiers": {
+        "doi": [
+          "10.48550/arXiv.2601.00482"
+        ],
+        "arxiv": [
+          "2601.00482"
+        ],
+        "scholar_clusters": [
+          "12828857711382642249"
+        ]
+      },
+      "alternate_titles": [
+        "Multi-agent coordinated rename refactoring"
+      ],
+      "metadata": {
+        "google_scholar": {
+          "title": "Multi-agent coordinated rename refactoring",
+          "publication_summary": "A Bellur, MR Ullah, D Golubenko, F Batole… - arXiv preprint arXiv …, 2026 - arxiv.org",
+          "result_type": null,
+          "resource_urls": [
+            "https://arxiv.org/pdf/2601.00482"
+          ],
+          "result_ids": [
+            "ST7-SB5CCbIJ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "doi:10.1007/978-3-658-52632-0_9",
+      "title": "Users' Mental Models for Generative AI Code Completion: A Validation of the Negotiation-Based Human–AI Interaction Model",
+      "authors": [
+        "Andrea Esposito"
+      ],
+      "year": 2026,
+      "venue": "A Human–AI Interaction Model (Springer book chapter)",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-658-52632-0_9",
+      "identifiers": {
+        "doi": [
+          "10.1007/978-3-658-52632-0_9"
+        ],
+        "arxiv": [],
+        "scholar_clusters": []
+      },
+      "alternate_titles": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "Users' Mental Models for Generative AI Code Completion: A Validation of the Negotiation-Based Human–AI Interaction Model",
+          "publication_summary": "A Esposito - A Human–AI Interaction Model: Leveraging Human …, 2026 - Springer",
+          "result_type": null,
+          "resource_urls": [],
+          "result_ids": [
+            "mLsBCxCy1WgJ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "doi:10.14801/jkiit.2026.24.8.231",
+      "title": "AI 코딩 도구 활용에서 AI 의존, 지각된 생산성 및 기술부채 위험 간 구조적 관계 분석",
+      "authors": [
+        "Sungche Jung",
+        "Hyunchul Ahn"
+      ],
+      "year": 2026,
+      "venue": "Journal of Korean Institute of Information Technology 24 (8), 231–241",
+      "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12941866",
+      "identifiers": {
+        "doi": [
+          "10.14801/jkiit.2026.24.8.231"
+        ],
+        "arxiv": [],
+        "scholar_clusters": []
+      },
+      "alternate_titles": [
+        "A Structural Relationship Analysis among AI Dependence, Perceived Productivity, and Technical Debt Risk in AI Coding Tool Use"
+      ],
+      "metadata": {
+        "google_scholar": {
+          "title": "AI 코딩 도구 활용에서 AI 의존, 지각된 생산성 및 기술부채 위험 간 구조적 관계 분석",
+          "publication_summary": "정성채， 안현철 - 한국정보기술학회논문지, 2026 - dbpia.co.kr",
+          "result_type": null,
+          "resource_urls": [],
+          "result_ids": [
+            "kfm6-my_mkgJ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "result:zbmVeG7DjPwJ",
+      "title": "Enhancing energy coupling for metal ablation through low-complexity temporal shaping of ultrafast pulses",
+      "authors": [
+        "L Bacciocchi",
+        "D Dellasega",
+        "M Zavelani-Rossi"
+      ],
+      "year": 2027,
+      "venue": "Optics & Laser Technology",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0030399226026666",
+      "identifiers": {
+        "doi": [],
+        "arxiv": [],
+        "scholar_clusters": []
+      },
+      "alternate_titles": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "Enhancing energy coupling for metal ablation through low-complexity temporal shaping of ultrafast pulses",
+          "publication_summary": "L Bacciocchi, D Dellasega, M Zavelani-Rossi - Optics & Laser Technology, 2027 - Elsevier",
+          "result_type": "Html",
+          "resource_urls": [
+            "https://www.sciencedirect.com/science/article/pii/S0030399226026666"
+          ],
+          "result_ids": [
+            "zbmVeG7DjPwJ"
+          ]
+        }
       }
     }
   ],
@@ -66556,13 +66810,55 @@
       "id": "citation:1e59fcda4975b9951d078527ff3b207afb779a703d274d7149f62d67fafdcdd1",
       "citing_work_id": "doi:10.3390/higheredu5040157",
       "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
-      "source": "researchgate"
+      "source": "google_scholar"
     },
     {
       "id": "citation:92f494cbb593f84ff1348ffb230c2b86e607ba13572b5ab753ab3653ed432dcc",
       "citing_work_id": "researchgate:418797935",
       "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
       "source": "researchgate"
+    },
+    {
+      "id": "citation:7157010d6cdfe00aea7be1998cccf3aa375ad08f4586242bfa550f2570d8e11d",
+      "citing_work_id": "doi:10.1007/978-981-92-3874-3_21",
+      "cited_work_id": "cluster:1460283144889213028",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:0e2e13d2e3f00dced3006db7adc16db5ddb2300da754a37c7d4a2444fb66b0a1",
+      "citing_work_id": "result:7_ZWvteBFBMJ",
+      "cited_work_id": "cluster:3268743020705423081",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:8dc85a63fccbd3e284a22bca7ea323bb73fba23140d52cc747dd99d44b773ea5",
+      "citing_work_id": "result:xL1C_CCdfiYJ",
+      "cited_work_id": "cluster:15993444050702760686",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:44aa5349c4cc60d14767fe0a21b62c64d152995322ba78b955aaac4a8cd6f807",
+      "citing_work_id": "arxiv:2601.00482",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:7c8b6cda1ee0009e206ca8b0364ca9d1bad806635a289defc77b16d346a0a995",
+      "citing_work_id": "doi:10.1007/978-3-658-52632-0_9",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:b595b59592e5d0582069d3bf31369f0e1ace06c0d48bd6021f82965979152b1b",
+      "citing_work_id": "doi:10.14801/jkiit.2026.24.8.231",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:c6945a3e5f1334506b89a354d3fddd0ab021f997e2bf3642ba60a98f33611de0",
+      "citing_work_id": "result:zbmVeG7DjPwJ",
+      "cited_work_id": "qb_dl6AAAAAJ:YsMSGLbcyi4C",
+      "source": "google_scholar"
     }
   ],
   "observations": [
@@ -99538,14 +99834,15 @@
       "reviewed_on": "2026-12-06",
       "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
       "raw_title": "Transforming Engineering Education with AI Coding Assistants: Effects on Student Self-Efficacy, Knowledge Sharing, and Collaboration Intentions",
-      "disposition": "accepted",
+      "disposition": "ignored",
       "citing_work_id": "doi:10.3390/higheredu5040157",
-      "citation_id": "citation:1e59fcda4975b9951d078527ff3b207afb779a703d274d7149f62d67fafdcdd1",
       "source_url": "https://www.mdpi.com/2813-4346/5/4/157#references",
       "evidence": {
         "url": "https://www.mdpi.com/2813-4346/5/4/157#references",
         "locator": "Publisher bibliography, reference 21, DOI 10.1016/j.infsof.2024.107610."
-      }
+      },
+      "reason_code": "promoted_to_scholar",
+      "related_citation_id": "citation:1e59fcda4975b9951d078527ff3b207afb779a703d274d7149f62d67fafdcdd1"
     },
     {
       "id": "researchgate:weekly-2026-12-06:4",
@@ -99575,6 +99872,305 @@
       },
       "reason_code": "already_counted_on_scholar",
       "related_citation_id": "citation:141793367dca6bab708f2a033a31c8acb078c9b88ae58ee2e5ff563dbf8a8c2d"
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:RHpTSmoSYBkC:xMWTsrGud5IJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-13T19:03:12.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.1007/978-981-92-3874-3_21",
+      "cited_work_id": "cluster:1460283144889213028",
+      "raw_title": "Commit Message Generation Service for Web Repositories via Code Analysis and Adversarial Learning",
+      "source_record": {
+        "result_id": "xMWTsrGud5IJ",
+        "cluster_id": null,
+        "rank": 60,
+        "url": "https://link.springer.com/chapter/10.1007/978-981-92-3874-3_21",
+        "title": "Commit Message Generation Service for Web Repositories via Code Analysis and Adversarial Learning",
+        "authors": [
+          "W Xiao",
+          "L Chen",
+          "Z Wang",
+          "H Liu",
+          "J Wang",
+          "Y Xu"
+        ],
+        "publication_summary": "W Xiao, L Chen, Z Wang, H Liu, J Wang, Y Xu… - … Conference on Service …, 2026 - Springer",
+        "type": ""
+      },
+      "citation_id": "citation:7157010d6cdfe00aea7be1998cccf3aa375ad08f4586242bfa550f2570d8e11d",
+      "evidence": {
+        "url": "https://api.crossref.org/works/10.1007/978-981-92-3874-3_21",
+        "locator": "Publisher bibliography via Crossref, reference 21_CR5"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:RHpTSmoSYBkC:bph9EvcguSwJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-13T19:03:12.000Z",
+      "disposition": "excluded",
+      "cited_work_id": "cluster:1460283144889213028",
+      "raw_title": "for Web Repositories via Code Analysis and Adversarial Learning",
+      "related_citation_id": "citation:7157010d6cdfe00aea7be1998cccf3aa375ad08f4586242bfa550f2570d8e11d",
+      "reason_code": "duplicate",
+      "reason": "Truncated Google Books record of the same Service Science 2026 chapter: the title drops \"Commit Message Generation Service\", the abstract opening is identical, and the preview points to page 316, where the Springer chapter (pp. 316–331) starts. The Springer chapter result is counted.",
+      "source_record": {
+        "scholar_result_id": "bph9EvcguSwJ",
+        "scholar_cluster_id": null,
+        "title": "for Web Repositories via Code Analysis and Adversarial Learning",
+        "authors": [
+          "Y Xu",
+          "R Li"
+        ],
+        "publication_summary": "Y Xu, R Li - Service Science: CCF 19th International Conference …, 2026 - books.google.com",
+        "scholar_result_type": null,
+        "url": "https://books.google.com/books?hl=en&lr=&id=H204EgAAQBAJ&oi=fnd&pg=PA316&ots=Hdm8vlokcH&sig=ibBWKZ394vyLtzdn6g12vp9Y6YE",
+        "doi": null,
+        "snapshot_rank": 65,
+        "review_id": "W2026-12-13-X1",
+        "category": "duplicate",
+        "reason": "Truncated Google Books record of the same Service Science 2026 chapter: the title drops \"Commit Message Generation Service\", the abstract opening is identical, and the preview points to page 316, where the Springer chapter (pp. 316–331) starts. The Springer chapter result is counted."
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:fPk4N6BV_jEC:7_ZWvteBFBMJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-13T19:03:13.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "result:7_ZWvteBFBMJ",
+      "cited_work_id": "cluster:3268743020705423081",
+      "raw_title": "Automated program repair tool: a lightweight version of Astor framework in Python",
+      "source_record": {
+        "result_id": "7_ZWvteBFBMJ",
+        "cluster_id": null,
+        "rank": 4,
+        "url": "https://upcommons.upc.edu/entities/publication/32a196ed-55d0-4140-bd0f-21c885530d95",
+        "title": "Automated program repair tool: a lightweight version of Astor framework in Python",
+        "authors": [
+          "W Xu"
+        ],
+        "publication_summary": "W Xu - 2026 - upcommons.upc.edu",
+        "type": ""
+      },
+      "citation_id": "citation:0e2e13d2e3f00dced3006db7adc16db5ddb2300da754a37c7d4a2444fb66b0a1",
+      "evidence": {
+        "url": "https://upcommons.upc.edu/bitstreams/4120058d-44a6-4dd4-b99a-d93bc36bfa0b/download",
+        "locator": "Accepted on Google Scholar; reference checked by Yaroslav Golubev on 2026-12-13 (source blocked automated access)"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:isC4tDSrTZIC:xL1C_CCdfiYJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-13T19:03:22.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "result:xL1C_CCdfiYJ",
+      "cited_work_id": "cluster:15993444050702760686",
+      "raw_title": "EnvFaultBench: Benchmarking LLM Agents on Software Environment-Fault Troubleshooting",
+      "source_record": {
+        "result_id": "xL1C_CCdfiYJ",
+        "cluster_id": null,
+        "rank": 82,
+        "url": "https://openreview.net/forum?id=1tS0rcwXBg",
+        "title": "EnvFaultBench: Benchmarking LLM Agents on Software Environment-Fault Troubleshooting",
+        "authors": [
+          "S Zhong",
+          "H Shen",
+          "M Liu",
+          "C Pan",
+          "Y Ma"
+        ],
+        "publication_summary": "S Zhong, H Shen, M Liu, C Pan, Y Ma - The Fortieth Annual Conference on … - openreview.net",
+        "type": ""
+      },
+      "citation_id": "citation:8dc85a63fccbd3e284a22bca7ea323bb73fba23140d52cc747dd99d44b773ea5",
+      "evidence": {
+        "url": "https://openreview.net/pdf?id=1tS0rcwXBg",
+        "locator": "Accepted on Google Scholar; reference checked by Yaroslav Golubev on 2026-12-13 (source blocked automated access)"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:TFP_iSt0sucC:ST7-SB5CCbIJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-13T19:03:27.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "arxiv:2601.00482",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "Multi-agent coordinated rename refactoring",
+      "source_record": {
+        "result_id": "ST7-SB5CCbIJ",
+        "cluster_id": "12828857711382642249",
+        "rank": 57,
+        "url": "https://arxiv.org/abs/2601.00482",
+        "title": "Multi-agent coordinated rename refactoring",
+        "authors": [
+          "A Bellur",
+          "MR Ullah",
+          "D Golubenko",
+          "F Batole"
+        ],
+        "publication_summary": "A Bellur, MR Ullah, D Golubenko, F Batole… - arXiv preprint arXiv …, 2026 - arxiv.org",
+        "type": ""
+      },
+      "citation_id": "citation:44aa5349c4cc60d14767fe0a21b62c64d152995322ba78b955aaac4a8cd6f807",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/2601.00482",
+        "locator": "Reference 2",
+        "note": "Full research paper. The FSE Companion 2026 tool paper CoRenameAgent (doi:10.1145/3803437.3806418, already counted) cites this arXiv paper as a separate reference and has a different author list."
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:TFP_iSt0sucC:3c-8kW0hsJ0J",
+      "source": "google_scholar",
+      "observed_at": "2026-12-13T19:03:28.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.3390/higheredu5040157",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "Transforming Engineering Education with AI Coding Assistants: Effects on Student Self-Efficacy, Knowledge Sharing, and Collaboration Intentions",
+      "source_record": {
+        "result_id": "3c-8kW0hsJ0J",
+        "cluster_id": null,
+        "rank": 72,
+        "url": "https://www.mdpi.com/2813-4346/5/4/157",
+        "title": "Transforming Engineering Education with AI Coding Assistants: Effects on Student Self-Efficacy, Knowledge Sharing, and Collaboration Intentions",
+        "authors": [
+          "AO Mathew",
+          "A Rishiraj",
+          "AK Lingappa"
+        ],
+        "publication_summary": "AO Mathew, A Rishiraj, AK Lingappa - Trends in Higher Education, 2026 - mdpi.com",
+        "type": "Html"
+      },
+      "citation_id": "citation:1e59fcda4975b9951d078527ff3b207afb779a703d274d7149f62d67fafdcdd1",
+      "evidence": {
+        "url": "https://www.mdpi.com/2813-4346/5/4/157#references",
+        "locator": "Publisher bibliography, reference 21, DOI 10.1016/j.infsof.2024.107610."
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:TFP_iSt0sucC:Rvl7mNS7btUJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-13T19:03:28.000Z",
+      "disposition": "excluded",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "Generative AI adoption in software engineering practice: An international survey",
+      "related_citation_id": "citation:8b4e52a60825e591a28ef90991216cd129128a19e42b9d71d8819f659848a7de",
+      "reason_code": "duplicate_version",
+      "reason": "Journal of Systems and Software version (DOI 10.1016/j.jss.2026.113194) of arXiv:2512.23327 by the same four authors; arXiv v4 carries the JSS title and journal reference. The arXiv record is already counted.",
+      "source_record": {
+        "scholar_result_id": "Rvl7mNS7btUJ",
+        "scholar_cluster_id": "15379436299282544966",
+        "title": "Generative AI adoption in software engineering practice: An international survey",
+        "authors": [
+          "G Giray",
+          "O Demirörs",
+          "M Kalinowski"
+        ],
+        "publication_summary": "G Giray, O Demirörs, M Kalinowski… - Journal of Systems and …, 2027 - Elsevier",
+        "scholar_result_type": "Html",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0164121226004279",
+        "doi": null,
+        "snapshot_rank": 81,
+        "review_id": "W2026-12-13-X2",
+        "category": "duplicate_version",
+        "reason": "Journal of Systems and Software version (DOI 10.1016/j.jss.2026.113194) of arXiv:2512.23327 by the same four authors; arXiv v4 carries the JSS title and journal reference. The arXiv record is already counted."
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:TFP_iSt0sucC:mLsBCxCy1WgJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-13T19:03:32.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.1007/978-3-658-52632-0_9",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "Users' Mental Models for Generative AI Code Completion: A Validation of the Negotiation-Based Human–AI Interaction Model",
+      "source_record": {
+        "result_id": "mLsBCxCy1WgJ",
+        "cluster_id": null,
+        "rank": 196,
+        "url": "https://link.springer.com/chapter/10.1007/978-3-658-52632-0_9",
+        "title": "Users' Mental Models for Generative AI Code Completion: A Validation of the Negotiation-Based Human–AI Interaction Model",
+        "authors": [
+          "A Esposito"
+        ],
+        "publication_summary": "A Esposito - A Human–AI Interaction Model: Leveraging Human …, 2026 - Springer",
+        "type": ""
+      },
+      "citation_id": "citation:7c8b6cda1ee0009e206ca8b0364ca9d1bad806635a289defc77b16d346a0a995",
+      "evidence": {
+        "url": "https://api.crossref.org/works/10.1007/978-3-658-52632-0_9",
+        "locator": "Publisher bibliography via Crossref, reference 9_CR18"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:TFP_iSt0sucC:kfm6-my_mkgJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-13T19:03:36.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.14801/jkiit.2026.24.8.231",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "AI 코딩 도구 활용에서 AI 의존, 지각된 생산성 및 기술부채 위험 간 구조적 관계 분석",
+      "source_record": {
+        "result_id": "kfm6-my_mkgJ",
+        "cluster_id": null,
+        "rank": 247,
+        "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12941866",
+        "title": "AI 코딩 도구 활용에서 AI 의존, 지각된 생산성 및 기술부채 위험 간 구조적 관계 분석",
+        "authors": [
+          "정성채， 안현철"
+        ],
+        "publication_summary": "정성채， 안현철 - 한국정보기술학회논문지, 2026 - dbpia.co.kr",
+        "type": ""
+      },
+      "citation_id": "citation:b595b59592e5d0582069d3bf31369f0e1ace06c0d48bd6021f82965979152b1b",
+      "evidence": {
+        "url": "https://api.crossref.org/works/10.14801/jkiit.2026.24.8.231",
+        "locator": "Publisher bibliography via Crossref, reference 1 (DOI 10.1016/j.infsof.2024.107610)"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:YsMSGLbcyi4C:zbmVeG7DjPwJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-13T19:03:37.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "result:zbmVeG7DjPwJ",
+      "cited_work_id": "qb_dl6AAAAAJ:YsMSGLbcyi4C",
+      "raw_title": "Enhancing energy coupling for metal ablation through low-complexity temporal shaping of ultrafast pulses",
+      "source_record": {
+        "result_id": "zbmVeG7DjPwJ",
+        "cluster_id": null,
+        "rank": 13,
+        "url": "https://www.sciencedirect.com/science/article/pii/S0030399226026666",
+        "title": "Enhancing energy coupling for metal ablation through low-complexity temporal shaping of ultrafast pulses",
+        "authors": [
+          "L Bacciocchi",
+          "D Dellasega",
+          "M Zavelani-Rossi"
+        ],
+        "publication_summary": "L Bacciocchi, D Dellasega, M Zavelani-Rossi - Optics & Laser Technology, 2027 - Elsevier",
+        "type": "Html"
+      },
+      "citation_id": "citation:c6945a3e5f1334506b89a354d3fddd0ab021f997e2bf3642ba60a98f33611de0",
+      "evidence": {
+        "url": "https://www.sciencedirect.com/science/article/pii/S0030399226026666",
+        "locator": "Accepted on Google Scholar; reference checked by Yaroslav Golubev on 2026-12-13 (source blocked automated access)"
+      }
+    },
+    {
+      "id": "researchgate:weekly-2026-12-13:1",
+      "source": "researchgate",
+      "reviewed_on": "2026-12-13",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "Generative AI adoption in software engineering practice: An international survey",
+      "disposition": "ignored",
+      "citing_work_id": "cluster:16279467050276655378",
+      "source_url": "https://doi.org/10.1016/j.jss.2026.113194",
+      "evidence": {
+        "url": "https://api.crossref.org/works/10.1016/j.jss.2026.113194",
+        "locator": "Publisher bibliography via Crossref (reference key 10.1016/j.jss.2026.113194_b79, DOI 10.1016/j.infsof.2024.107610); arXiv preprint reference [80]."
+      },
+      "notes": "Journal version of arXiv:2512.23327 (same four authors; arXiv v4 retitled to the JSS title and carries the JSS journal reference). The catalog already has that work as cluster:16279467050276655378 ('An Empirical Study of Generative AI Adoption in Software Engineering'), counted on Google Scholar for this paper.",
+      "reason_code": "already_counted_on_scholar",
+      "related_citation_id": "citation:8b4e52a60825e591a28ef90991216cd129128a19e42b9d71d8819f659848a7de"
     }
   ]
 }
