@@ -2297,3 +2297,40 @@ html[data-theme="dark"] .event-list .poem-item__icon img,
 html[data-theme="dark"] .poetry-year .poem-item__icon img[src*="/esotericism/"] {
   filter: brightness(0.88);
 }
+
+
+/* ==========================================================================
+   Book editing (_pages/editorship.md): the three title pages in a row, each
+   in a frame like the paintings by the poems; one under another on phones.
+   ========================================================================== */
+
+.book-titles {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 2em 0 0;
+}
+
+.archive .book-title {
+  display: block;  /* the theme makes every figure a flex row */
+  margin: 0;
+  padding: 8px;
+  border: 3px solid var(--site-accent);
+  background: var(--site-paper-tint);
+  box-shadow: 0 2px 8px var(--site-shadow);
+}
+
+.book-title img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12);
+}
+
+@media (max-width: 600px) {
+  .book-titles {
+    grid-template-columns: minmax(0, 20rem);
+    justify-content: center;
+  }
+}
