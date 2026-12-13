@@ -4,6 +4,7 @@ title: 'Translation of "Pathologic"'
 description: "Credits for translating the game Pathologic from Russian to English."
 permalink: /pathologic/
 author_profile: true
+og_image: /images/pathologic-og.jpg
 ---
 
 {% include base_path %}
