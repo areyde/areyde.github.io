@@ -8,8 +8,8 @@ og_image: /images/album_cover.jpg
 author_profile: true
 title_banner:
   text: «Дети»
-  image: /images/music/grass-banner.jpg
-  image_small: /images/music/grass-banner-1000.jpg
+  image: /images/music/village-banner.jpg
+  image_small: /images/music/village-banner-1000.jpg
   position: 50% 50%
 ---
 
