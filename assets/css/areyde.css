@@ -2395,13 +2395,21 @@ h1, h2, h3, h4, h5, h6 {
   cursor: zoom-in;
 }
 
+/* On phones one under another, as wide as the page: nothing to enlarge,
+   so they are not clickable there (see _includes/photo-viewer.html). */
 @media (max-width: 600px) {
   .photo-row {
     flex-direction: column;
   }
 
-  .photo {
+  .photo,
+  .book-title .photo-link {
     flex: none;
+    cursor: default;
+  }
+
+  .photo:hover img {
+    transform: none;
   }
 }
 
@@ -2411,7 +2419,8 @@ h1, h2, h3, h4, h5, h6 {
    the counter at the bottom.
    ========================================================================== */
 
-html.photo-viewer-open {
+html.photo-viewer-open,
+html.photo-viewer-open body {
   overflow: hidden;
 }
 
@@ -2424,6 +2433,8 @@ html.photo-viewer-open {
   justify-content: center;
   padding: 3rem 4.5rem;
   background: rgba(22, 18, 14, 0.93);
+  overscroll-behavior: contain;
+  touch-action: none;
 }
 
 .photo-viewer[hidden] {

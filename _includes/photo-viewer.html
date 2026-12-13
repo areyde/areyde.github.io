@@ -4,7 +4,9 @@
   data-photo-viewer opens its picture almost to the whole screen, with
   arrows to the previous and the next one (also the arrow keys, and a swipe
   on a phone), a counter, and a cross (also Esc, a click beside the picture,
-  or a swipe down). Without the script the links just open the pictures.
+  or a swipe down). The page under it does not scroll while it is open.
+  On phones, where the photos already take the whole width one under
+  another, it is off and the photos are not clickable at all.
 {% endcomment %}
 <script>
 (function () {
@@ -29,6 +31,7 @@
   var count = box.querySelector('.photo-viewer__count');
   var current = 0;
   var opener = null;
+  var narrow = window.matchMedia('(max-width: 600px)');
   if (links.length < 2) box.classList.add('photo-viewer--single');
 
   function show(n) {
@@ -60,6 +63,7 @@
 
   links.forEach(function (link, n) {
     link.addEventListener('click', function (e) {
+      if (narrow.matches) { e.preventDefault(); return; }  // phones: nothing to enlarge
       if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button) return;  // a new tab, as usual
       e.preventDefault();
       open(n);
@@ -69,7 +73,25 @@
   box.querySelector('.photo-viewer__close').addEventListener('click', close);
   box.querySelector('.photo-viewer__prev').addEventListener('click', function () { show(current - 1); });
   box.querySelector('.photo-viewer__next').addEventListener('click', function () { show(current + 1); });
-  box.addEventListener('click', function (e) { if (e.target === box) close(); });
+  // A click anywhere but on the picture itself (or a button) closes it. The
+  // picture is measured as it is drawn: the img element can be wider or
+  // taller than the picture inside it (object-fit: contain).
+  function onPicture(x, y) {
+    var r = img.getBoundingClientRect();
+    if (!img.naturalWidth) return false;
+    var w = r.width, h = r.height, k = img.naturalWidth / img.naturalHeight;
+    if (w / h > k) w = h * k; else h = w / k;
+    var left = r.left + (r.width - w) / 2, top = r.top + (r.height - h) / 2;
+    return x >= left && x <= left + w && y >= top && y <= top + h;
+  }
+  box.addEventListener('click', function (e) {
+    if (e.target.closest('.photo-viewer__button')) return;
+    if (!onPicture(e.clientX, e.clientY)) close();
+  });
+
+  // No scrolling of the page under it, with a wheel or a finger.
+  box.addEventListener('wheel', function (e) { e.preventDefault(); }, { passive: false });
+  box.addEventListener('touchmove', function (e) { e.preventDefault(); }, { passive: false });
 
   document.addEventListener('keydown', function (e) {
     if (box.hidden) return;
