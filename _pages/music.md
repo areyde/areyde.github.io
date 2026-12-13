@@ -6,6 +6,11 @@ language: ru
 permalink: /music/
 og_image: /images/album_cover.jpg
 author_profile: true
+title_banner:
+  text: «Дети»
+  image: /images/music/grass-banner.jpg
+  image_small: /images/music/grass-banner-1000.jpg
+  position: 50% 50%
 ---
 
 {% include base_path %}

@@ -3,6 +3,7 @@ layout: archive
 title: 'Summer camps'
 description: "My work in summer camps."
 permalink: /summer_camps/
+og_image: /images/summer_camps/summer-camps-og.jpg
 author_profile: true
 photo_viewer: true
 
