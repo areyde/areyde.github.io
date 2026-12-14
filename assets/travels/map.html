@@ -42,8 +42,40 @@
     </button>
   </div>
   <div id="map" class="map" role="region" aria-label="Map of the places I have been to"></div>
-  <p id="status" class="status">Click a pin or a track to see what it is.</p>
+  <div class="statusbar">
+    <span id="status">Click a pin or a track to see what it is.</span>
+    <button type="button" id="showLegend" class="tool tool--legend">Legend</button>
+  </div>
 </main>
+<!-- The legend: what the pins and the tracks mean. Each pin is drawn by
+     map.js in the place of <span class="legend-pin" data-pin="…">. -->
+<dialog id="legend" class="legend" aria-labelledby="legendTitle">
+  <form method="dialog"><button type="submit" class="legend-close" aria-label="Close">×</button></form>
+  <h2 id="legendTitle">Legend</h2>
+  <h3>Places</h3>
+  <ul class="legend-list">
+    <li><span class="legend-pins"><span class="legend-pin" data-pin="home"></span></span>
+      <p><b>Red</b> marker indicates <a href="https://en.wikipedia.org/wiki/Saint_Petersburg" target="_blank" rel="noopener">Saint Petersburg</a>, the city where I was born and raised ❤️.</p></li>
+    <li><span class="legend-pins"><span class="legend-pin" data-pin="living"></span></span>
+      <p><b>Orange</b> markers indicate places where I have lived for at least a couple of months. As of now, this is <a href="https://en.wikipedia.org/wiki/Kirovsk,_Leningrad_Oblast" target="_blank" rel="noopener">Kirovsk</a>, <a href="https://en.wikipedia.org/wiki/Yerevan" target="_blank" rel="noopener">Yerevan</a>, and <a href="https://en.wikipedia.org/wiki/Belgrade" target="_blank" rel="noopener">Belgrade</a>, where I live now.</p></li>
+    <li><span class="legend-pins"><span class="legend-pin" data-pin="work"></span></span>
+      <p><b>Purple</b> markers indicate places where I have been to as a part of my work.</p></li>
+    <li><span class="legend-pins"><span class="legend-pin" data-pin="studies"></span></span>
+      <p><b>Blue</b> markers indicate places where I have been to as a part of my studies.</p></li>
+    <li><span class="legend-pins"><span class="legend-pin" data-pin="travel"></span></span>
+      <p><b>Green</b> markers indicate places where I have traveled to for the sake of traveling or on vacation.</p></li>
+    <li><span class="legend-pins"><span class="legend-pin" data-pin="transit"></span><span class="legend-pin" data-pin="train"></span></span>
+      <p><b>Grey</b> markers indicate places where I did not do anything, really, except for transiting, like airports or long stops on the train routes. Given the fact that I did not really explore these places in any meaningful way, you may ask — isn't it cheating? In some way, of course it is, which is why they are colored grey. On the other hand, in addition to <i>cultural</i> mapping, I am also interested in what you could call a <i>geometric</i> mapping — I am interested in all the places on the globe where my legs have stood and my lungs have breathed!</p></li>
+  </ul>
+  <h3>Tracks</h3>
+  <ul class="legend-list legend-list--tracks">
+    <li><span class="legend-pins"><span class="legend-line legend-line--plain"></span></span>
+      <p>Real tracks of all the planes and trains I have ever been on. Click one to highlight it:</p></li>
+    <li><span class="legend-pins"><span class="legend-line" data-track="flight"></span></span><p>a flight,</p></li>
+    <li><span class="legend-pins"><span class="legend-line" data-track="train"></span></span><p>a train,</p></li>
+    <li><span class="legend-pins"><span class="legend-line" data-track="ship"></span></span><p>a ship.</p></li>
+  </ul>
+</dialog>
 <script src="maplibre-gl.js"></script>
 <script defer src="map.js"></script>
 </body>

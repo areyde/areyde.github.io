@@ -59,9 +59,9 @@ if (!frameHost) document.body.classList.add('standalone');
 
 /* ---------- Pins ---------- */
 
-function drawPin(kind) {
+function pinCanvas(kind) {
   const scale = 2;
-  const w = 26, h = 36, r = 12, cx = w / 2, cy = r + 1;
+  const w = 30, h = 41, r = 14, cx = w / 2, cy = r + 1;
   const canvas = document.createElement('canvas');
   canvas.width = w * scale;
   canvas.height = h * scale;
@@ -83,7 +83,7 @@ function drawPin(kind) {
   ctx.strokeStyle = 'rgba(0, 0, 0, .28)';
   ctx.stroke();
   const icon = ICONS[kind];
-  const size = 12.5;
+  const size = 14.5;
   const k = size / Math.max(icon.w, icon.h);
   ctx.save();
   ctx.translate(cx - icon.w * k / 2, cy - icon.h * k / 2);
@@ -91,7 +91,13 @@ function drawPin(kind) {
   ctx.fillStyle = '#fff';
   ctx.fill(new Path2D(icon.d));
   ctx.restore();
-  return { width: canvas.width, height: canvas.height, data: ctx.getImageData(0, 0, canvas.width, canvas.height).data };
+  return canvas;
+}
+
+function drawPin(kind) {
+  const canvas = pinCanvas(kind);
+  const data = canvas.getContext('2d').getImageData(0, 0, canvas.width, canvas.height).data;
+  return { width: canvas.width, height: canvas.height, data };
 }
 
 /* ---------- The map ---------- */
@@ -159,8 +165,8 @@ function addData() {
     paint: {
       'line-color': trackColor(),
       'line-width': ['interpolate', ['linear'], ['zoom'],
-        1, ['case', ['boolean', ['feature-state', 'selected'], false], 3, 1.4],
-        8, ['case', ['boolean', ['feature-state', 'selected'], false], 5, 3]],
+        1, ['case', ['boolean', ['feature-state', 'selected'], false], 3.6, 2],
+        8, ['case', ['boolean', ['feature-state', 'selected'], false], 6, 4]],
       'line-opacity': ['case', ['boolean', ['feature-state', 'selected'], false], 1, .75],
     },
   });
@@ -175,7 +181,7 @@ function addData() {
     layout: {
       'icon-image': ['concat', 'pin-', ['get', 'kind']],
       'icon-anchor': 'bottom',
-      'icon-size': ['interpolate', ['linear'], ['zoom'], 0, .62, 3, .8, 6, 1],
+      'icon-size': ['interpolate', ['linear'], ['zoom'], 0, .72, 3, .88, 6, 1],
       'icon-allow-overlap': true,
       'icon-ignore-placement': true,
       'symbol-sort-key': ['get', 'order'],
@@ -200,7 +206,7 @@ map.on('click', event => {
     .sort((a, b) => b.properties.order - a.properties.order)[0];
   if (place) {
     placePopup?.remove();
-    placePopup = popup(place.geometry.coordinates, place.properties.popup, { offset: [0, -30] });
+    placePopup = popup(place.geometry.coordinates, place.properties.popup, { offset: [0, -36] });
     placePopup.kind = place.properties.kind;
     return;
   }
@@ -315,14 +321,38 @@ function expandMap(expanded) {
 }
 fullscreenButton.addEventListener('click', () => expandMap(!document.body.classList.contains('map-expanded')));
 document.addEventListener('keydown', event => {
-  if (event.key !== 'Escape' || !document.body.classList.contains('map-expanded')) return;
+  if (event.key !== 'Escape' || !document.body.classList.contains('map-expanded') ||
+      document.querySelector('dialog[open]')) return;
   if ($('layers').open) { $('layers').open = false; return; }
   expandMap(false);
+});
+
+/* ---------- Legend ---------- */
+
+for (const slot of document.querySelectorAll('.legend-pin[data-pin]')) {
+  const img = document.createElement('img');
+  img.src = pinCanvas(slot.dataset.pin).toDataURL();
+  img.alt = '';
+  slot.append(img);
+}
+function paintLegendLines() {
+  for (const line of document.querySelectorAll('.legend-line[data-track]')) {
+    line.style.borderColor = TRACKS[line.dataset.track][isDark() ? 'dark' : 'light'];
+  }
+}
+paintLegendLines();
+$('showLegend').addEventListener('click', () => $('legend').showModal());
+/* A click on the dark backdrop around the legend closes it. */
+$('legend').addEventListener('click', event => {
+  const box = $('legend').getBoundingClientRect();
+  if (event.target === $('legend') && (event.clientX < box.left || event.clientX > box.right ||
+      event.clientY < box.top || event.clientY > box.bottom)) $('legend').close();
 });
 
 /* ---------- Theme ---------- */
 
 function applyTheme() {
+  paintLegendLines();
   if (!map.isStyleLoaded() && !data) return;
   for (const [name, value] of Object.entries(BASE_PAINT[isDark() ? 'dark' : 'light'])) {
     map.setPaintProperty('base', name, value);

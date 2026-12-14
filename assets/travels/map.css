@@ -45,7 +45,28 @@ html[data-theme=dark] .map { background: #1c2027; }
 /* On the globe the space around the Earth is night sky. */
 body.is-globe .map { background: radial-gradient(circle at 50% 50%, #1c2a44 0%, #0b1020 60%, #05070d 100%); }
 
-.status { flex-shrink: 0; margin: 0; padding: 7px 12px; border-top: 1px solid var(--line); background: var(--paper); color: var(--muted); font-size: .82rem; }
+/* The bar under the map, as tall as the one above it, with the legend on the right. */
+.statusbar { flex-shrink: 0; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; padding: 8px 12px; border-top: 1px solid var(--line); background: var(--paper); color: var(--muted); font-size: .84rem; }
+.tool--legend { flex: 0 0 auto; color: var(--ink); font-weight: 700; }
+
+/* The legend */
+dialog.legend { width: min(640px, calc(100% - 1.5rem)); max-height: calc(100% - 1.5rem); padding: 22px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); color: var(--ink); box-shadow: 0 14px 42px #142a2344; }
+dialog.legend::backdrop { background: #142a2388; }
+html[data-theme=dark] dialog.legend::backdrop { background: #000a; }
+.legend h2 { margin: 0 0 6px; font: 600 22px/1.16 Georgia, serif; }
+.legend h3 { margin: 18px 0 8px; font-size: 1rem; }
+.legend-close { float: right; width: 32px; height: 32px; padding: 0; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--muted); font-size: 18px; line-height: 1; cursor: pointer; }
+.legend-close:hover { background: var(--soft); }
+.legend-list { margin: 0; padding: 0; list-style: none; }
+.legend-list li { display: flex; align-items: flex-start; gap: 12px; padding: 5px 0; }
+.legend-list p { margin: 0; font-size: .92rem; line-height: 1.45; }
+.legend-list--tracks li { align-items: center; padding: 3px 0; }
+.legend-pins { display: flex; flex: 0 0 44px; justify-content: center; gap: 2px; }
+.legend-pin img { display: block; width: 21px; height: auto; }
+.legend-line { display: block; width: 30px; border-top: 4px solid; border-radius: 2px; margin-top: 2px; }
+.legend-line--plain { border-top-width: 3px; border-color: #7b7b7b; }
+html[data-theme=dark] .legend-line--plain { border-color: #a9a9a9; }
+.legend a { color: var(--accent); }
 
 /* Popups and controls in the colours of the site. */
 .maplibregl-popup-content { padding: 9px 13px; border-radius: 7px; background: var(--surface); color: var(--ink); font: 14px/1.4 system-ui, sans-serif; box-shadow: 0 6px 20px #1f2c2838; }
@@ -66,6 +87,8 @@ html[data-theme=dark] .maplibregl-ctrl-attrib-button { filter: invert(1); }
 
 @media (max-width: 600px) {
   .tools { gap: .35rem; padding: 7px 8px; }
+  .statusbar { gap: 8px; padding: 7px 8px; font-size: .79rem; }
+  dialog.legend { padding: 16px; }
   .totals { display: none; }
   .tool { padding: .42rem .55rem; }
 }
