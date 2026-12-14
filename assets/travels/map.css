@@ -61,7 +61,7 @@ html[data-theme=dark] dialog.legend::backdrop { background: #000a; }
 .legend-list li { display: flex; align-items: flex-start; gap: 12px; padding: 5px 0; }
 .legend-list p { margin: 0; font-size: .92rem; line-height: 1.45; }
 .legend-list--tracks li { align-items: center; padding: 3px 0; }
-.legend-pins { display: flex; flex: 0 0 44px; justify-content: center; gap: 2px; }
+.legend-pins { display: flex; flex: 0 0 44px; flex-wrap: wrap; justify-content: center; gap: 3px 2px; }  /* up to two pins in a row */
 .legend-pin img { display: block; width: 21px; height: auto; }
 .legend-line { display: block; width: 30px; border-top: 4px solid; border-radius: 2px; margin-top: 2px; }
 .legend-line--plain { border-top-width: 3px; border-color: #7b7b7b; }

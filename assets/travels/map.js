@@ -203,8 +203,9 @@ function trackColor() {
   return ['case', ['boolean', ['feature-state', 'selected'], false], own, CONFIG.plainTrack[theme]];
 }
 
+/* A popup is as wide as its text: it wraps only at the edges of the map. */
 function popup(lngLat, html, options = {}) {
-  return new maplibregl.Popup({ maxWidth: '320px', ...options })
+  return new maplibregl.Popup({ maxWidth: 'calc(100vw - 24px)', ...options })
     .setLngLat(lngLat).setHTML(html).addTo(map);
 }
 
