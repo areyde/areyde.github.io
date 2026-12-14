@@ -112,8 +112,11 @@ const map = new maplibregl.Map({
     },
     layers: [{ id: 'base', type: 'raster', source: 'osm', paint: BASE_PAINT[isDark() ? 'dark' : 'light'] }],
   },
-  center: CONFIG.view?.center ?? [25, 35],
-  zoom: CONFIG.view?.zoom ?? 1,
+  /* The first view: CONFIG.view.bounds, a box [[west, south], [east, north]]
+     fitted into the map whatever its size, or else all the places. */
+  bounds: CONFIG.view?.bounds,
+  center: [25, 35],
+  zoom: 1,
   minZoom: 0,
   maxZoom: 17,
   attributionControl: { compact: true },
