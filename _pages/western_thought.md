@@ -1,7 +1,7 @@
 ---
 layout: archive
-title: 'The timeline of Western philosophy'
-description: "A visual timeline of Western philosophy, with major philosophers organized by historical era and philosophical school."
+title: 'The Timeline of Western Thought'
+description: "A visual timeline of Western philosophy, religious, and esoteric thought, with major philosophers and thinkers organized by historical era and school."
 permalink: /western_philosophy/
 author_profile: true
 photo_viewer: true
