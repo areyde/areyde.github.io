@@ -80,7 +80,16 @@ function belongsTo(node, category) {
   return node.category === category || node.secondaryCategory === category;
 }
 
-function colorFilter(id, heading, allLabel, options, change) {
+const layersIcon = () => {
+  const icon = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  icon.setAttribute('class', 'filter-icon');
+  icon.setAttribute('aria-hidden', 'true');
+  icon.setAttribute('viewBox', '0 0 16 16');
+  icon.innerHTML = '<path d="m8 2 6 3.2L8 8.4 2 5.2Z"/><path d="m2 8 6 3.2L14 8"/><path d="m2 10.8 6 3.2 6-3.2"/>';
+  return icon;
+};
+
+function colorFilter(id, heading, allLabel, options, change, icon) {
   const root = $(id);
   const toggle = html('summary');
   const items = html('div', undefined, 'filter-options');
@@ -108,7 +117,7 @@ function colorFilter(id, heading, allLabel, options, change) {
     const index = values.findIndex(option => option.id === id);
     if (index === -1) return;
     current = id;
-    toggle.replaceChildren(...optionLabel(values[index]));
+    toggle.replaceChildren(...(icon ? [icon()] : []), ...optionLabel(values[index]));
     toggle.setAttribute('aria-label', `${heading}. ${values[index].name}`);
     for (const [i, button] of buttons.entries()) button.setAttribute('aria-pressed', String(i === index));
     if (notify) change();
@@ -125,7 +134,7 @@ function colorFilter(id, heading, allLabel, options, change) {
 const categoryOptions = [...categoryNodes.values()];
 const catalogFilter = colorFilter('category', translate('Категория в поиске'), translate('Все категории'), categoryOptions, renderCatalog);
 const relationFilter = colorFilter('relation', translate('Тип связи'), translate('Все связи'), Object.entries(relationNames)
-  .map(([id, name]) => ({ id, name, color: types[id] })), () => { renderDetails(); renderScene(); });
+  .map(([id, name]) => ({ id, name, color: types[id] })), () => { renderDetails(); renderScene(); }, layersIcon);
 
 function personLabel(node) {
   return [node.name, node.profile?.historicity === 'historical' && translate('Историческое лицо'),
@@ -807,8 +816,7 @@ function expandMap(expanded) {
     }
   }
   fullscreenButton.setAttribute('aria-pressed', String(expanded));
-  fullscreenButton.querySelector('.desktop-only').textContent = expanded ? translate('Свернуть карту') : translate('Открыть на весь экран');
-  fullscreenButton.querySelector('.compact-only').textContent = expanded ? translate('Свернуть карту') : translate('На весь экран');
+  fullscreenButton.querySelector('.label').textContent = expanded ? translate('Свернуть') : translate('На весь экран');
   fullscreenButton.focus({ preventScroll: true });
 }
 fullscreenButton.addEventListener('click', () => {

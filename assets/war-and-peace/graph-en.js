@@ -28564,7 +28564,8 @@ window.warAndPeaceGraph = {
     "На сверку.": "To be verified.",
     "Свернуть карту": "Collapse map",
     "Открыть на весь экран": "Expand map",
-    "На весь экран": "Expand"
+    "На весь экран": "Full screen",
+    "Свернуть": "Close full screen"
   },
   "nameReference": {
     "edition": "Louise and Aylmer Maude",

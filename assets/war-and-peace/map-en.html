@@ -31,7 +31,7 @@
         <button type="button" id="minus" class="desktop-only" aria-label="Zoom out">−</button>
         <button type="button" id="plus" class="desktop-only" aria-label="Zoom in">+</button>
         <button type="button" id="fit" class="desktop-only">Fit map</button>
-        <button type="button" id="fullscreen" class="panel-action" aria-pressed="false"><span class="desktop-only">Expand map</span><span class="compact-only">Expand</span></button>
+        <button type="button" id="fullscreen" class="panel-action icon-button" aria-pressed="false"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/></svg><span class="label">Full screen</span></button>
       </div>
       <aside id="catalogPanel" class="catalog" aria-label="Character search" hidden>
         <label class="sr" for="search">Search by name</label>
@@ -57,7 +57,7 @@
     <div class="statusbar">
       <span class="desktop-only">Drag to move around the map, use the mouse wheel to zoom, and click a character to see their connections.</span>
       <span class="touch-hint compact-only">Tap a character to see their relationships.</span>
-      <button id="showLegend" class="panel-action" type="button">Legend</button>
+      <button id="showLegend" class="panel-action icon-button" type="button"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M6.3 4h7.2M6.3 8h7.2M6.3 12h7.2"/><circle cx="3" cy="4" r="1.1" fill="currentColor" stroke="none"/><circle cx="3" cy="8" r="1.1" fill="currentColor" stroke="none"/><circle cx="3" cy="12" r="1.1" fill="currentColor" stroke="none"/></svg><span>Legend</span></button>
     </div>
   </section>
   <aside id="details" class="details" tabindex="0" aria-label="Selected character"></aside>
