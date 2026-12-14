@@ -6,7 +6,12 @@ One sheet per era, one row per person, with the columns:
   Born, Died (years; negative years are BC; an empty death means alive),
   Born c., Died c. ("c." if the date is approximate),
   Language (the languages of the person's works, comma-separated),
-  Also connected to (a group of another tradition that the person leads to).
+  Also connected to (a group of another tradition that the person leads to),
+  Description (a couple of sentences), Wikipedia (the link to the article).
+
+Pictures are listed in pictures.csv: Name, Wikipedia, File, Source, Author,
+License. A picture is shown when its File exists in ../images/philosophy/,
+with a credit made of Author, License and Source.
 
 The sheet "Traditions" lists the traditions: their colour, and the tradition
 that each one grows from, which keeps related traditions near each other on
@@ -18,6 +23,7 @@ Run from this folder:  python build_data.py
 It needs openpyxl (pip install openpyxl) and writes
 ../assets/philosophy/timeline-data.json.
 """
+import csv
 import json
 from pathlib import Path
 
@@ -25,6 +31,7 @@ import openpyxl
 
 HERE = Path(__file__).parent
 OUT = HERE.parent / "assets" / "philosophy" / "timeline-data.json"
+PICTURES = HERE.parent / "images" / "philosophy"
 
 
 def text(value):
@@ -48,7 +55,8 @@ for sheet in book.worksheets:
         continue
     eras.append(sheet.title)
     for number, row in enumerate(sheet.iter_rows(min_row=2, values_only=True), start=2):
-        name, group, tradition, born, died, born_c, died_c, language, links = (text(value) for value in (list(row) + [None] * 9)[:9])
+        name, group, tradition, born, died, born_c, died_c, language, links, description, wikipedia = (
+            text(value) for value in (list(row) + [None] * 11)[:11])
         if not name:
             continue
         where = f"{sheet.title}, row {number}: {name}"
@@ -69,7 +77,25 @@ for sheet in book.worksheets:
             person["language"] = language
         if links:
             person["links"] = [link.strip() for link in str(links).split(",") if link.strip()]
+        if description:
+            person["description"] = description
+        if wikipedia:
+            person["wikipedia"] = wikipedia
         people.append(person)
+
+pictures = {}
+if (HERE / "pictures.csv").exists():
+    with open(HERE / "pictures.csv", encoding="utf-8-sig", newline="") as file:
+        for row in csv.DictReader(file):
+            name, picture = (row.get("Name") or "").strip(), (row.get("File") or "").strip()
+            if name and picture and (PICTURES / picture).exists():
+                credit = ", ".join(part for part in (row.get("Author", "").strip(), row.get("License", "").strip()) if part)
+                pictures[name] = {"picture": f"/images/philosophy/{picture}", "credit": credit,
+                                  "source": (row.get("Source") or "").strip()}
+for person in people:
+    for key, value in pictures.get(person["name"], {}).items():
+        if value:
+            person[key] = value
 
 groups = {}
 for person in people:
@@ -93,6 +119,7 @@ OUT.write_text(
     f'"traditions": [\n' + ",\n".join(map(line, traditions)) + '\n],\n'
     f'"people": [\n' + ",\n".join(map(line, people)) + '\n]}\n',
     encoding="utf-8")
-print(f"{len(people)} people, {len(groups)} groups, {len(traditions)} traditions in {len(eras)} eras -> {OUT}")
+print(f"{len(people)} people, {len(groups)} groups, {len(traditions)} traditions in {len(eras)} eras, "
+      f"{len(pictures)} pictures -> {OUT}")
 for problem in problems:
     print("Problem:", problem)

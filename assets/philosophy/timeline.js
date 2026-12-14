@@ -325,7 +325,7 @@ function draw() {
 
 function paint() {
   for (const [index, person] of data.people.entries()) {
-    const { text, bar } = colors(person.color ?? (isDark() ? '#e6e0d8' : '#2b2824'));
+    const { text, bar } = colors(person.color ?? INK());
     personElements[index].name.setAttribute('fill', text);
     personElements[index].bar.setAttribute('fill', bar);
   }
@@ -516,7 +516,6 @@ function highlight(related, selected) {
   }
 }
 
-const LANGUAGE_ICON = ['0 0 640 512', 'M0 128C0 92.7 28.7 64 64 64l192 0 48 0 16 0 256 0c35.3 0 64 28.7 64 64l0 256c0 35.3-28.7 64-64 64l-256 0-16 0-48 0L64 448c-35.3 0-64-28.7-64-64L0 128zm320 0l0 256 256 0 0-256-256 0zM178.3 175.9c-3.2-7.2-10.4-11.9-18.3-11.9s-15.1 4.7-18.3 11.9l-64 144c-4.5 10.1 .1 21.9 10.2 26.4s21.9-.1 26.4-10.2l8.9-20.1 73.6 0 8.9 20.1c4.5 10.1 16.3 14.6 26.4 10.2s14.6-16.3 10.2-26.4l-64-144zM160 233.2L179 276l-38 0 19-42.8zM448 164c11 0 20 9 20 20l0 4 44 0 16 0c11 0 20 9 20 20s-9 20-20 20l-2 0-1.6 4.5c-8.9 24.4-22.4 46.6-39.6 65.4c.9 .6 1.8 1.1 2.7 1.6l18.9 11.3c9.5 5.7 12.5 18 6.9 27.4s-18 12.5-27.4 6.9l-18.9-11.3c-4.5-2.7-8.8-5.5-13.1-8.5c-10.6 7.5-21.9 14-34 19.4l-3.6 1.6c-10.1 4.5-21.9-.1-26.4-10.2s.1-21.9 10.2-26.4l3.6-1.6c6.4-2.9 12.6-6.1 18.5-9.8l-12.2-12.2c-7.8-7.8-7.8-20.5 0-28.3s20.5-7.8 28.3 0l14.6 14.6 .5 .5c12.4-13.1 22.5-28.3 29.8-45L448 228l-72 0c-11 0-20-9-20-20s9-20 20-20l52 0 0-4c0-11 9-20 20-20z'];  /* Font Awesome Free 6 "language" */
 
 function membersOf(group) {
   return data.people.map((person, index) => index).filter(index => data.people[index].group === group)
@@ -601,13 +600,35 @@ function connectedParts(indexes, tradition) {
   return parts;
 }
 
-function languageLine(person) {
-  const line = html('p', undefined, 'language');
-  line.title = 'Language of the works';
-  const icon = svg('svg', { viewBox: LANGUAGE_ICON[0], 'aria-hidden': 'true' });
-  svg('path', { d: LANGUAGE_ICON[1] }, icon);
-  line.append(icon, html('span', person.language));
-  return line;
+const INK = () => isDark() ? '#e6e0d8' : '#2b2824';
+
+/* The picture of a person, or their initials on the color of their group. */
+function portrait(person) {
+  const box = html('div', undefined, 'portrait');
+  if (person.picture) {
+    const image = html('img');
+    image.src = person.picture;
+    image.alt = person.name;
+    box.append(image);
+  } else {
+    const words = person.name.split(' ').filter(word => /^\p{Lu}/u.test(word));
+    box.classList.add('portrait--empty');
+    box.textContent = (words[0]?.[0] ?? '') + (words.length > 1 ? words.at(-1)[0] : '');
+    box.style.setProperty('--tint', colors(person.color ?? INK()).bar);
+  }
+  return box;
+}
+
+/* Rows of facts: a label and a value, which is text or an element. */
+function facts(rows) {
+  const list = html('dl', undefined, 'facts');
+  for (const [label, value] of rows) {
+    if (!value) continue;
+    const definition = html('dd');
+    definition.append(value);
+    list.append(html('dt', label), definition);
+  }
+  return list;
 }
 
 function selectPerson(index, { focus = false } = {}) {
@@ -615,14 +636,41 @@ function selectPerson(index, { focus = false } = {}) {
   selection = { person: index };
   const members = person.group ? membersOf(person.group) : [index];
   highlight(new Set(members), index);
-  const parts = [html('h2', person.name), html('p', lifeText(person), 'years')];
-  if (person.language) parts.push(languageLine(person));
-  if (person.group) parts.push(groupChip(person.group, person.color));
-  else parts.push(html('p', 'Not in a group', 'era-line'));
-  parts.push(html('p', `${person.tradition} · ${person.era} thought`, 'era-line'));
+  const title = html('div', undefined, 'card-title');
+  title.append(html('h2', person.name), html('p', lifeText(person), 'years'));
+  if (person.wikipedia) {
+    const link = html('a', 'Wikipedia', 'wiki-link');
+    link.href = person.wikipedia;
+    link.target = '_blank';
+    link.rel = 'noopener';
+    title.append(link);
+  }
+  const head = html('div', undefined, 'card-head');
+  head.append(portrait(person), title);
+  const parts = [head];
+  if (person.description) parts.push(html('p', person.description, 'description'));
+  parts.push(facts([
+    ['Group', person.group ? groupChip(person.group, person.color) : 'Not in a group'],
+    ['Tradition', person.tradition],
+    ['Era', `${person.era} thought`],
+    ['Language', person.language],
+  ]));
   if (members.length > 1) parts.push(html('h3', 'In this group'), memberList(members, index));
   parts.push(...connectedParts(person.group ? members : [index], person.tradition));
+  if (person.picture && (person.credit || person.source)) {
+    const credit = html('p', undefined, 'credit');
+    const text = `Picture: ${person.credit || 'source'}`;
+    if (person.source) {
+      const link = html('a', text);
+      link.href = person.source;
+      link.target = '_blank';
+      link.rel = 'noopener';
+      credit.append(link);
+    } else credit.textContent = text;
+    parts.push(credit);
+  }
   openCard(...parts);
+  card.classList.toggle('card--person', true);
   if (focus) centerOn(person);
 }
 
@@ -639,8 +687,9 @@ function selectGroup(group) {
   const until = last.died === null ? 'today' : yearText(last.died, last.diedC);
   openCard(title,
     html('p', `${members.length} ${members.length === 1 ? 'person' : 'people'} · ${yearText(first.born, first.bornC)} – ${until}`, 'years'),
-    html('p', `${first.tradition} · ${first.era} thought`, 'era-line'),
-    memberList(members, -1), ...connectedParts(members, first.tradition));
+    facts([['Tradition', first.tradition], ['Era', `${first.era} thought`]]),
+    html('h3', 'In this group'), memberList(members, -1), ...connectedParts(members, first.tradition));
+  card.classList.toggle('card--person', false);
 }
 
 /* A group from a menu or a card: its card, and the view on all of it. */
