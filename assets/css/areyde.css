@@ -2693,6 +2693,12 @@ html.photo-viewer-open body {
   transition: transform 0.25s ease;
 }
 
+/* The old charts of /western_philosophy/: not square, shown whole. */
+.archive .photo-grid--charts img {
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+
 .photo-grid__item .photo-link:hover img {
   transform: scale(1.02);
 }

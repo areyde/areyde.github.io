@@ -4,30 +4,14 @@ title: 'The timeline of Western philosophy'
 description: "A visual timeline of Western philosophy, with major philosophers organized by historical era and philosophical school."
 permalink: /western_philosophy/
 author_profile: true
+photo_viewer: true
 redirect_from:
   - /western_thought/
 ---
 
 {% include base_path %}
 
-While studying philosophy, I find it helpful to keep some sort of notes. At the same time, writing fully-fledged
-synopses is time-consuming, plus I don't think I will ever re-read them. Instead, I wanted some sort of a chart, which
-I could look over with one glance, but that would systemize what I've learned. Thus, I decided to put all major philosophers 
-on a timeline. On the one hand, it automatically provides a more-or-less ordered list that can be useful for remembering
-ideas based on names, and on the other hand, it creates an important feeling of relativity, puts the dates in context,
-reminding you that some philosophers from the "same" period were as far away from each other as the French Revolution is from us.
-
-The list is mostly based on Reale and Antiseri's <i>"Il pensiero occidentale dalle origini ad oggi"</i> in three volumes,
-with some additions from various sources. The list is divided into charts as follows:
-
-* <b>Ancient</b> thought (71 names);
-* <b>Medieval</b> thought (80 names);
-* <b>Renaissance</b> thought (52 names);
-* <b>Early Modern</b> thought (70 names);
-* <b>Late Modern</b> thought (88 names);
-* <b>Contemporary</b> thought (104 names).
-
-<p style="color:#888888;"><i>Note: some dates are only approximate, and the categorization is mostly for my own convenience and the ease of learning, not always based on the shared school of thought. Moreover, while the majority of the presented people are "philosophers" in the default sense of the word, some are not, which is why Reale and Antiseri's book is called "Western thought", not "philosophy".</i></p>
+On this page, you can find a timeline of all the major Western thinkers. The list is mostly based on Reale and Antiseri's <i><a href="https://www.amazon.it/pensiero-occidentale-dalle-origini-Magistrali/">"Il pensiero occidentale dalle origini ad oggi"</a></i> in three volumes, with some additions from various sources. Some dates are only approximate, and the categorization was mostly done for my own convenience and the ease of learning, not always based on the shared school of thought. While the majority of the presented people are "philosophers" in the common sense of the word, some are not, which is why Reale and Antiseri's book is called "Western thought", not "philosophy".
 
 <style>
   /* The timeline across the whole width of the text column; its button
@@ -45,3 +29,22 @@ with some additions from various sources. The list is divided into charts as fol
     <iframe src="/assets/philosophy/timeline.html" title="Interactive timeline of Western philosophy"></iframe>
   </div>
 </section>
+
+<details class="site-story">
+  <summary>How the chart was made</summary>
+
+  <p>While studying philosophy, I found it helpful to keep some sort of notes. At the same time, writing fully-fledged synopses is time-consuming, plus I don't think I ever re-read them even when I tried. Instead, I wanted some sort of a chart, which I could look over with one glance but that would systemize what I've learned. Thus, I decided to put all major philosophers on a timeline. On the one hand, it automatically provides a more-or-less ordered list that can be useful for remembering ideas based on names, and on the other hand, it creates an important feeling of relativity, puts the dates in context, reminding you that some philosophers from the "same" period were as far away from each other as the French Revolution is from us.</p>
+
+  <p>I wrote out the data in 2023, when reading the amazing book <i>"Il pensiero occidentale dalle origini ad oggi"</i> by Reale and Antiseri, a book that is somehow translated into Russian but not English. I also added some names from other <a href="https://areyde.com/library/#philosophy">books on philosophy</a> that I managed to read. Still, the collection of names is incredibly inconsistent, going far beyond the conservative definitions of "philosopher" but at the same time obviously not going far enough. Now that I am doing religious studies, I guess I should populate the chart with more names: the Early Medieval gap, for instance, is too glaring. In any case, having collected the data, I initially visualized it like this:</p>
+
+  <div class="photo-grid photo-grid--charts" data-photo-viewer>
+    <figure class="photo-grid__item"><a class="photo-link" href="{{ base_path }}/images/thought_1_ancient.png"><img src="{{ base_path }}/images/thought_1_ancient-800.jpg" width="800" height="734" alt="My old chart of Ancient thought" loading="lazy"></a><figcaption>Ancient thought (71 names)</figcaption></figure>
+    <figure class="photo-grid__item"><a class="photo-link" href="{{ base_path }}/images/thought_2_medieval.png"><img src="{{ base_path }}/images/thought_2_medieval-800.jpg" width="800" height="730" alt="My old chart of Medieval thought" loading="lazy"></a><figcaption>Medieval thought (80 names)</figcaption></figure>
+    <figure class="photo-grid__item"><a class="photo-link" href="{{ base_path }}/images/thought_3_renaissance.png"><img src="{{ base_path }}/images/thought_3_renaissance-800.jpg" width="800" height="728" alt="My old chart of Renaissance thought" loading="lazy"></a><figcaption>Renaissance thought (52 names)</figcaption></figure>
+    <figure class="photo-grid__item"><a class="photo-link" href="{{ base_path }}/images/thought_4_early_modern.png"><img src="{{ base_path }}/images/thought_4_early_modern-800.jpg" width="800" height="728" alt="My old chart of Early Modern thought" loading="lazy"></a><figcaption>Early Modern thought (70 names)</figcaption></figure>
+    <figure class="photo-grid__item"><a class="photo-link" href="{{ base_path }}/images/thought_5_late_modern.png"><img src="{{ base_path }}/images/thought_5_late_modern-800.jpg" width="800" height="728" alt="My old chart of Late Modern thought" loading="lazy"></a><figcaption>Late Modern thought (88 names)</figcaption></figure>
+    <figure class="photo-grid__item"><a class="photo-link" href="{{ base_path }}/images/thought_6_contemporary.png"><img src="{{ base_path }}/images/thought_6_contemporary-800.jpg" width="800" height="728" alt="My old chart of Contemporary thought" loading="lazy"></a><figcaption>Contemporary thought (104 names)</figcaption></figure>
+  </div>
+
+  <p>In 2026, I returned to the chart, revamped it into a more convenient visualization using Claude Code, and fixed some errors that I made. While the choice of people is still not exactly consistent, I hope the chart can be of use to someone!</p>
+</details>
