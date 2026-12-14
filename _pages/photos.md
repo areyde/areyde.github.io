@@ -50,11 +50,11 @@ gallery:
 <div class="text-picture text-picture--picture-first" style="--picture-wide: 40%" data-photo-viewer>
 <div class="text-picture__text" markdown="1">
 
-Like all of us, whenever I took photos, I tried to do it as beautifully as I can. However, I never really liked it that much and posted stuff only haphazardly. This started to change after I moved to Serbia and especially after I started to travel — around the world to conferences and around Serbia on a bike. When I finally bought myself a phone with a good camera in Australia in 2023, I started taking this stuff somewhat seriously.
+Like all of us, whenever I had to take photos, I tried to do it as beautifully as I can. However, I never really liked it that much and posted stuff only haphazardly. This started to change after I moved to Serbia and especially after I started to travel — around the world to conferences and around Serbia on a bike. 
 
-Gradually I understood what I like in photography — and it is surprisingly similar to what I pursue when writing poetry. I want to freeze the world. I do not seek movement or dynamics, on the contrary: I aim for a long time, try to calculate the symmetry with mathematical precision, and get as <i>static</i> and simple a shot as possible.
+Gradually I understood what I like in photography — and it is surprisingly similar to what I pursue in poetry: I want to freeze the world. I do not seek movement or dynamics, on the contrary: I aim slowly, try to calculate the symmetry with mathematical precision, and get as <i>static</i> and simple a shot as possible.
 
-I post all my photos on <b><a href="https://www.instagram.com/areyde.elvgren/">Instagram</a></b>. Below are some of my favorites, taken from 2024 onwards. I include only a single shot from 2017 — the one I still probably love the most, though the beauty in this case comes not from my skills.
+I post all my photos on <b><a href="https://www.instagram.com/areyde.elvgren/">Instagram</a></b>. Below are some of my favorites from the recent couple of years. I highlight only a single shot from 2017 — the one I still probably love the most, though the beauty in this case comes not from my skills.
 
 </div>
 <figure class="text-picture__figure" style="--painting-ratio: 1">
