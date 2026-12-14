@@ -16,7 +16,7 @@ On this page, you can find a timeline of all the major Western thinkers. The lis
 <style>
   /* The timeline across the whole width of the text column; its button
      "Full screen" spreads it over the whole window, like the map of War and Peace. */
-  .timeline-preview { position: relative; height: clamp(480px, 78vh, 820px); margin: 1.4em 0 0; }
+  .timeline-preview { position: relative; height: clamp(480px, 78vh, 820px); margin: 1.4em 0 1.8em; }
   .timeline-surface { position: absolute; inset: 0; }
   .timeline-surface iframe { box-sizing: border-box; display: block; width: 100%; height: 100%; border: 1px solid var(--site-line); border-radius: var(--site-radius); background: var(--site-paper-tint); }
   html:has(.timeline-preview.is-expanded) { overflow: hidden; }
