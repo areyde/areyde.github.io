@@ -4,8 +4,8 @@
    The data comes from travels/talkmap.ipynb, whose last cell writes
    /travels/travels-data.json from the same markers and tracks as the old
    folium map: places {lat, lng, kind, popup} and tracks {kind, popup, path}.
-   Drawn with MapLibre GL JS (maplibre-gl.js, BSD-3-Clause), basemap tiles by
-   CARTO from OpenStreetMap data. Marker icons are Font Awesome Free 6 solid
+   Drawn with MapLibre GL JS (maplibre-gl.js, BSD-3-Clause) over the standard
+   OpenStreetMap tiles; in the dark theme the same tiles are inverted. Marker icons are Font Awesome Free 6 solid
    icons (CC BY 4.0, https://fontawesome.com/license/free). */
 
 const DATA_URL = '/travels/travels-data.json';
@@ -39,11 +39,15 @@ const ICONS = {
   train: { w: 448, h: 512, d: 'M96 0C43 0 0 43 0 96L0 352c0 48 35.2 87.7 81.1 94.9l-46 46C28.1 499.9 33.1 512 43 512l39.7 0c8.5 0 16.6-3.4 22.6-9.4L160 448l128 0 54.6 54.6c6 6 14.1 9.4 22.6 9.4l39.7 0c10 0 15-12.1 7.9-19.1l-46-46c46-7.1 81.1-46.9 81.1-94.9l0-256c0-53-43-96-96-96L96 0zM64 128c0-17.7 14.3-32 32-32l80 0c17.7 0 32 14.3 32 32l0 96c0 17.7-14.3 32-32 32l-80 0c-17.7 0-32-14.3-32-32l0-96zM272 96l80 0c17.7 0 32 14.3 32 32l0 96c0 17.7-14.3 32-32 32l-80 0c-17.7 0-32-14.3-32-32l0-96c0-17.7 14.3-32 32-32zM64 352a32 32 0 1 1 64 0 32 32 0 1 1 -64 0zm288-32a32 32 0 1 1 0 64 32 32 0 1 1 0-64z' }
 };
 
-const BASEMAPS = {
-  light: ['a', 'b', 'c', 'd'].map(s => `https://${s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}@2x.png`),
-  dark: ['a', 'b', 'c', 'd'].map(s => `https://${s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}@2x.png`),
+const TILES = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
+const ATTRIBUTION = '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors';
+/* The look of the tiles: as they are in the light theme; in the dark one,
+   light and dark swapped (brightness min above max) with the hues turned
+   back, so water stays blue and parks green, only darker. */
+const BASE_PAINT = {
+  light: { 'raster-brightness-min': 0, 'raster-brightness-max': 1, 'raster-hue-rotate': 0, 'raster-saturation': 0, 'raster-contrast': 0 },
+  dark: { 'raster-brightness-min': .92, 'raster-brightness-max': .12, 'raster-hue-rotate': 180, 'raster-saturation': -.35, 'raster-contrast': .05 },
 };
-const ATTRIBUTION = '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors, © <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a>';
 
 const $ = id => document.getElementById(id);
 const isDark = () => document.documentElement.dataset.theme === 'dark';
@@ -97,15 +101,10 @@ const map = new maplibregl.Map({
   style: {
     version: 8,
     projection: { type: 'mercator' },
-    /* Both basemaps are in the style and the theme shows one of them. */
     sources: {
-      light: { type: 'raster', tiles: BASEMAPS.light, tileSize: 256, attribution: ATTRIBUTION, maxzoom: 19 },
-      dark: { type: 'raster', tiles: BASEMAPS.dark, tileSize: 256, attribution: ATTRIBUTION, maxzoom: 19 },
+      osm: { type: 'raster', tiles: [TILES], tileSize: 256, attribution: ATTRIBUTION, maxzoom: 19 },
     },
-    layers: [
-      { id: 'light', type: 'raster', source: 'light', layout: { visibility: isDark() ? 'none' : 'visible' } },
-      { id: 'dark', type: 'raster', source: 'dark', layout: { visibility: isDark() ? 'visible' : 'none' } },
-    ],
+    layers: [{ id: 'base', type: 'raster', source: 'osm', paint: BASE_PAINT[isDark() ? 'dark' : 'light'] }],
   },
   center: [25, 35],
   zoom: 1,
@@ -325,8 +324,9 @@ document.addEventListener('keydown', event => {
 
 function applyTheme() {
   if (!map.isStyleLoaded() && !data) return;
-  map.setLayoutProperty('light', 'visibility', isDark() ? 'none' : 'visible');
-  map.setLayoutProperty('dark', 'visibility', isDark() ? 'visible' : 'none');
+  for (const [name, value] of Object.entries(BASE_PAINT[isDark() ? 'dark' : 'light'])) {
+    map.setPaintProperty('base', name, value);
+  }
   if (map.getLayer('tracks')) map.setPaintProperty('tracks', 'line-color', trackColor());
 }
 new MutationObserver(applyTheme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
