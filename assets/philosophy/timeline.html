@@ -44,6 +44,7 @@
     <div class="navigation">
       <button type="button" id="zoomOut" class="tool tool--square desktop-only" aria-label="Zoom out">−</button>
       <button type="button" id="zoomIn" class="tool tool--square desktop-only" aria-label="Zoom in">+</button>
+      <button type="button" id="fitAll" class="tool" title="Show the whole timeline">See all</button>
       <button type="button" id="fullscreen" class="tool tool--strong" aria-pressed="false">
         <svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/></svg>
         <span class="label">Full screen</span>
@@ -53,6 +54,7 @@
   <div id="stage" class="stage" tabindex="0" aria-label="Timeline of Western philosophy">
     <svg id="axis" class="axis" aria-hidden="true"></svg>
     <svg id="scene" class="scene" role="img" aria-label="Lives of philosophers on a timeline, colored by group"><g id="world"></g></svg>
+    <svg id="ruler" class="axis ruler-layer" aria-hidden="true"></svg>
     <aside id="card" class="card" hidden aria-live="polite"></aside>
   </div>
   <div class="statusbar">
@@ -73,7 +75,7 @@
     <li><span class="legend-sample legend-sample--group">Group</span>
       <p>Colors and captions show groups: schools, movements, or simply people that are easier to remember together. Names in black are people that I did not put in any group.</p></li>
     <li><span class="legend-sample legend-sample--eras">Eras</span>
-      <p>The menu <i>Eras</i> brings you to one of the six parts of the history of thought, as divided by Reale and Antiseri.</p></li>
+      <p>The menu <i>Eras</i> brings you to one of the six parts of the history of thought, as divided by Reale and Antiseri, and <i>See all</i> shows the whole timeline.</p></li>
   </ul>
   <p class="legend-note">Some dates are only approximate, and the groups are mostly for my own convenience and the ease of learning, not always based on a shared school of thought.</p>
 </dialog>

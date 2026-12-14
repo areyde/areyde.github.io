@@ -20,7 +20,18 @@ const GAP = 12;          /* free space after a person in a row */
 const GROUP_GAP = 9;     /* between a group's caption and its first person */
 const RULER = 30;        /* height of the ruler of years */
 const NAME_FONT = '600 11px system-ui, sans-serif';
-const GROUP_FONT = 'italic 700 12px system-ui, sans-serif';
+const GROUP_FONT = 'italic 700 11px system-ui, sans-serif';
+const GROUP_PAD = 5;     /* inside the frame of a group's caption, left and right */
+/* Icons of the eras in the menu: Font Awesome Free 6 solid (CC BY 4.0,
+   https://fontawesome.com/license/free), by the name of the sheet. */
+const ERA_ICONS = {
+  'Ancient': ['0 0 512 512', 'M243.4 2.6l-224 96c-14 6-21.8 21-18.7 35.8S16.8 160 32 160l0 8c0 13.3 10.7 24 24 24l400 0c13.3 0 24-10.7 24-24l0-8c15.2 0 28.3-10.7 31.3-25.6s-4.8-29.9-18.7-35.8l-224-96c-8-3.4-17.2-3.4-25.2 0zM128 224l-64 0 0 196.3c-.6 .3-1.2 .7-1.8 1.1l-48 32c-11.7 7.8-17 22.4-12.9 35.9S17.9 512 32 512l448 0c14.1 0 26.5-9.2 30.6-22.7s-1.1-28.1-12.9-35.9l-48-32c-.6-.4-1.2-.7-1.8-1.1L448 224l-64 0 0 192-40 0 0-192-64 0 0 192-48 0 0-192-64 0 0 192-40 0 0-192zM256 64a32 32 0 1 1 0 64 32 32 0 1 1 0-64z'],  /* building-columns */
+  'Medieval': ['0 0 448 512', 'M32 192L32 48c0-8.8 7.2-16 16-16l64 0c8.8 0 16 7.2 16 16l0 40c0 4.4 3.6 8 8 8l32 0c4.4 0 8-3.6 8-8l0-40c0-8.8 7.2-16 16-16l64 0c8.8 0 16 7.2 16 16l0 40c0 4.4 3.6 8 8 8l32 0c4.4 0 8-3.6 8-8l0-40c0-8.8 7.2-16 16-16l64 0c8.8 0 16 7.2 16 16l0 144c0 10.1-4.7 19.6-12.8 25.6L352 256l16 144L80 400 96 256 44.8 217.6C36.7 211.6 32 202.1 32 192zm176 96l32 0c8.8 0 16-7.2 16-16l0-48c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 48c0 8.8 7.2 16 16 16zM22.6 473.4L64 432l320 0 41.4 41.4c4.2 4.2 6.6 10 6.6 16c0 12.5-10.1 22.6-22.6 22.6L38.6 512C26.1 512 16 501.9 16 489.4c0-6 2.4-11.8 6.6-16z'],  /* chess-rook */
+  'Renaissance': ['0 0 512 512', 'M512 256c0 .9 0 1.8 0 2.7c-.4 36.5-33.6 61.3-70.1 61.3L344 320c-26.5 0-48 21.5-48 48c0 3.4 .4 6.7 1 9.9c2.1 10.2 6.5 20 10.8 29.9c6.1 13.8 12.1 27.5 12.1 42c0 31.8-21.6 60.7-53.4 62c-3.5 .1-7 .2-10.6 .2C114.6 512 0 397.4 0 256S114.6 0 256 0S512 114.6 512 256zM128 288a32 32 0 1 0 -64 0 32 32 0 1 0 64 0zm0-96a32 32 0 1 0 0-64 32 32 0 1 0 0 64zM288 96a32 32 0 1 0 -64 0 32 32 0 1 0 64 0zm96 96a32 32 0 1 0 0-64 32 32 0 1 0 0 64z'],  /* palette */
+  'Early Modern': ['0 0 384 512', 'M272 384c9.6-31.9 29.5-59.1 49.2-86.2c0 0 0 0 0 0c5.2-7.1 10.4-14.2 15.4-21.4c19.8-28.5 31.4-63 31.4-100.3C368 78.8 289.2 0 192 0S16 78.8 16 176c0 37.3 11.6 71.9 31.4 100.3c5 7.2 10.2 14.3 15.4 21.4c0 0 0 0 0 0c19.8 27.1 39.7 54.4 49.2 86.2l160 0zM192 512c44.2 0 80-35.8 80-80l0-16-160 0 0 16c0 44.2 35.8 80 80 80zM112 176c0 8.8-7.2 16-16 16s-16-7.2-16-16c0-61.9 50.1-112 112-112c8.8 0 16 7.2 16 16s-7.2 16-16 16c-44.2 0-80 35.8-80 80z'],  /* lightbulb */
+  'Late Modern': ['0 0 576 512', 'M64 32C46.3 32 32 46.3 32 64l0 240 0 48 0 80c0 26.5 21.5 48 48 48l416 0c26.5 0 48-21.5 48-48l0-128 0-151.8c0-18.2-19.4-29.7-35.4-21.1L352 215.4l0-63.2c0-18.2-19.4-29.7-35.4-21.1L160 215.4 160 64c0-17.7-14.3-32-32-32L64 32z'],  /* industry */
+  'Contemporary': ['0 0 512 512', 'M256 398.8c-11.8 5.1-23.4 9.7-34.9 13.5c16.7 33.8 31 35.7 34.9 35.7s18.1-1.9 34.9-35.7c-11.4-3.9-23.1-8.4-34.9-13.5zM446 256c33 45.2 44.3 90.9 23.6 128c-20.2 36.3-62.5 49.3-115.2 43.2c-22 52.1-55.6 84.8-98.4 84.8s-76.4-32.7-98.4-84.8c-52.7 6.1-95-6.8-115.2-43.2C21.7 346.9 33 301.2 66 256c-33-45.2-44.3-90.9-23.6-128c20.2-36.3 62.5-49.3 115.2-43.2C179.6 32.7 213.2 0 256 0s76.4 32.7 98.4 84.8c52.7-6.1 95 6.8 115.2 43.2c20.7 37.1 9.4 82.8-23.6 128zm-65.8 67.4c-1.7 14.2-3.9 28-6.7 41.2c31.8 1.4 38.6-8.7 40.2-11.7c2.3-4.2 7-17.9-11.9-48.1c-6.8 6.3-14 12.5-21.6 18.6zm-6.7-175.9c2.8 13.1 5 26.9 6.7 41.2c7.6 6.1 14.8 12.3 21.6 18.6c18.9-30.2 14.2-44 11.9-48.1c-1.6-2.9-8.4-13-40.2-11.7zM290.9 99.7C274.1 65.9 259.9 64 256 64s-18.1 1.9-34.9 35.7c11.4 3.9 23.1 8.4 34.9 13.5c11.8-5.1 23.4-9.7 34.9-13.5zm-159 88.9c1.7-14.3 3.9-28 6.7-41.2c-31.8-1.4-38.6 8.7-40.2 11.7c-2.3 4.2-7 17.9 11.9 48.1c6.8-6.3 14-12.5 21.6-18.6zM110.2 304.8C91.4 335 96 348.7 98.3 352.9c1.6 2.9 8.4 13 40.2 11.7c-2.8-13.1-5-26.9-6.7-41.2c-7.6-6.1-14.8-12.3-21.6-18.6zM336 256a80 80 0 1 0 -160 0 80 80 0 1 0 160 0zm-80-32a32 32 0 1 1 0 64 32 32 0 1 1 0-64z'],  /* atom */
+};
 const MIN_SCALE = .03, MAX_SCALE = 4;
 
 const $ = id => document.getElementById(id);
@@ -39,7 +50,7 @@ const html = (name, text, className) => {
 };
 const isDark = () => document.documentElement.dataset.theme === 'dark';
 
-const stage = $('stage'), scene = $('scene'), world = $('world'), axis = $('axis'), card = $('card');
+const stage = $('stage'), scene = $('scene'), world = $('world'), axis = $('axis'), ruler = $('ruler'), card = $('card');
 
 /* The page around the timeline, when it is shown in a frame on the site. */
 const frameSurface = window.frameElement?.closest('.timeline-surface');
@@ -121,8 +132,12 @@ function layout(people) {
       person.innerRow = row;
     }
     const start = Math.min(...block.members.map(index => people[index].box[0]));
+    /* The caption, in a frame, right before the first person of the middle
+       row of the block, so that it stands next to its group. */
     const middle = Math.floor((inner.length - 1) / 2);
-    const label = block.group ? [start - GROUP_GAP - textWidth(block.group, GROUP_FONT) - 4, start] : null;
+    const rowStart = Math.min(...inner[middle].map(([a]) => a));
+    const labelWidth = block.group ? textWidth(block.group, GROUP_FONT) + 2 * GROUP_PAD : 0;
+    const label = block.group ? [rowStart - GROUP_GAP - labelWidth - 6, rowStart] : null;
     /* The block: in the first rows from the top where all of it fits. */
     let top = 0;
     while (!(inner.every((spans, i) => spans.every(([a, b]) => free(top + i, a, b))) &&
@@ -130,7 +145,10 @@ function layout(people) {
     inner.forEach((spans, i) => spans.forEach(([a, b]) => take(top + i, a, b)));
     if (label) take(top + middle, ...label);
     for (const index of block.members) people[index].row = top + people[index].innerRow;
-    Object.assign(block, { top, height: inner.length, start, labelRow: top + middle, labelStart: label?.[0] ?? start });
+    Object.assign(block, {
+      top, height: inner.length, start, labelRow: top + middle, labelEnd: rowStart - GROUP_GAP, labelWidth,
+      labelStart: label ? Math.min(label[0], start) : start,
+    });
   }
   return { blocks, rows: rows.length };
 }
@@ -146,12 +164,16 @@ function draw() {
   const peopleLayer = svg('g', {}, world);
   for (const block of blocks) {
     if (!block.group) continue;
-    const text = svg('text', {
-      class: 'group-name dimmable', x: block.start - GROUP_GAP, y: block.labelRow * ROW + NAME_Y + 3,
-      'text-anchor': 'end', 'data-group': block.group,
-    }, groupsLayer);
+    const y = block.labelRow * ROW;
+    const g = svg('g', { class: 'group-label dimmable', 'data-group': block.group }, groupsLayer);
+    svg('title', {}, g).textContent = block.group;
+    const frame = svg('rect', {
+      class: 'group-frame', x: block.labelEnd - block.labelWidth, y: y + 4.5,
+      width: block.labelWidth, height: 16, rx: 3,
+    }, g);
+    const text = svg('text', { class: 'group-name', x: block.labelEnd - GROUP_PAD, y: y + 16.2, 'text-anchor': 'end' }, g);
     text.textContent = block.group;
-    groupElements.push({ element: text, color: block.color, group: block.group });
+    groupElements.push({ element: g, text, frame, color: block.color, group: block.group });
   }
   for (const [index, person] of data.people.entries()) {
     const y = person.row * ROW;
@@ -175,7 +197,10 @@ function paint() {
     personElements[index].name.setAttribute('fill', text);
     personElements[index].bar.setAttribute('fill', bar);
   }
-  for (const { element, color } of groupElements) element.setAttribute('fill', colors(color).text);
+  for (const { text, frame, color } of groupElements) {
+    text.setAttribute('fill', colors(color).text);
+    frame.setAttribute('stroke', colors(color).text);
+  }
 }
 
 /* ---------- The view: a scale and a shift of the world ---------- */
@@ -206,6 +231,7 @@ function drawAxis() {
   const from = Math.ceil(-view.x / perYear / step) * step;
   const to = (w - view.x) / perYear;
   axis.replaceChildren();
+  ruler.replaceChildren();
   const grid = svg('g', {}, axis);
   const labels = [];
   for (let year = from; year <= to; year += step) {
@@ -213,10 +239,11 @@ function drawAxis() {
     svg('line', { class: `grid${year % (step * 5) === 0 ? '' : ' grid--major'}`, x1: x, x2: x, y1: RULER, y2: h }, grid);
     labels.push([x, year]);
   }
-  svg('rect', { class: 'ruler', x: 0, y: 0, width: w, height: RULER }, axis);
-  svg('line', { class: 'ruler-line', x1: 0, x2: w, y1: RULER - .5, y2: RULER - .5 }, axis);
+  /* The ruler is above the timeline, so that names moved under it are hidden. */
+  svg('rect', { class: 'ruler', x: 0, y: 0, width: w, height: RULER }, ruler);
+  svg('line', { class: 'ruler-line', x1: 0, x2: w, y1: RULER - .5, y2: RULER - .5 }, ruler);
   for (const [x, year] of labels) {
-    svg('text', { class: 'tick', x, y: 19.5, 'text-anchor': 'middle' }, axis).textContent = year === 0 ? 'BC | AD' : yearText(year);
+    svg('text', { class: 'tick', x, y: 19.5, 'text-anchor': 'middle' }, ruler).textContent = year === 0 ? 'BC | AD' : yearText(year);
   }
 }
 
@@ -330,6 +357,7 @@ stage.addEventListener('keydown', event => {
   if (keys[event.key]) { event.preventDefault(); keys[event.key](); }
 });
 
+$('fitAll').addEventListener('click', () => animateTo(fit(bounds, 1)));
 $('zoomIn').addEventListener('click', () => { const [w, h] = size(); zoomAt(1.35, w / 2, h / 2); });
 $('zoomOut').addEventListener('click', () => { const [w, h] = size(); zoomAt(1 / 1.35, w / 2, h / 2); });
 
@@ -339,7 +367,7 @@ let selection = null;
 
 function clickAt(target) {
   const person = target.closest?.('.person');
-  const group = target.closest?.('.group-name');
+  const group = target.closest?.('.group-label');
   if (person) selectPerson(Number(person.dataset.index));
   else if (group) selectGroup(group.dataset.group);
   else clearSelection();
@@ -467,15 +495,16 @@ $('find').addEventListener('toggle', () => {
 
 function buildEras() {
   const list = $('eraList');
-  const whole = html('button', undefined, 'option');
-  whole.type = 'button';
-  whole.append(html('span', 'All of history', 'option-name'));
-  whole.addEventListener('click', () => { $('eras').open = false; animateTo(fit(bounds, 1)); });
-  list.append(whole);
   for (const era of eras) {
     const button = html('button', undefined, 'option');
     button.type = 'button';
-    button.append(html('span', era.name, 'option-name'), html('span', `${yearText(era.born)} – ${yearText(era.died)}`, 'option-extra'));
+    const icon = html('span', undefined, 'era-icon');
+    const [box, path] = ERA_ICONS[era.name] ?? [];
+    if (path) {
+      const picture = svg('svg', { viewBox: box, 'aria-hidden': 'true' }, icon);
+      svg('path', { d: path }, picture);
+    }
+    button.append(icon, html('span', era.name, 'option-name'));
     button.addEventListener('click', () => { $('eras').open = false; animateTo(fit(era)); });
     list.append(button);
   }

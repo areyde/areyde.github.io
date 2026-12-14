@@ -46,6 +46,9 @@ body.standalone #fullscreen { display: none; }
 .option:hover, .option:focus-visible { background: var(--soft); }
 .option-name { flex: 1 1 auto; }
 .option-extra { color: var(--muted); font-size: .8rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.era-icon { display: inline-flex; flex: 0 0 18px; justify-content: center; align-self: center; color: var(--accent); }
+.era-icon svg { width: 15px; height: 15px; fill: currentColor; }
+.era-list { width: 220px; }
 .results .empty { margin: 6px 7px; color: var(--muted); font-size: .85rem; }
 
 .stage { position: relative; flex: 1 1 0; min-height: 0; overflow: hidden; background: var(--surface); cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; }
@@ -62,10 +65,12 @@ body.standalone #fullscreen { display: none; }
 
 /* People and groups. */
 .person-name { font: 600 11px system-ui, sans-serif; }
-.group-name { font: italic 700 12px system-ui, sans-serif; }
-.person, .group-name { cursor: pointer; }
+.group-name { font: italic 700 11px system-ui, sans-serif; }
+.group-frame { fill: var(--surface); stroke-width: 1; }
+.person, .group-label { cursor: pointer; }
+.ruler-layer { pointer-events: none; }
 .person .hit { fill: transparent; }
-.scene.hide-names .person-name, .scene.hide-groups .group-name { display: none; }
+.scene.hide-names .person-name, .scene.hide-groups .group-label { display: none; }
 .scene .dimmable { transition: opacity .2s; }
 .scene.has-focus .dimmable { opacity: .16; }
 .scene.has-focus .dimmable.is-related { opacity: 1; }
@@ -99,7 +104,7 @@ html[data-theme=dark] dialog.legend::backdrop { background: #000a; }
 .legend-list p { margin: 0; font-size: .92rem; line-height: 1.45; }
 .legend-sample { flex: 0 0 70px; display: flex; flex-direction: column; gap: 3px; padding-top: 2px; color: #226c1e; font: 600 11px system-ui, sans-serif; }
 .legend-bar { display: block; width: 64px; height: 5px; border-radius: 3px; background: #226c1e; }
-.legend-sample--group { color: #c5591d; font: italic 700 12px system-ui, sans-serif; }
+.legend-sample--group { align-self: flex-start; padding: 1px 5px; border: 1px solid #c5591d; border-radius: 3px; color: #c5591d; font: italic 700 11px system-ui, sans-serif; }
 .legend-sample--eras { color: var(--accent); font: 700 11px system-ui, sans-serif; text-transform: uppercase; letter-spacing: .02em; }
 .legend-note { margin: 12px 0 0; color: var(--muted); font-size: .86rem; font-style: italic; }
 
