@@ -16,7 +16,6 @@ title_banner:
 # /images/photos/<image>-800.jpg (shown on the page).
 gallery:
   - { image: belgrade-night, caption: "Belgrade, 2026" }
-  - { image: risan, caption: "Risan, 2026" }
   - { image: tomba, caption: "Tomba, 2026" }
   - { image: carthage, caption: "Carthage, 2026" }
   - { image: rome, caption: "Rome, 2026" }
@@ -31,17 +30,22 @@ gallery:
   - { image: iqaluit, caption: "Iqaluit, 2026" }
   - { image: ottawa, caption: "Ottawa, 2026" }
   - { image: rio-de-janeiro, caption: "Rio de Janeiro, 2026" }
+  - { image: pancevo, caption: "Pančevo, 2025" }
   - { image: topcider, caption: "Belgrade, 2025" }
   - { image: belgrade-cross, caption: "Belgrade, 2025" }
   - { image: giza, caption: "Giza, 2025" }
   - { image: istanbul, caption: "Istanbul, 2025" }
   - { image: avala, caption: "Avala, 2024" }
+  - { image: belgrade-chimney, caption: "Belgrade, 2024" }
   - { image: batajnica, caption: "Batajnica, 2024" }
   - { image: jakovo, caption: "Jakovo, 2024" }
   - { image: meljak, caption: "Meljak, 2024" }
+  - { image: boljevci, caption: "Boljevci, 2024" }
+  - { image: urovci, caption: "Urovci, 2024" }
   - { image: cabo-da-roca, caption: "Cabo da Roca, 2024" }
   - { image: slanci, caption: "Slanci, 2024" }
   - { image: belgrade, caption: "Belgrade, 2024" }
+  - { image: melbourne, caption: "Melbourne, 2023" }
 ---
 
 {% include base_path %}
