@@ -25,6 +25,7 @@ It needs openpyxl (pip install openpyxl) and writes
 """
 import csv
 import json
+import re
 from pathlib import Path
 
 import openpyxl
@@ -89,9 +90,17 @@ if (HERE / "pictures.csv").exists():
         for row in csv.DictReader(file):
             name, picture = (row.get("Name") or "").strip(), (row.get("File") or "").strip()
             if name and picture and (PICTURES / picture).exists():
-                credit = ", ".join(part for part in (row.get("Author", "").strip(), row.get("License", "").strip()) if part)
+                license_name = (row.get("License") or "").strip()
+                credit = ", ".join(part for part in ((row.get("Author") or "").strip(), license_name) if part)
                 pictures[name] = {"picture": f"/images/philosophy/{picture}", "credit": credit,
                                   "source": (row.get("Source") or "").strip()}
+                cc_license = re.fullmatch(r"CC (BY(?:-SA)?) (\d+\.\d+)(?: ([A-Z]{2}))?", license_name, re.I)
+                if cc_license:
+                    kind, version, jurisdiction = cc_license.groups()
+                    suffix = f"{jurisdiction.lower()}/" if jurisdiction else ""
+                    pictures[name]["licenseUrl"] = f"https://creativecommons.org/licenses/{kind.lower()}/{version}/{suffix}"
+                elif license_name == "CC0":
+                    pictures[name]["licenseUrl"] = "https://creativecommons.org/publicdomain/zero/1.0/"
 for person in people:
     for key, value in pictures.get(person["name"], {}).items():
         if value:

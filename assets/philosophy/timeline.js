@@ -667,6 +667,14 @@ function selectPerson(index, { focus = false } = {}) {
       link.rel = 'noopener';
       credit.append(link);
     } else credit.textContent = text;
+    credit.append(' (cropped)');
+    if (person.licenseUrl) {
+      const license = html('a', 'License');
+      license.href = person.licenseUrl;
+      license.target = '_blank';
+      license.rel = 'noopener';
+      credit.append(' · ', license);
+    }
     parts.push(credit);
   }
   openCard(...parts);
