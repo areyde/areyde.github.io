@@ -34,6 +34,10 @@ const ERA_ICONS = {
 };
 const MIN_SCALE = .03, MAX_SCALE = 4;
 
+/* People still alive have no death in the data; their lines run to today. */
+const NOW = new Date().getFullYear();
+const end = person => person.died ?? NOW;
+
 const $ = id => document.getElementById(id);
 const SVG = 'http://www.w3.org/2000/svg';
 const svg = (name, attributes = {}, parent) => {
@@ -64,13 +68,13 @@ function yearText(year) {
   return year < 0 ? `${-year} BC` : String(year);
 }
 function spanText({ born, died }) {
+  if (died === null) return `${born} – today`;
   return born < 0 && died > 0 ? `${-born} BC – ${died} AD` : born < 0 ? `${-born}–${-died} BC` : `${born}–${died}`;
 }
 function lifeText(person) {
-  const { born, died } = person;
-  const span = spanText(person);
+  const { born } = person, died = end(person);
   const age = died - born - (born < 0 && died > 0 ? 1 : 0);
-  return `${span} · ${age} years`;
+  return `${spanText(person)} · ${age} years${person.died === null ? ', alive' : ''}`;
 }
 
 /* ---------- Colors ---------- */
@@ -124,7 +128,7 @@ function layout(people) {
     for (const index of block.members) {
       const person = people[index];
       const a = person.born * YEAR;
-      const b = Math.max(person.died * YEAR, a + textWidth(person.name, NAME_FONT)) + GAP;
+      const b = Math.max(end(person) * YEAR, a + textWidth(person.name, NAME_FONT)) + GAP;
       person.box = [a, b];
       let row = inner.findIndex(spans => spans.every(([x, y]) => b <= x || a >= y));
       if (row === -1) row = inner.push([]) - 1;
@@ -160,6 +164,13 @@ const personElements = [], groupElements = [];
 
 function draw() {
   world.replaceChildren();
+  /* The line of a living person fades out towards today. */
+  const defs = svg('defs', {}, world);
+  const fade = svg('linearGradient', { id: 'alive-fade' }, defs);
+  svg('stop', { offset: '.7', 'stop-color': '#fff' }, fade);
+  svg('stop', { offset: '1', 'stop-color': '#fff', 'stop-opacity': '0' }, fade);
+  const mask = svg('mask', { id: 'alive', maskContentUnits: 'objectBoundingBox' }, defs);
+  svg('rect', { width: 1, height: 1, fill: 'url(#alive-fade)' }, mask);
   const groupsLayer = svg('g', {}, world);
   const peopleLayer = svg('g', {}, world);
   for (const block of blocks) {
@@ -184,8 +195,9 @@ function draw() {
     name.textContent = person.name;
     const bar = svg('rect', {
       class: 'bar', x: person.born * YEAR, y: y + BAR_Y,
-      width: Math.max(3, (person.died - person.born) * YEAR), height: BAR_H, rx: BAR_H / 2,
+      width: Math.max(3, (end(person) - person.born) * YEAR), height: BAR_H, rx: BAR_H / 2,
     }, g);
+    if (person.died === null) bar.setAttribute('mask', 'url(#alive)');
     personElements[index] = { g, name, bar };
   }
   paint();
@@ -445,11 +457,11 @@ function selectGroup(group) {
   highlight(new Set(members), -1);
   const first = data.people[members[0]];
   const born = Math.min(...members.map(i => data.people[i].born));
-  const died = Math.max(...members.map(i => data.people[i].died));
+  const died = Math.max(...members.map(i => end(data.people[i])));
   const title = html('h2');
   title.append(groupChip(group, first.color));
   title.querySelector('.chip').style.font = 'inherit';
-  openCard(title, html('p', `${members.length} ${members.length === 1 ? 'person' : 'people'} · ${yearText(born)} – ${yearText(died)}`, 'years'),
+  openCard(title, html('p', `${members.length} ${members.length === 1 ? 'person' : 'people'} · ${yearText(born)} – ${died >= NOW ? 'today' : yearText(died)}`, 'years'),
     memberList(members, -1));
 }
 
@@ -493,18 +505,55 @@ $('find').addEventListener('toggle', () => {
   if ($('find').open) { renderResults(); $('search').focus(); }
 });
 
+function eraIcon(name) {
+  const icon = html('span', undefined, 'era-icon');
+  const [box, path] = ERA_ICONS[name] ?? [];
+  if (path) svg('path', { d: path }, svg('svg', { viewBox: box, 'aria-hidden': 'true' }, icon));
+  return icon;
+}
+
+/* The menu of groups: under each era, its groups in the order in which they
+   start on the timeline. */
+function buildGroups() {
+  const list = $('groupList');
+  for (const era of eras) {
+    const heading = html('p', undefined, 'menu-heading');
+    heading.append(eraIcon(era.name), html('span', era.name));
+    list.append(heading);
+    const seen = new Map();
+    for (const block of [...blocks].filter(b => b.era === era.name && b.group).sort((a, b) => a.start - b.start)) {
+      if (!seen.has(block.group)) seen.set(block.group, []);
+      seen.get(block.group).push(block);
+    }
+    for (const [group, inEra] of seen) {
+      const button = html('button', undefined, 'option');
+      button.type = 'button';
+      const swatch = html('span', undefined, 'swatch');
+      swatch.style.background = colors(inEra[0].color).bar;
+      const count = inEra.reduce((sum, block) => sum + block.members.length, 0);
+      button.append(swatch, html('span', group, 'option-name'), html('span', String(count), 'option-extra'));
+      button.addEventListener('click', () => {
+        $('groups').open = false;
+        selectGroup(group);
+        const people = inEra.flatMap(block => block.members.map(index => data.people[index]));
+        animateTo(fit({
+          x1: Math.min(...inEra.map(block => block.labelStart)),
+          x2: Math.max(...people.map(person => person.box[1])),
+          y1: Math.min(...inEra.map(block => block.top)) * ROW,
+          y2: Math.max(...inEra.map(block => block.top + block.height)) * ROW,
+        }, 1.2));
+      });
+      list.append(button);
+    }
+  }
+}
+
 function buildEras() {
   const list = $('eraList');
   for (const era of eras) {
     const button = html('button', undefined, 'option');
     button.type = 'button';
-    const icon = html('span', undefined, 'era-icon');
-    const [box, path] = ERA_ICONS[era.name] ?? [];
-    if (path) {
-      const picture = svg('svg', { viewBox: box, 'aria-hidden': 'true' }, icon);
-      svg('path', { d: path }, picture);
-    }
-    button.append(icon, html('span', era.name, 'option-name'));
+    button.append(eraIcon(era.name), html('span', era.name, 'option-name'));
     button.addEventListener('click', () => { $('eras').open = false; animateTo(fit(era)); });
     list.append(button);
   }
@@ -578,7 +627,7 @@ fetch(DATA_URL).then(response => response.json()).then(loaded => {
     return {
       name,
       born: Math.min(...members.map(person => person.born)),
-      died: Math.max(...members.map(person => person.died)),
+      died: Math.max(...members.map(person => end(person))),
       x1: Math.min(...inEra.map(block => block.labelStart)),
       x2: Math.max(...members.map(person => person.box[1])),
       y1: Math.min(...members.map(person => person.row)) * ROW,
@@ -586,6 +635,7 @@ fetch(DATA_URL).then(response => response.json()).then(loaded => {
     };
   }).filter(era => Number.isFinite(era.born));
   draw();
+  buildGroups();
   buildEras();
   const groups = new Set(data.people.map(person => person.group).filter(Boolean));
   $('totals').textContent = `${data.people.length} thinkers · ${groups.size} groups`;

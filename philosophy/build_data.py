@@ -4,7 +4,8 @@ from timeline.xlsx: one sheet per era, one row per person.
 Columns: A name, B group, C born BC (negative), D died BC or born AD,
 E died AD, H–J the colour of the group (red, green, blue). For people born BC,
 C is the birth and D the death; for people born AD, D is the birth and E the
-death. Rows without a name are skipped, and so is the "Unsorted" heading.
+death, or nothing if the person is alive. Rows without a name are skipped,
+and so is the "Unsorted" heading.
 
 The people keep the order of the sheets: consecutive rows with the same group
 make one block of the group on the timeline.
@@ -35,7 +36,9 @@ for sheet in book.worksheets:
         if group in ("", "—", "-"):
             group = None
         red, green, blue = (value or 0 for value in row[7:10])
-        if not isinstance(born, (int, float)) or not isinstance(died, (int, float)) or died < born:
+        if died is None and born_bc is None and isinstance(born, (int, float)):
+            died = None  # an empty death means that the person is alive
+        elif not isinstance(born, (int, float)) or not isinstance(died, (int, float)) or died < born:
             problems.append(f"{sheet.title}, row {number}: {name}: born {born}, died {died}")
             continue
         people.append({
@@ -43,7 +46,7 @@ for sheet in book.worksheets:
             "group": group,
             "era": sheet.title,
             "born": int(born),
-            "died": int(died),
+            "died": None if died is None else int(died),
             "color": f"#{int(red):02x}{int(green):02x}{int(blue):02x}",
         })
 

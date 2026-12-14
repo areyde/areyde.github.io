@@ -49,6 +49,10 @@ body.standalone #fullscreen { display: none; }
 .era-icon { display: inline-flex; flex: 0 0 18px; justify-content: center; align-self: center; color: var(--accent); }
 .era-icon svg { width: 15px; height: 15px; fill: currentColor; }
 .era-list { width: 220px; }
+.group-list { width: 330px; }
+.menu-heading { display: flex; align-items: center; gap: 8px; margin: 8px 7px 3px; color: var(--muted); font-size: .76rem; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; }
+.menu-heading:first-child { margin-top: 3px; }
+.option .swatch { flex: 0 0 auto; align-self: center; width: 10px; height: 10px; border-radius: 50%; }
 .results .empty { margin: 6px 7px; color: var(--muted); font-size: .85rem; }
 
 .stage { position: relative; flex: 1 1 0; min-height: 0; overflow: hidden; background: var(--surface); cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; }
@@ -115,7 +119,7 @@ html[data-theme=dark] dialog.legend::backdrop { background: #000a; }
   .tool { padding: .42rem .55rem; }
   .totals, .desktop-only { display: none; }
   .compact-only { display: inline; }
-  #find .label { display: none; }
+  #find .label, #groups .label, #eras .label { display: none; }
   .menu-panel { width: min(280px, calc(100vw - 16px)); }
   .card { top: auto; bottom: 8px; right: 8px; left: 8px; width: auto; max-height: 55%; }
   dialog.legend { padding: 16px; }
