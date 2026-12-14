@@ -1,0 +1,71 @@
+/* The map of my travels: a bar with the buttons over the map and a line of
+   help under it. Site colours come from /assets/css/areyde.css. */
+:root {
+  --ink: var(--site-ink, #2b2824);
+  --muted: var(--site-muted, #6f665d);
+  --line: var(--site-line, #e3dbcf);
+  --paper: var(--site-paper-tint, #fbf8f2);
+  --surface: var(--site-paper, #fffdf9);
+  --soft: var(--site-sand, #f6f1e8);
+  --accent: var(--site-accent, #6b4833);
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body { background: var(--paper); color: var(--ink); font: 15px/1.45 system-ui, sans-serif; overflow: hidden; }
+button, summary { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.travel-map { display: flex; flex-direction: column; height: 100%; }
+
+.tools { position: relative; z-index: 3; display: flex; align-items: center; gap: .42rem; min-height: 52px; padding: 8px 12px; border-bottom: 1px solid var(--line); background: var(--paper); font-size: .84rem; }
+.tool { display: inline-flex; align-items: center; gap: .42rem; min-height: 35px; padding: .42rem .65rem; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); cursor: pointer; white-space: nowrap; }
+.tool:hover { background: var(--soft); }
+.tool svg { flex: 0 0 auto; }
+.tool[aria-pressed=true] { border-color: var(--accent); background: var(--soft); font-weight: 700; }
+.tool--expand { margin-left: auto; font-weight: 700; }
+body.standalone .tool--expand { display: none; }
+body.standalone .totals { margin-left: auto; }
+.totals { color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; padding-inline: .25rem; }
+
+.layers { position: relative; }
+.layers summary { list-style: none; }
+.layers summary::-webkit-details-marker { display: none; }
+.layers summary::after { content: '⌄'; margin-left: .1rem; color: var(--muted); }
+.layer-list { position: absolute; z-index: 5; top: calc(100% + 5px); left: 0; width: 250px; max-height: min(420px, 70dvh); overflow: auto; overscroll-behavior: contain; padding: 6px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); box-shadow: 0 10px 26px #1f2c2830; }
+.layer-option { display: flex; align-items: center; gap: 9px; padding: 6px 7px; border-radius: 5px; cursor: pointer; }
+.layer-option:hover { background: var(--soft); }
+.layer-option input { margin: 0; accent-color: var(--accent); }
+.layer-swatch { flex: 0 0 auto; width: 12px; height: 12px; border-radius: 50%; color: var(--muted); }
+.layer-name { flex: 1 1 auto; }
+.layer-count { color: var(--muted); font-variant-numeric: tabular-nums; }
+.layer-list hr { margin: 5px 4px; border: 0; border-top: 1px solid var(--line); }
+
+.map { position: relative; flex: 1 1 0; min-height: 0; background: #aad3df; }
+html[data-theme=dark] .map { background: #1c2027; }
+/* On the globe the space around the Earth is night sky. */
+body.is-globe .map { background: radial-gradient(circle at 50% 50%, #1c2a44 0%, #0b1020 60%, #05070d 100%); }
+
+.status { flex-shrink: 0; margin: 0; padding: 7px 12px; border-top: 1px solid var(--line); background: var(--paper); color: var(--muted); font-size: .82rem; }
+
+/* Popups and controls in the colours of the site. */
+.maplibregl-popup-content { padding: 9px 13px; border-radius: 7px; background: var(--surface); color: var(--ink); font: 14px/1.4 system-ui, sans-serif; box-shadow: 0 6px 20px #1f2c2838; }
+.maplibregl-popup-close-button { width: 22px; height: 22px; color: var(--muted); font-size: 17px; }
+.maplibregl-popup-anchor-bottom .maplibregl-popup-tip { border-top-color: var(--surface); }
+.maplibregl-popup-anchor-top .maplibregl-popup-tip { border-bottom-color: var(--surface); }
+.maplibregl-popup-anchor-left .maplibregl-popup-tip { border-right-color: var(--surface); }
+.maplibregl-popup-anchor-right .maplibregl-popup-tip { border-left-color: var(--surface); }
+.maplibregl-popup-anchor-top-left .maplibregl-popup-tip, .maplibregl-popup-anchor-top-right .maplibregl-popup-tip { border-bottom-color: var(--surface); }
+.maplibregl-popup-anchor-bottom-left .maplibregl-popup-tip, .maplibregl-popup-anchor-bottom-right .maplibregl-popup-tip { border-top-color: var(--surface); }
+.maplibregl-popup-content b { font-weight: 700; }
+.maplibregl-ctrl-group { background: var(--surface); }
+.maplibregl-ctrl-group button + button { border-top-color: var(--line); }
+html[data-theme=dark] .maplibregl-ctrl-group button .maplibregl-ctrl-icon { filter: invert(1); }
+html[data-theme=dark] .maplibregl-ctrl-attrib { background: #2a2b2ecc; color: #cfcac3; }
+html[data-theme=dark] .maplibregl-ctrl-attrib a { color: #e6e1da; }
+html[data-theme=dark] .maplibregl-ctrl-attrib-button { filter: invert(1); }
+
+@media (max-width: 600px) {
+  .tools { gap: .35rem; padding: 7px 8px; }
+  .totals { display: none; }
+  .tool { padding: .42rem .55rem; }
+}
