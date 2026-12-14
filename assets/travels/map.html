@@ -82,6 +82,9 @@
     data: '/travels/travels-data.json',
     globe: true,
     borders: '/assets/travels/borders.json',  /* country borders on the world view */
+    /* The first view: from Vancouver to New Zealand and from the Arctic
+       down to just above Antarctica, fitted into the map whatever its size. */
+    view: { bounds: [[-128, -62], [158, 80]] },
     places: {
       home:    { color: '#cd3b28', icon: 'house',            order: 7, label: 'Home town' },
       living:  { color: '#f4942e', icon: 'house',            order: 6, label: 'Lived there' },
