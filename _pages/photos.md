@@ -15,7 +15,6 @@ title_banner:
 # /images/photos/<image>.jpg (1600 px, opened in the viewer) and
 # /images/photos/<image>-800.jpg (shown on the page).
 gallery:
-  - { image: belgrade-night, caption: "Belgrade, 2026" }
   - { image: tomba, caption: "Tomba, 2026" }
   - { image: carthage, caption: "Carthage, 2026" }
   - { image: rome, caption: "Rome, 2026" }
