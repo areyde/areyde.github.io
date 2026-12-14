@@ -2,16 +2,16 @@
 layout: archive
 title: 'The Timeline of Western Thought'
 description: "A visual timeline of Western philosophy, religious, and esoteric thought, with major philosophers and thinkers organized by historical era and school."
-permalink: /western_philosophy/
+permalink: /western_thought/
 author_profile: true
 photo_viewer: true
 redirect_from:
-  - /western_thought/
+  - /western_philosophy/
 ---
 
 {% include base_path %}
 
-On this page, you can find a timeline of all the major Western thinkers. The list is partially based on Reale and Antiseri's <i><a href="https://www.amazon.it/pensiero-occidentale-dalle-origini-Magistrali/">"Il pensiero occidentale dalle origini ad oggi"</a></i> in three volumes, with many other additions from various sources and my further religious studies. Some dates are only approximate, and the categorization was mostly done for my own convenience and the ease of learning, not always based on the shared school of thought. While the majority of the presented people are "philosophers" in the common sense of the word, a lot of them are not, which is why Reale and Antiseri's book is called "Western *thought*", not "*philosophy*". <span class="timeline-wide-only">The timeline is easiest to explore in full screen.</span><span class="timeline-narrow-only">It works on phones too and can be expanded to full screen, but the timeline is best explored on a computer.</span>
+On this page, you can find a timeline of all the major Western thinkers. The list is partially based on Reale and Antiseri's <i><a href="https://www.amazon.it/pensiero-occidentale-dalle-origini-Magistrali/">"Il pensiero occidentale dalle origini ad oggi"</a></i> in three volumes, with many other additions from various sources and my further religious studies. Some dates are only approximate, and the categorization was mostly done for my own convenience and the ease of learning, not always based on the shared school of thought. The list includes all the people one would encounter in a classical philosophy class, but also major religious, mystical, and esoteric thinkers. <span class="timeline-wide-only">Click on the people and groups to read more about them. The timeline is easiest to explore in full screen.</span><span class="timeline-narrow-only">The timeline works on phones too — tap on people to learn more about them! — and can be expanded to full screen, but it is best explored on a computer.</span>
 
 <style>
   /* The last sentence of the text above: one for computers, one for phones. */
