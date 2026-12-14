@@ -2710,42 +2710,6 @@ html.photo-viewer-open body {
   cursor: zoom-in;
 }
 
-/* text-picture--fill: on a wide page the framed photo is exactly as tall
-   as the text, its frame as wide as its share; the photo fills the frame
-   and is cut at the sides (--picture-focus says which part stays in
-   sight). The caption hangs under it. The viewer still shows it whole.
-   On narrower pages and on phones it stays whole. */
-@container text-picture (min-width: 48rem) {
-  /* room for the caption under the frame, below the text's last line */
-  .text-picture--fill .text-picture__text {
-    padding-bottom: 1.9rem;
-  }
-
-  .text-picture--fill .text-picture__inner {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-    height: calc(100cqh - 0.3rem - 1.9rem);  /* the frame's bottom level with the text's */
-  }
-
-  .text-picture--fill .poem-painting__frame {
-    display: flex;
-    flex: none;
-    height: 100%;
-  }
-
-  .text-picture--fill .poem-painting__frame .photo-link {
-    flex: 1 1 auto;
-    min-height: 0;
-  }
-
-  .text-picture--fill .poem-painting__frame img {
-    height: 100%;
-    object-fit: cover;
-    object-position: var(--picture-focus, 50% 50%);
-  }
-}
-
 /* On phones one under another; nothing to enlarge, so not clickable
    (see _includes/photo-viewer.html). */
 @media (max-width: 600px) {

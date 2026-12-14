@@ -46,8 +46,8 @@ gallery:
 
 {% include base_path %}
 
-{% comment %} The text with the framed photo on the right, exactly as tall as the text (cut at the sides as needed; on phones the whole photo, before the text); the photo opens whole in the viewer together with all the others. {% endcomment %}
-<div class="text-picture text-picture--picture-first text-picture--fill" style="--picture-wide: 44%; --picture-focus: 60% 50%" data-photo-viewer>
+{% comment %} The text with the framed square photo on the right (on phones the photo comes first); the photo opens in the viewer together with all the others. {% endcomment %}
+<div class="text-picture text-picture--picture-first" style="--picture-wide: 40%" data-photo-viewer>
 <div class="text-picture__text" markdown="1">
 
 Like all of us, whenever I took photos, I tried to do it as beautifully as I can. However, I never really liked it that much and posted stuff only haphazardly. This started to change after I moved to Serbia and especially after I started to travel — around the world to conferences and around Serbia on a bike. When I finally bought myself a phone with a good camera in Australia in 2023, I started taking this stuff somewhat seriously.
