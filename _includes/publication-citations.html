@@ -14,6 +14,7 @@
         {% assign publication_citing_works = site.data.citation_catalog.works | where_exp: "work", "publication_citing_ids contains work.id" | sort: "year", "first" | reverse %}
         <ul>
           {% for work in publication_citing_works %}
+            {% capture work_title %}{{ work.title | replace: "’", "'" | replace: "‘", "'" | replace: "“", '"' | replace: "”", '"' }}{% endcapture %}{% capture work_venue %}{{ work.venue | replace: "’", "'" | replace: "‘", "'" | replace: "“", '"' | replace: "”", '"' }}{% endcapture %}{% capture work_authors %}{{ work.authors | join: ", " | replace: "’", "'" | replace: "‘", "'" }}{% endcapture %}
             {% assign citing_url = work.url %}
             {% assign citing_scheme = citing_url | split: "://" | first %}
             {% unless citing_scheme == "https" or citing_scheme == "http" %}
@@ -25,14 +26,14 @@
             {% endunless %}
             <li>
               {% if citing_url %}
-                <a href="{{ citing_url | escape }}">{{ work.title | escape }}</a>
+                <a href="{{ citing_url | escape }}">{{ work_title | escape }}</a>
               {% else %}
-                {{ work.title | escape }}
+                {{ work_title | escape }}
               {% endif %}
               {% if work.authors.size > 0 or work.venue or work.year %}
                 <br>
-                {%- if work.authors.size > 0 %}{{ work.authors | join: ", " | escape }}{% endif -%}
-                {%- if work.venue %}{% if work.authors.size > 0 %} · {% endif %}<em>{{ work.venue | escape }}</em>{% endif -%}
+                {%- if work.authors.size > 0 %}{{ work_authors | escape }}{% endif -%}
+                {%- if work.venue %}{% if work.authors.size > 0 %} · {% endif %}<em>{{ work_venue | escape }}</em>{% endif -%}
                 {%- if work.year %}{% if work.authors.size > 0 or work.venue %} · {% endif %}{{ work.year }}{% endif %}
               {% endif %}
             </li>

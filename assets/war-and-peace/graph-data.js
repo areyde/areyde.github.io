@@ -7177,7 +7177,7 @@ window.warAndPeaceGraph = {
     },
     {
       "id": "p148",
-      "name": "Франсуа Ле Лорнь д’Идевиль",
+      "name": "Франсуа Ле Лорнь д'Идевиль",
       "category": "Армия и окружение Наполеона",
       "crossed": false,
       "box": [
@@ -7188,7 +7188,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#bdcddb",
       "profile": {
-        "description": "Франсуа Ле Лорнь д’Идевиль (1780–1852) служил переводчиком Наполеона во время похода в Россию и позднее был французским депутатом.",
+        "description": "Франсуа Ле Лорнь д'Идевиль (1780–1852) служил переводчиком Наполеона во время похода в Россию и позднее был французским депутатом.",
         "historicity": "historical",
         "sources": [
           {
@@ -7207,9 +7207,9 @@ window.warAndPeaceGraph = {
         "wikipedia": "https://ru.wikipedia.org/wiki/%D0%94%E2%80%99%D0%98%D0%B4%D0%B5%D0%B2%D0%B8%D0%BB%D1%8C%2C_%D0%AD%D0%BB%D0%B8%D0%B7%D0%B0%D0%B1%D0%B5%D1%82_%D0%9B%D1%83%D0%B8_%D0%A4%D1%80%D0%B0%D0%BD%D1%81%D1%83%D0%B0_%D0%9B%D0%B5%D0%BB%D0%BE%D1%80%D0%BD%D1%8C"
       },
       "aliases": [
-        "Лелорм д’Идевиль",
-        "Lelorme d’Ideville",
-        "François Le Lorgne d’Ideville"
+        "Лелорм д'Идевиль",
+        "Lelorme d'Ideville",
+        "François Le Lorgne d'Ideville"
       ],
       "layoutBox": [
         383.0,
@@ -8280,7 +8280,7 @@ window.warAndPeaceGraph = {
     },
     {
       "id": "p171",
-      "name": "Граф Анри Амеде де Тюренн д’Энак",
+      "name": "Граф Анри Амеде де Тюренн д'Энак",
       "category": "Армия и окружение Наполеона",
       "crossed": false,
       "box": [
@@ -8291,7 +8291,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#bdcddb",
       "profile": {
-        "description": "Анри Амеде де Тюренн д’Энак (1776–1852) был французским офицером, адъютантом и камергером Наполеона. В романе граф передаёт Балашеву приглашение на аудиенцию.",
+        "description": "Анри Амеде де Тюренн д'Энак (1776–1852) был французским офицером, адъютантом и камергером Наполеона. В романе граф передаёт Балашеву приглашение на аудиенцию.",
         "historicity": "historical",
         "sources": [
           {
@@ -8322,7 +8322,7 @@ window.warAndPeaceGraph = {
       ],
       "label": {
         "title": "Граф",
-        "name": "Анри Амеде де Тюренн д’Энак"
+        "name": "Анри Амеде де Тюренн д'Энак"
       },
       "layoutBox": [
         639.5,
@@ -22911,7 +22911,7 @@ window.warAndPeaceGraph = {
       "target": "p152",
       "kind": "service",
       "directed": false,
-      "note": "Д’Идевиль переводит Наполеону разговор с пленным Лаврушкой."
+      "note": "Д'Идевиль переводит Наполеону разговор с пленным Лаврушкой."
     },
     {
       "id": "user-mwzezqea-iry9bd",

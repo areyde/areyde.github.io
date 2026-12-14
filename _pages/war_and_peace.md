@@ -1,7 +1,7 @@
 ---
 layout: archive
 title: 'Схема героев романа «Война и мир»'
-title_en: 'Character map of Leo Tolstoy’s War and Peace'
+title_en: 'Character map of Leo Tolstoy''s War and Peace'
 description: 'Интерактивная схема (карта) героев романа Л. Н. Толстого «Война и мир»: все персонажи и связи между ними на одной большой схеме.'
 og_image: /images/war_and_peace_og.jpg
 permalink: /war_and_peace/
@@ -72,13 +72,13 @@ author_profile: true
   По вечерам дома я наносил новые данные на схему в Microsoft Publisher, а в самом конце перерисовал её всю в один 17-часовой заход (прямо как Толстой!).</p>
 <p data-lang-copy="en" lang="en" hidden>What you see above is a reworking of my 2013 school project. I was in tenth grade, I loved the novel, especially its scale, and I wanted to find a way to show that scale visually.
 As I read, I dutifully wrote every new named character and every relationship in pen on the endpapers, ruining all four volumes in the process.
-In the evenings, I added what I’d found to the diagram in Microsoft Publisher. At the very end, I redrew the whole thing in one seventeen-hour sitting (just like Tolstoy!).</p>
+In the evenings, I added what I'd found to the diagram in Microsoft Publisher. At the very end, I redrew the whole thing in one seventeen-hour sitting (just like Tolstoy!).</p>
   <p data-lang-copy="ru">К сожалению, чувство системности у меня тогда не было развито, поэтому результат получился очень нагруженным и хаотичным.
   Более того, когда я уже закончил схему и мне надо было её представлять на научных чтениях, я осознал, что нужно ещё придумать, <em>зачем</em> она нужна.
   Тогда я выдумал, что, мол, схема символизирует главную идею Толстого, высказанную во второй части эпилога, — что историю двигают не личности, а массы. О как!</p>
-<p data-lang-copy="en" lang="en" hidden>Unfortunately, I didn’t have much of a sense of how to organize the material at the time, and the result was dense and chaotic.
+<p data-lang-copy="en" lang="en" hidden>Unfortunately, I didn't have much of a sense of how to organize the material at the time, and the result was dense and chaotic.
 Worse, I had already finished the diagram and was about to present it at a student research conference when I realized that I still had to think of a reason <em>why</em> anyone needed it.
-So I made up an explanation. The diagram supposedly embodied Tolstoy’s main idea from the second part of the epilogue, that history is driven by the masses. How about that!</p>
+So I made up an explanation. The diagram supposedly embodied Tolstoy's main idea from the second part of the epilogue, that history is driven by the masses. How about that!</p>
   <img src="/images/war_and_peace.jpg" title="Схема героев романа Л. Н. Толстого «Война и мир»" alt="Схема (карта) героев романа Л. Н. Толстого «Война и мир»: все персонажи и связи между ними на одной большой схеме.">
   <p data-lang-copy="ru">Много лет спустя, уже в агентскую эпоху, я вернулся к схеме и переделал её по-умному.
   С помощью моделей Astra, Sol и Opus я итеративно проверял персонажей, категории и связи.
@@ -87,7 +87,7 @@ So I made up an explanation. The diagram supposedly embodied Tolstoy’s main id
   Я очень надеюсь, что схема эта будет полезна всем читателям и сейчас! В наше время коротких текстов и короткого внимания «Война и мир» нужна, как никогда.</p>
 <p data-lang-copy="en" lang="en" hidden>Many years later, in the age of AI agents, I came back to the diagram and rebuilt it properly.
 I used Astra, Sol, and Opus to check the characters, categories, and relationships in several rounds.
-It turned out that Danila Kupor is the name of a dance and that ‘the Iverskaya’ refers to an icon. I had counted both as characters. There were plenty of other surprises!
+It turned out that Danila Kupor is the name of a dance and that 'the Iverskaya' refers to an icon. I had counted both as characters. There were plenty of other surprises!
 With the help of the agents, I wrote and checked short descriptions of the characters and their relationships, and built the interactive map itself.
 I hope the map proves useful to readers today. In an age of short texts and short attention spans, we need <em>War and Peace</em> more than ever.</p>
 </details>

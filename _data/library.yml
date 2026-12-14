@@ -154,7 +154,7 @@
       url: https://www.amazon.com/China-History-John-Keay/dp/0465025188
       details: HarperPress, 2008, 609 p.
       cover: keay_china_a_history.webp
-    - title: 'The Golden Peaches of Samarkand: A Study of T’ang Exotics'
+    - title: 'The Golden Peaches of Samarkand: A Study of T''ang Exotics'
       author: Edward Hetzel Schafer
       url: https://www.amazon.com/Golden-Peaches-Samarkand-Study-Exotics-ebook/dp/B01MFCKG5W
       details: University of California Press, 1963, 432 p.
@@ -171,7 +171,7 @@
       cover: meliksetov_istoriya_kitaya.webp
   - name: Regions and countries
     books:
-    - title: 'L’Empire des steppes: Attila, Gengis-Khan, Tamerlan'
+    - title: 'L''Empire des steppes: Attila, Gengis-Khan, Tamerlan'
       author: René Grousset
       url: https://www.amazon.com/Empire-Steppes-History-Central-Asia/dp/0813513049
       details: Payot, 1939, 639 p.
@@ -286,7 +286,7 @@
   shelves:
   - name: Overviews
     books:
-    - title: L’Ésotérisme
+    - title: L'Ésotérisme
       author: Antoine Faivre
       url: https://www.amazon.com/dp/1438433786
       details: PUF, 1992, 127 p.
@@ -387,8 +387,8 @@
       url: https://www.amazon.com/How-Forests-Think-Toward-Anthropology/dp/0520276116
       details: University of California Press, 2013, 288 p.
       cover: kohn_how_forests_think.webp
-    - title: Essai sur le don. Forme et raison de l’échange dans les sociétés archaïques
+    - title: Essai sur le don. Forme et raison de l'échange dans les sociétés archaïques
       author: Marcel Mauss
       url: https://www.amazon.com/Gift-Reason-Exchange-Archaic-Societies/dp/039332043X
-      details: L’Année sociologique, 1925, 156 p.
+      details: L'Année sociologique, 1925, 156 p.
       cover: mauss_essai_sur_le_don.webp

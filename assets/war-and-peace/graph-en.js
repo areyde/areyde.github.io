@@ -80,9 +80,9 @@ window.warAndPeaceGraph = {
       "description": "Soldiers of the other powers fighting on the side of the coalition against Napoleon."
     },
     {
-      "name": "Napoleon’s army and circle",
+      "name": "Napoleon's army and circle",
       "color": "#bdcddb",
-      "description": "Soldiers of Napoleon’s army and its allied corps, and Napoleon’s family and entourage."
+      "description": "Soldiers of Napoleon's army and its allied corps, and Napoleon's family and entourage."
     },
     {
       "name": "Society and salons",
@@ -148,7 +148,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#a4c7b1",
       "profile": {
-        "description": "Heinrich von Schmitt was an Austrian general who served as a staff officer with Kutuzov’s army in the 1805 campaign.",
+        "description": "Heinrich von Schmitt was an Austrian general who served as a staff officer with Kutuzov's army in the 1805 campaign.",
         "historicity": "historical",
         "sources": [
           {
@@ -832,7 +832,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e8d4c9",
       "profile": {
-        "description": "The hussars are planning a ball in honour of Miss Przezdziecka. Nicholas Rostov is sorry that his leave will make him miss the hussars’ answer to the uhlans’ ball.",
+        "description": "The hussars are planning a ball in honour of Miss Przezdziecka. Nicholas Rostov is sorry that his leave will make him miss the hussars' answer to the uhlans' ball.",
         "historicity": "unknown",
         "sources": [
           {
@@ -921,7 +921,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#a4c7b1",
       "profile": {
-        "description": "Max von Wimpffen (1770–1851) was an Austrian staff officer with Kutuzov’s army in 1805 and later became a field marshal.",
+        "description": "Max von Wimpffen (1770–1851) was an Austrian staff officer with Kutuzov's army in 1805 and later became a field marshal.",
         "historicity": "historical",
         "sources": [
           {
@@ -1041,7 +1041,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#a4c7b1",
       "profile": {
-        "description": "Karl Philipp zu Schwarzenberg (1771–1820) commanded the Austrian auxiliary corps in Napoleon’s 1812 campaign and in 1813–1814 led the main allied army against France.",
+        "description": "Karl Philipp zu Schwarzenberg (1771–1820) commanded the Austrian auxiliary corps in Napoleon's 1812 campaign and in 1813–1814 led the main allied army against France.",
         "historicity": "historical",
         "sources": [
           {
@@ -1240,7 +1240,7 @@ window.warAndPeaceGraph = {
             "url": "https://tolstoy.ru/online/90/12/"
           },
           {
-            "label": "Kutuzov’s letter to Strauch",
+            "label": "Kutuzov's letter to Strauch",
             "url": "https://docs.historyrussia.org/ru/nodes/510249"
           },
           {
@@ -1590,7 +1590,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "The regimental doctor’s wife waits out a storm with the officers. The hussars dry themselves, drink tea and pay court to her until her husband’s return spoils the mood.",
+        "description": "The regimental doctor's wife waits out a storm with the officers. The hussars dry themselves, drink tea and pay court to her until her husband's return spoils the mood.",
         "historicity": "unknown",
         "sources": [
           {
@@ -1851,7 +1851,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#d9dbdc",
       "profile": {
-        "description": "Robert Thomas Wilson (1777–1849) was the British military representative at Kutuzov’s headquarters in 1812. Tolstoy refers to a memorandum by Wilson in his working materials for the novel.",
+        "description": "Robert Thomas Wilson (1777–1849) was the British military representative at Kutuzov's headquarters in 1812. Tolstoy refers to a memorandum by Wilson in his working materials for the novel.",
         "historicity": "historical",
         "sources": [
           {
@@ -1871,7 +1871,7 @@ window.warAndPeaceGraph = {
             "url": "https://tolstoy.ru/online/90/12/"
           },
           {
-            "label": "Wilson’s memorandum in the materials for the novel",
+            "label": "Wilson's memorandum in the materials for the novel",
             "url": "https://tolstoy.ru/online/90/12/#n126"
           },
           {
@@ -2098,7 +2098,7 @@ window.warAndPeaceGraph = {
             "url": "https://tolstoy.ru/online/90/12/"
           },
           {
-            "label": "Lazarev’s decoration, Louvre catalogue",
+            "label": "Lazarev's decoration, Louvre catalogue",
             "url": "https://collections.louvre.fr/en/ark:/53355/cl020221768"
           },
           {
@@ -2139,7 +2139,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Vasily Orlov-Denisov (1775–1843) was a Russian general. At the Battle of Tarutino he commanded the column that attacked Murat’s positions.",
+        "description": "Vasily Orlov-Denisov (1775–1843) was a Russian general. At the Battle of Tarutino he commanded the column that attacked Murat's positions.",
         "historicity": "historical",
         "sources": [
           {
@@ -2435,7 +2435,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Tolstoy mentions Matryoshka the sutler among the soldiers’ everyday concerns after Smolensk is abandoned. Sutlers sold food and other supplies to the troops.",
+        "description": "Tolstoy mentions Matryoshka the sutler among the soldiers' everyday concerns after Smolensk is abandoned. Sutlers sold food and other supplies to the troops.",
         "historicity": "unknown",
         "sources": [
           {
@@ -2696,7 +2696,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Denis Davydov (1784–1839) was a hussar officer and poet who led one of the army’s partisan detachments in 1812.",
+        "description": "Denis Davydov (1784–1839) was a hussar officer and poet who led one of the army's partisan detachments in 1812.",
         "historicity": "historical",
         "sources": [
           {
@@ -2751,7 +2751,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p049",
       "name": "General Rameau",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         422,
@@ -2800,7 +2800,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p050",
       "name": "Adjutant de Castres",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         489,
@@ -2810,7 +2810,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#bdcddb",
       "profile": {
-        "description": "A French marshal’s aide-de-camp who appears during Balashev’s mission. He shows the Russian envoy to the quarters assigned to him.",
+        "description": "A French marshal's aide-de-camp who appears during Balashev's mission. He shows the Russian envoy to the quarters assigned to him.",
         "historicity": "unknown",
         "sources": [
           {
@@ -2849,7 +2849,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p051",
       "name": "Colonel Yulner",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         560,
@@ -2898,7 +2898,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p052",
       "name": "Duke of Bassano Hugues-Bernard Maret",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         628,
@@ -2908,7 +2908,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#bdcddb",
       "profile": {
-        "description": "Hugues-Bernard Maret (1763–1839), Duke of Bassano, was Napoleon’s Secretary of State and French Foreign Minister in 1811–1813.",
+        "description": "Hugues-Bernard Maret (1763–1839), Duke of Bassano, was Napoleon's Secretary of State and French Foreign Minister in 1811–1813.",
         "historicity": "historical",
         "sources": [
           {
@@ -2966,7 +2966,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p053",
       "name": "Orderly Morel",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         697,
@@ -3015,7 +3015,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p054",
       "name": "Captain Ramballe",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         757,
@@ -3025,7 +3025,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#bdcddb",
       "profile": {
-        "description": "Ramballe is the French captain whom Pierre saves from Makar Bazdeev’s pistol shot in occupied Moscow. Later, during the retreat, he and his orderly Morel are helped by Russian soldiers.",
+        "description": "Ramballe is the French captain whom Pierre saves from Makar Bazdeev's pistol shot in occupied Moscow. Later, during the retreat, he and his orderly Morel are helped by Russian soldiers.",
         "historicity": "fictional",
         "sources": [
           {
@@ -3074,7 +3074,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Peter Wittgenstein (1769–1843) covered the road to St Petersburg in 1812 and after Kutuzov’s death took command of the Russian and Prussian armies.",
+        "description": "Peter Wittgenstein (1769–1843) covered the road to St Petersburg in 1812 and after Kutuzov's death took command of the Russian and Prussian armies.",
         "historicity": "historical",
         "sources": [
           {
@@ -3298,7 +3298,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "During the 1812 campaign Nicholas Rostov talks with Andrey Sevastyanych before an attack. Rostov sizes up the enemy’s position and assures his comrade that the hussars will crush the French.",
+        "description": "During the 1812 campaign Nicholas Rostov talks with Andrey Sevastyanych before an attack. Rostov sizes up the enemy's position and assures his comrade that the hussars will crush the French.",
         "historicity": "unknown",
         "sources": [
           {
@@ -3335,7 +3335,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Fyodor Shvarts fought in the wars against Napoleon. His appointment as commander of the Semyonovsky Regiment, and the regime he imposed there, preceded the regiment’s mutiny in 1820.",
+        "description": "Fyodor Shvarts fought in the wars against Napoleon. His appointment as commander of the Semyonovsky Regiment, and the regime he imposed there, preceded the regiment's mutiny in 1820.",
         "historicity": "historical",
         "sources": [
           {
@@ -3392,7 +3392,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Russian soldiers sit by a campfire with French stragglers. Zaletaev tries to repeat the words of Morel’s song and makes his comrades laugh.",
+        "description": "Russian soldiers sit by a campfire with French stragglers. Zaletaev tries to repeat the words of Morel's song and makes his comrades laugh.",
         "historicity": "unknown",
         "sources": [
           {
@@ -3441,7 +3441,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Kiselev joins in the soldiers’ talk at a halt. One of his comrades bluntly accuses him of telling tall tales.",
+        "description": "Kiselev joins in the soldiers' talk at a halt. One of his comrades bluntly accuses him of telling tall tales.",
         "historicity": "unknown",
         "sources": [
           {
@@ -3535,7 +3535,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Sokolov is held with Pierre in the prisoners’ barracks. When the French are about to march out he is seriously ill, and Pierre asks the corporal to look after him.",
+        "description": "Sokolov is held with Pierre in the prisoners' barracks. When the French are about to march out he is seriously ill, and Pierre asks the corporal to look after him.",
         "historicity": "unknown",
         "sources": [
           {
@@ -3584,7 +3584,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "A Cossack in Denisov’s detachment. Before his last fight Petya Rostov asks Likhachov to sharpen his sabre and talks with him during the night.",
+        "description": "A Cossack in Denisov's detachment. Before his last fight Petya Rostov asks Likhachov to sharpen his sabre and talks with him during the night.",
         "historicity": "unknown",
         "sources": [
           {
@@ -3636,7 +3636,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Bolkhovitinov brings Kutuzov’s headquarters the report on the movement of Napoleon’s main forces. According to the commentary on the novel, the officer actually sent with this report was Dmitry Bolgovsky.",
+        "description": "Bolkhovitinov brings Kutuzov's headquarters the report on the movement of Napoleon's main forces. According to the commentary on the novel, the officer actually sent with this report was Dmitry Bolgovsky.",
         "historicity": "unknown",
         "sources": [
           {
@@ -3688,7 +3688,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Bandarchuk the hussar gallops behind Nicholas Rostov during the charge at Schöngrabern. When Rostov’s horse shies, he overtakes Rostov and rides on.",
+        "description": "Bandarchuk the hussar gallops behind Nicholas Rostov during the charge at Schöngrabern. When Rostov's horse shies, he overtakes Rostov and rides on.",
         "historicity": "unknown",
         "sources": [
           {
@@ -3779,7 +3779,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p069",
       "name": "Viceroy Eugène Rose de Beauharnais",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         79,
@@ -3789,7 +3789,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#bdcddb",
       "profile": {
-        "description": "Eugène de Beauharnais (1781–1824) was Napoleon’s stepson and adopted son, Viceroy of Italy and commander of the 4th Corps of the Grande Armée in 1812.",
+        "description": "Eugène de Beauharnais (1781–1824) was Napoleon's stepson and adopted son, Viceroy of Italy and commander of the 4th Corps of the Grande Armée in 1812.",
         "historicity": "historical",
         "sources": [
           {
@@ -3847,7 +3847,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p070",
       "name": "General Mouton",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         147,
@@ -3857,7 +3857,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#bdcddb",
       "profile": {
-        "description": "After Maloyaroslavets General Mouton advises retreating as quickly as possible, and Napoleon agrees with him. Tolstoy calls Mouton a ‘simple-hearted soldier’. Commentators identify him either with Georges Mouton, Count of Lobau, or with Régis-Barthélemy Mouton-Duvernet.",
+        "description": "After Maloyaroslavets General Mouton advises retreating as quickly as possible, and Napoleon agrees with him. Tolstoy calls Mouton a 'simple-hearted soldier'. Commentators identify him either with Georges Mouton, Count of Lobau, or with Régis-Barthélemy Mouton-Duvernet.",
         "historicity": "historical",
         "sources": [
           {
@@ -3865,7 +3865,7 @@ window.warAndPeaceGraph = {
             "url": "https://tolstoy.ru/online/90/12/#h000007001003018"
           },
           {
-            "label": "L. I. Sobolev’s commentary on the Mouton episode",
+            "label": "L. I. Sobolev's commentary on the Mouton episode",
             "url": "https://ru.djvu.online/file/65Qd19eFtVtCU"
           },
           {
@@ -3893,7 +3893,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p071",
       "name": "Vincent Bosse",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         216,
@@ -3903,7 +3903,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#bdcddb",
       "profile": {
-        "description": "Vincent Bosse is a French drummer boy captured by Denisov’s detachment. Petya Rostov suggests feeding the boy, and Denisov has him given a Russian coat and kept with the detachment.",
+        "description": "Vincent Bosse is a French drummer boy captured by Denisov's detachment. Petya Rostov suggests feeding the boy, and Denisov has him given a Russian coat and kept with the detachment.",
         "historicity": "fictional",
         "sources": [
           {
@@ -3929,7 +3929,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p072",
       "name": "General Jean-Andoche Junot",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         285,
@@ -4052,7 +4052,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p075",
       "name": "General Joseph-Marie Pernety",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         491,
@@ -4120,7 +4120,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p076",
       "name": "General Louis Friant",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         560,
@@ -4184,7 +4184,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p077",
       "name": "General Joseph-Marie Dessaix",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         629,
@@ -4194,7 +4194,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#bdcddb",
       "profile": {
-        "description": "Joseph-Marie Dessaix (1764–1834) was a French divisional general who took part in Napoleon’s invasion of Russia.",
+        "description": "Joseph-Marie Dessaix (1764–1834) was a French divisional general who took part in Napoleon's invasion of Russia.",
         "historicity": "historical",
         "sources": [
           {
@@ -4248,7 +4248,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p078",
       "name": "General Jean-Dominique Compans",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         697,
@@ -4258,7 +4258,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#bdcddb",
       "profile": {
-        "description": "Jean-Dominique Compans (1769–1845) commanded an infantry division of Davout’s 1st Corps in the 1812 campaign.",
+        "description": "Jean-Dominique Compans (1769–1845) commanded an infantry division of Davout's 1st Corps in the 1812 campaign.",
         "historicity": "historical",
         "sources": [
           {
@@ -4312,7 +4312,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p079",
       "name": "General Antoine-Jean-Auguste Durosnel",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         766,
@@ -4374,7 +4374,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Aleksandr Seslavin (1780–1858) led an army partisan detachment in 1812 and discovered that Napoleon’s main forces were moving towards Kaluga.",
+        "description": "Aleksandr Seslavin (1780–1858) led an army partisan detachment in 1812 and discovered that Napoleon's main forces were moving towards Kaluga.",
         "historicity": "historical",
         "sources": [
           {
@@ -4761,7 +4761,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Paisy Kaysarov (1783–1844) served on Kutuzov’s staff in 1812 and later commanded an infantry corps.",
+        "description": "Paisy Kaysarov (1783–1844) served on Kutuzov's staff in 1812 and later commanded an infantry corps.",
         "historicity": "historical",
         "sources": [
           {
@@ -5004,7 +5004,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Pyotr Konovnitsyn (1764–1822) commanded an infantry division in 1812, served as the army’s general on duty after Borodino and later became Minister of War.",
+        "description": "Pyotr Konovnitsyn (1764–1822) commanded an infantry division in 1812, served as the army's general on duty after Borodino and later became Minister of War.",
         "historicity": "historical",
         "sources": [
           {
@@ -5103,7 +5103,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p094",
       "name": "Corporal Thomas",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         79,
@@ -5140,7 +5140,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p095",
       "name": "General Horace François Bastien Sébastiani de La Porta",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         147,
@@ -5192,7 +5192,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p096",
       "name": "Colonel Charles Nicolas Fabvier",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         216,
@@ -5250,7 +5250,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p097",
       "name": "Prefect Louis-François-Joseph de Bausset",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         285,
@@ -5307,7 +5307,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p098",
       "name": "Barthélemy",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         354,
@@ -5363,7 +5363,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p099",
       "name": "Doctor Jean-Nicolas Corvisart-Desmarets",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         422,
@@ -5373,7 +5373,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#bdcddb",
       "profile": {
-        "description": "Jean-Nicolas Corvisart (1755–1821) was Napoleon’s personal physician and one of the founders of clinical cardiology in France.",
+        "description": "Jean-Nicolas Corvisart (1755–1821) was Napoleon's personal physician and one of the founders of clinical cardiology in France.",
         "historicity": "historical",
         "sources": [
           {
@@ -5431,7 +5431,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p100",
       "name": "Jacques Alexandre Bernard Law de Lauriston",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         491,
@@ -5508,7 +5508,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#d9dbdc",
       "profile": {
-        "description": "Germaine de Staël (1766–1817) was a French writer, the author of De l’Allemagne. Her salon was one of the centres of intellectual opposition to Napoleon.",
+        "description": "Germaine de Staël (1766–1817) was a French writer, the author of De l'Allemagne. Her salon was one of the centres of intellectual opposition to Napoleon.",
         "historicity": "historical",
         "sources": [
           {
@@ -5599,7 +5599,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p104",
       "name": "Marshal Jean Lannes",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         766,
@@ -5609,7 +5609,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#bdcddb",
       "profile": {
-        "description": "Jean Lannes (1769–1809) was one of Napoleon’s first marshals. He died of wounds received at the Battle of Aspern-Essling.",
+        "description": "Jean Lannes (1769–1809) was one of Napoleon's first marshals. He died of wounds received at the Battle of Aspern-Essling.",
         "historicity": "historical",
         "sources": [
           {
@@ -5673,7 +5673,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "A captive soldier who shares his potatoes with Pierre and comforts him after the other prisoners are shot. Their life together in the barracks and Karataev’s death during the French retreat change Pierre’s outlook on life.",
+        "description": "A captive soldier who shares his potatoes with Pierre and comforts him after the other prisoners are shot. Their life together in the barracks and Karataev's death during the French retreat change Pierre's outlook on life.",
         "historicity": "fictional",
         "sources": [
           {
@@ -5938,7 +5938,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Dozhoyveyka is Nicholas Rostov’s sergeant major. Rostov thinks of him on the road home, as regimental matters gradually give way to thoughts of Otradnoe.",
+        "description": "Dozhoyveyka is Nicholas Rostov's sergeant major. Rostov thinks of him on the road home, as regimental matters gradually give way to thoughts of Otradnoe.",
         "historicity": "unknown",
         "sources": [
           {
@@ -5979,7 +5979,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Pyotr Petrovich Dolgorukov (1777–1806) was an adjutant general and one of Alexander I’s close associates in the 1805 campaign.",
+        "description": "Pyotr Petrovich Dolgorukov (1777–1806) was an adjutant general and one of Alexander I's close associates in the 1805 campaign.",
         "historicity": "historical",
         "sources": [
           {
@@ -6037,7 +6037,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#dbc9b7",
       "profile": {
-        "description": "Karolina the Hungarian opens an inn in Olmütz. The narrator counts visits to her among the young officers’ amusements before Austerlitz.",
+        "description": "Karolina the Hungarian opens an inn in Olmütz. The narrator counts visits to her among the young officers' amusements before Austerlitz.",
         "historicity": "unknown",
         "sources": [
           {
@@ -6074,7 +6074,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#d9cbaf",
       "profile": {
-        "description": "Mikhail Vasilyevich Guryev was a Moscow court councillor whom the index of names identifies with ‘old Guryev’.",
+        "description": "Mikhail Vasilyevich Guryev was a Moscow court councillor whom the index of names identifies with 'old Guryev'.",
         "historicity": "historical",
         "sources": [
           {
@@ -6262,7 +6262,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Fyodor Uvarov (1769–1824) was a cavalry general. At Borodino he took part in the outflanking raid on the French left together with Platov’s Cossacks.",
+        "description": "Fyodor Uvarov (1769–1824) was a cavalry general. At Borodino he took part in the outflanking raid on the French left together with Platov's Cossacks.",
         "historicity": "historical",
         "sources": [
           {
@@ -6326,7 +6326,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Sergeant Major Ivan Mitrich serves in Timokhin’s company. Before Austerlitz his figure, the familiar faces and the company dog show the soldiers’ ordinary life as they wait for battle.",
+        "description": "Sergeant Major Ivan Mitrich serves in Timokhin's company. Before Austerlitz his figure, the familiar faces and the company dog show the soldiers' ordinary life as they wait for battle.",
         "historicity": "unknown",
         "sources": [
           {
@@ -6474,7 +6474,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p120",
       "name": "General Charles Antoine Louis Alexis Morand",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         147,
@@ -6538,7 +6538,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p121",
       "name": "General Louis-François Foucher de Careil",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         216,
@@ -6580,7 +6580,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p122",
       "name": "General Jean-Barthélemot Sorbier",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         285,
@@ -6695,7 +6695,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p124",
       "name": "Prince Józef Antoni Poniatowski",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         422,
@@ -6763,7 +6763,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p125",
       "name": "General Jean-Baptiste Broussier",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         491,
@@ -6773,7 +6773,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#bdcddb",
       "profile": {
-        "description": "Jean-Baptiste Broussier (1766–1814) was a French divisional general who served in Eugène de Beauharnais’s 4th Corps in the 1812 campaign.",
+        "description": "Jean-Baptiste Broussier (1766–1814) was a French divisional general who served in Eugène de Beauharnais's 4th Corps in the 1812 campaign.",
         "historicity": "historical",
         "sources": [
           {
@@ -6817,7 +6817,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p126",
       "name": "Aide-de-camp on duty Jean Rapp",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         560,
@@ -6871,7 +6871,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p127",
       "name": "Marshal Édouard Adolphe Mortier",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         629,
@@ -6935,7 +6935,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p128",
       "name": "Doctor Dominique Jean Larrey",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         697,
@@ -6945,7 +6945,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#bdcddb",
       "profile": {
-        "description": "Dominique-Jean Larrey (1766–1842) was a military surgeon in Napoleon’s army who organised the removal of the wounded from the battlefield in mobile ambulance carts.",
+        "description": "Dominique-Jean Larrey (1766–1842) was a military surgeon in Napoleon's army who organised the removal of the wounded from the battlefield in mobile ambulance carts.",
         "historicity": "historical",
         "sources": [
           {
@@ -7013,7 +7013,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Ferdinand von Wintzingerode (1770–1818), a general in Russian service, commanded one of the Russian army’s detached forces in 1812.",
+        "description": "Ferdinand von Wintzingerode (1770–1818), a general in Russian service, commanded one of the Russian army's detached forces in 1812.",
         "historicity": "historical",
         "sources": [
           {
@@ -7081,7 +7081,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Colonel Schneider was Kutuzov’s aide-de-camp in 1812. Tolstoy shows him at the commander-in-chief’s side during the Battle of Borodino and later in the camp at Tarutino.",
+        "description": "Colonel Schneider was Kutuzov's aide-de-camp in 1812. Tolstoy shows him at the commander-in-chief's side during the Battle of Borodino and later in the camp at Tarutino.",
         "historicity": "historical",
         "sources": [
           {
@@ -7134,7 +7134,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Denisov’s orderly knows his master’s habits so well that he can tell from the hour he comes home whether he has won at cards. Later Lavrushka falls into French hands and talks with Napoleon.",
+        "description": "Denisov's orderly knows his master's habits so well that he can tell from the hour he comes home whether he has won at cards. Later Lavrushka falls into French hands and talks with Napoleon.",
         "historicity": "fictional",
         "sources": [
           {
@@ -7182,7 +7182,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Tit is Kutuzov’s old cook, whom Prince Andrew knows. On the eve of Austerlitz the orderlies tease him in the yard of Kutuzov’s quarters.",
+        "description": "Tit is Kutuzov's old cook, whom Prince Andrew knows. On the eve of Austerlitz the orderlies tease him in the yard of Kutuzov's quarters.",
         "historicity": "fictional",
         "sources": [
           {
@@ -7231,7 +7231,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "The Cossack Komarov escorts Petya Rostov to Denisov’s detachment. Petya is carrying a dispatch and tells Denisov about their dangerous ride past the French.",
+        "description": "The Cossack Komarov escorts Petya Rostov to Denisov's detachment. Petya is carrying a dispatch and tells Denisov about their dangerous ride past the French.",
         "historicity": "unknown",
         "sources": [
           {
@@ -7397,7 +7397,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "A Cossack captain operating with Denisov’s detachment. The narrator describes him among the riders Petya Rostov meets on the eve of the raid on the French.",
+        "description": "A Cossack captain operating with Denisov's detachment. The narrator describes him among the riders Petya Rostov meets on the eve of the raid on the French.",
         "historicity": "unknown",
         "sources": [
           {
@@ -7449,7 +7449,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Tikhon Shcherbaty serves in Denisov’s partisan detachment and is sent out to bring in prisoners. He is nicknamed Shcherbaty, ‘gap-toothed’, because he is missing a tooth.",
+        "description": "Tikhon Shcherbaty serves in Denisov's partisan detachment and is sent out to bring in prisoners. He is nicknamed Shcherbaty, 'gap-toothed', because he is missing a tooth.",
         "historicity": "fictional",
         "sources": [
           {
@@ -7630,7 +7630,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "A short general, addressed as Nikolay Ivanovich at a ball at Kikin’s, is dancing the trepak when the officer looking for Yermolov with Kutuzov’s order comes into the room. The general’s surname is not given in the scene.",
+        "description": "A short general, addressed as Nikolay Ivanovich at a ball at Kikin's, is dancing the trepak when the officer looking for Yermolov with Kutuzov's order comes into the room. The general's surname is not given in the scene.",
         "historicity": "unknown",
         "sources": [
           {
@@ -7724,7 +7724,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p144",
       "name": "General Augustin Daniel Belliard",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         44,
@@ -7734,7 +7734,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#bdcddb",
       "profile": {
-        "description": "Augustin Belliard (1769–1832) was a French general and Murat’s chief of staff, including during the Russian campaign.",
+        "description": "Augustin Belliard (1769–1832) was a French general and Murat's chief of staff, including during the Russian campaign.",
         "historicity": "historical",
         "sources": [
           {
@@ -7782,7 +7782,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p145",
       "name": "Grand Marshal of the Court Géraud Christophe Michel Duroc",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         113,
@@ -7792,7 +7792,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#bdcddb",
       "profile": {
-        "description": "Géraud-Christophe-Michel Duroc (1772–1813) was a French general, Grand Marshal of the Palace and Napoleon’s closest courtier.",
+        "description": "Géraud-Christophe-Michel Duroc (1772–1813) was a French general, Grand Marshal of the Palace and Napoleon's closest courtier.",
         "historicity": "historical",
         "sources": [
           {
@@ -7864,7 +7864,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#d9dbdc",
       "profile": {
-        "description": "Agathon-Jean-François Fain (1778–1837) was Napoleon’s secretary and published memoirs, including an account of the 1812 campaign.",
+        "description": "Agathon-Jean-François Fain (1778–1837) was Napoleon's secretary and published memoirs, including an account of the 1812 campaign.",
         "historicity": "historical",
         "sources": [
           {
@@ -7939,8 +7939,8 @@ window.warAndPeaceGraph = {
     },
     {
       "id": "p148",
-      "name": "François Le Lorgne d’Ideville",
-      "category": "Napoleon’s army and circle",
+      "name": "François Le Lorgne d'Ideville",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         319,
@@ -7950,7 +7950,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#bdcddb",
       "profile": {
-        "description": "François Le Lorgne d’Ideville (1780–1852) was Napoleon’s interpreter during the Russian campaign and later a French deputy.",
+        "description": "François Le Lorgne d'Ideville (1780–1852) was Napoleon's interpreter during the Russian campaign and later a French deputy.",
         "historicity": "historical",
         "sources": [
           {
@@ -7970,9 +7970,9 @@ window.warAndPeaceGraph = {
       },
       "aliases": [
         "Lelorme d'Ideville",
-        "Lelorm d’Idevil",
-        "Lelorme d’Ideville",
-        "François Le Lorgne d’Ideville"
+        "Lelorm d'Idevil",
+        "Lelorme d'Ideville",
+        "François Le Lorgne d'Ideville"
       ],
       "layoutBox": [
         383.0,
@@ -7981,19 +7981,19 @@ window.warAndPeaceGraph = {
         50
       ],
       "label": {
-        "name": "François Le Lorgne d’Ideville"
+        "name": "François Le Lorgne d'Ideville"
       },
       "searchAliases": [
-        "Франсуа Ле Лорнь д’Идевиль",
-        "Лелорм д’Идевиль",
-        "Lelorme d’Ideville",
-        "François Le Lorgne d’Ideville"
+        "Франсуа Ле Лорнь д'Идевиль",
+        "Лелорм д'Идевиль",
+        "Lelorme d'Ideville",
+        "François Le Lorgne d'Ideville"
       ]
     },
     {
       "id": "p149",
       "name": "Marshal, Duke of Elchingen Michel Ney",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         388,
@@ -8106,7 +8106,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e8d4c9",
       "profile": {
-        "description": "Louis Antoine de Bourbon-Condé (1772–1804) was a prince of the House of Condé. On Napoleon’s orders he was seized on Baden territory and shot at Vincennes.",
+        "description": "Louis Antoine de Bourbon-Condé (1772–1804) was a prince of the House of Condé. On Napoleon's orders he was seized on Baden territory and shot at Vincennes.",
         "historicity": "historical",
         "sources": [
           {
@@ -8160,7 +8160,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p152",
       "name": "Emperor Napoleon Bonaparte",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         594,
@@ -8227,7 +8227,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p153",
       "name": "Marie Louise of Austria",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         697,
@@ -8290,7 +8290,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p154",
       "name": "Marshal Joachim Murat",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         757,
@@ -8364,7 +8364,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "A sergeant major in Denisov’s squadron. From the window Rostov sees Denisov dressing Topcheenko down because hungry hussars are eating a root they have dug up in the fields.",
+        "description": "A sergeant major in Denisov's squadron. From the window Rostov sees Denisov dressing Topcheenko down because hungry hussars are eating a root they have dug up in the fields.",
         "historicity": "unknown",
         "sources": [
           {
@@ -8461,7 +8461,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Major Basov dances the trepak with Nicholas Rostov at the farewell dinner the regiment’s officers give before Rostov leaves for Otradnoe.",
+        "description": "Major Basov dances the trepak with Nicholas Rostov at the farewell dinner the regiment's officers give before Rostov leaves for Otradnoe.",
         "historicity": "unknown",
         "sources": [
           {
@@ -8498,7 +8498,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "This lieutenant sells Nicholas Rostov a poor horse and visits Denisov’s quarters. Recognising the missing money in his purse, Rostov accuses him of theft and clashes with the regiment’s commanders.",
+        "description": "This lieutenant sells Nicholas Rostov a poor horse and visits Denisov's quarters. Recognising the missing money in his purse, Rostov accuses him of theft and clashes with the regiment's commanders.",
         "historicity": "fictional",
         "sources": [
           {
@@ -8611,7 +8611,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Kozlovsky serves on Kutuzov’s staff and receives the headquarters papers. The commander-in-chief sends Prince Andrew to him for the scouts’ reports.",
+        "description": "Kozlovsky serves on Kutuzov's staff and receives the headquarters papers. The commander-in-chief sends Prince Andrew to him for the scouts' reports.",
         "historicity": "unknown",
         "sources": [
           {
@@ -8798,7 +8798,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "An officer mentioned in conversation in Denisov’s quarters. Telyanin speaks scornfully of Bykov, at whose place there was card playing the night before.",
+        "description": "An officer mentioned in conversation in Denisov's quarters. Telyanin speaks scornfully of Bykov, at whose place there was card playing the night before.",
         "historicity": "unknown",
         "sources": [
           {
@@ -8946,7 +8946,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "A sergeant major on Tushin’s battery. Receiving no orders, the captain consults Zakharchenko before opening fire on the village of Schöngrabern.",
+        "description": "A sergeant major on Tushin's battery. Receiving no orders, the captain consults Zakharchenko before opening fire on the village of Schöngrabern.",
         "historicity": "unknown",
         "sources": [
           {
@@ -8995,7 +8995,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Antonov serves on Tushin’s battery. The captain asks him to spread a greatcoat for the wounded Nicholas Rostov, whom the gunners have agreed to give a lift.",
+        "description": "Antonov serves on Tushin's battery. The captain asks him to spread a greatcoat for the wounded Nicholas Rostov, whom the gunners have agreed to give a lift.",
         "historicity": "unknown",
         "sources": [
           {
@@ -9034,7 +9034,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p169",
       "name": "General Michel-Marie Claparède",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         44,
@@ -9102,7 +9102,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p170",
       "name": "Marshal Maurice Étienne Gérard",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         113,
@@ -9157,8 +9157,8 @@ window.warAndPeaceGraph = {
     },
     {
       "id": "p171",
-      "name": "Count Henri Amédée de Turenne d’Aynac",
-      "category": "Napoleon’s army and circle",
+      "name": "Count Henri Amédée de Turenne d'Aynac",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         182,
@@ -9168,7 +9168,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#bdcddb",
       "profile": {
-        "description": "Henri Amédée de Turenne d’Aynac (1776–1852) was a French officer, aide-de-camp and chamberlain to Napoleon. In the novel the count conveys to Balashev his invitation to an audience.",
+        "description": "Henri Amédée de Turenne d'Aynac (1776–1852) was a French officer, aide-de-camp and chamberlain to Napoleon. In the novel the count conveys to Balashev his invitation to an audience.",
         "historicity": "historical",
         "sources": [
           {
@@ -9199,7 +9199,7 @@ window.warAndPeaceGraph = {
         "Graf Tyuren"
       ],
       "label": {
-        "name": "Henri Amédée de Turenne d’Aynac",
+        "name": "Henri Amédée de Turenne d'Aynac",
         "title": "Count"
       },
       "layoutBox": [
@@ -9209,14 +9209,14 @@ window.warAndPeaceGraph = {
         50
       ],
       "searchAliases": [
-        "Граф Анри Амеде де Тюренн д’Энак",
+        "Граф Анри Амеде де Тюренн д'Энак",
         "Граф Тюрен"
       ]
     },
     {
       "id": "p172",
       "name": "Marshal Louis-Alexandre Berthier",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         250,
@@ -9226,7 +9226,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#bdcddb",
       "profile": {
-        "description": "Louis-Alexandre Berthier (1753–1815) was a Marshal of France and Napoleon’s chief of staff in his main campaigns.",
+        "description": "Louis-Alexandre Berthier (1753–1815) was a Marshal of France and Napoleon's chief of staff in his main campaigns.",
         "historicity": "historical",
         "sources": [
           {
@@ -9280,7 +9280,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p173",
       "name": "Marshal Jean-Baptiste Bessières",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         319,
@@ -9344,7 +9344,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p174",
       "name": "General Anne Jean Marie René Savary",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         388,
@@ -9354,7 +9354,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#bdcddb",
       "profile": {
-        "description": "Anne Jean Marie René Savary (1774–1833), Duke of Rovigo, was Napoleon’s aide-de-camp and from 1810 headed the French Ministry of Police.",
+        "description": "Anne Jean Marie René Savary (1774–1833), Duke of Rovigo, was Napoleon's aide-de-camp and from 1810 headed the French Ministry of Police.",
         "historicity": "historical",
         "sources": [
           {
@@ -9408,7 +9408,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p175",
       "name": "Captain S. S.",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         457,
@@ -9445,7 +9445,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p176",
       "name": "Marshal, Duke of Auerstädt Louis-Nicolas Davout",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         517,
@@ -9504,7 +9504,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p177",
       "name": "Napoleon François Joseph Charles Bonaparte",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         663,
@@ -9565,7 +9565,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p178",
       "name": "Adjutant General Jean-Léonor-François Le Marois",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         766,
@@ -9897,7 +9897,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Nicholas Rostov’s regimental commander demands that the cadet apologise after accusing Telyanin of theft. What matters most to him is that a public accusation casts a shadow on the whole regiment.",
+        "description": "Nicholas Rostov's regimental commander demands that the cadet apologise after accusing Telyanin of theft. What matters most to him is that a public accusation casts a shadow on the whole regiment.",
         "historicity": "fictional",
         "sources": [
           {
@@ -9934,7 +9934,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Zherkov the hussar takes it upon himself to congratulate an Austrian on the news of the allied army’s disaster, which enrages Prince Andrew. At Schöngrabern fear keeps him from getting through to the left flank with an order.",
+        "description": "Zherkov the hussar takes it upon himself to congratulate an Austrian on the news of the allied army's disaster, which enrages Prince Andrew. At Schöngrabern fear keeps him from getting through to the left flank with an order.",
         "historicity": "fictional",
         "sources": [
           {
@@ -9983,7 +9983,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "This company commander first catches Kutuzov’s attention at the review near Braunau. At Schöngrabern his company attacks the French, and in 1812 Timokhin serves in Prince Andrew’s regiment.",
+        "description": "This company commander first catches Kutuzov's attention at the review near Braunau. At Schöngrabern his company attacks the French, and in 1812 Timokhin serves in Prince Andrew's regiment.",
         "historicity": "fictional",
         "sources": [
           {
@@ -10219,7 +10219,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#d6bb8b",
       "profile": {
-        "description": "Maria Feodorovna (1759–1828), born a Princess of Württemberg, was the wife of Paul I and the mother of Alexander I. After Paul’s death she headed imperial charitable and educational institutions.",
+        "description": "Maria Feodorovna (1759–1828), born a Princess of Württemberg, was the wife of Paul I and the mother of Alexander I. After Paul's death she headed imperial charitable and educational institutions.",
         "historicity": "historical",
         "sources": [
           {
@@ -10289,7 +10289,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#c7b6d2",
       "profile": {
-        "description": "An impoverished princess who works to advance the career of her son Boris and secures Prince Vasili’s help. During old Bezukhov’s illness she takes Pierre to his father and interferes in the struggle over the count’s papers.",
+        "description": "An impoverished princess who works to advance the career of her son Boris and secures Prince Vasili's help. During old Bezukhov's illness she takes Pierre to his father and interferes in the struggle over the count's papers.",
         "historicity": "fictional",
         "sources": [
           {
@@ -10338,7 +10338,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e1cfac",
       "profile": {
-        "description": "Julie’s mother belongs to the Rostovs’ circle of Moscow acquaintances. She and her daughter come to the name-day party, where the guests discuss family and society news.",
+        "description": "Julie's mother belongs to the Rostovs' circle of Moscow acquaintances. She and her daughter come to the name-day party, where the guests discuss family and society news.",
         "historicity": "fictional",
         "sources": [
           {
@@ -10387,7 +10387,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#dab0a1",
       "profile": {
-        "description": "Prince Vasili tries to settle his children’s futures through court connections and advantageous marriages. He promotes Pierre’s marriage to Hélène and takes Anatole to propose to Princess Mary.",
+        "description": "Prince Vasili tries to settle his children's futures through court connections and advantageous marriages. He promotes Pierre's marriage to Hélène and takes Anatole to propose to Princess Mary.",
         "historicity": "fictional",
         "sources": [
           {
@@ -10444,7 +10444,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#dab0a1",
       "profile": {
-        "description": "Princess Alina is Vasili Kuragin’s wife and Hélène’s mother. When the wealthy Pierre becomes engaged to her daughter, envy mingles with her maternal satisfaction.",
+        "description": "Princess Alina is Vasili Kuragin's wife and Hélène's mother. When the wealthy Pierre becomes engaged to her daughter, envy mingles with her maternal satisfaction.",
         "historicity": "fictional",
         "sources": [
           {
@@ -10496,7 +10496,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#a6ccd1",
       "profile": {
-        "description": "A wealthy grandee of Catherine the Great’s time lies dying in his Moscow house. His will decides whether Pierre, his illegitimate son, will receive his father’s name and vast fortune.",
+        "description": "A wealthy grandee of Catherine the Great's time lies dying in his Moscow house. His will decides whether Pierre, his illegitimate son, will receive his father's name and vast fortune.",
         "historicity": "fictional",
         "sources": [
           {
@@ -10548,7 +10548,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e2bbbc",
       "profile": {
-        "description": "The father of Natasha, Nicholas, Vera and Petya is famous for his hospitality, even though the family’s affairs are in disorder. He organises the dinner in Bagration’s honour at the English Club and throws himself into the preparations.",
+        "description": "The father of Natasha, Nicholas, Vera and Petya is famous for his hospitality, even though the family's affairs are in disorder. He organises the dinner in Bagration's honour at the English Club and throws himself into the preparations.",
         "historicity": "fictional",
         "sources": [
           {
@@ -10603,7 +10603,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e2bbbc",
       "profile": {
-        "description": "The wife of Count Ilya Andreevich Rostov. She had twelve children, of whom the novel names Vera, Nicholas, Natasha and Petya. After Petya’s death Natasha hardly leaves her mother’s side.",
+        "description": "The wife of Count Ilya Andreevich Rostov. She had twelve children, of whom the novel names Vera, Nicholas, Natasha and Petya. After Petya's death Natasha hardly leaves her mother's side.",
         "historicity": "fictional",
         "sources": [
           {
@@ -10746,7 +10746,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#a7c8ca",
       "profile": {
-        "description": "Dolokhov’s mother lives in Moscow. After his duel with Pierre the wounded Dolokhov asks Nicholas Rostov to go to her and prepare her for the news.",
+        "description": "Dolokhov's mother lives in Moscow. After his duel with Pierre the wounded Dolokhov asks Nicholas Rostov to go to her and prepare her for the news.",
         "historicity": "fictional",
         "sources": [
           {
@@ -10860,7 +10860,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#d6bb8b",
       "profile": {
-        "description": "Alexander I (1777–1825) ruled the Russian Empire from 1801 to 1825. In 1807 he made the Peace of Tilsit with Napoleon; after the invasion of 1812 he refused to negotiate with him and carried the war beyond Russia’s borders. He took part in the Congress of Vienna and the founding of the Holy Alliance.",
+        "description": "Alexander I (1777–1825) ruled the Russian Empire from 1801 to 1825. In 1807 he made the Peace of Tilsit with Napoleon; after the invasion of 1812 he refused to negotiate with him and carried the war beyond Russia's borders. He took part in the Congress of Vienna and the founding of the Holy Alliance.",
         "historicity": "historical",
         "sources": [
           {
@@ -11103,7 +11103,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#dab0a1",
       "profile": {
-        "description": "Anatole proposes to Princess Mary without success and later tries to elope with Natasha Rostova, although he is already married to a Polish landowner’s daughter. After Borodino Prince Andrew recognises him at the dressing station, where Anatole’s leg is being amputated. Later Andrew wonders whether Anatole survived; the novel leaves his fate open.",
+        "description": "Anatole proposes to Princess Mary without success and later tries to elope with Natasha Rostova, although he is already married to a Polish landowner's daughter. After Borodino Prince Andrew recognises him at the dressing station, where Anatole's leg is being amputated. Later Andrew wonders whether Anatole survived; the novel leaves his fate open.",
         "historicity": "fictional",
         "sources": [
           {
@@ -11144,7 +11144,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#dab0a1",
       "profile": {
-        "description": "Prince Vasili’s son appears at Anna Pavlovna Scherer’s salon. He offers to relieve an awkward moment with a Russian anecdote but tells it so confusedly that no one gets the joke.",
+        "description": "Prince Vasili's son appears at Anna Pavlovna Scherer's salon. He offers to relieve an awkward moment with a Russian anecdote but tells it so confusedly that no one gets the joke.",
         "historicity": "fictional",
         "sources": [
           {
@@ -11193,7 +11193,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#dab0a1",
       "profile": {
-        "description": "Hélène Kuragina is Pierre Bezukhov’s first wife. In Moscow she receives Natasha and helps Anatole arrange a meeting with her. In 1812 Hélène tries to have her marriage to Pierre dissolved.",
+        "description": "Hélène Kuragina is Pierre Bezukhov's first wife. In Moscow she receives Natasha and helps Anatole arrange a meeting with her. In 1812 Hélène tries to have her marriage to Pierre dissolved.",
         "historicity": "fictional",
         "sources": [
           {
@@ -11254,7 +11254,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#a6ccd1",
       "profile": {
-        "description": "After his father’s death Pierre inherits the title and the fortune, marries Hélène and looks to Freemasonry for moral support. In 1812 he witnesses the Battle of Borodino, is taken prisoner and meets Platon Karataev. In the epilogue he is married to Natasha.",
+        "description": "After his father's death Pierre inherits the title and the fortune, marries Hélène and looks to Freemasonry for moral support. In 1812 he witnesses the Battle of Borodino, is taken prisoner and meets Platon Karataev. In the epilogue he is married to Natasha.",
         "historicity": "fictional",
         "sources": [
           {
@@ -11312,7 +11312,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e2bbbc",
       "profile": {
-        "description": "Natasha Rostova accepts Prince Andrew’s proposal but, while he is away, is carried away by Anatole Kuragin. During the evacuation of Moscow she meets the wounded Andrew again and nurses him. In the epilogue Natasha is Pierre’s wife.",
+        "description": "Natasha Rostova accepts Prince Andrew's proposal but, while he is away, is carried away by Anatole Kuragin. During the evacuation of Moscow she meets the wounded Andrew again and nurses him. In the epilogue Natasha is Pierre's wife.",
         "historicity": "fictional",
         "sources": [
           {
@@ -11375,7 +11375,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e2bbbc",
       "profile": {
-        "description": "The Rostovs’ elder daughter is stiff with her brothers and sister and often hurts them with her sensible remarks. Once married to Berg, Vera sets up her own home according to the rules of good society.",
+        "description": "The Rostovs' elder daughter is stiff with her brothers and sister and often hurts them with her sensible remarks. Once married to Berg, Vera sets up her own home according to the rules of good society.",
         "historicity": "fictional",
         "sources": [
           {
@@ -11426,7 +11426,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e2bbbc",
       "profile": {
-        "description": "The Rostovs’ younger son gets permission to join the army and takes part in the Battle of Vyazma. Sent with a dispatch to Denisov, Petya stays with the partisans and is killed in an attack.",
+        "description": "The Rostovs' younger son gets permission to join the army and takes part in the Battle of Vyazma. Sent with a dispatch to Denisov, Petya stays with the partisans and is killed in an attack.",
         "historicity": "fictional",
         "sources": [
           {
@@ -11487,7 +11487,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e2bbbc",
       "profile": {
-        "description": "An orphaned relation who lives in the Rostovs’ house and has loved Nicholas since childhood. She rejects Dolokhov and later writes to Nicholas releasing him from his promise to marry her.",
+        "description": "An orphaned relation who lives in the Rostovs' house and has loved Nicholas since childhood. She rejects Dolokhov and later writes to Nicholas releasing him from his promise to marry her.",
         "historicity": "fictional",
         "sources": [
           {
@@ -11542,7 +11542,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e2bbbc",
       "profile": {
-        "description": "Nicholas, the Rostovs’ elder son, serves in the Pavlograd Hussars. In 1812 he helps Princess Mary get away from Bogucharovo. In the epilogue they are married and Nicholas runs the estate at Bald Hills.",
+        "description": "Nicholas, the Rostovs' elder son, serves in the Pavlograd Hussars. In 1812 he helps Princess Mary get away from Bogucharovo. In the epilogue they are married and Nicholas runs the estate at Bald Hills.",
         "historicity": "fictional",
         "sources": [
           {
@@ -11596,7 +11596,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#dccb90",
       "profile": {
-        "description": "Princess Mary lives with her father at Bald Hills and after her sister-in-law’s death brings up her little nephew. At Bogucharovo Nicholas Rostov helps her leave the estate, and they later marry.",
+        "description": "Princess Mary lives with her father at Bald Hills and after her sister-in-law's death brings up her little nephew. At Bogucharovo Nicholas Rostov helps her leave the estate, and they later marry.",
         "historicity": "fictional",
         "sources": [
           {
@@ -11653,7 +11653,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#dccb90",
       "profile": {
-        "description": "Prince Andrew goes to war as Kutuzov’s aide-de-camp and is badly wounded at Austerlitz. He later becomes engaged to Natasha Rostova and, mortally wounded after Borodino, meets her again.",
+        "description": "Prince Andrew goes to war as Kutuzov's aide-de-camp and is badly wounded at Austerlitz. He later becomes engaged to Natasha Rostova and, mortally wounded after Borodino, meets her again.",
         "historicity": "fictional",
         "sources": [
           {
@@ -11708,7 +11708,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#dccb90",
       "profile": {
-        "description": "Lise, Prince Andrew’s first wife, stays with the Bolkonskis while her husband is at the war. Andrew returns to Bald Hills on the night his son is born and finds his wife dying.",
+        "description": "Lise, Prince Andrew's first wife, stays with the Bolkonskis while her husband is at the war. Andrew returns to Bald Hills on the night his son is born and finds his wife dying.",
         "historicity": "fictional",
         "sources": [
           {
@@ -11799,7 +11799,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#a7c8ca",
       "profile": {
-        "description": "Dolokhov joins in Anatole’s revels, fights a duel with Pierre and wins a huge sum from Nicholas Rostov at cards. In 1812 he fights the French as a partisan and takes Petya on a scouting trip.",
+        "description": "Dolokhov joins in Anatole's revels, fights a duel with Pierre and wins a huge sum from Nicholas Rostov at cards. In 1812 he fights the French as a partisan and takes Petya on a scouting trip.",
         "historicity": "fictional",
         "sources": [
           {
@@ -11896,7 +11896,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#a6ccd1",
       "profile": {
-        "description": "Liza is one of the daughters of Pierre and Natasha. In the epilogue she belongs to the children’s circle of the united Bezukhov and Rostov family.",
+        "description": "Liza is one of the daughters of Pierre and Natasha. In the epilogue she belongs to the children's circle of the united Bezukhov and Rostov family.",
         "historicity": "fictional",
         "sources": [
           {
@@ -11944,7 +11944,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#a6ccd1",
       "profile": {
-        "description": "Masha is a daughter of Pierre Bezukhov and Natasha. Her name comes up in the account of the family’s children in the epilogue.",
+        "description": "Masha is a daughter of Pierre Bezukhov and Natasha. Her name comes up in the account of the family's children in the epilogue.",
         "historicity": "fictional",
         "sources": [
           {
@@ -11981,7 +11981,7 @@ window.warAndPeaceGraph = {
     },
     {
       "id": "p224",
-      "name": "Pierre and Natasha’s unnamed daughter",
+      "name": "Pierre and Natasha's unnamed daughter",
       "category": "Bezukhovs",
       "crossed": false,
       "box": [
@@ -12008,7 +12008,7 @@ window.warAndPeaceGraph = {
         50
       ],
       "label": {
-        "name": "Pierre and Natasha’s unnamed daughter"
+        "name": "Pierre and Natasha's unnamed daughter"
       },
       "aliases": [],
       "searchAliases": [
@@ -12028,7 +12028,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e2bbbc",
       "profile": {
-        "description": "Andrew, called Andryusha at home, is the son of Nicholas Rostov and Mary Bolkonskaya. In the epilogue his upbringing is a subject of his parents’ observations and worries.",
+        "description": "Andrew, called Andryusha at home, is the son of Nicholas Rostov and Mary Bolkonskaya. In the epilogue his upbringing is a subject of his parents' observations and worries.",
         "historicity": "fictional",
         "sources": [
           {
@@ -12217,7 +12217,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#c4b9a5",
       "profile": {
-        "description": "Olga is one of the three princesses, old Bezukhov’s nieces. At the beginning of the novel the sisters live in the sick count’s house, where everyone is waiting for news of the inheritance.",
+        "description": "Olga is one of the three princesses, old Bezukhov's nieces. At the beginning of the novel the sisters live in the sick count's house, where everyone is waiting for news of the inheritance.",
         "historicity": "fictional",
         "sources": [
           {
@@ -12265,7 +12265,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#c4b9a5",
       "profile": {
-        "description": "Katish is the eldest of the dying Count Bezukhov’s nieces. On the night of his death she tries to keep hold of the portfolio of papers, but Anna Mikhaylovna intervenes.",
+        "description": "Katish is the eldest of the dying Count Bezukhov's nieces. On the night of his death she tries to keep hold of the portfolio of papers, but Anna Mikhaylovna intervenes.",
         "historicity": "fictional",
         "sources": [
           {
@@ -12320,7 +12320,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#c4b9a5",
       "profile": {
-        "description": "Sophie is the youngest of Count Cyril Bezukhov’s three nieces. Pierre finds the sisters in his father’s Moscow house during the count’s last illness.",
+        "description": "Sophie is the youngest of Count Cyril Bezukhov's three nieces. Pierre finds the sisters in his father's Moscow house during the count's last illness.",
         "historicity": "fictional",
         "sources": [
           {
@@ -12368,7 +12368,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#d9cbaf",
       "profile": {
-        "description": "The court riding master in Alexander I’s suite. At the meeting of the emperors in Tilsit he leads up the Tsar’s horse, and the narrator recalls that Enne had also been at Austerlitz.",
+        "description": "The court riding master in Alexander I's suite. At the meeting of the emperors in Tilsit he leads up the Tsar's horse, and the narrator recalls that Enne had also been at Austerlitz.",
         "historicity": "unknown",
         "sources": [
           {
@@ -12421,7 +12421,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#d9cbaf",
       "profile": {
-        "description": "Ilya Baykov was Alexander I’s personal coachman and accompanied him on his journeys and campaigns.",
+        "description": "Ilya Baykov was Alexander I's personal coachman and accompanied him on his journeys and campaigns.",
         "historicity": "historical",
         "sources": [
           {
@@ -12539,7 +12539,7 @@ window.warAndPeaceGraph = {
     },
     {
       "id": "p235",
-      "name": "Gavrilo (Boris’s servant)",
+      "name": "Gavrilo (Boris's servant)",
       "category": "Townspeople and peasants",
       "crossed": false,
       "box": [
@@ -12550,7 +12550,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#dbc9b7",
       "profile": {
-        "description": "Old Gavrilo brings wine to Boris’s quarters in Olmütz. When the young officers meet, he looks over Nicholas Rostov’s cross and epaulettes.",
+        "description": "Old Gavrilo brings wine to Boris's quarters in Olmütz. When the young officers meet, he looks over Nicholas Rostov's cross and epaulettes.",
         "historicity": "fictional",
         "sources": [
           {
@@ -12582,7 +12582,7 @@ window.warAndPeaceGraph = {
         50
       ],
       "label": {
-        "name": "Gavrilo (Boris’s servant)"
+        "name": "Gavrilo (Boris's servant)"
       },
       "searchAliases": [
         "Гаврило (у Бориса)",
@@ -12699,7 +12699,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e8d4c9",
       "profile": {
-        "description": "Marya Dmitrievna has the Rostovs to stay during their visit to Moscow. When she learns of Natasha’s plan to elope with Anatole, she takes steps to thwart it.",
+        "description": "Marya Dmitrievna has the Rostovs to stay during their visit to Moscow. When she learns of Natasha's plan to elope with Anatole, she takes steps to thwart it.",
         "historicity": "fictional",
         "sources": [
           {
@@ -12751,7 +12751,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#dbc9b7",
       "profile": {
-        "description": "Gavrilo is Marya Dmitrievna Akhrosimova’s footman. When Anatole comes for Natasha, Gavrilo meets him at the house and then reports to his mistress that Anatole and his companions have run away.",
+        "description": "Gavrilo is Marya Dmitrievna Akhrosimova's footman. When Anatole comes for Natasha, Gavrilo meets him at the house and then reports to his mistress that Anatole and his companions have run away.",
         "historicity": "fictional",
         "sources": [
           {
@@ -12800,7 +12800,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#dbc9b7",
       "profile": {
-        "description": "At the uncle’s house the coachman Mitka plays the balalaika. After the hunt Natasha listens to him spellbound and asks for the musician to be called in.",
+        "description": "At the uncle's house the coachman Mitka plays the balalaika. After the hunt Natasha listens to him spellbound and asks for the musician to be called in.",
         "historicity": "fictional",
         "sources": [
           {
@@ -12849,7 +12849,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#dfedf0",
       "profile": {
-        "description": "Terenty is Pierre’s servant. After Bezukhov returns from captivity Terenty helps him undress and notices that his master now talks more readily with the servants.",
+        "description": "Terenty is Pierre's servant. After Bezukhov returns from captivity Terenty helps him undress and notices that his master now talks more readily with the servants.",
         "historicity": "fictional",
         "sources": [
           {
@@ -12897,7 +12897,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#dfedf0",
       "profile": {
-        "description": "Vaska is Pierre’s servant, mentioned along with Terenty after his master returns from captivity.",
+        "description": "Vaska is Pierre's servant, mentioned along with Terenty after his master returns from captivity.",
         "historicity": "fictional",
         "sources": [
           {
@@ -12945,7 +12945,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f2e1de",
       "profile": {
-        "description": "Foka is in charge of the table in the Rostovs’ house and is known to the whole family. The countess teasingly imitates the way he pronounces a foreign word, and Natasha treats him as an old member of the household.",
+        "description": "Foka is in charge of the table in the Rostovs' house and is known to the whole family. The countess teasingly imitates the way he pronounces a foreign word, and Natasha treats him as an old member of the household.",
         "historicity": "fictional",
         "sources": [
           {
@@ -12996,7 +12996,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f2e1de",
       "profile": {
-        "description": "Matryona Timofeevna is Countess Rostova’s maid. In the morning she reports to her mistress on what is going on in the house, and the narrator jokingly compares her duties to those of a chief of gendarmes.",
+        "description": "Matryona Timofeevna is Countess Rostova's maid. In the morning she reports to her mistress on what is going on in the house, and the narrator jokingly compares her duties to those of a chief of gendarmes.",
         "historicity": "fictional",
         "sources": [
           {
@@ -13045,7 +13045,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f2e1de",
       "profile": {
-        "description": "Dmitry Vasilyevich, known in the household as Mitenka, manages Count Ilya Rostov’s affairs. The count sends him for flowers for the dinner at the English Club, and later Nicholas demands that the steward account for the estate’s expenses.",
+        "description": "Dmitry Vasilyevich, known in the household as Mitenka, manages Count Ilya Rostov's affairs. The count sends him for flowers for the dinner at the English Club, and later Nicholas demands that the steward account for the estate's expenses.",
         "historicity": "fictional",
         "sources": [
           {
@@ -13158,7 +13158,7 @@ window.warAndPeaceGraph = {
             "url": "https://tolstoy.ru/online/90/12/"
           },
           {
-            "label": "Pyotr Andreevich Iogel, commentary on Tolstoy’s letters",
+            "label": "Pyotr Andreevich Iogel, commentary on Tolstoy's letters",
             "url": "https://tolstoy.ru/upload/iblock/26e/26ea358da2a4efd0e3d1803b48e12b28.pdf#page=174"
           },
           {
@@ -13206,7 +13206,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f1e9cb",
       "profile": {
-        "description": "Yakov Alpatych manages the Bolkonski estates. On the old prince’s errand he goes to Smolensk, where he is caught by the start of the bombardment. At Bogucharovo he helps Princess Mary prepare to leave.",
+        "description": "Yakov Alpatych manages the Bolkonski estates. On the old prince's errand he goes to Smolensk, where he is caught by the start of the bombardment. At Bogucharovo he helps Princess Mary prepare to leave.",
         "historicity": "fictional",
         "sources": [
           {
@@ -13255,7 +13255,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f2e1de",
       "profile": {
-        "description": "Ilya Mitrofanovich is Nicholas Rostov’s steward. In the epilogue he comes from the Tambov estate and reports what price is offered for the timber.",
+        "description": "Ilya Mitrofanovich is Nicholas Rostov's steward. In the epilogue he comes from the Tambov estate and reports what price is offered for the timber.",
         "historicity": "fictional",
         "sources": [
           {
@@ -13331,7 +13331,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#d7cec1",
       "profile": {
-        "description": "Fedosyushka is one of the pilgrims whom Princess Mary receives. The story of her many years of barefoot wandering in chains is bound up with Mary’s own dream of leaving the world.",
+        "description": "Fedosyushka is one of the pilgrims whom Princess Mary receives. The story of her many years of barefoot wandering in chains is bound up with Mary's own dream of leaving the world.",
         "historicity": "unknown",
         "sources": [
           {
@@ -13380,7 +13380,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#d7cec1",
       "profile": {
-        "description": "Father Akinfy is a monk and Princess Mary’s confessor. She tells him of her plan to become a wanderer, and he supports her.",
+        "description": "Father Akinfy is a monk and Princess Mary's confessor. She tells him of her plan to become a wanderer, and he supports her.",
         "historicity": "unknown",
         "sources": [
           {
@@ -13436,7 +13436,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#c7dfdc",
       "profile": {
-        "description": "The district midwife comes to Bald Hills for the little princess’s confinement. The household sends for Marya Bogdanovna when Lise’s labour begins.",
+        "description": "The district midwife comes to Bald Hills for the little princess's confinement. The household sends for Marya Bogdanovna when Lise's labour begins.",
         "historicity": "unknown",
         "sources": [
           {
@@ -13485,7 +13485,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f1e9cb",
       "profile": {
-        "description": "Prince Andrew’s old servant lives at Bogucharovo. When Pierre visits his friend, he finds Anton in the modest surroundings of the new house.",
+        "description": "Prince Andrew's old servant lives at Bogucharovo. When Pierre visits his friend, he finds Anton in the modest surroundings of the new house.",
         "historicity": "fictional",
         "sources": [
           {
@@ -13645,7 +13645,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e8d4c9",
       "profile": {
-        "description": "The maid of honour Peronskaya belongs to the Rostovs’ circle. At Natasha’s first grand ball she points out the guests to the countess and comments on their standing in society.",
+        "description": "The maid of honour Peronskaya belongs to the Rostovs' circle. At Natasha's first grand ball she points out the guests to the countess and comments on their standing in society.",
         "historicity": "unknown",
         "sources": [
           {
@@ -13883,7 +13883,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#d9cbaf",
       "profile": {
-        "description": "Aleksandr Shishkov (1754–1841) was an admiral, a writer and Alexander I’s Secretary of State in 1812. He drafted the wartime manifestos.",
+        "description": "Aleksandr Shishkov (1754–1841) was an admiral, a writer and Alexander I's Secretary of State in 1812. He drafted the wartime manifestos.",
         "historicity": "historical",
         "sources": [
           {
@@ -13950,7 +13950,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e8d4c9",
       "profile": {
-        "description": "A relation of the Rostovs whom everyone calls ‘Uncle’ hunts with Nicholas and Natasha. After the hunt he has the young people to his house and plays the tune to which Natasha dances.",
+        "description": "A relation of the Rostovs whom everyone calls 'Uncle' hunts with Nicholas and Natasha. After the hunt he has the young people to his house and plays the tune to which Natasha dances.",
         "historicity": "fictional",
         "sources": [
           {
@@ -13998,7 +13998,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#dbc9b7",
       "profile": {
-        "description": "The uncle’s housekeeper regales the Rostovs on their return from the hunt. Natasha notices how close she is to the master and sees how delighted she is by Natasha’s Russian dance.",
+        "description": "The uncle's housekeeper regales the Rostovs on their return from the hunt. Natasha notices how close she is to the master and sees how delighted she is by Natasha's Russian dance.",
         "historicity": "fictional",
         "sources": [
           {
@@ -14046,7 +14046,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#dfedf0",
       "profile": {
-        "description": "Savelyich serves Pierre and after the Moscow fire comes to him with news of his affairs. He brings word of the house and of the architect’s estimate for rebuilding it.",
+        "description": "Savelyich serves Pierre and after the Moscow fire comes to him with news of his affairs. He brings word of the house and of the architect's estimate for rebuilding it.",
         "historicity": "fictional",
         "sources": [
           {
@@ -14096,7 +14096,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#dfedf0",
       "profile": {
-        "description": "Yevstafyevich is Pierre’s experienced Moscow coachman. Setting off to join the army before Borodino, Pierre tells him to get the carriage ready for a night departure.",
+        "description": "Yevstafyevich is Pierre's experienced Moscow coachman. Setting off to join the army before Borodino, Pierre tells him to get the carriage ready for a night departure.",
         "historicity": "fictional",
         "sources": [
           {
@@ -14148,7 +14148,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f2e1de",
       "profile": {
-        "description": "The Rostovs’ footman is famous for his extraordinary strength. Back from the war, Nicholas finds Prokofy at home doing needlework.",
+        "description": "The Rostovs' footman is famous for his extraordinary strength. Back from the war, Nicholas finds Prokofy at home doing needlework.",
         "historicity": "fictional",
         "sources": [
           {
@@ -14248,7 +14248,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f2e1de",
       "profile": {
-        "description": "Mishka is a boy among the Rostovs’ Moscow house serfs, Vasilyich’s grandson. After the family leaves he stays in town with his grandfather, and the narrator finds him with Ignat the yard porter in the empty drawing room.",
+        "description": "Mishka is a boy among the Rostovs' Moscow house serfs, Vasilyich's grandson. After the family leaves he stays in town with his grandfather, and the narrator finds him with Ignat the yard porter in the empty drawing room.",
         "historicity": "fictional",
         "sources": [
           {
@@ -14284,7 +14284,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f2e1de",
       "profile": {
-        "description": "Old Yefim drives Countess Rostova’s carriage when the family leaves Moscow. The countess trusts him so much that he is the only coachman she dares to ride with.",
+        "description": "Old Yefim drives Countess Rostova's carriage when the family leaves Moscow. The countess trusts him so much that he is the only coachman she dares to ride with.",
         "historicity": "fictional",
         "sources": [
           {
@@ -14336,7 +14336,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f2e1de",
       "profile": {
-        "description": "Polya is a maid at the Rostovs’ house in Otradnoe. She appears in the domestic scenes of Christmastide.",
+        "description": "Polya is a maid at the Rostovs' house in Otradnoe. She appears in the domestic scenes of Christmastide.",
         "historicity": "fictional",
         "sources": [
           {
@@ -14385,7 +14385,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f1e9cb",
       "profile": {
-        "description": "Pyotr, called Petrusha in the household, is Prince Andrew’s valet. He travels with him on the drive past the old oak. At Mytishchi, when Natasha comes to the wounded prince, Pyotr wakes the doctor.",
+        "description": "Pyotr, called Petrusha in the household, is Prince Andrew's valet. He travels with him on the drive past the old oak. At Mytishchi, when Natasha comes to the wounded prince, Pyotr wakes the doctor.",
         "historicity": "fictional",
         "sources": [
           {
@@ -14437,7 +14437,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f1e9cb",
       "profile": {
-        "description": "Filipp is a waiter at Bald Hills. On the anxious night of Lise’s confinement Princess Mary sees him on the stairs beside a candle set on the banisters.",
+        "description": "Filipp is a waiter at Bald Hills. On the anxious night of Lise's confinement Princess Mary sees him on the stairs beside a candle set on the banisters.",
         "historicity": "fictional",
         "sources": [
           {
@@ -14488,7 +14488,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f1e9cb",
       "profile": {
-        "description": "Dron is in charge of the peasants at Bogucharovo and is used to carrying out Alpatych’s orders. As the French approach, Princess Mary tries to use him to come to terms with the peasants, who refuse to provide carts.",
+        "description": "Dron is in charge of the peasants at Bogucharovo and is used to carrying out Alpatych's orders. As the French approach, Princess Mary tries to use him to come to terms with the peasants, who refuse to provide carts.",
         "historicity": "fictional",
         "sources": [
           {
@@ -14643,7 +14643,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f1e9cb",
       "profile": {
-        "description": "Praskovya Savishna is Princess Mary’s old nurse. She comes to her former charge at night, when Bald Hills is waiting for the little princess’s child to be born.",
+        "description": "Praskovya Savishna is Princess Mary's old nurse. She comes to her former charge at night, when Bald Hills is waiting for the little princess's child to be born.",
         "historicity": "fictional",
         "sources": [
           {
@@ -14743,7 +14743,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b8bccd",
       "profile": {
-        "description": "Prince Aleksandr Mikhaylovich Urusov (1766–1853) was Grand Chamberlain and a member of the Council of State. In Pierre’s diary he appears as ‘Brother Urusov’ and talks about the Emperor’s new plans.",
+        "description": "Prince Aleksandr Mikhaylovich Urusov (1766–1853) was Grand Chamberlain and a member of the Council of State. In Pierre's diary he appears as 'Brother Urusov' and talks about the Emperor's new plans.",
         "historicity": "historical",
         "sources": [
           {
@@ -14872,7 +14872,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Aleksey Arakcheev (1769–1834) was Russian Minister of War and one of Alexander I’s most trusted confidants. After the war he directed the organisation of the military settlements.",
+        "description": "Aleksey Arakcheev (1769–1834) was Russian Minister of War and one of Alexander I's most trusted confidants. After the war he directed the organisation of the military settlements.",
         "historicity": "historical",
         "sources": [
           {
@@ -15444,7 +15444,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f2e1de",
       "profile": {
-        "description": "Ignat the yard porter stays behind in the Rostovs’ Moscow house after the family leaves. He is in the deserted house with Mishka.",
+        "description": "Ignat the yard porter stays behind in the Rostovs' Moscow house after the family leaves. He is in the deserted house with Mishka.",
         "historicity": "fictional",
         "sources": [
           {
@@ -15495,7 +15495,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f2e1de",
       "profile": {
-        "description": "Nastasya Ivanovna is a man who lives in the Rostovs’ house as a jester. During the winter boredom Natasha turns to him and asks him to say what children she will have.",
+        "description": "Nastasya Ivanovna is a man who lives in the Rostovs' house as a jester. During the winter boredom Natasha turns to him and asks him to say what children she will have.",
         "historicity": "fictional",
         "sources": [
           {
@@ -15533,7 +15533,7 @@ window.warAndPeaceGraph = {
     },
     {
       "id": "p294",
-      "name": "Dunyasha (Natasha’s maid)",
+      "name": "Dunyasha (Natasha's maid)",
       "category": "Rostov household",
       "crossed": false,
       "box": [
@@ -15544,7 +15544,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f2e1de",
       "profile": {
-        "description": "Dunyasha is Natasha’s maid and helps her with her dress before her first ball. Later she brings Natasha the news of the disaster with Petya.",
+        "description": "Dunyasha is Natasha's maid and helps her with her dress before her first ball. Later she brings Natasha the news of the disaster with Petya.",
         "historicity": "fictional",
         "sources": [
           {
@@ -15560,7 +15560,7 @@ window.warAndPeaceGraph = {
         50
       ],
       "label": {
-        "name": "Dunyasha (Natasha’s maid)"
+        "name": "Dunyasha (Natasha's maid)"
       },
       "aliases": [],
       "searchAliases": [
@@ -15628,7 +15628,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f2e1de",
       "profile": {
-        "description": "Danilo Terentyich is Count Rostov’s valet. In the Moscow scenes the servants call him by name and patronymic, distinguishing him from Danilo, who runs the hunt.",
+        "description": "Danilo Terentyich is Count Rostov's valet. In the Moscow scenes the servants call him by name and patronymic, distinguishing him from Danilo, who runs the hunt.",
         "historicity": "fictional",
         "sources": [
           {
@@ -15680,7 +15680,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f1e9cb",
       "profile": {
-        "description": "Katya is a maid in the Bolkonski household. When the Kuragins visit, she is called to help with Princess Mary’s dress, as they try to make her look her best for meeting her suitor.",
+        "description": "Katya is a maid in the Bolkonski household. When the Kuragins visit, she is called to help with Princess Mary's dress, as they try to make her look her best for meeting her suitor.",
         "historicity": "fictional",
         "sources": [
           {
@@ -15729,7 +15729,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f1e9cb",
       "profile": {
-        "description": "Masha is a maid in the Bolkonski household. She chats with Lise, and during the Kuragins’ visit she tells Lise and Mademoiselle Bourienne what Anatole looks like.",
+        "description": "Masha is a maid in the Bolkonski household. She chats with Lise, and during the Kuragins' visit she tells Lise and Mademoiselle Bourienne what Anatole looks like.",
         "historicity": "fictional",
         "sources": [
           {
@@ -15766,7 +15766,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#d7cec1",
       "profile": {
-        "description": "Father Amfilokhy appears in the pilgrim Pelageyushka’s story. Princess Mary listens to these tales of people and holy places met with on the road.",
+        "description": "Father Amfilokhy appears in the pilgrim Pelageyushka's story. Princess Mary listens to these tales of people and holy places met with on the road.",
         "historicity": "unknown",
         "sources": [
           {
@@ -15818,7 +15818,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#d7cec1",
       "profile": {
-        "description": "Pelageyushka remembers the holy fool Kiryusha as she tells of her pilgrimage. To her he is a man marked by God’s special grace.",
+        "description": "Pelageyushka remembers the holy fool Kiryusha as she tells of her pilgrimage. To her he is a man marked by God's special grace.",
         "historicity": "unknown",
         "sources": [
           {
@@ -15925,7 +15925,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b8bccd",
       "profile": {
-        "description": "Brother G. is mentioned in Pierre’s diary. He comes with Brothers V. and O. to a discussion before a new member is admitted to the lodge.",
+        "description": "Brother G. is mentioned in Pierre's diary. He comes with Brothers V. and O. to a discussion before a new member is admitted to the lodge.",
         "historicity": "unknown",
         "sources": [
           {
@@ -16435,7 +16435,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#d9cbaf",
       "profile": {
-        "description": "Fyodor Rostopchin (1763–1826) was Governor-General of Moscow in 1812. Before the French entered the city he issued appeals to its inhabitants, known as Rostopchin’s broadsheets.",
+        "description": "Fyodor Rostopchin (1763–1826) was Governor-General of Moscow in 1812. Before the French entered the city he issued appeals to its inhabitants, known as Rostopchin's broadsheets.",
         "historicity": "historical",
         "sources": [
           {
@@ -16499,7 +16499,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#dbc9b7",
       "profile": {
-        "description": "Marya Nikolaevna’s little daughter is lost in the Moscow fire. Her mother and Aniska call her Katechka. Pierre carries the girl out of a burning yard and searches for her family among the refugees.",
+        "description": "Marya Nikolaevna's little daughter is lost in the Moscow fire. Her mother and Aniska call her Katechka. Pierre carries the girl out of a burning yard and searches for her family among the refugees.",
         "historicity": "unknown",
         "sources": [
           {
@@ -16550,7 +16550,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#dbc9b7",
       "profile": {
-        "description": "Aniska is a peasant woman with Marya Nikolaevna’s family in burning Moscow. The mother sends her to show Pierre the way to where the little girl was left behind.",
+        "description": "Aniska is a peasant woman with Marya Nikolaevna's family in burning Moscow. The mother sends her to show Pierre the way to where the little girl was left behind.",
         "historicity": "fictional",
         "sources": [
           {
@@ -16598,7 +16598,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e8d4c9",
       "profile": {
-        "description": "Apollon Nikolaevich is one of Pierre’s Moscow acquaintances. Pierre goes to him to talk over the news of the town when he is trying to take his mind off agonising questions.",
+        "description": "Apollon Nikolaevich is one of Pierre's Moscow acquaintances. Pierre goes to him to talk over the news of the town when he is trying to take his mind off agonising questions.",
         "historicity": "unknown",
         "sources": [
           {
@@ -16646,7 +16646,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f2e1de",
       "profile": {
-        "description": "Danilo runs the Rostovs’ hunt and places the huntsmen. When the old count lets a wolf get away, the huntsman, beside himself, swears even at his master.",
+        "description": "Danilo runs the Rostovs' hunt and places the huntsmen. When the old count lets a wolf get away, the huntsman, beside himself, swears even at his master.",
         "historicity": "fictional",
         "sources": [
           {
@@ -16695,7 +16695,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f2e1de",
       "profile": {
-        "description": "Old Mikhaylo is one of the Rostovs’ house servants. When Nicholas comes home, the narrator finds Mikhaylo asleep on a chest beside the wide-awake Prokofy.",
+        "description": "Old Mikhaylo is one of the Rostovs' house servants. When Nicholas comes home, the narrator finds Mikhaylo asleep on a chest beside the wide-awake Prokofy.",
         "historicity": "fictional",
         "sources": [
           {
@@ -16795,7 +16795,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f2e1de",
       "profile": {
-        "description": "The Rostovs’ former housekeeper helps the wounded who are brought to the Moscow house before the family leaves. Staying behind in the city, she gives money to a young officer who resembles the count.",
+        "description": "The Rostovs' former housekeeper helps the wounded who are brought to the Moscow house before the family leaves. Staying behind in the city, she gives money to a young officer who resembles the count.",
         "historicity": "fictional",
         "sources": [
           {
@@ -16845,7 +16845,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f2e1de",
       "profile": {
-        "description": "Fyodor is a footman in the Rostovs’ house at Otradnoe. His name comes up among the house servants in the scenes of the family’s winter life.",
+        "description": "Fyodor is a footman in the Rostovs' house at Otradnoe. His name comes up among the house servants in the scenes of the family's winter life.",
         "historicity": "fictional",
         "sources": [
           {
@@ -16893,7 +16893,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f1e9cb",
       "profile": {
-        "description": "Demyan is the butler at Bald Hills. On the night of the little princess’s confinement his voice is heard from downstairs while the household is still waiting to learn how it will end.",
+        "description": "Demyan is the butler at Bald Hills. On the night of the little princess's confinement his voice is heard from downstairs while the household is still waiting to learn how it will end.",
         "historicity": "fictional",
         "sources": [
           {
@@ -17139,7 +17139,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e8d4c9",
       "profile": {
-        "description": "Zinaida Dmitrievna’s health is mentioned among the usual topics of society conversation. People talk about it in the same breath as a game of cards and other everyday news.",
+        "description": "Zinaida Dmitrievna's health is mentioned among the usual topics of society conversation. People talk about it in the same breath as a game of cards and other everyday news.",
         "historicity": "unknown",
         "sources": [
           {
@@ -17175,7 +17175,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e8d4c9",
       "profile": {
-        "description": "Princess Mary’s relation in Voronezh knows how Nicholas Rostov helped her at Bogucharovo. In Voronezh Nicholas meets Mary again while she is staying with Malvintseva.",
+        "description": "Princess Mary's relation in Voronezh knows how Nicholas Rostov helped her at Bogucharovo. In Voronezh Nicholas meets Mary again while she is staying with Malvintseva.",
         "historicity": "unknown",
         "sources": [
           {
@@ -17223,7 +17223,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b8bccd",
       "profile": {
-        "description": "Ivan Vasilyevich D. is an acquaintance of Pierre’s and a member of the Masonic lodge. For Pierre he shows how his old society acquaintances colour his attitude to his brother Masons.",
+        "description": "Ivan Vasilyevich D. is an acquaintance of Pierre's and a member of the Masonic lodge. For Pierre he shows how his old society acquaintances colour his attitude to his brother Masons.",
         "historicity": "unknown",
         "sources": [
           {
@@ -17535,7 +17535,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b8bccd",
       "profile": {
-        "description": "Fyodor Petrovich Klyucharyov (1751–1822) was Moscow’s postmaster and a Freemason. In 1812 Rostopchin banished him from Moscow.",
+        "description": "Fyodor Petrovich Klyucharyov (1751–1822) was Moscow's postmaster and a Freemason. In 1812 Rostopchin banished him from Moscow.",
         "historicity": "historical",
         "sources": [
           {
@@ -17698,7 +17698,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e8d4c9",
       "profile": {
-        "description": "A French émigré tells Anna Pavlovna’s guests a story about the Duc d’Enghien and Bonaparte. The hostess gathers listeners round the vicomte in advance and watches the impression his story makes.",
+        "description": "A French émigré tells Anna Pavlovna's guests a story about the Duc d'Enghien and Bonaparte. The hostess gathers listeners round the vicomte in advance and watches the impression his story makes.",
         "historicity": "fictional",
         "sources": [
           {
@@ -17896,7 +17896,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f2e1de",
       "profile": {
-        "description": "The coachman Ipatka is mentioned during the preparations for the dinner in Bagration’s honour. Count Rostov is counting on Ipatka to know the way to Ilyushka the gypsy at Razgulyay.",
+        "description": "The coachman Ipatka is mentioned during the preparations for the dinner in Bagration's honour. Count Rostov is counting on Ipatka to know the way to Ilyushka the gypsy at Razgulyay.",
         "historicity": "fictional",
         "sources": [
           {
@@ -17949,7 +17949,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#dbc9b7",
       "profile": {
-        "description": "Feoktist is head cook at the Moscow English Club. Count Rostov personally tells him which out-of-season delicacies and dishes to prepare for the dinner in Bagration’s honour.",
+        "description": "Feoktist is head cook at the Moscow English Club. Count Rostov personally tells him which out-of-season delicacies and dishes to prepare for the dinner in Bagration's honour.",
         "historicity": "fictional",
         "sources": [
           {
@@ -18103,7 +18103,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e8d4c9",
       "profile": {
-        "description": "Kirila Matveich is mentioned in a playful family conversation at the Rostovs’. The ladies discuss his age, and the countess laughs at Natasha’s coquetry.",
+        "description": "Kirila Matveich is mentioned in a playful family conversation at the Rostovs'. The ladies discuss his age, and the countess laughs at Natasha's coquetry.",
         "historicity": "unknown",
         "sources": [
           {
@@ -18151,7 +18151,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e8d4c9",
       "profile": {
-        "description": "Pyotr Nikolaevich Shinshin is a relation of Countess Rostova and a witty talker in her house. At the name-day party he teases Berg and turns the guests’ serious talk into a joke.",
+        "description": "Pyotr Nikolaevich Shinshin is a relation of Countess Rostova and a witty talker in her house. At the name-day party he teases Berg and turns the guests' serious talk into a joke.",
         "historicity": "fictional",
         "sources": [
           {
@@ -18199,7 +18199,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e8d4c9",
       "profile": {
-        "description": "Prince Meshchersky is a guest at old Prince Bolkonski’s Moscow house. In his presence Andrew argues about Speransky, the news of whose banishment has just reached Moscow.",
+        "description": "Prince Meshchersky is a guest at old Prince Bolkonski's Moscow house. In his presence Andrew argues about Speransky, the news of whose banishment has just reached Moscow.",
         "historicity": "unknown",
         "sources": [
           {
@@ -18255,7 +18255,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f1e9cb",
       "profile": {
-        "description": "Dessalles is Nikolenka Bolkonski’s Swiss tutor. After Prince Andrew’s death he goes on teaching the boy and lives with the Rostovs at Bald Hills.",
+        "description": "Dessalles is Nikolenka Bolkonski's Swiss tutor. After Prince Andrew's death he goes on teaching the boy and lives with the Rostovs at Bald Hills.",
         "historicity": "fictional",
         "sources": [
           {
@@ -18607,7 +18607,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b8bccd",
       "profile": {
-        "description": "Pierre meets Bazdeev at a post station after breaking with Hélène. His talk with the old Mason opens the way for Pierre into the brotherhood, and after his mentor’s death Pierre takes refuge in his Moscow house.",
+        "description": "Pierre meets Bazdeev at a post station after breaking with Hélène. His talk with the old Mason opens the way for Pierre into the brotherhood, and after his mentor's death Pierre takes refuge in his Moscow house.",
         "historicity": "fictional",
         "sources": [
           {
@@ -18655,7 +18655,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#dbc9b7",
       "profile": {
-        "description": "Makar, the late Osip Bazdeev’s brother, stays behind in Moscow. In his brother’s house he fires a pistol, and Pierre saves the French captain Ramballe from the shot.",
+        "description": "Makar, the late Osip Bazdeev's brother, stays behind in Moscow. In his brother's house he fires a pistol, and Pierre saves the French captain Ramballe from the shot.",
         "historicity": "unknown",
         "sources": [
           {
@@ -18703,7 +18703,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#d9cbaf",
       "profile": {
-        "description": "Nikolay Novosiltsev (1761–1838) belonged to Alexander I’s inner circle. He carried out diplomatic missions and after the Napoleonic Wars served in the Kingdom of Poland.",
+        "description": "Nikolay Novosiltsev (1761–1838) belonged to Alexander I's inner circle. He carried out diplomatic missions and after the Napoleonic Wars served in the Kingdom of Poland.",
         "historicity": "historical",
         "sources": [
           {
@@ -18812,7 +18812,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#d9cbaf",
       "profile": {
-        "description": "Adam Jerzy Czartoryski (1770–1861) was a Polish prince and Foreign Minister of the Russian Empire in the early years of Alexander I’s reign.",
+        "description": "Adam Jerzy Czartoryski (1770–1861) was a Polish prince and Foreign Minister of the Russian Empire in the early years of Alexander I's reign.",
         "historicity": "historical",
         "sources": [
           {
@@ -18876,7 +18876,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Pavel Stroganov (1774–1817) was a member of Alexander I’s Unofficial Committee and a Russian commander in the wars with Napoleon.",
+        "description": "Pavel Stroganov (1774–1817) was a member of Alexander I's Unofficial Committee and a Russian commander in the wars with Napoleon.",
         "historicity": "historical",
         "sources": [
           {
@@ -18982,7 +18982,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p364",
       "name": "Count Armand Augustin Louis de Caulaincourt",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "crossed": false,
       "box": [
         379,
@@ -18992,7 +18992,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#bdcddb",
       "profile": {
-        "description": "Armand de Caulaincourt (1773–1827) was French ambassador to Russia, Napoleon’s Master of the Horse and later Foreign Minister. He accompanied Napoleon on the 1812 campaign.",
+        "description": "Armand de Caulaincourt (1773–1827) was French ambassador to Russia, Napoleon's Master of the Horse and later Foreign Minister. He accompanied Napoleon on the 1812 campaign.",
         "historicity": "historical",
         "sources": [
           {
@@ -19060,7 +19060,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e8d4c9",
       "profile": {
-        "description": "Shitov is a guest at Anna Pavlovna’s Petersburg salon. He is mentioned among those gathered at the maid of honour’s house for the soirée.",
+        "description": "Shitov is a guest at Anna Pavlovna's Petersburg salon. He is mentioned among those gathered at the maid of honour's house for the soirée.",
         "historicity": "unknown",
         "sources": [
           {
@@ -19227,7 +19227,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#d9cbaf",
       "profile": {
-        "description": "Maria Antonovna Naryshkina (1779–1854), born Princess Czetwertyńska, was the wife of Dmitry Naryshkin and for many years Alexander I’s mistress.",
+        "description": "Maria Antonovna Naryshkina (1779–1854), born Princess Czetwertyńska, was the wife of Dmitry Naryshkin and for many years Alexander I's mistress.",
         "historicity": "historical",
         "sources": [
           {
@@ -19278,7 +19278,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f2e1de",
       "profile": {
-        "description": "Maksimka is the gardener at Count Rostov’s estate near Moscow. For Bagration’s dinner the count orders the contents of the hothouses to be sent for and the plants wrapped up for the journey.",
+        "description": "Maksimka is the gardener at Count Rostov's estate near Moscow. For Bagration's dinner the count orders the contents of the hothouses to be sent for and the plants wrapped up for the journey.",
         "historicity": "fictional",
         "sources": [
           {
@@ -19460,7 +19460,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#c7dfdc",
       "profile": {
-        "description": "Feller is one of the doctors whose opinions the Rostovs discuss during Natasha’s illness. Going over the doctors’ views, the count explains who understood the illness better than the rest.",
+        "description": "Feller is one of the doctors whose opinions the Rostovs discuss during Natasha's illness. Going over the doctors' views, the count explains who understood the illness better than the rest.",
         "historicity": "unknown",
         "sources": [
           {
@@ -19509,7 +19509,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#c7dfdc",
       "profile": {
-        "description": "Friz is named among the doctors who treated Natasha. In the family’s accounts his opinion is set against those of Métivier and Feller and compared with Mudrov’s diagnosis.",
+        "description": "Friz is named among the doctors who treated Natasha. In the family's accounts his opinion is set against those of Métivier and Feller and compared with Mudrov's diagnosis.",
         "historicity": "unknown",
         "sources": [
           {
@@ -19558,7 +19558,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e8d4c9",
       "profile": {
-        "description": "The Rostovs’ neighbour from Otradnoe comes to Moscow to visit the holy places. She suggests that Natasha prepare for communion with her, and Natasha gladly accepts.",
+        "description": "The Rostovs' neighbour from Otradnoe comes to Moscow to visit the holy places. She suggests that Natasha prepare for communion with her, and Natasha gladly accepts.",
         "historicity": "unknown",
         "sources": [
           {
@@ -19606,7 +19606,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#dbc9b7",
       "profile": {
-        "description": "Selivanov comes up in Ferapontov’s business talk with Alpatych. In Smolensk the innkeeper tells him what price Selivanov managed to get for flour sold to the army.",
+        "description": "Selivanov comes up in Ferapontov's business talk with Alpatych. In Smolensk the innkeeper tells him what price Selivanov managed to get for flour sold to the army.",
         "historicity": "unknown",
         "sources": [
           {
@@ -19692,7 +19692,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#dbc9b7",
       "profile": {
-        "description": "Karpushka, a Moscow tradesman, is the hero of one of Rostopchin’s broadsheets. Muscovites read and discuss his folksy talk about Bonaparte as the enemy draws near the city.",
+        "description": "Karpushka, a Moscow tradesman, is the hero of one of Rostopchin's broadsheets. Muscovites read and discuss his folksy talk about Bonaparte as the enemy draws near the city.",
         "historicity": "fictional",
         "sources": [
           {
@@ -19895,7 +19895,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#dbc9b7",
       "profile": {
-        "description": "Gerasim is Osip Bazdeev’s old servant. After the family leaves he lets Pierre into the house by the Patriarch’s Ponds and helps him settle in abandoned Moscow.",
+        "description": "Gerasim is Osip Bazdeev's old servant. After the family leaves he lets Pierre into the house by the Patriarch's Ponds and helps him settle in abandoned Moscow.",
         "historicity": "fictional",
         "sources": [
           {
@@ -20017,7 +20017,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#d9cbaf",
       "profile": {
-        "description": "An elderly official praised by an unnamed guest at Kochubey’s evening party. The guest holds up his subordinate as an example when the talk turns to civil service examinations.",
+        "description": "An elderly official praised by an unnamed guest at Kochubey's evening party. The guest holds up his subordinate as an example when the talk turns to civil service examinations.",
         "historicity": "unknown",
         "sources": [
           {
@@ -20109,7 +20109,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#dbc9b7",
       "profile": {
-        "description": "Franz is the diplomat Bilibin’s servant in Brünn. When Prince Andrew arrives with the news of the victory, his host asks Franz to take the guest’s things to the bedroom.",
+        "description": "Franz is the diplomat Bilibin's servant in Brünn. When Prince Andrew arrives with the news of the victory, his host asks Franz to take the guest's things to the bedroom.",
         "historicity": "fictional",
         "sources": [
           {
@@ -20196,7 +20196,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#d9cbaf",
       "profile": {
-        "description": "Krug, the chargé d’affaires from Copenhagen, appears among Anna Pavlovna’s guests. His presence marks the diplomatic circle that gathers at her Petersburg salon.",
+        "description": "Krug, the chargé d'affaires from Copenhagen, appears among Anna Pavlovna's guests. His presence marks the diplomatic circle that gathers at her Petersburg salon.",
         "historicity": "unknown",
         "sources": [
           {
@@ -20249,7 +20249,7 @@ window.warAndPeaceGraph = {
         "Stivenson"
       ],
       "profile": {
-        "description": "Stevens is an English naval officer who bets with Dolokhov at a drinking party at Anatole Kuragin’s. Dolokhov wins by drinking a bottle of rum while sitting on the outer ledge of a third-floor window.",
+        "description": "Stevens is an English naval officer who bets with Dolokhov at a drinking party at Anatole Kuragin's. Dolokhov wins by drinking a bottle of rum while sitting on the outer ledge of a third-floor window.",
         "historicity": "unknown",
         "sources": [
           {
@@ -20573,7 +20573,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#d7cec1",
       "profile": {
-        "description": "The Jesuit Jobert plays a part in Hélène’s conversion to Catholicism. He is introduced as a priest in lay dress with whom she discusses her faith and her situation.",
+        "description": "The Jesuit Jobert plays a part in Hélène's conversion to Catholicism. He is introduced as a priest in lay dress with whom she discusses her faith and her situation.",
         "historicity": "unknown",
         "sources": [
           {
@@ -20765,7 +20765,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#d9cbaf",
       "profile": {
-        "description": "Zubov appears in old Prince Bolkonski’s memories. The prince recalls their clash at Catherine II’s coffin over the right to approach and kiss her hand. Zubov’s first name is not given in this scene.",
+        "description": "Zubov appears in old Prince Bolkonski's memories. The prince recalls their clash at Catherine II's coffin over the right to approach and kiss her hand. Zubov's first name is not given in this scene.",
         "historicity": "unknown",
         "sources": [
           {
@@ -20863,7 +20863,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e8d4c9",
       "profile": {
-        "description": "Near the garden of Prince Gruzinsky’s Moscow house, by Povarskaya Street, Pierre meets a weeping mother looking for her child. The prince himself does not appear in the scene and is named only by his surname.",
+        "description": "Near the garden of Prince Gruzinsky's Moscow house, by Povarskaya Street, Pierre meets a weeping mother looking for her child. The prince himself does not appear in the scene and is named only by his surname.",
         "historicity": "unknown",
         "sources": [
           {
@@ -21087,7 +21087,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#d9cbaf",
       "profile": {
-        "description": "Viktor Kochubey (1768–1834) was a diplomat and a member of Alexander I’s Unofficial Committee. He headed the Ministry of the Interior.",
+        "description": "Viktor Kochubey (1768–1834) was a diplomat and a member of Alexander I's Unofficial Committee. He headed the Ministry of the Interior.",
         "historicity": "historical",
         "sources": [
           {
@@ -21260,7 +21260,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#b9c9a4",
       "profile": {
-        "description": "Władysław Branicki (1783–1843) was a Polish count in Russian service. In 1812 he was attached to Alexander I’s court as aide-de-camp to the Emperor.",
+        "description": "Władysław Branicki (1783–1843) was a Polish count in Russian service. In 1812 he was attached to Alexander I's court as aide-de-camp to the Emperor.",
         "historicity": "historical",
         "sources": [
           {
@@ -21388,7 +21388,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e8d4c9",
       "profile": {
-        "description": "Countess Marya Alekseevna’s name comes up in a family conversation about Moscow acquaintances. Her greetings to the old countess are passed on with a request to remember her.",
+        "description": "Countess Marya Alekseevna's name comes up in a family conversation about Moscow acquaintances. Her greetings to the old countess are passed on with a request to remember her.",
         "historicity": "unknown",
         "sources": [
           {
@@ -21499,7 +21499,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e8d4c9",
       "profile": {
-        "description": "In the epilogue Nicholas and Natasha ask Pierre about the health of Prince Ivan and Countess Marya Antonovna. The prince belongs to the old Countess Rostova’s circle.",
+        "description": "In the epilogue Nicholas and Natasha ask Pierre about the health of Prince Ivan and Countess Marya Antonovna. The prince belongs to the old Countess Rostova's circle.",
         "historicity": "unknown",
         "sources": [
           {
@@ -21692,7 +21692,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e8d4c9",
       "profile": {
-        "description": "Prince Dmitry Mikhaylovich Shcherbatov (1760–1839) was marshal of the nobility of Serpukhov district. Pierre recognises his Moscow house by the Maidens’ Field when the French escort brings the prisoner to Davout for questioning.",
+        "description": "Prince Dmitry Mikhaylovich Shcherbatov (1760–1839) was marshal of the nobility of Serpukhov district. Pierre recognises his Moscow house by the Maidens' Field when the French escort brings the prisoner to Davout for questioning.",
         "historicity": "historical",
         "sources": [
           {
@@ -21752,7 +21752,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e8d4c9",
       "profile": {
-        "description": "Pavel Timofeich belongs to Pierre’s usual company at the club. The attendant knows the members’ habits so well that he tells Pierre at once who has not yet arrived.",
+        "description": "Pavel Timofeich belongs to Pierre's usual company at the club. The attendant knows the members' habits so well that he tells Pierre at once who has not yet arrived.",
         "historicity": "unknown",
         "sources": [
           {
@@ -21801,7 +21801,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e8d4c9",
       "profile": {
-        "description": "Prince Mikhail Zakharych is one of Pierre’s club acquaintances. When Pierre comes in, he is told that the prince is already in the library and that a place has been kept for him in the small dining room.",
+        "description": "Prince Mikhail Zakharych is one of Pierre's club acquaintances. When Pierre comes in, he is told that the prince is already in the library and that a place has been kept for him in the small dining room.",
         "historicity": "unknown",
         "sources": [
           {
@@ -21850,7 +21850,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f2e1de",
       "profile": {
-        "description": "Anna Timofeevna Belova belongs to the Rostovs’ household circle in the epilogue. When Pierre hands out the presents he has brought, she is especially pleased with her chintz.",
+        "description": "Anna Timofeevna Belova belongs to the Rostovs' household circle in the epilogue. When Pierre hands out the presents he has brought, she is especially pleased with her chintz.",
         "historicity": "fictional",
         "sources": [
           {
@@ -22066,7 +22066,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e8d4c9",
       "profile": {
-        "description": "Katerina Petrovna plays waltzes and écossaises on the clavichord at an evening party at the Governor of Voronezh’s house. Later the governor’s wife cites her when discussing a possible bride with Nicholas Rostov.",
+        "description": "Katerina Petrovna plays waltzes and écossaises on the clavichord at an evening party at the Governor of Voronezh's house. Later the governor's wife cites her when discussing a possible bride with Nicholas Rostov.",
         "historicity": "unknown",
         "sources": [
           {
@@ -22102,7 +22102,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#e8d4c9",
       "profile": {
-        "description": "Nikita Ivanych comes up in Nicholas Rostov’s conversation in Voronezh. Nicholas greets him and tries to draw him into a joking exchange.",
+        "description": "Nikita Ivanych comes up in Nicholas Rostov's conversation in Voronezh. Nicholas greets him and tries to draw him into a joking exchange.",
         "historicity": "unknown",
         "sources": [
           {
@@ -22196,7 +22196,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#d9cbaf",
       "profile": {
-        "description": "Count T. is one of the addressees of Alexander I’s letters in Bilibin’s story. Field Marshal Kamensky finds and opens these letters when nothing comes for him in the Petersburg post. Tolstoy gives only the count’s initial.",
+        "description": "Count T. is one of the addressees of Alexander I's letters in Bilibin's story. Field Marshal Kamensky finds and opens these letters when nothing comes for him in the Petersburg post. Tolstoy gives only the count's initial.",
         "historicity": "unknown",
         "sources": [
           {
@@ -22233,7 +22233,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#d9cbaf",
       "profile": {
-        "description": "Prince V. is one of the addressees of Alexander I’s letters that Kamensky finds when going through the Petersburg post. Bilibin tells the story of the letters. The prince’s surname is given as an initial.",
+        "description": "Prince V. is one of the addressees of Alexander I's letters that Kamensky finds when going through the Petersburg post. Bilibin tells the story of the letters. The prince's surname is given as an initial.",
         "historicity": "unknown",
         "sources": [
           {
@@ -22432,7 +22432,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#dbc9b7",
       "profile": {
-        "description": "Mikhaylo is Platon Karataev’s younger brother. Platon remembers him in captivity, telling Pierre about his family and how he came to be a soldier.",
+        "description": "Mikhaylo is Platon Karataev's younger brother. Platon remembers him in captivity, telling Pierre about his family and how he came to be a soldier.",
         "historicity": "unknown",
         "sources": [
           {
@@ -22468,7 +22468,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#dbc9b7",
       "profile": {
-        "description": "Andrey Savostyanov is Malasha’s grandfather and the owner of the peasant hut where Tolstoy places the council at Fili. According to archival records the hut belonged to Mikhail Savostyanov Frolov.",
+        "description": "Andrey Savostyanov is Malasha's grandfather and the owner of the peasant hut where Tolstoy places the council at Fili. According to archival records the hut belonged to Mikhail Savostyanov Frolov.",
         "historicity": "fictional",
         "sources": [
           {
@@ -22476,7 +22476,7 @@ window.warAndPeaceGraph = {
             "url": "https://tolstoy.ru/online/90/11/#h000007001004004"
           },
           {
-            "label": "Archival research on the owners of Kutuzov’s hut",
+            "label": "Archival research on the owners of Kutuzov's hut",
             "url": "https://www.borodino.ru/wp-content/uploads/2017/08/6_prohorov.pdf"
           }
         ]
@@ -22501,7 +22501,7 @@ window.warAndPeaceGraph = {
     },
     {
       "id": "p440",
-      "name": "Village elder’s wife Vasilisa Kozhina",
+      "name": "Village elder's wife Vasilisa Kozhina",
       "category": "Townspeople and peasants",
       "crossed": false,
       "box": [
@@ -22580,7 +22580,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#c7dfdc",
       "profile": {
-        "description": "When Nikolenka Bolkonski is ill, Princess Mary cites Karl Ivanych’s advice to let the child sleep. In a draft version Tolstoy explicitly calls Karl Ivanych a doctor.",
+        "description": "When Nikolenka Bolkonski is ill, Princess Mary cites Karl Ivanych's advice to let the child sleep. In a draft version Tolstoy explicitly calls Karl Ivanych a doctor.",
         "historicity": "unknown",
         "sources": [
           {
@@ -22709,7 +22709,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#dbc9b7",
       "profile": {
-        "description": "Vlas is named alongside Karp among the peasants who came to Moscow with carts after the French left. The narrator returns to such people to explain why the peasants’ conduct in the war cannot be reduced to a single motive.",
+        "description": "Vlas is named alongside Karp among the peasants who came to Moscow with carts after the French left. The narrator returns to such people to explain why the peasants' conduct in the war cannot be reduced to a single motive.",
         "historicity": "unknown",
         "sources": [
           {
@@ -22801,7 +22801,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#f2e1de",
       "profile": {
-        "description": "The dancing master Vogel and his family belong to the Rostovs’ permanent household. The narrator lists him among the people who are hard to imagine living apart from the old count.",
+        "description": "The dancing master Vogel and his family belong to the Rostovs' permanent household. The narrator lists him among the people who are hard to imagine living apart from the old count.",
         "historicity": "unknown",
         "sources": [
           {
@@ -22907,7 +22907,7 @@ window.warAndPeaceGraph = {
       ],
       "color": "#dbc9b7",
       "profile": {
-        "description": "Malasha is the six-year-old granddaughter of the owner of the hut at Fili. From the top of the stove she listens in on the council of war and sees the dispute as a personal quarrel between Kutuzov, whom she calls ‘Grandad’, and Bennigsen.",
+        "description": "Malasha is the six-year-old granddaughter of the owner of the hut at Fili. From the top of the stove she listens in on the council of war and sees the dispute as a personal quarrel between Kutuzov, whom she calls 'Grandad', and Bennigsen.",
         "historicity": "fictional",
         "sources": [
           {
@@ -23002,7 +23002,7 @@ window.warAndPeaceGraph = {
       "originalMap": false,
       "crossed": false,
       "profile": {
-        "description": "Vasilyich is one of the Rostovs’ house serfs and Mishka’s grandfather. After the family leaves he stays in the Moscow house, where, according to Mavra Kuzminishna, he busies himself keeping things in order. She tells Mishka to put on the samovar for his grandfather.",
+        "description": "Vasilyich is one of the Rostovs' house serfs and Mishka's grandfather. After the family leaves he stays in the Moscow house, where, according to Mavra Kuzminishna, he busies himself keeping things in order. She tells Mishka to put on the samovar for his grandfather.",
         "historicity": "fictional",
         "sources": [
           {
@@ -23136,7 +23136,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p454",
       "name": "Mamluk Roustam Raza",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "color": "#bdcddb",
       "box": [
         598,
@@ -23150,7 +23150,7 @@ window.warAndPeaceGraph = {
         "Rustam Raza"
       ],
       "profile": {
-        "description": "Roustam Raza (about 1782–1845) was a Mamluk and Napoleon’s personal servant. He served him from the Egyptian campaign until the first abdication in 1814.",
+        "description": "Roustam Raza (about 1782–1845) was a Mamluk and Napoleon's personal servant. He served him from the Egyptian campaign until the first abdication in 1814.",
         "historicity": "historical",
         "sources": [
           {
@@ -23339,7 +23339,7 @@ window.warAndPeaceGraph = {
       "crossed": false,
       "aliases": [],
       "profile": {
-        "description": "Mavrusha serves in the Rostovs’ house and takes in Natasha’s dress before her first ball. At Christmastide Natasha stands up for her when the old maid scolds the girl.",
+        "description": "Mavrusha serves in the Rostovs' house and takes in Natasha's dress before her first ball. At Christmastide Natasha stands up for her when the old maid scolds the girl.",
         "historicity": "fictional",
         "sources": [
           {
@@ -23379,7 +23379,7 @@ window.warAndPeaceGraph = {
         "Maid Kondratevna"
       ],
       "profile": {
-        "description": "Kondratyevna is the Rostovs’ old maid. At Christmastide she scolds Mavrusha until Natasha asks her to let the girl go.",
+        "description": "Kondratyevna is the Rostovs' old maid. At Christmastide she scolds Mavrusha until Natasha asks her to let the girl go.",
         "historicity": "fictional",
         "sources": [
           {
@@ -23659,7 +23659,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p464",
       "name": "Baucher",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "color": "#bdcddb",
       "box": [
         475,
@@ -23822,7 +23822,7 @@ window.warAndPeaceGraph = {
     {
       "id": "p468",
       "name": "Colonel Gérard",
-      "category": "Napoleon’s army and circle",
+      "category": "Napoleon's army and circle",
       "color": "#bdcddb",
       "box": [
         825,
@@ -23836,7 +23836,7 @@ window.warAndPeaceGraph = {
         "colonel Gérard"
       ],
       "profile": {
-        "description": "Posing as a French officer, Dolokhov asks a sentry whether Colonel Gérard is here. The sentry does not answer. The colonel’s identity is not established in this scene.",
+        "description": "Posing as a French officer, Dolokhov asks a sentry whether Colonel Gérard is here. The sentry does not answer. The colonel's identity is not established in this scene.",
         "historicity": "unknown",
         "sources": [
           {
@@ -23875,7 +23875,7 @@ window.warAndPeaceGraph = {
       "crossed": false,
       "aliases": [],
       "profile": {
-        "description": "In Pierre’s diary N. is one of two people Boris asks about before joining the Masons. The name is hidden behind an initial, and the text does not confirm that he belongs to the lodge.",
+        "description": "In Pierre's diary N. is one of two people Boris asks about before joining the Masons. The name is hidden behind an initial, and the text does not confirm that he belongs to the lodge.",
         "historicity": "unknown",
         "sources": [
           {
@@ -23912,7 +23912,7 @@ window.warAndPeaceGraph = {
       "crossed": false,
       "aliases": [],
       "profile": {
-        "description": "In Pierre’s diary S. is one of two people Boris asks about before joining the Masons. The name is hidden behind an initial, and the text does not confirm that he belongs to the lodge.",
+        "description": "In Pierre's diary S. is one of two people Boris asks about before joining the Masons. The name is hidden behind an initial, and the text does not confirm that he belongs to the lodge.",
         "historicity": "unknown",
         "sources": [
           {
@@ -23963,7 +23963,7 @@ window.warAndPeaceGraph = {
             "url": "https://tolstoy.ru/online/90/11/#h000007001003016"
           },
           {
-            "label": "Vera’s family nickname",
+            "label": "Vera's family nickname",
             "url": "https://tolstoy.ru/online/90/09/#h000009001002011"
           },
           {
@@ -24002,7 +24002,7 @@ window.warAndPeaceGraph = {
     },
     {
       "id": "p476",
-      "name": "Dunyasha (Princess Mary’s maid)",
+      "name": "Dunyasha (Princess Mary's maid)",
       "category": "Bolkonski household",
       "box": [
         1522,
@@ -24015,7 +24015,7 @@ window.warAndPeaceGraph = {
       "aliases": [],
       "color": "#f1e9cb",
       "profile": {
-        "description": "Princess Mary’s maid at Bogucharovo calls her to her dying father. Later Dunyasha tells the princess that the peasants have gathered by the barn and begs her not to go out to them.",
+        "description": "Princess Mary's maid at Bogucharovo calls her to her dying father. Later Dunyasha tells the princess that the peasants have gathered by the barn and begs her not to go out to them.",
         "historicity": "fictional",
         "sources": [
           {
@@ -24035,7 +24035,7 @@ window.warAndPeaceGraph = {
         50
       ],
       "label": {
-        "name": "Dunyasha (Princess Mary’s maid)"
+        "name": "Dunyasha (Princess Mary's maid)"
       },
       "searchAliases": [
         "Дуняша (у княжны Марьи)"
@@ -24123,7 +24123,7 @@ window.warAndPeaceGraph = {
       "target": "p141",
       "kind": "misc",
       "directed": false,
-      "note": "An orderly learns that Miloradovich is at a ball at Kikin’s."
+      "note": "An orderly learns that Miloradovich is at a ball at Kikin's."
     },
     {
       "id": "e0013",
@@ -24155,7 +24155,7 @@ window.warAndPeaceGraph = {
       "target": "p154",
       "kind": "service",
       "directed": false,
-      "note": "Le Marois delivers Napoleon’s reprimand to Murat for agreeing to the armistice."
+      "note": "Le Marois delivers Napoleon's reprimand to Murat for agreeing to the armistice."
     },
     {
       "id": "e0025",
@@ -24163,7 +24163,7 @@ window.warAndPeaceGraph = {
       "target": "p217",
       "kind": "friendship",
       "directed": false,
-      "note": "Timokhin serves in Andrew’s regiment and talks with him on the eve of Borodino."
+      "note": "Timokhin serves in Andrew's regiment and talks with him on the eve of Borodino."
     },
     {
       "id": "e0027",
@@ -24171,7 +24171,7 @@ window.warAndPeaceGraph = {
       "target": "p188",
       "kind": "service",
       "directed": false,
-      "note": "After Schöngrabern Bagration hears Tushin’s report on the guns left behind."
+      "note": "After Schöngrabern Bagration hears Tushin's report on the guns left behind."
     },
     {
       "id": "e0028",
@@ -24179,7 +24179,7 @@ window.warAndPeaceGraph = {
       "target": "p204",
       "kind": "kinship",
       "directed": false,
-      "note": "Anna Mikhaylovna is Boris Drubetskoy’s mother."
+      "note": "Anna Mikhaylovna is Boris Drubetskoy's mother."
     },
     {
       "id": "e0029",
@@ -24211,7 +24211,7 @@ window.warAndPeaceGraph = {
       "target": "p219",
       "kind": "kinship",
       "directed": false,
-      "note": "Pelageya Danilovna is Sachinette Melyukova’s mother."
+      "note": "Pelageya Danilovna is Sachinette Melyukova's mother."
     },
     {
       "id": "e0033",
@@ -24219,7 +24219,7 @@ window.warAndPeaceGraph = {
       "target": "p220",
       "kind": "kinship",
       "directed": false,
-      "note": "Maria Ivanovna is Fyodor Dolokhov’s mother."
+      "note": "Maria Ivanovna is Fyodor Dolokhov's mother."
     },
     {
       "id": "e0034",
@@ -24243,7 +24243,7 @@ window.warAndPeaceGraph = {
       "target": "p210",
       "kind": "kinship",
       "directed": false,
-      "note": "Prince Vasili arranges Pierre’s marriage to Hélène."
+      "note": "Prince Vasili arranges Pierre's marriage to Hélène."
     },
     {
       "id": "e0039",
@@ -24283,7 +24283,7 @@ window.warAndPeaceGraph = {
       "target": "p218",
       "kind": "kinship",
       "directed": false,
-      "note": "Lise is Andrew Bolkonski’s wife. She dies giving birth to Nikolenka."
+      "note": "Lise is Andrew Bolkonski's wife. She dies giving birth to Nikolenka."
     },
     {
       "id": "e0051",
@@ -24291,7 +24291,7 @@ window.warAndPeaceGraph = {
       "target": "p202",
       "kind": "service",
       "directed": false,
-      "note": "Alexander I’s personal coachman."
+      "note": "Alexander I's personal coachman."
     },
     {
       "id": "e0052",
@@ -24299,7 +24299,7 @@ window.warAndPeaceGraph = {
       "target": "p204",
       "kind": "service",
       "directed": false,
-      "note": "The servant brings wine to Boris’s quarters in Olmütz."
+      "note": "The servant brings wine to Boris's quarters in Olmütz."
     },
     {
       "id": "e0055",
@@ -24331,7 +24331,7 @@ window.warAndPeaceGraph = {
       "target": "p284",
       "kind": "misc",
       "directed": false,
-      "note": "Stolypin dines at Speransky’s with Gervais and Magnitsky."
+      "note": "Stolypin dines at Speransky's with Gervais and Magnitsky."
     },
     {
       "id": "e0061",
@@ -24339,7 +24339,7 @@ window.warAndPeaceGraph = {
       "target": "p357",
       "kind": "kinship",
       "directed": false,
-      "note": "Sofya Danilovna is Osip Bazdeev’s widow."
+      "note": "Sofya Danilovna is Osip Bazdeev's widow."
     },
     {
       "id": "e0062",
@@ -24347,7 +24347,7 @@ window.warAndPeaceGraph = {
       "target": "p356",
       "kind": "service",
       "directed": false,
-      "note": "Gerasim stays in the Bazdeevs’ house after Sofya Danilovna leaves with her children."
+      "note": "Gerasim stays in the Bazdeevs' house after Sofya Danilovna leaves with her children."
     },
     {
       "id": "e0065",
@@ -24387,7 +24387,7 @@ window.warAndPeaceGraph = {
       "target": "p054",
       "kind": "service",
       "directed": false,
-      "note": "Morel, Ramballe’s orderly, comes out with him to the Russian soldiers during the retreat."
+      "note": "Morel, Ramballe's orderly, comes out with him to the Russian soldiers during the retreat."
     },
     {
       "id": "e0072",
@@ -24395,7 +24395,7 @@ window.warAndPeaceGraph = {
       "target": "p075",
       "kind": "service",
       "directed": false,
-      "note": "Under Napoleon’s battle orders Pernety receives the thirty guns of Compans’s division."
+      "note": "Under Napoleon's battle orders Pernety receives the thirty guns of Compans's division."
     },
     {
       "id": "e0073",
@@ -24419,7 +24419,7 @@ window.warAndPeaceGraph = {
       "target": "p197",
       "kind": "friendship",
       "directed": false,
-      "note": "Old friends who recall their youth together at the Rostovs’ name-day party."
+      "note": "Old friends who recall their youth together at the Rostovs' name-day party."
     },
     {
       "id": "e0076",
@@ -24467,7 +24467,7 @@ window.warAndPeaceGraph = {
       "target": "p390",
       "kind": "service",
       "directed": false,
-      "note": "Bilibin tells his servant Franz to take Prince Andrew’s things to the bedroom."
+      "note": "Bilibin tells his servant Franz to take Prince Andrew's things to the bedroom."
     },
     {
       "id": "e0091",
@@ -24475,7 +24475,7 @@ window.warAndPeaceGraph = {
       "target": "p195",
       "kind": "indirect_kinship",
       "directed": false,
-      "note": "According to Anna Mikhaylovna, Alina Kuragina’s kinship with Cyril Bezukhov gives Prince Vasili hopes of the inheritance."
+      "note": "According to Anna Mikhaylovna, Alina Kuragina's kinship with Cyril Bezukhov gives Prince Vasili hopes of the inheritance."
     },
     {
       "id": "e0093",
@@ -24507,7 +24507,7 @@ window.warAndPeaceGraph = {
       "target": "p152",
       "kind": "service",
       "directed": false,
-      "note": "On Napoleon’s behalf Turenne invites Balashev to an audience."
+      "note": "On Napoleon's behalf Turenne invites Balashev to an audience."
     },
     {
       "id": "e0100",
@@ -24539,7 +24539,7 @@ window.warAndPeaceGraph = {
       "target": "p284",
       "kind": "misc",
       "directed": false,
-      "note": "Gervais dines at Speransky’s and tells the guests about an inspection."
+      "note": "Gervais dines at Speransky's and tells the guests about an inspection."
     },
     {
       "id": "e0108",
@@ -24547,7 +24547,7 @@ window.warAndPeaceGraph = {
       "target": "p289",
       "kind": "misc",
       "directed": false,
-      "note": "Prince Andrew comes to Anna Pavlovna Scherer’s soirée."
+      "note": "Prince Andrew comes to Anna Pavlovna Scherer's soirée."
     },
     {
       "id": "e0109",
@@ -24579,7 +24579,7 @@ window.warAndPeaceGraph = {
       "target": "p183",
       "kind": "service",
       "directed": false,
-      "note": "Shcherbinin is at Kutuzov’s headquarters when the report on the French movements arrives."
+      "note": "Shcherbinin is at Kutuzov's headquarters when the report on the French movements arrives."
     },
     {
       "id": "e0122",
@@ -24587,7 +24587,7 @@ window.warAndPeaceGraph = {
       "target": "p212",
       "kind": "kinship",
       "directed": false,
-      "note": "Berg marries Vera, the Rostovs’ elder daughter."
+      "note": "Berg marries Vera, the Rostovs' elder daughter."
     },
     {
       "id": "e0124",
@@ -24611,7 +24611,7 @@ window.warAndPeaceGraph = {
       "target": "p208",
       "kind": "kinship",
       "directed": false,
-      "note": "Prince Vasili is Hippolyte Kuragin’s father."
+      "note": "Prince Vasili is Hippolyte Kuragin's father."
     },
     {
       "id": "e0127",
@@ -24619,7 +24619,7 @@ window.warAndPeaceGraph = {
       "target": "p208",
       "kind": "kinship",
       "directed": false,
-      "note": "Princess Alina is Hippolyte Kuragin’s mother."
+      "note": "Princess Alina is Hippolyte Kuragin's mother."
     },
     {
       "id": "e0128",
@@ -24627,7 +24627,7 @@ window.warAndPeaceGraph = {
       "target": "p226",
       "kind": "kinship",
       "directed": false,
-      "note": "Nicholas Rostov is Mitya’s father."
+      "note": "Nicholas Rostov is Mitya's father."
     },
     {
       "id": "e0129",
@@ -24635,7 +24635,7 @@ window.warAndPeaceGraph = {
       "target": "p226",
       "kind": "kinship",
       "directed": false,
-      "note": "Mary Bolkonskaya is Mitya Rostov’s mother."
+      "note": "Mary Bolkonskaya is Mitya Rostov's mother."
     },
     {
       "id": "e0130",
@@ -24643,7 +24643,7 @@ window.warAndPeaceGraph = {
       "target": "p228",
       "kind": "kinship",
       "directed": false,
-      "note": "Andrew Bolkonski is Nikolenka’s father."
+      "note": "Andrew Bolkonski is Nikolenka's father."
     },
     {
       "id": "e0131",
@@ -24659,7 +24659,7 @@ window.warAndPeaceGraph = {
       "target": "p187",
       "kind": "service",
       "directed": false,
-      "note": "Andrew serves in Barclay de Tolly’s army after Alexander leaves it."
+      "note": "Andrew serves in Barclay de Tolly's army after Alexander leaves it."
     },
     {
       "id": "e0138",
@@ -24667,7 +24667,7 @@ window.warAndPeaceGraph = {
       "target": "p210",
       "kind": "friendship",
       "directed": false,
-      "note": "Karataev becomes Pierre’s comrade in French captivity."
+      "note": "Karataev becomes Pierre's comrade in French captivity."
     },
     {
       "id": "e0144",
@@ -24675,7 +24675,7 @@ window.warAndPeaceGraph = {
       "target": "p075",
       "kind": "service",
       "directed": false,
-      "note": "Under Napoleon’s battle orders Pernety receives the howitzers of Friant’s division."
+      "note": "Under Napoleon's battle orders Pernety receives the howitzers of Friant's division."
     },
     {
       "id": "e0146",
@@ -24683,7 +24683,7 @@ window.warAndPeaceGraph = {
       "target": "p075",
       "kind": "service",
       "directed": false,
-      "note": "Under Napoleon’s battle orders Pernety receives the howitzers of Dessaix’s division."
+      "note": "Under Napoleon's battle orders Pernety receives the howitzers of Dessaix's division."
     },
     {
       "id": "e0153",
@@ -24731,7 +24731,7 @@ window.warAndPeaceGraph = {
       "target": "p202",
       "kind": "service",
       "directed": false,
-      "note": "Shishkov drafts Alexander’s proclamations at the start of the war of 1812."
+      "note": "Shishkov drafts Alexander's proclamations at the start of the war of 1812."
     },
     {
       "id": "e0162",
@@ -24763,7 +24763,7 @@ window.warAndPeaceGraph = {
       "target": "p107",
       "kind": "service",
       "directed": false,
-      "note": "Seslavin’s detachment is under Dokhturov’s command and gathers intelligence on French movements."
+      "note": "Seslavin's detachment is under Dokhturov's command and gathers intelligence on French movements."
     },
     {
       "id": "e0175",
@@ -24771,7 +24771,7 @@ window.warAndPeaceGraph = {
       "target": "p183",
       "kind": "service",
       "directed": false,
-      "note": "Tit is Kutuzov’s cook."
+      "note": "Tit is Kutuzov's cook."
     },
     {
       "id": "e0178",
@@ -24795,7 +24795,7 @@ window.warAndPeaceGraph = {
       "target": "p216",
       "kind": "kinship",
       "directed": false,
-      "note": "Nicholas Andreevich Bolkonski is Princess Mary’s father."
+      "note": "Nicholas Andreevich Bolkonski is Princess Mary's father."
     },
     {
       "id": "e0184",
@@ -24803,7 +24803,7 @@ window.warAndPeaceGraph = {
       "target": "p217",
       "kind": "kinship",
       "directed": false,
-      "note": "Nicholas Andreevich Bolkonski is Prince Andrew’s father."
+      "note": "Nicholas Andreevich Bolkonski is Prince Andrew's father."
     },
     {
       "id": "e0186",
@@ -24843,7 +24843,7 @@ window.warAndPeaceGraph = {
       "target": "p336",
       "kind": "misc",
       "directed": false,
-      "note": "Rostopchin links the Vereshchagin affair with Klyucharyov’s post office and banishes the postmaster."
+      "note": "Rostopchin links the Vereshchagin affair with Klyucharyov's post office and banishes the postmaster."
     },
     {
       "id": "e0194",
@@ -24875,7 +24875,7 @@ window.warAndPeaceGraph = {
       "target": "p205",
       "kind": "kinship",
       "directed": false,
-      "note": "Marya Lvovna Karagina is Julie’s mother."
+      "note": "Marya Lvovna Karagina is Julie's mother."
     },
     {
       "id": "e0206",
@@ -24883,7 +24883,7 @@ window.warAndPeaceGraph = {
       "target": "p211",
       "kind": "kinship",
       "directed": false,
-      "note": "Natasha is Ilya Rostov’s younger daughter."
+      "note": "Natasha is Ilya Rostov's younger daughter."
     },
     {
       "id": "e0207",
@@ -24891,7 +24891,7 @@ window.warAndPeaceGraph = {
       "target": "p212",
       "kind": "kinship",
       "directed": false,
-      "note": "Vera is Ilya Rostov’s elder daughter."
+      "note": "Vera is Ilya Rostov's elder daughter."
     },
     {
       "id": "e0211",
@@ -24931,7 +24931,7 @@ window.warAndPeaceGraph = {
       "target": "p259",
       "kind": "service",
       "directed": false,
-      "note": "Vyazmitinov reads Alexander’s rescript on the war to the Council of State."
+      "note": "Vyazmitinov reads Alexander's rescript on the war to the Council of State."
     },
     {
       "id": "e0223",
@@ -24963,7 +24963,7 @@ window.warAndPeaceGraph = {
       "target": "p141",
       "kind": "misc",
       "directed": false,
-      "note": "The officer looking for Yermolov is told that he is probably at a ball at Kikin’s."
+      "note": "The officer looking for Yermolov is told that he is probably at a ball at Kikin's."
     },
     {
       "id": "e0231",
@@ -24971,7 +24971,7 @@ window.warAndPeaceGraph = {
       "target": "p152",
       "kind": "service",
       "directed": false,
-      "note": "Napoleon orders Murat to break off the armistice with Bagration’s detachment."
+      "note": "Napoleon orders Murat to break off the armistice with Bagration's detachment."
     },
     {
       "id": "e0235",
@@ -24995,7 +24995,7 @@ window.warAndPeaceGraph = {
       "target": "p262",
       "kind": "misc",
       "directed": false,
-      "note": "Mitka, the uncle’s coachman, plays the balalaika for him after the hunt."
+      "note": "Mitka, the uncle's coachman, plays the balalaika for him after the hunt."
     },
     {
       "id": "e0249",
@@ -25003,7 +25003,7 @@ window.warAndPeaceGraph = {
       "target": "p220",
       "kind": "friendship",
       "directed": false,
-      "note": "Dolokhov is Anatole’s companion in revelry and his accomplice in the attempt to carry off Natasha."
+      "note": "Dolokhov is Anatole's companion in revelry and his accomplice in the attempt to carry off Natasha."
     },
     {
       "id": "e0253",
@@ -25019,7 +25019,7 @@ window.warAndPeaceGraph = {
       "target": "p183",
       "kind": "service",
       "directed": false,
-      "note": "Kaysarov serves at Kutuzov’s headquarters in the 1812 campaign."
+      "note": "Kaysarov serves at Kutuzov's headquarters in the 1812 campaign."
     },
     {
       "id": "e0257",
@@ -25027,7 +25027,7 @@ window.warAndPeaceGraph = {
       "target": "p183",
       "kind": "service",
       "directed": false,
-      "note": "Zherkov serves at Kutuzov’s headquarters and, after being sent away, becomes an orderly officer to Bagration."
+      "note": "Zherkov serves at Kutuzov's headquarters and, after being sent away, becomes an orderly officer to Bagration."
     },
     {
       "id": "e0261",
@@ -25067,7 +25067,7 @@ window.warAndPeaceGraph = {
       "target": "p188",
       "kind": "service",
       "directed": false,
-      "note": "Nostitz withdraws after negotiating with the French, leaving Bagration’s detachment exposed."
+      "note": "Nostitz withdraws after negotiating with the French, leaving Bagration's detachment exposed."
     },
     {
       "id": "e0289",
@@ -25075,7 +25075,7 @@ window.warAndPeaceGraph = {
       "target": "p107",
       "kind": "service",
       "directed": false,
-      "note": "Figner’s detachment is under Dokhturov’s command during the advance on Fominskoye."
+      "note": "Figner's detachment is under Dokhturov's command during the advance on Fominskoye."
     },
     {
       "id": "e0290",
@@ -25083,7 +25083,7 @@ window.warAndPeaceGraph = {
       "target": "p183",
       "kind": "service",
       "directed": false,
-      "note": "Konovnitsyn passes Kutuzov the report on Napoleon’s movement."
+      "note": "Konovnitsyn passes Kutuzov the report on Napoleon's movement."
     },
     {
       "id": "e0296",
@@ -25091,7 +25091,7 @@ window.warAndPeaceGraph = {
       "target": "p221",
       "kind": "kinship",
       "directed": false,
-      "note": "Pierre Bezukhov is Petya’s father."
+      "note": "Pierre Bezukhov is Petya's father."
     },
     {
       "id": "e0297",
@@ -25099,7 +25099,7 @@ window.warAndPeaceGraph = {
       "target": "p221",
       "kind": "kinship",
       "directed": false,
-      "note": "Natasha Bezukhova is Petya’s mother."
+      "note": "Natasha Bezukhova is Petya's mother."
     },
     {
       "id": "e0299",
@@ -25107,7 +25107,7 @@ window.warAndPeaceGraph = {
       "target": "p183",
       "kind": "service",
       "directed": false,
-      "note": "Nesvitski serves on Kutuzov’s staff and carries an order to the crossing of the Enns."
+      "note": "Nesvitski serves on Kutuzov's staff and carries an order to the crossing of the Enns."
     },
     {
       "id": "e0300",
@@ -25115,7 +25115,7 @@ window.warAndPeaceGraph = {
       "target": "p211",
       "kind": "friendship",
       "directed": false,
-      "note": "Princess Mary and Natasha grow close at the wounded Andrew’s bedside."
+      "note": "Princess Mary and Natasha grow close at the wounded Andrew's bedside."
     },
     {
       "id": "e0308",
@@ -25147,7 +25147,7 @@ window.warAndPeaceGraph = {
       "target": "p179",
       "kind": "service",
       "directed": false,
-      "note": "Kamensky cites Ostermann’s report on the shortage of provisions."
+      "note": "Kamensky cites Ostermann's report on the shortage of provisions."
     },
     {
       "id": "e0330",
@@ -25155,7 +25155,7 @@ window.warAndPeaceGraph = {
       "target": "p179",
       "kind": "service",
       "directed": false,
-      "note": "Kamensky cites Sedmoratsky’s report on the shortage of provisions."
+      "note": "Kamensky cites Sedmoratsky's report on the shortage of provisions."
     },
     {
       "id": "e0335",
@@ -25179,7 +25179,7 @@ window.warAndPeaceGraph = {
       "target": "p188",
       "kind": "service",
       "directed": false,
-      "note": "Andrew rides to Bagration’s detachment and watches him in action at Schöngrabern."
+      "note": "Andrew rides to Bagration's detachment and watches him in action at Schöngrabern."
     },
     {
       "id": "e0356",
@@ -25219,7 +25219,7 @@ window.warAndPeaceGraph = {
       "target": "p250",
       "kind": "misc",
       "directed": false,
-      "note": "Mademoiselle Bourienne shows Princess Mary Rameau’s proclamation promising protection to the inhabitants of Smolensk."
+      "note": "Mademoiselle Bourienne shows Princess Mary Rameau's proclamation promising protection to the inhabitants of Smolensk."
     },
     {
       "id": "e0409",
@@ -25235,7 +25235,7 @@ window.warAndPeaceGraph = {
       "target": "p222",
       "kind": "kinship",
       "directed": false,
-      "note": "Pierre Bezukhov is Liza’s father."
+      "note": "Pierre Bezukhov is Liza's father."
     },
     {
       "id": "e0412",
@@ -25243,7 +25243,7 @@ window.warAndPeaceGraph = {
       "target": "p223",
       "kind": "kinship",
       "directed": false,
-      "note": "Pierre Bezukhov is Masha’s father."
+      "note": "Pierre Bezukhov is Masha's father."
     },
     {
       "id": "e0413",
@@ -25251,7 +25251,7 @@ window.warAndPeaceGraph = {
       "target": "p222",
       "kind": "kinship",
       "directed": false,
-      "note": "Natasha Bezukhova is Liza’s mother."
+      "note": "Natasha Bezukhova is Liza's mother."
     },
     {
       "id": "e0414",
@@ -25259,7 +25259,7 @@ window.warAndPeaceGraph = {
       "target": "p223",
       "kind": "kinship",
       "directed": false,
-      "note": "Natasha Bezukhova is Masha’s mother."
+      "note": "Natasha Bezukhova is Masha's mother."
     },
     {
       "id": "e0423",
@@ -25283,7 +25283,7 @@ window.warAndPeaceGraph = {
       "target": "p433",
       "kind": "misc",
       "directed": false,
-      "note": "In the story Bilibin passes on, Kamensky finds the Emperor’s letter to Count T."
+      "note": "In the story Bilibin passes on, Kamensky finds the Emperor's letter to Count T."
     },
     {
       "id": "e0448",
@@ -25299,7 +25299,7 @@ window.warAndPeaceGraph = {
       "target": "p188",
       "kind": "conflict",
       "directed": false,
-      "note": "Lannes takes part in the French attack on Bagration’s detachment at Schöngrabern."
+      "note": "Lannes takes part in the French attack on Bagration's detachment at Schöngrabern."
     },
     {
       "id": "e0514",
@@ -25307,7 +25307,7 @@ window.warAndPeaceGraph = {
       "target": "p217",
       "kind": "friendship",
       "directed": false,
-      "note": "Nesvitski and Andrew share quarters at Kutuzov’s headquarters."
+      "note": "Nesvitski and Andrew share quarters at Kutuzov's headquarters."
     },
     {
       "id": "e0538",
@@ -25315,7 +25315,7 @@ window.warAndPeaceGraph = {
       "target": "p434",
       "kind": "misc",
       "directed": false,
-      "note": "In the story Bilibin passes on, Kamensky finds the Emperor’s letter to Prince V."
+      "note": "In the story Bilibin passes on, Kamensky finds the Emperor's letter to Prince V."
     },
     {
       "id": "e0558",
@@ -25323,7 +25323,7 @@ window.warAndPeaceGraph = {
       "target": "p202",
       "kind": "service",
       "directed": false,
-      "note": "Chernyshev is Alexander’s aide-de-camp and receives Prince Andrew at the Emperor’s headquarters."
+      "note": "Chernyshev is Alexander's aide-de-camp and receives Prince Andrew at the Emperor's headquarters."
     },
     {
       "id": "e0559",
@@ -25347,7 +25347,7 @@ window.warAndPeaceGraph = {
       "target": "p183",
       "kind": "service",
       "directed": false,
-      "note": "Lauriston comes to Kutuzov with Napoleon’s offer of peace."
+      "note": "Lauriston comes to Kutuzov with Napoleon's offer of peace."
     },
     {
       "id": "e0595",
@@ -25355,7 +25355,7 @@ window.warAndPeaceGraph = {
       "target": "p183",
       "kind": "service",
       "directed": false,
-      "note": "Andrew is Kutuzov’s aide-de-camp and asks to stay with Bagration’s detachment."
+      "note": "Andrew is Kutuzov's aide-de-camp and asks to stay with Bagration's detachment."
     },
     {
       "id": "e0645",
@@ -25395,7 +25395,7 @@ window.warAndPeaceGraph = {
       "target": "p215",
       "kind": "service",
       "directed": false,
-      "note": "Dozhoyveyka is the sergeant major in Nicholas Rostov’s squadron."
+      "note": "Dozhoyveyka is the sergeant major in Nicholas Rostov's squadron."
     },
     {
       "id": "e0814",
@@ -25443,7 +25443,7 @@ window.warAndPeaceGraph = {
       "target": "p183",
       "kind": "service",
       "directed": false,
-      "note": "Schmitt serves with Kutuzov’s Russian army and is killed at Krems."
+      "note": "Schmitt serves with Kutuzov's Russian army and is killed at Krems."
     },
     {
       "id": "user-mwzbb2vc-hcku3z",
@@ -25459,7 +25459,7 @@ window.warAndPeaceGraph = {
       "target": "p020",
       "kind": "conflict",
       "directed": false,
-      "note": "Murat takes the Vienna bridge from Auersperg’s Austrians by a ruse."
+      "note": "Murat takes the Vienna bridge from Auersperg's Austrians by a ruse."
     },
     {
       "id": "user-mwzbfalb-yofdl0",
@@ -25467,7 +25467,7 @@ window.warAndPeaceGraph = {
       "target": "p026",
       "kind": "conflict",
       "directed": false,
-      "note": "Napoleon seizes the Duke of Oldenburg’s domains."
+      "note": "Napoleon seizes the Duke of Oldenburg's domains."
     },
     {
       "id": "user-mwzck8zs-1p3x1j",
@@ -25491,7 +25491,7 @@ window.warAndPeaceGraph = {
       "target": "p202",
       "kind": "service",
       "directed": false,
-      "note": "Yakovlev carries Napoleon’s letter, but Alexander does not receive the messenger."
+      "note": "Yakovlev carries Napoleon's letter, but Alexander does not receive the messenger."
     },
     {
       "id": "user-mwzcr1vo-kcnk3x",
@@ -25515,7 +25515,7 @@ window.warAndPeaceGraph = {
       "target": "p127",
       "kind": "conflict",
       "directed": false,
-      "note": "Kutuzov attacks and defeats Mortier’s division at Krems."
+      "note": "Kutuzov attacks and defeats Mortier's division at Krems."
     },
     {
       "id": "user-mwzeeo1d-d9a8mm",
@@ -25547,7 +25547,7 @@ window.warAndPeaceGraph = {
       "target": "p181",
       "kind": "service",
       "directed": false,
-      "note": "Lovaysky and Denisov take part in the partisan detachment’s operations."
+      "note": "Lovaysky and Denisov take part in the partisan detachment's operations."
     },
     {
       "id": "user-mwzes07w-s7qi13",
@@ -25555,7 +25555,7 @@ window.warAndPeaceGraph = {
       "target": "p181",
       "kind": "service",
       "directed": false,
-      "note": "Tikhon Shcherbaty gathers intelligence and brings in prisoners for Denisov’s detachment."
+      "note": "Tikhon Shcherbaty gathers intelligence and brings in prisoners for Denisov's detachment."
     },
     {
       "id": "user-mwzety54-mfbv59",
@@ -25563,7 +25563,7 @@ window.warAndPeaceGraph = {
       "target": "p141",
       "kind": "misc",
       "directed": false,
-      "note": "At Kikin’s ball Nikolay Ivanovich entertains the guests with his dancing."
+      "note": "At Kikin's ball Nikolay Ivanovich entertains the guests with his dancing."
     },
     {
       "id": "user-mwzey76c-yp0knj",
@@ -25571,7 +25571,7 @@ window.warAndPeaceGraph = {
       "target": "p152",
       "kind": "service",
       "directed": false,
-      "note": "D’Ideville interprets for Napoleon in his conversation with the captured Lavrushka."
+      "note": "D'Ideville interprets for Napoleon in his conversation with the captured Lavrushka."
     },
     {
       "id": "user-mwzezqea-iry9bd",
@@ -25587,7 +25587,7 @@ window.warAndPeaceGraph = {
       "target": "p151",
       "kind": "conflict",
       "directed": false,
-      "note": "Napoleon is held responsible for the execution of the Duc d’Enghien."
+      "note": "Napoleon is held responsible for the execution of the Duc d'Enghien."
     },
     {
       "id": "user-mwzffn39-tjrb0h",
@@ -25611,7 +25611,7 @@ window.warAndPeaceGraph = {
       "target": "p152",
       "kind": "service",
       "directed": false,
-      "note": "Berthier, the chief of staff, is present at Napoleon’s dinner with Balashev."
+      "note": "Berthier, the chief of staff, is present at Napoleon's dinner with Balashev."
     },
     {
       "id": "user-mwzfr2wd-sa1qad",
@@ -25619,7 +25619,7 @@ window.warAndPeaceGraph = {
       "target": "p152",
       "kind": "service",
       "directed": false,
-      "note": "Bessières is present at Napoleon’s dinner with Balashev."
+      "note": "Bessières is present at Napoleon's dinner with Balashev."
     },
     {
       "id": "user-mwzfx2op-b5n3tj",
@@ -25627,7 +25627,7 @@ window.warAndPeaceGraph = {
       "target": "p181",
       "kind": "conflict",
       "directed": false,
-      "note": "Telyanin steals Denisov’s purse, and Rostov catches him in the act."
+      "note": "Telyanin steals Denisov's purse, and Rostov catches him in the act."
     },
     {
       "id": "user-mwzfycdh-idlhar",
@@ -25635,7 +25635,7 @@ window.warAndPeaceGraph = {
       "target": "p183",
       "kind": "service",
       "directed": false,
-      "note": "Kutuzov tells Andrew to collect the spies’ reports from Kozlovsky."
+      "note": "Kutuzov tells Andrew to collect the spies' reports from Kozlovsky."
     },
     {
       "id": "user-mwzg1gdi-zid040",
@@ -25643,7 +25643,7 @@ window.warAndPeaceGraph = {
       "target": "p181",
       "kind": "service",
       "directed": false,
-      "note": "The cadet Mironov serves in Denisov’s squadron."
+      "note": "The cadet Mironov serves in Denisov's squadron."
     },
     {
       "id": "user-mwzg1rpt-rrmsvq",
@@ -25651,7 +25651,7 @@ window.warAndPeaceGraph = {
       "target": "p181",
       "kind": "misc",
       "directed": false,
-      "note": "Denisov loses at cards at Bykov’s."
+      "note": "Denisov loses at cards at Bykov's."
     },
     {
       "id": "user-mwzg2adr-1ac1to",
@@ -25659,7 +25659,7 @@ window.warAndPeaceGraph = {
       "target": "p181",
       "kind": "service",
       "directed": false,
-      "note": "Denisov and Dementyev are at the hussars’ quarters when Rostov arrives."
+      "note": "Denisov and Dementyev are at the hussars' quarters when Rostov arrives."
     },
     {
       "id": "user-mwzg35iu-twah2s",
@@ -25707,7 +25707,7 @@ window.warAndPeaceGraph = {
       "target": "p184",
       "kind": "service",
       "directed": false,
-      "note": "As regimental commander, Schubert rides round Denisov’s squadron before the battle."
+      "note": "As regimental commander, Schubert rides round Denisov's squadron before the battle."
     },
     {
       "id": "user-mwzkekk3-3cr4z2",
@@ -25715,7 +25715,7 @@ window.warAndPeaceGraph = {
       "target": "p181",
       "kind": "service",
       "directed": false,
-      "note": "Petya joins Denisov’s detachment and is killed in an attack."
+      "note": "Petya joins Denisov's detachment and is killed in an attack."
     },
     {
       "id": "user-mwzklq8g-wjwqof",
@@ -25747,7 +25747,7 @@ window.warAndPeaceGraph = {
       "target": "p439",
       "kind": "misc",
       "directed": false,
-      "note": "Kutuzov holds the council in Savostyanov’s hut at Fili."
+      "note": "Kutuzov holds the council in Savostyanov's hut at Fili."
     },
     {
       "id": "user-mwzl7pnf-w7xigj",
@@ -25755,7 +25755,7 @@ window.warAndPeaceGraph = {
       "target": "p186",
       "kind": "service",
       "directed": false,
-      "note": "Dolokhov serves in Timokhin’s company and distinguishes himself at Schöngrabern."
+      "note": "Dolokhov serves in Timokhin's company and distinguishes himself at Schöngrabern."
     },
     {
       "id": "user-mwzlgkba-nsvwxf",
@@ -25787,7 +25787,7 @@ window.warAndPeaceGraph = {
       "target": "p195",
       "kind": "indirect_kinship",
       "directed": false,
-      "note": "Bezukhov is Anna Mikhaylovna’s distant uncle and her son’s godfather."
+      "note": "Bezukhov is Anna Mikhaylovna's distant uncle and her son's godfather."
     },
     {
       "id": "user-mwzlycz3-v24xu6",
@@ -25795,7 +25795,7 @@ window.warAndPeaceGraph = {
       "target": "p289",
       "kind": "misc",
       "directed": false,
-      "note": "Anna Mikhaylovna comes to Anna Pavlovna’s salon to ask Prince Vasili to help Boris."
+      "note": "Anna Mikhaylovna comes to Anna Pavlovna's salon to ask Prince Vasili to help Boris."
     },
     {
       "id": "user-mwzm4kz4-jebro0",
@@ -25803,7 +25803,7 @@ window.warAndPeaceGraph = {
       "target": "p182",
       "kind": "friendship",
       "directed": false,
-      "note": "Boris and Berg are both regular visitors at the Rostovs’ and serve in the Guards."
+      "note": "Boris and Berg are both regular visitors at the Rostovs' and serve in the Guards."
     },
     {
       "id": "user-mwzm5zje-js85gk",
@@ -25827,7 +25827,7 @@ window.warAndPeaceGraph = {
       "target": "p197",
       "kind": "misc",
       "directed": false,
-      "note": "Madame Karagina comes with Julie to Countess Rostova’s name-day party."
+      "note": "Madame Karagina comes with Julie to Countess Rostova's name-day party."
     },
     {
       "id": "user-mwzmc21d-qcqois",
@@ -25851,7 +25851,7 @@ window.warAndPeaceGraph = {
       "target": "p207",
       "kind": "kinship",
       "directed": false,
-      "note": "Prince Vasili is Anatole Kuragin’s father."
+      "note": "Prince Vasili is Anatole Kuragin's father."
     },
     {
       "id": "user-mwzp4z7w-6urik1",
@@ -25859,7 +25859,7 @@ window.warAndPeaceGraph = {
       "target": "p209",
       "kind": "kinship",
       "directed": false,
-      "note": "Prince Vasili is Hélène’s father."
+      "note": "Prince Vasili is Hélène's father."
     },
     {
       "id": "user-mwzp6u0u-jxdkyo",
@@ -25867,7 +25867,7 @@ window.warAndPeaceGraph = {
       "target": "p207",
       "kind": "kinship",
       "directed": false,
-      "note": "Princess Alina is Anatole Kuragin’s mother."
+      "note": "Princess Alina is Anatole Kuragin's mother."
     },
     {
       "id": "user-mwzp79c1-77uelr",
@@ -25875,7 +25875,7 @@ window.warAndPeaceGraph = {
       "target": "p209",
       "kind": "kinship",
       "directed": false,
-      "note": "Princess Alina is Hélène’s mother."
+      "note": "Princess Alina is Hélène's mother."
     },
     {
       "id": "user-mwzp7umm-yxc2yu",
@@ -25915,7 +25915,7 @@ window.warAndPeaceGraph = {
       "target": "p211",
       "kind": "love",
       "directed": false,
-      "note": "Natasha’s brief infatuation with Anatole nearly ends in an elopement."
+      "note": "Natasha's brief infatuation with Anatole nearly ends in an elopement."
     },
     {
       "id": "user-mwzpi9id-2324sv",
@@ -25947,7 +25947,7 @@ window.warAndPeaceGraph = {
       "target": "p208",
       "kind": "misc",
       "directed": false,
-      "note": "Hippolyte brings the Vicomte de Mortemart to Anna Pavlovna’s soirée."
+      "note": "Hippolyte brings the Vicomte de Mortemart to Anna Pavlovna's soirée."
     },
     {
       "id": "user-mwzpyh1x-jhdz7c",
@@ -25963,7 +25963,7 @@ window.warAndPeaceGraph = {
       "target": "p335",
       "kind": "misc",
       "directed": false,
-      "note": "Rumyantsev frequents Hélène’s salon and considers her a clever woman."
+      "note": "Rumyantsev frequents Hélène's salon and considers her a clever woman."
     },
     {
       "id": "user-mwzq28on-ktk9sz",
@@ -25979,7 +25979,7 @@ window.warAndPeaceGraph = {
       "target": "p229",
       "kind": "indirect_kinship",
       "directed": false,
-      "note": "Cyril Bezukhov is Olga Mamontova’s uncle."
+      "note": "Cyril Bezukhov is Olga Mamontova's uncle."
     },
     {
       "id": "user-mx0vc0s6-7hyrp4",
@@ -26011,7 +26011,7 @@ window.warAndPeaceGraph = {
       "target": "p399",
       "kind": "friendship",
       "directed": false,
-      "note": "Prince Fyodor, Pierre’s new friend, calls him to Petersburg to discuss the affairs of their society."
+      "note": "Prince Fyodor, Pierre's new friend, calls him to Petersburg to discuss the affairs of their society."
     },
     {
       "id": "user-mx0vjzey-jjx1qq",
@@ -26027,7 +26027,7 @@ window.warAndPeaceGraph = {
       "target": "p356",
       "kind": "misc",
       "directed": false,
-      "note": "Pierre asks Sofya Danilovna about the late Bazdeev’s papers."
+      "note": "Pierre asks Sofya Danilovna about the late Bazdeev's papers."
     },
     {
       "id": "user-mx0vm6ti-nclajm",
@@ -26051,7 +26051,7 @@ window.warAndPeaceGraph = {
       "target": "p197",
       "kind": "kinship",
       "directed": false,
-      "note": "Countess Rostova is Natasha’s mother."
+      "note": "Countess Rostova is Natasha's mother."
     },
     {
       "id": "user-mx0z8ib0-uzvcdi",
@@ -26067,7 +26067,7 @@ window.warAndPeaceGraph = {
       "target": "p214",
       "kind": "friendship",
       "directed": false,
-      "note": "Close friends since childhood; Sonya gives away Natasha’s plan to elope in order to save her."
+      "note": "Close friends since childhood; Sonya gives away Natasha's plan to elope in order to save her."
     },
     {
       "id": "user-mx0ze04w-gfjhtw",
@@ -26075,7 +26075,7 @@ window.warAndPeaceGraph = {
       "target": "p217",
       "kind": "love",
       "directed": false,
-      "note": "They become engaged, part after the affair with Anatole and are reconciled before Andrew’s death."
+      "note": "They become engaged, part after the affair with Anatole and are reconciled before Andrew's death."
     },
     {
       "id": "user-mx0zffws-qwruy6",
@@ -26083,7 +26083,7 @@ window.warAndPeaceGraph = {
       "target": "p302",
       "kind": "misc",
       "directed": false,
-      "note": "Natasha shows Nicholas Duport’s steps, which she has seen on the stage."
+      "note": "Natasha shows Nicholas Duport's steps, which she has seen on the stage."
     },
     {
       "id": "user-mx0zi6n8-00un4p",
@@ -26091,7 +26091,7 @@ window.warAndPeaceGraph = {
       "target": "p215",
       "kind": "kinship",
       "directed": false,
-      "note": "Ilya Rostov is Nicholas’s father."
+      "note": "Ilya Rostov is Nicholas's father."
     },
     {
       "id": "user-mx0zifyk-xdoll2",
@@ -26107,7 +26107,7 @@ window.warAndPeaceGraph = {
       "target": "p355",
       "kind": "misc",
       "directed": false,
-      "note": "Ilya Rostov’s family stays with the merchant Bronnikov in Yaroslavl."
+      "note": "Ilya Rostov's family stays with the merchant Bronnikov in Yaroslavl."
     },
     {
       "id": "user-mx0zror5-okpase",
@@ -26115,7 +26115,7 @@ window.warAndPeaceGraph = {
       "target": "p196",
       "kind": "misc",
       "directed": false,
-      "note": "Madame Melyukova is the Rostovs’ neighbour, whom their young people visit in fancy dress."
+      "note": "Madame Melyukova is the Rostovs' neighbour, whom their young people visit in fancy dress."
     },
     {
       "id": "user-mx0zs9z2-c8rgej",
@@ -26139,7 +26139,7 @@ window.warAndPeaceGraph = {
       "target": "p238",
       "kind": "support",
       "directed": false,
-      "note": "Marya Dmitrievna Akhrosimova is a guest at the count’s name-day party and later has his family to stay in Moscow."
+      "note": "Marya Dmitrievna Akhrosimova is a guest at the count's name-day party and later has his family to stay in Moscow."
     },
     {
       "id": "user-mx101wi9-nyx9li",
@@ -26155,7 +26155,7 @@ window.warAndPeaceGraph = {
       "target": "p215",
       "kind": "kinship",
       "directed": false,
-      "note": "Natalya Rostova is Nicholas’s mother."
+      "note": "Natalya Rostova is Nicholas's mother."
     },
     {
       "id": "user-mx1037nv-m86m7m",
@@ -26179,7 +26179,7 @@ window.warAndPeaceGraph = {
       "target": "p197",
       "kind": "support",
       "directed": false,
-      "note": "Peronskaya, a friend of the countess, takes the Rostovs to Natasha’s first grand ball."
+      "note": "Peronskaya, a friend of the countess, takes the Rostovs to Natasha's first grand ball."
     },
     {
       "id": "user-mx10b3gh-6kh7da",
@@ -26219,7 +26219,7 @@ window.warAndPeaceGraph = {
       "target": "p197",
       "kind": "service",
       "directed": false,
-      "note": "Madame Schoss was governess to Countess Rostova’s daughters."
+      "note": "Madame Schoss was governess to Countess Rostova's daughters."
     },
     {
       "id": "user-mx10eqk7-azhccf",
@@ -26275,7 +26275,7 @@ window.warAndPeaceGraph = {
       "target": "p215",
       "kind": "kinship",
       "directed": false,
-      "note": "Nicholas Rostov is Andrew Rostov’s father."
+      "note": "Nicholas Rostov is Andrew Rostov's father."
     },
     {
       "id": "user-mx113ulu-ig7xih",
@@ -26283,7 +26283,7 @@ window.warAndPeaceGraph = {
       "target": "p216",
       "kind": "kinship",
       "directed": false,
-      "note": "Mary Bolkonskaya is Andrew Rostov’s mother."
+      "note": "Mary Bolkonskaya is Andrew Rostov's mother."
     },
     {
       "id": "user-mx1151eu-jgdccq",
@@ -26323,7 +26323,7 @@ window.warAndPeaceGraph = {
       "target": "p198",
       "kind": "misc",
       "directed": false,
-      "note": "Lise, the old prince’s daughter-in-law, stays with him at Bald Hills."
+      "note": "Lise, the old prince's daughter-in-law, stays with him at Bald Hills."
     },
     {
       "id": "user-mx11bzsy-c45t7r",
@@ -26363,7 +26363,7 @@ window.warAndPeaceGraph = {
       "target": "p198",
       "kind": "misc",
       "directed": false,
-      "note": "Chatrov is the prince’s old comrade-in-arms and one of the few guests at his dinner."
+      "note": "Chatrov is the prince's old comrade-in-arms and one of the few guests at his dinner."
     },
     {
       "id": "user-mx11nj8k-dpo3v5",
@@ -26371,7 +26371,7 @@ window.warAndPeaceGraph = {
       "target": "p216",
       "kind": "indirect_kinship",
       "directed": false,
-      "note": "Mary Bolkonskaya stays in Voronezh with Anna Malvintseva, her aunt on her mother’s side."
+      "note": "Mary Bolkonskaya stays in Voronezh with Anna Malvintseva, her aunt on her mother's side."
     },
     {
       "id": "user-mx11oui8-lj3j03",
@@ -26387,7 +26387,7 @@ window.warAndPeaceGraph = {
       "target": "p216",
       "kind": "misc",
       "directed": false,
-      "note": "Under Fedosyushka’s influence Mary plans to become a pilgrim herself."
+      "note": "Under Fedosyushka's influence Mary plans to become a pilgrim herself."
     },
     {
       "id": "user-mx11pvjs-9oyb4d",
@@ -26403,7 +26403,7 @@ window.warAndPeaceGraph = {
       "target": "p216",
       "kind": "support",
       "directed": false,
-      "note": "Mary’s confessor approves her intention to set off as a wanderer."
+      "note": "Mary's confessor approves her intention to set off as a wanderer."
     },
     {
       "id": "user-mx11qjj4-hzda1s",
@@ -26411,7 +26411,7 @@ window.warAndPeaceGraph = {
       "target": "p216",
       "kind": "support",
       "directed": false,
-      "note": "Mary’s old nurse comes to her at night when Lise’s labour begins."
+      "note": "Mary's old nurse comes to her at night when Lise's labour begins."
     },
     {
       "id": "user-mx11xgxo-7cq0g5",
@@ -26419,7 +26419,7 @@ window.warAndPeaceGraph = {
       "target": "p254",
       "kind": "service",
       "directed": false,
-      "note": "Anton is Andrew’s old attendant, who greets Pierre at Bogucharovo."
+      "note": "Anton is Andrew's old attendant, who greets Pierre at Bogucharovo."
     },
     {
       "id": "user-mx11ybtg-fw655r",
@@ -26427,7 +26427,7 @@ window.warAndPeaceGraph = {
       "target": "p411",
       "kind": "support",
       "directed": false,
-      "note": "At Kochubey’s Andrew tells of his visit to Arakcheev and meets Speransky."
+      "note": "At Kochubey's Andrew tells of his visit to Arakcheev and meets Speransky."
     },
     {
       "id": "user-mx123hvm-vzye68",
@@ -26435,7 +26435,7 @@ window.warAndPeaceGraph = {
       "target": "p218",
       "kind": "support",
       "directed": false,
-      "note": "Marya Bogdanovna comes to Bald Hills to deliver Lise’s child."
+      "note": "Marya Bogdanovna comes to Bald Hills to deliver Lise's child."
     },
     {
       "id": "user-mx12b567-fdm6kb",
@@ -26443,7 +26443,7 @@ window.warAndPeaceGraph = {
       "target": "p195",
       "kind": "indirect_kinship",
       "directed": false,
-      "note": "Cyril Bezukhov is Katish Mamontova’s uncle."
+      "note": "Cyril Bezukhov is Katish Mamontova's uncle."
     },
     {
       "id": "user-mx12bbab-6v4q0q",
@@ -26451,7 +26451,7 @@ window.warAndPeaceGraph = {
       "target": "p195",
       "kind": "indirect_kinship",
       "directed": false,
-      "note": "Cyril Bezukhov is Sophie Mamontova’s uncle."
+      "note": "Cyril Bezukhov is Sophie Mamontova's uncle."
     },
     {
       "id": "user-mx12ihhd-dixrqq",
@@ -26467,7 +26467,7 @@ window.warAndPeaceGraph = {
       "target": "p202",
       "kind": "service",
       "directed": false,
-      "note": "Wylie is Alexander I’s physician."
+      "note": "Wylie is Alexander I's physician."
     },
     {
       "id": "user-mx12m7h1-1esjr5",
@@ -26475,7 +26475,7 @@ window.warAndPeaceGraph = {
       "target": "p238",
       "kind": "service",
       "directed": false,
-      "note": "On Marya Dmitrievna’s orders Gavrilo meets Anatole at the porch."
+      "note": "On Marya Dmitrievna's orders Gavrilo meets Anatole at the porch."
     },
     {
       "id": "user-mx12n8j9-pf0aq4",
@@ -26483,7 +26483,7 @@ window.warAndPeaceGraph = {
       "target": "p238",
       "kind": "misc",
       "directed": false,
-      "note": "Marya Dmitrievna recalls Princess Irina’s visit and her unusual sleeves."
+      "note": "Marya Dmitrievna recalls Princess Irina's visit and her unusual sleeves."
     },
     {
       "id": "user-mx12oaqf-8me37e",
@@ -26491,7 +26491,7 @@ window.warAndPeaceGraph = {
       "target": "p287",
       "kind": "misc",
       "directed": false,
-      "note": "Marya Dmitrievna takes the young ladies to Madame Aubert-Chalmet’s to buy clothes."
+      "note": "Marya Dmitrievna takes the young ladies to Madame Aubert-Chalmet's to buy clothes."
     },
     {
       "id": "user-mx12zyzb-3p8mkk",
@@ -26499,7 +26499,7 @@ window.warAndPeaceGraph = {
       "target": "p428",
       "kind": "misc",
       "directed": false,
-      "note": "Alpatych stays at Ferapontov’s inn in Smolensk and sees him hand his stores over to the soldiers."
+      "note": "Alpatych stays at Ferapontov's inn in Smolensk and sees him hand his stores over to the soldiers."
     },
     {
       "id": "user-mx13fqou-r741lv",
@@ -26531,7 +26531,7 @@ window.warAndPeaceGraph = {
       "target": "p289",
       "kind": "misc",
       "directed": false,
-      "note": "Anna Pavlovna introduces Krug, the chargé d’affaires from Copenhagen, to Boris."
+      "note": "Anna Pavlovna introduces Krug, the chargé d'affaires from Copenhagen, to Boris."
     },
     {
       "id": "user-mx1414s7-8yfime",
@@ -26547,7 +26547,7 @@ window.warAndPeaceGraph = {
       "target": "p202",
       "kind": "service",
       "directed": false,
-      "note": "Wolzogen serves at Alexander’s side and supports Pfuel’s plan."
+      "note": "Wolzogen serves at Alexander's side and supports Pfuel's plan."
     },
     {
       "id": "action-p306-p202",
@@ -26563,7 +26563,7 @@ window.warAndPeaceGraph = {
       "target": "p202",
       "kind": "service",
       "directed": false,
-      "note": "Armfelt is one of Alexander’s advisers at the start of the war of 1812."
+      "note": "Armfelt is one of Alexander's advisers at the start of the war of 1812."
     },
     {
       "id": "action-p308-p202",
@@ -26619,7 +26619,7 @@ window.warAndPeaceGraph = {
       "target": "p196",
       "kind": "misc",
       "directed": false,
-      "note": "At Ilya Rostov’s dinner Bekleshov sits next to the guest of honour, Bagration."
+      "note": "At Ilya Rostov's dinner Bekleshov sits next to the guest of honour, Bagration."
     },
     {
       "id": "action-p367-p196",
@@ -26627,7 +26627,7 @@ window.warAndPeaceGraph = {
       "target": "p196",
       "kind": "misc",
       "directed": false,
-      "note": "At Ilya Rostov’s dinner Naryshkin sits next to Bagration and tells a story about Suvorov."
+      "note": "At Ilya Rostov's dinner Naryshkin sits next to Bagration and tells a story about Suvorov."
     },
     {
       "id": "action-p144-p152",
@@ -26675,7 +26675,7 @@ window.warAndPeaceGraph = {
       "target": "p268",
       "kind": "kinship",
       "directed": false,
-      "note": "Vasilyich is Mishka’s grandfather."
+      "note": "Vasilyich is Mishka's grandfather."
     },
     {
       "id": "action-p268-p292",
@@ -26683,7 +26683,7 @@ window.warAndPeaceGraph = {
       "target": "p292",
       "kind": "misc",
       "directed": false,
-      "note": "Ignat finds Mishka playing the clavichord in the Rostovs’ deserted house."
+      "note": "Ignat finds Mishka playing the clavichord in the Rostovs' deserted house."
     },
     {
       "id": "action-p210-p331",
@@ -26699,7 +26699,7 @@ window.warAndPeaceGraph = {
       "target": "p255",
       "kind": "service",
       "directed": false,
-      "note": "Smolyaninov conducts part of Pierre’s Masonic initiation."
+      "note": "Smolyaninov conducts part of Pierre's Masonic initiation."
     },
     {
       "id": "action-p248-p198",
@@ -26707,7 +26707,7 @@ window.warAndPeaceGraph = {
       "target": "p198",
       "kind": "service",
       "directed": false,
-      "note": "Alpatych manages the old prince’s estates and goes to Smolensk on his errand."
+      "note": "Alpatych manages the old prince's estates and goes to Smolensk on his errand."
     },
     {
       "id": "action-p248-p432",
@@ -26739,7 +26739,7 @@ window.warAndPeaceGraph = {
       "target": "p196",
       "kind": "service",
       "directed": false,
-      "note": "Preparing the dinner in Bagration’s honour, Ilya Rostov sends for Ilyushka the gypsy."
+      "note": "Preparing the dinner in Bagration's honour, Ilya Rostov sends for Ilyushka the gypsy."
     },
     {
       "id": "action-p454-p152",
@@ -26747,7 +26747,7 @@ window.warAndPeaceGraph = {
       "target": "p152",
       "kind": "service",
       "directed": false,
-      "note": "Roustam is Napoleon’s Mamluk; he waits at the porch while the Emperor receives Balashev."
+      "note": "Roustam is Napoleon's Mamluk; he waits at the porch while the Emperor receives Balashev."
     },
     {
       "id": "action-p455-p177",
@@ -26771,7 +26771,7 @@ window.warAndPeaceGraph = {
       "target": "p228",
       "kind": "kinship",
       "directed": false,
-      "note": "Mary Bolkonskaya brings up her nephew Nikolenka after Lise’s death."
+      "note": "Mary Bolkonskaya brings up her nephew Nikolenka after Lise's death."
     },
     {
       "id": "action-p202-p152",
@@ -26795,7 +26795,7 @@ window.warAndPeaceGraph = {
       "target": "p260",
       "kind": "service",
       "directed": false,
-      "note": "Napoleon receives Balashev in Vilna as Alexander’s envoy."
+      "note": "Napoleon receives Balashev in Vilna as Alexander's envoy."
     },
     {
       "id": "action-p152-p056",
@@ -26827,7 +26827,7 @@ window.warAndPeaceGraph = {
       "target": "p214",
       "kind": "support",
       "directed": false,
-      "note": "Sonya reveals Natasha’s plan to elope to Marya Dmitrievna."
+      "note": "Sonya reveals Natasha's plan to elope to Marya Dmitrievna."
     },
     {
       "id": "action-p216-p207",
@@ -26851,7 +26851,7 @@ window.warAndPeaceGraph = {
       "target": "p250",
       "kind": "service",
       "directed": false,
-      "note": "Mademoiselle Bourienne lives with Mary as her companion; Anatole’s courtship complicates their relations."
+      "note": "Mademoiselle Bourienne lives with Mary as her companion; Anatole's courtship complicates their relations."
     },
     {
       "id": "action-p191-p210",
@@ -26867,7 +26867,7 @@ window.warAndPeaceGraph = {
       "target": "p230",
       "kind": "conflict",
       "directed": false,
-      "note": "Anna Mikhaylovna and Katish struggle over the dying count’s portfolio of papers."
+      "note": "Anna Mikhaylovna and Katish struggle over the dying count's portfolio of papers."
     },
     {
       "id": "action-p230-p193",
@@ -26875,7 +26875,7 @@ window.warAndPeaceGraph = {
       "target": "p193",
       "kind": "misc",
       "directed": false,
-      "note": "Prince Vasili and Katish discuss how to stop the old count’s will from taking effect."
+      "note": "Prince Vasili and Katish discuss how to stop the old count's will from taking effect."
     },
     {
       "id": "action-p071-p213",
@@ -26907,7 +26907,7 @@ window.warAndPeaceGraph = {
       "target": "p065",
       "kind": "support",
       "directed": false,
-      "note": "The Cossack Likhachov sharpens Petya’s sabre before the fight."
+      "note": "The Cossack Likhachov sharpens Petya's sabre before the fight."
     },
     {
       "id": "action-p210-p064",
@@ -26995,7 +26995,7 @@ window.warAndPeaceGraph = {
       "target": "p184",
       "kind": "service",
       "directed": false,
-      "note": "Kirsten urges Rostov to apologise to Schubert for the sake of the regiment’s honour."
+      "note": "Kirsten urges Rostov to apologise to Schubert for the sake of the regiment's honour."
     },
     {
       "id": "action-p457-p195",
@@ -27107,7 +27107,7 @@ window.warAndPeaceGraph = {
       "target": "p212",
       "kind": "misc",
       "directed": false,
-      "note": "In the family Vera is teased with the nickname ‘Madame de Genlis’."
+      "note": "In the family Vera is teased with the nickname 'Madame de Genlis'."
     },
     {
       "id": "action-p475-p183",
@@ -27155,7 +27155,7 @@ window.warAndPeaceGraph = {
       "target": "p188",
       "kind": "misc",
       "directed": false,
-      "note": "Ilya Rostov organises the English Club dinner in Bagration’s honour."
+      "note": "Ilya Rostov organises the English Club dinner in Bagration's honour."
     },
     {
       "id": "action-p210-p216",
@@ -27227,7 +27227,7 @@ window.warAndPeaceGraph = {
       "target": "p409",
       "kind": "misc",
       "directed": false,
-      "note": "After Pierre’s captivity Marya Abramovna invites him to her house and repeats the rumours about him."
+      "note": "After Pierre's captivity Marya Abramovna invites him to her house and repeats the rumours about him."
     },
     {
       "id": "action-p408-p196",
@@ -27251,7 +27251,7 @@ window.warAndPeaceGraph = {
       "target": "p281",
       "kind": "service",
       "directed": false,
-      "note": "Arakcheev rejects Andrew’s memorandum on army regulations but offers to put him on a committee."
+      "note": "Arakcheev rejects Andrew's memorandum on army regulations but offers to put him on a committee."
     },
     {
       "id": "action-p209-p211",
@@ -27275,7 +27275,7 @@ window.warAndPeaceGraph = {
       "target": "p210",
       "kind": "support",
       "directed": false,
-      "note": "Marya Dmitrievna makes Pierre promise to keep silent and tells him about Natasha’s thwarted elopement."
+      "note": "Marya Dmitrievna makes Pierre promise to keep silent and tells him about Natasha's thwarted elopement."
     },
     {
       "id": "action-p210-p289",
@@ -27291,7 +27291,7 @@ window.warAndPeaceGraph = {
       "target": "p193",
       "kind": "support",
       "directed": false,
-      "note": "Anna Mikhaylovna obtains Prince Vasili’s help in getting Boris transferred to the Guards."
+      "note": "Anna Mikhaylovna obtains Prince Vasili's help in getting Boris transferred to the Guards."
     },
     {
       "id": "action-p204-p195",
@@ -27299,7 +27299,7 @@ window.warAndPeaceGraph = {
       "target": "p195",
       "kind": "misc",
       "directed": false,
-      "note": "Cyril Bezukhov is Boris’s godfather."
+      "note": "Cyril Bezukhov is Boris's godfather."
     },
     {
       "id": "action-p198-p193",
@@ -27307,7 +27307,7 @@ window.warAndPeaceGraph = {
       "target": "p193",
       "kind": "misc",
       "directed": false,
-      "note": "Prince Vasili comes to Bald Hills to propose Anatole as a husband for the old prince’s daughter."
+      "note": "Prince Vasili comes to Bald Hills to propose Anatole as a husband for the old prince's daughter."
     },
     {
       "id": "action-p210-p230",
@@ -27323,7 +27323,7 @@ window.warAndPeaceGraph = {
       "target": "p290",
       "kind": "support",
       "directed": false,
-      "note": "Pierre answers Marya Nikolaevna’s plea to rescue her daughter during the fire."
+      "note": "Pierre answers Marya Nikolaevna's plea to rescue her daughter during the fire."
     },
     {
       "id": "action-p210-p315",
@@ -27355,7 +27355,7 @@ window.warAndPeaceGraph = {
       "target": "p181",
       "kind": "support",
       "directed": false,
-      "note": "Pierre is among the prisoners freed by Denisov’s detachment."
+      "note": "Pierre is among the prisoners freed by Denisov's detachment."
     },
     {
       "id": "action-p215-p158",
@@ -27363,7 +27363,7 @@ window.warAndPeaceGraph = {
       "target": "p158",
       "kind": "conflict",
       "directed": false,
-      "note": "Nicholas catches Telyanin stealing Denisov’s purse."
+      "note": "Nicholas catches Telyanin stealing Denisov's purse."
     },
     {
       "id": "action-p215-p184",
@@ -27395,7 +27395,7 @@ window.warAndPeaceGraph = {
       "target": "p228",
       "kind": "service",
       "directed": false,
-      "note": "Dessalles is Nikolenka’s tutor and tries to take him out of the room during the grown-ups’ argument."
+      "note": "Dessalles is Nikolenka's tutor and tries to take him out of the room during the grown-ups' argument."
     },
     {
       "id": "kinship-p105-p438",
@@ -27435,7 +27435,7 @@ window.warAndPeaceGraph = {
       "target": "p176",
       "kind": "service",
       "directed": false,
-      "note": "Davout receives Balashev and demands that Alexander’s letter for Napoleon be handed to him."
+      "note": "Davout receives Balashev and demands that Alexander's letter for Napoleon be handed to him."
     },
     {
       "id": "action-p260-p051",
@@ -27467,7 +27467,7 @@ window.warAndPeaceGraph = {
       "target": "p183",
       "kind": "service",
       "directed": false,
-      "note": "After the capitulation at Ulm Mack arrives at Kutuzov’s headquarters."
+      "note": "After the capitulation at Ulm Mack arrives at Kutuzov's headquarters."
     },
     {
       "id": "action-p017-p183",
@@ -27475,7 +27475,7 @@ window.warAndPeaceGraph = {
       "target": "p183",
       "kind": "service",
       "directed": false,
-      "note": "Weyrother reads out the battle orders at Kutuzov’s council of war before Austerlitz."
+      "note": "Weyrother reads out the battle orders at Kutuzov's council of war before Austerlitz."
     },
     {
       "id": "action-p017-p159",
@@ -27483,7 +27483,7 @@ window.warAndPeaceGraph = {
       "target": "p159",
       "kind": "conflict",
       "directed": false,
-      "note": "Langeron objects to Weyrother’s plan at the council of war before Austerlitz."
+      "note": "Langeron objects to Weyrother's plan at the council of war before Austerlitz."
     },
     {
       "id": "action-p040-p183",
@@ -27491,7 +27491,7 @@ window.warAndPeaceGraph = {
       "target": "p183",
       "kind": "conflict",
       "directed": false,
-      "note": "Kutuzov angrily dresses down Brozin, although he is not to blame for the troops’ delay."
+      "note": "Kutuzov angrily dresses down Brozin, although he is not to blame for the troops' delay."
     },
     {
       "id": "action-p066-p183",
@@ -27523,7 +27523,7 @@ window.warAndPeaceGraph = {
       "target": "p182",
       "kind": "misc",
       "directed": false,
-      "note": "Berg comes to an agreement with Ilya Rostov about Vera’s dowry."
+      "note": "Berg comes to an agreement with Ilya Rostov about Vera's dowry."
     },
     {
       "id": "action-p196-p245",
@@ -27531,7 +27531,7 @@ window.warAndPeaceGraph = {
       "target": "p245",
       "kind": "service",
       "directed": false,
-      "note": "Ilya Rostov sends Mitenka for flowers for the dinner in Bagration’s honour."
+      "note": "Ilya Rostov sends Mitenka for flowers for the dinner in Bagration's honour."
     },
     {
       "id": "action-p196-p344",
@@ -27563,7 +27563,7 @@ window.warAndPeaceGraph = {
       "target": "p404",
       "kind": "conflict",
       "directed": false,
-      "note": "The old prince recalls his clash with Zubov at Catherine II’s coffin."
+      "note": "The old prince recalls his clash with Zubov at Catherine II's coffin."
     },
     {
       "id": "friendship-p207-p372",
@@ -27587,7 +27587,7 @@ window.warAndPeaceGraph = {
       "target": "p384",
       "kind": "support",
       "directed": false,
-      "note": "Gerasim lets Pierre into the Bazdeevs’ abandoned house and helps him hide there."
+      "note": "Gerasim lets Pierre into the Bazdeevs' abandoned house and helps him hide there."
     },
     {
       "id": "action-p210-p264",
@@ -27691,7 +27691,7 @@ window.warAndPeaceGraph = {
       "target": "p124",
       "kind": "conflict",
       "directed": false,
-      "note": "At Borodino Tuchkov’s troops bar Poniatowski’s way beyond Utitsa."
+      "note": "At Borodino Tuchkov's troops bar Poniatowski's way beyond Utitsa."
     },
     {
       "id": "action-p116-p187",
@@ -27779,7 +27779,7 @@ window.warAndPeaceGraph = {
       "target": "p152",
       "kind": "service",
       "directed": false,
-      "note": "After entering Moscow Napoleon instructs Sébastiani to keep track of the Russian army’s movements."
+      "note": "After entering Moscow Napoleon instructs Sébastiani to keep track of the Russian army's movements."
     },
     {
       "id": "action-p145-p260",
@@ -27787,7 +27787,7 @@ window.warAndPeaceGraph = {
       "target": "p260",
       "kind": "service",
       "directed": false,
-      "note": "Duroc informs Balashev of his audience with Napoleon and invites him to the Emperor’s table."
+      "note": "Duroc informs Balashev of his audience with Napoleon and invites him to the Emperor's table."
     },
     {
       "id": "action-p169-p152",
@@ -27795,7 +27795,7 @@ window.warAndPeaceGraph = {
       "target": "p152",
       "kind": "service",
       "directed": false,
-      "note": "At Borodino Napoleon first sends Claparède’s division as reinforcements, then cancels the order and chooses Friant’s division instead."
+      "note": "At Borodino Napoleon first sends Claparède's division as reinforcements, then cancels the order and chooses Friant's division instead."
     },
     {
       "id": "action-p070-p152",
@@ -27811,7 +27811,7 @@ window.warAndPeaceGraph = {
       "target": "p107",
       "kind": "service",
       "directed": false,
-      "note": "Dokhturov is sent to Fominskoye with orders to attack Broussier’s division."
+      "note": "Dokhturov is sent to Fominskoye with orders to attack Broussier's division."
     },
     {
       "id": "action-p061-p053",
@@ -27843,7 +27843,7 @@ window.warAndPeaceGraph = {
       "target": "p152",
       "kind": "service",
       "directed": false,
-      "note": "At Borodino Beauharnais’s aide-de-camp reports to Napoleon that a village has been taken and asks whether to cross the Kolocha."
+      "note": "At Borodino Beauharnais's aide-de-camp reports to Napoleon that a village has been taken and asks whether to cross the Kolocha."
     },
     {
       "id": "action-p102-p183",
@@ -27883,7 +27883,7 @@ window.warAndPeaceGraph = {
       "target": "p311",
       "kind": "misc",
       "directed": false,
-      "note": "Meshkov copies Vereshchagin’s translations of newspaper reports about Napoleon and is put under investigation with him."
+      "note": "Meshkov copies Vereshchagin's translations of newspaper reports about Napoleon and is put under investigation with him."
     },
     {
       "id": "action-p402-p314",
@@ -27891,7 +27891,7 @@ window.warAndPeaceGraph = {
       "target": "p314",
       "kind": "service",
       "directed": false,
-      "note": "On Rostopchin’s orders Gavrilo Ivanovich traces how the proclamation in the Vereshchagin affair was circulated."
+      "note": "On Rostopchin's orders Gavrilo Ivanovich traces how the proclamation in the Vereshchagin affair was circulated."
     },
     {
       "id": "action-p405-p314",
@@ -27899,7 +27899,7 @@ window.warAndPeaceGraph = {
       "target": "p314",
       "kind": "service",
       "directed": false,
-      "note": "Alexander instructs Rostopchin to find a crew for Leppich’s balloon, and later Rostopchin has the balloon taken out of Moscow."
+      "note": "Alexander instructs Rostopchin to find a crew for Leppich's balloon, and later Rostopchin has the balloon taken out of Moscow."
     },
     {
       "id": "action-p352-p210",
@@ -27915,7 +27915,7 @@ window.warAndPeaceGraph = {
       "target": "p210",
       "kind": "misc",
       "directed": false,
-      "note": "Urusov visits Pierre and talks with him about the vanity of the world and the Emperor’s new plans."
+      "note": "Urusov visits Pierre and talks with him about the vanity of the world and the Emperor's new plans."
     },
     {
       "id": "action-p241-p210",
@@ -27963,7 +27963,7 @@ window.warAndPeaceGraph = {
       "target": "p217",
       "kind": "support",
       "directed": false,
-      "note": "Mavra Kuzminishna directs the carriage with the wounded Andrew into the Rostovs’ yard and offers to have him carried into the house."
+      "note": "Mavra Kuzminishna directs the carriage with the wounded Andrew into the Rostovs' yard and offers to have him carried into the house."
     },
     {
       "id": "action-p425-p197",
@@ -27987,7 +27987,7 @@ window.warAndPeaceGraph = {
       "target": "p198",
       "kind": "misc",
       "directed": false,
-      "note": "Old Prince Bolkonski remembers entering Potemkin’s tent and feeling envious of him."
+      "note": "Old Prince Bolkonski remembers entering Potemkin's tent and feeling envious of him."
     },
     {
       "id": "action-p476-p216",
@@ -28010,7 +28010,7 @@ window.warAndPeaceGraph = {
       "source": "p477",
       "target": "p216",
       "kind": "support",
-      "note": "Tikhon makes out the dying prince’s words and passes them on to Mary.",
+      "note": "Tikhon makes out the dying prince's words and passes them on to Mary.",
       "directed": false
     },
     {
@@ -28026,7 +28026,7 @@ window.warAndPeaceGraph = {
       "source": "p183",
       "target": "p198",
       "kind": "friendship",
-      "note": "Kutuzov writes to his old comrade about his son Andrew’s excellent service.",
+      "note": "Kutuzov writes to his old comrade about his son Andrew's excellent service.",
       "directed": false
     },
     {
@@ -28034,7 +28034,7 @@ window.warAndPeaceGraph = {
       "source": "p183",
       "target": "p181",
       "kind": "service",
-      "note": "At Tsarevo-Zaymishche Kutuzov hears out Denisov’s plan and suggests that he stay at headquarters.",
+      "note": "At Tsarevo-Zaymishche Kutuzov hears out Denisov's plan and suggests that he stay at headquarters.",
       "directed": false
     },
     {
@@ -28042,7 +28042,7 @@ window.warAndPeaceGraph = {
       "source": "p006",
       "target": "p153",
       "kind": "kinship",
-      "note": "Emperor Francis is Marie Louise’s father.",
+      "note": "Emperor Francis is Marie Louise's father.",
       "directed": false
     },
     {
@@ -28067,7 +28067,7 @@ window.warAndPeaceGraph = {
       "target": "p211",
       "kind": "support",
       "directed": false,
-      "note": "According to Count Rostov, Friz understood Natasha’s illness."
+      "note": "According to Count Rostov, Friz understood Natasha's illness."
     },
     {
       "id": "support-p327-p211",
@@ -28075,7 +28075,7 @@ window.warAndPeaceGraph = {
       "target": "p211",
       "kind": "support",
       "directed": false,
-      "note": "According to Count Rostov, Mudrov diagnosed Natasha’s illness more accurately than the other doctors."
+      "note": "According to Count Rostov, Mudrov diagnosed Natasha's illness more accurately than the other doctors."
     },
     {
       "id": "support-p393-p211",
@@ -28091,7 +28091,7 @@ window.warAndPeaceGraph = {
       "target": "p215",
       "kind": "misc",
       "directed": false,
-      "note": "Zdrzhinsky tells the officers about Raevsky’s heroism, and Rostov listens sceptically."
+      "note": "Zdrzhinsky tells the officers about Raevsky's heroism, and Rostov listens sceptically."
     },
     {
       "id": "support-p441-p228",
@@ -28099,7 +28099,7 @@ window.warAndPeaceGraph = {
       "target": "p228",
       "kind": "support",
       "directed": false,
-      "note": "When Nikolenka is ill, Princess Mary cites Karl Ivanych’s advice to let him sleep."
+      "note": "When Nikolenka is ill, Princess Mary cites Karl Ivanych's advice to let him sleep."
     }
   ],
   "categoryEdges": [],
