@@ -15,10 +15,13 @@ title_banner:
 # /images/photos/<image>.jpg (1600 px, opened in the viewer) and
 # /images/photos/<image>-800.jpg (shown on the page).
 gallery:
+  - { image: belgrade-night, caption: "Belgrade, 2026" }
   - { image: risan, caption: "Risan, 2026" }
   - { image: tomba, caption: "Tomba, 2026" }
   - { image: carthage, caption: "Carthage, 2026" }
   - { image: rome, caption: "Rome, 2026" }
+  - { image: rome-notebook, caption: "Rome, 2026" }
+  - { image: rome-bernini, caption: "Rome, 2026" }
   - { image: berlin, caption: "Berlin, 2026" }
   - { image: rotterdam, caption: "Rotterdam, 2026" }
   - { image: amsterdam, caption: "Amsterdam, 2026" }
@@ -27,9 +30,9 @@ gallery:
   - { image: toronto, caption: "Toronto, 2026" }
   - { image: iqaluit, caption: "Iqaluit, 2026" }
   - { image: ottawa, caption: "Ottawa, 2026" }
-  - { image: danube, caption: "Danube, 2026" }
   - { image: rio-de-janeiro, caption: "Rio de Janeiro, 2026" }
-  - { image: topcider, caption: "Topčider, 2025" }
+  - { image: topcider, caption: "Belgrade, 2025" }
+  - { image: belgrade-cross, caption: "Belgrade, 2025" }
   - { image: giza, caption: "Giza, 2025" }
   - { image: istanbul, caption: "Istanbul, 2025" }
   - { image: avala, caption: "Avala, 2024" }
@@ -43,8 +46,8 @@ gallery:
 
 {% include base_path %}
 
-{% comment %} The text with the framed photo on the right (on phones the photo comes first); the photo opens in the viewer together with all the others. {% endcomment %}
-<div class="text-picture text-picture--picture-first" style="--picture-wide: 44%" data-photo-viewer>
+{% comment %} The text with the framed photo on the right, exactly as tall as the text (cut at the sides as needed; on phones the whole photo, before the text); the photo opens whole in the viewer together with all the others. {% endcomment %}
+<div class="text-picture text-picture--picture-first text-picture--fill" style="--picture-wide: 44%; --picture-focus: 60% 50%" data-photo-viewer>
 <div class="text-picture__text" markdown="1">
 
 Like all of us, whenever I took photos, I tried to do it as beautifully as I can. However, I never really liked it that much and posted stuff only haphazardly. This started to change after I moved to Serbia and especially after I started to travel — around the world to conferences and around Serbia on a bike. When I finally bought myself a phone with a good camera in Australia in 2023, I started taking this stuff somewhat seriously.
