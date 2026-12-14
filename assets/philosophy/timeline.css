@@ -94,7 +94,8 @@ body.standalone #fullscreen { display: none; }
 .card h3 { margin: 12px 0 4px; color: var(--muted); font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; }
 .card .members { margin: 0; padding: 0; list-style: none; }
 .card .members .option { padding: 4px 6px; }
-.card .members .is-current { font-weight: 700; }
+.card .members .is-current { font-weight: 700; background: color-mix(in srgb, var(--accent) 17%, var(--surface)); border-radius: 6px; }
+.card .members .is-current:hover { background: color-mix(in srgb, var(--accent) 22%, var(--surface)); }
 .card .connection-note { margin: 6px 0 2px; color: var(--muted); font-size: .82rem; font-style: italic; }
 .card--person { width: min(340px, calc(100% - 20px)); }
 .card-head { display: flex; gap: 12px; align-items: flex-start; margin: 0 22px 10px 0; }
