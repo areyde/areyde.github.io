@@ -136,6 +136,23 @@ function placeFilter() {
   return ['!', ['in', ['get', 'kind'], ['literal', [...hidden]]]];
 }
 
+/* Country borders over the world view, where the OpenStreetMap tiles show
+   almost none: Natural Earth 1:50m borders (public domain, via world-atlas),
+   fading out as the tiles' own borders appear. Only if CONFIG.borders is set. */
+function addBorders(borders) {
+  map.addSource('borders', { type: 'geojson', data: borders });
+  map.addLayer({
+    id: 'borders', type: 'line', source: 'borders',
+    layout: { 'line-join': 'round' },
+    paint: {
+      'line-color': bordersColor(),
+      'line-width': ['interpolate', ['linear'], ['zoom'], 0, .6, 4, 1.1],
+      'line-opacity': ['interpolate', ['linear'], ['zoom'], 3.5, .85, 5.5, 0],
+    },
+  });
+}
+const bordersColor = () => isDark() ? '#8d8699' : '#a596b5';
+
 function addData() {
   for (const place of data.places) {
     const id = pinId(place);
@@ -367,6 +384,7 @@ function applyTheme() {
     map.setPaintProperty('base', name, value);
   }
   if (map.getLayer('tracks')) map.setPaintProperty('tracks', 'line-color', trackColor());
+  if (map.getLayer('borders')) map.setPaintProperty('borders', 'line-color', bordersColor());
 }
 new MutationObserver(applyTheme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
 
@@ -376,9 +394,11 @@ new ResizeObserver(() => map.resize()).observe($('map'));
 
 Promise.all([
   fetch(DATA_URL).then(response => response.json()),
+  CONFIG.borders ? fetch(CONFIG.borders).then(response => response.json()) : null,
   new Promise(resolve => map.once('load', resolve)),
-]).then(([loaded]) => {
+]).then(([loaded, borders]) => {
   data = loaded;
+  if (borders) addBorders(borders);
   addData();
   buildLayersMenu();
   if (!CONFIG.view) {
