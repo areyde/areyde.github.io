@@ -31,7 +31,7 @@ I personally focused on religious teachings, Eastern, and especially Chinese phi
 During this time, I studied the Chinese language and [served as an administrator](https://areyde.com/esotericism_and_eastern_studies/)  in research centers dedicated to Eastern culture and mysticism.
 In 2022, I moved to the lovely Belgrade, Serbia, and thus finished my education remotely.
 
-Since 2025, I am getting a remote Master's degree in <b>Religious Studies</b> from the [Russian Christian Academy for Humanities](https://rhga.ru/?siteLang=en), with a major
+Since 2025, I have been getting a remote Master's degree in <b>Religious Studies</b> from the [Russian Christian Academy for Humanities](https://rhga.ru/?siteLang=en), with a major
 in the history and anthropology of mystical and esoteric traditions. I still help out with running conferences in the same research centers.
 
 I strongly believe that everyone benefits from fundamental and diverse knowledge, and that both technical skills and humanities are required to flourish and reach your true potential.
@@ -84,17 +84,17 @@ Most importantly, I try to improve the people's overall well-being.
 Additionally, I work part-time as a **data analyst**, analyzing open-source repositories to help with various product decisions.
 I studied the structure, features, dependencies, and prevalence of projects in Kotlin, Java, Python, C#, Go, JavaScript, PHP, Rust, and many other languages.
 Through this research, I helped Kotlin itself, nearly all JetBrains IDEs, and some AI Products make concrete decisions: e.g., sunset Kotlin features, define the project structure in our build system, and prioritize AI libraries to support.
-For the last two years, I maintain the entire analytical pipeline by myself: finding tasks, operationalizing them, coming up with metrics, communicating the results, and following up to make sure they are useful.
+For the last two years, I have maintained the entire analytical pipeline by myself: finding tasks, operationalizing them, coming up with metrics, communicating the results, and following up to make sure they are useful.
 
 <h2 style="margin-top: -5px;">Beyond work</h2>
 
 **Writing**. I am, and always was, a very text-based person. I think in text, perceive the world in text, and that's how I started writing papers in the first place.
 If I had to choose the most important thing I do in my life, that would be [writing poetry](https://areyde.com/poetry/). 
-For inspiration, I draw on my favourite literature, namely, the Russian classics of the second half of the 19th century.
+For inspiration, I draw on my favorite literature, namely, the Russian classics of the second half of the 19th century.
 Sometimes I put random thoughts into [essays](https://areyde.com/notes/) and in my _days of yore_ I wrote and recorded a couple of [songs](https://areyde.com/music/).
 
 **Even more humanities**. In addition to my philosophical and religious studies, more recently I also fell in love with history, from the dawn of time to ≈1929 (I really do not get along with the 20th century).
-I particularly like Chinese history, the history of West Asia in the first centuries CE, Early Medieval times (islam and the Tang dynasty), and the steppe history of Central Asia.
+I particularly like Chinese history, the history of West Asia in the first centuries CE, Early Medieval times (Islam and the Tang dynasty), and the steppe history of Central Asia.
 A narrow period from ≈1860s to the end of the First World War is my main inspiration and passion in everything — history, poetry, prose, paintings, classical music, and overall aesthetics.
 
 **Chinese language**. Another major love of mine is the Chinese language. 

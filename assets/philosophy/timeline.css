@@ -145,3 +145,7 @@ html[data-theme=dark] dialog.legend::backdrop { background: #000a; }
   .portrait { width: 60px; height: 76px; }
   dialog.legend { padding: 16px; }
 }
+/* Narrow phones: the toolbar does not fit; pinching does what "See all" does. */
+@media (max-width: 420px) {
+  #fitAll { display: none; }
+}

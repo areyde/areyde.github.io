@@ -34,7 +34,7 @@ poetry_years:
 {% include base_path %}
 
 <div class="poetry-epigraphs">
-  <p class="epigraph" lang="grc"><i>«Oὐκ ἐμοῦ, ἀλλὰ τοῦ λόγου ἀκούσαντας ὁμολογεῖν σοφόν ἐστιν ἓν πάντα εἶναι.»</i>
+  <p class="epigraph" lang="grc"><i>«Οὐκ ἐμοῦ, ἀλλὰ τοῦ λόγου ἀκούσαντας ὁμολογεῖν σοφόν ἐστιν ἓν πάντα εἶναι.»</i>
   <span class="epigraph__source">Ἡράκλειτος</span></p>
   <p class="epigraph"><i>«Внемля не моему, но этому логосу, дóлжно согласиться: мудрость в том, чтобы знать всё как одно.»</i>
   <span class="epigraph__source">Гераклит</span></p>

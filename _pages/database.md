@@ -24,7 +24,7 @@ start learning it.
 The first part contains extensive lists of Chinese characters and words with statistics for them. This includes the lists of characters and words by frequency, 
 by HSK 2.0 and HSK 3.0 levels, etc. For all the characters in the lists, the database provides various data: pronunciation, meaning, dictionary keys, and stroke count. 
 For the words from the HSK levels, there are pronunciations and meanings. This general information is based on several studies and corpora (cited in the database itself)
-and can be used for various analysis. For example, some folks used it for ranging the suggestions on the pinyin keyboard. It can also be used for fun random statistics:
+and can be used for various analyses. For example, some folks used it for ranking the suggestions on the pinyin keyboard. It can also be used for fun random statistics:
 
 <img src="/images/database.jpg" title="General statistics about Chinese characters" alt="The image highlights various statistics about Chinese characters: most frequent syllables, tones, stroke count, HSK levels, etc.">
 

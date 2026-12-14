@@ -103,7 +103,8 @@
     plainTrack: { light: '#7b7b7b', dark: '#a9a9a9' },
     trackWidth: [[1, 2, 3.6], [8, 4, 6]],  /* [zoom, width, width when selected] */
     pinSize: [[0, .72], [3, .88], [6, 1]],  /* [zoom, scale] */
-    totals: (data, counts) => `${data.places.length} places · ${counts['track-flight'] ?? 0} flights · ${counts['track-train'] ?? 0} trains`,
+    totals: (data, counts) => `${data.places.length} places · ${counts['track-flight'] ?? 0} flights · ${counts['track-train'] ?? 0} trains`
+      + (counts['track-boat'] ? ` · ${counts['track-boat']} ${counts['track-boat'] === 1 ? 'boat' : 'boats'}` : ''),
   };
 </script>
 <script src="maplibre-gl.js"></script>

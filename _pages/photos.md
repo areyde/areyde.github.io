@@ -50,7 +50,7 @@ gallery:
 <div class="text-picture text-picture--picture-first" style="--picture-wide: 40%" data-photo-viewer>
 <div class="text-picture__text" markdown="1">
 
-Like all of us, whenever I had to take photos, I tried to do it as beautifully as I can. However, I never really liked it that much and posted stuff only haphazardly. This started to change after I moved to Serbia and especially after I started to travel — around the world to conferences and around Serbia on a bike. 
+Like all of us, whenever I had to take photos, I tried to do it as beautifully as I could. However, I never really liked it that much and posted stuff only haphazardly. This started to change after I moved to Serbia and especially after I started to travel — around the world to conferences and around Serbia on a bike. 
 
 Gradually I understood what I like in photography — and it is surprisingly similar to what I pursue in poetry: I want to freeze the world. I do not seek movement or dynamics, on the contrary: I aim slowly, try to calculate the symmetry with mathematical precision, and get as <i>static</i> and simple a shot as possible.
 

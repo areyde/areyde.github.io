@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: 'What does "Areyde" mean?'
+title: 'What does “Areyde” mean?'
 description: "History of the name Areyde."
 permalink: /areyde/
 author_profile: true
@@ -13,7 +13,7 @@ og_image: /images/areyde-og.jpg
 <div class="text-picture">
 <div class="text-picture__text" markdown="1">
 
-When I was little, I really wanted to be a knight, so I decided that I need myself a knight name. I don't really remember how I selected it, but I ended up with **Areyde** (pronounced _ah-ray-deh_). It might have something to do with the word "raid", since they are spelled similarly in Russian. 
+When I was little, I really wanted to be a knight, so I decided that I needed myself a knight name. I don't really remember how I selected it, but I ended up with **Areyde** (pronounced _ah-ray-deh_). It might have something to do with the word "raid", since they are spelled similarly in Russian. 
 
 Later, I also selected a surname — **Areyde Elvgren**, after the painter [Gil Elvgren](https://en.wikipedia.org/wiki/Gil_Elvgren), of whom I was really fond in 2014–2016 and who has one of the most unusual surnames ever. Importantly for me, Areyde Elvgren also turned out to be an anagram for _Lady Evergreen_, adding a mystical touch to the whole ordeal. Moreover, my best friend at the university took the nickname Debora Elvgren, which also turned out to be an anagram for _Beloved Ranger_. This seemed to me to describe our intimate friendship very well, and it made me forever sure that this was my name.
 

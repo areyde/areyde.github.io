@@ -84,7 +84,7 @@
     - title: Дао-дэ цзин. Книга о пути жизни
       author: Владимир Вячеславович Малявин
       url: https://sredotochie.ru/kniga-dao-de-czin-kniga-o-puti-zhizni-vladimir-malyavin-2010-g/
-      details: Феория, 2019, 704 p.
+      details: Феория, 2019, 704 с.
       cover: malyavin_dao_de_jing.webp
     - title: Даосские каноны. Философская проза. Книга 1. Ле-цзы. Гуань Инь-Цзы. Лю Имин. Плач о пути
       author: Владимир Вячеславович Малявин
@@ -103,7 +103,7 @@
       url: https://www.ozon.ru/product/istoriya-russkoy-filosofii-uchebnik-dlya-vuzov-maslin-mihail-aleksandrovich-1097046642
       details: Республика, 2001, 639 с.
       cover: maslin_istoriya_russkoy_filosofii.webp
-    - title: История русский философии
+    - title: История русской философии
       author: Леонид Наумович Столович
       url: https://www.ozon.ru/product/stolovich-l-n-istoriya-russkoy-filosofii-respublika-2005g-stolovich-leonid-naumovich-3858876705
       details: Республика, 2005, 495 с.
@@ -154,7 +154,7 @@
       url: https://www.amazon.com/China-History-John-Keay/dp/0465025188
       details: HarperPress, 2008, 609 p.
       cover: keay_china_a_history.webp
-    - title: 'The Golden Peaches of Samarkand: A Study of T''ang Exotics'
+    - title: 'The Golden Peaches of Samarkand: A Study of T’ang Exotics'
       author: Edward Hetzel Schafer
       url: https://www.amazon.com/Golden-Peaches-Samarkand-Study-Exotics-ebook/dp/B01MFCKG5W
       details: University of California Press, 1963, 432 p.
@@ -182,7 +182,7 @@
       details: Macmillan Press, 1999, 258 p.
       cover: henshall_a_history_of_japan.webp
     - title: 'India: A History'
-      author: Johm Keay
+      author: John Keay
       url: https://www.amazon.com/India-History-John-Keay/dp/0007307756
       details: HarperCollins, 2000, 636 p.
       cover: keay_india_a_history.webp
@@ -286,11 +286,16 @@
   shelves:
   - name: Overviews
     books:
-    - title: L'Ésotérisme
+    - title: L’Ésotérisme
       author: Antoine Faivre
       url: https://www.amazon.com/dp/1438433786
       details: PUF, 1992, 127 p.
       cover: faivre_lesoterisme.webp
+    - title: 'Western Esotericism: A Guide for the Perplexed'
+      author: Wouter J. Hanegraaff
+      url: https://www.amazon.com/dp/B00BI3IPCS
+      details: Bloomsbury Academic, 2013, 224 p.
+      cover: hanegraaff_western_esotericism.webp
     - title: Was ist Esoterik? Kleine Geschichte des geheimen Wissens
       author: Kocku von Stuckrad
       url: https://www.amazon.com/Western-Esotericism-History-Secret-Knowledge/dp/1845530349
@@ -382,7 +387,7 @@
       url: https://www.amazon.com/How-Forests-Think-Toward-Anthropology/dp/0520276116
       details: University of California Press, 2013, 288 p.
       cover: kohn_how_forests_think.webp
-    - title: Essai sur le don. Forme et raison de l'échange dans les sociétés archaïques
+    - title: Essai sur le don. Forme et raison de l’échange dans les sociétés archaïques
       author: Marcel Mauss
       url: https://www.amazon.com/Gift-Reason-Exchange-Archaic-Societies/dp/039332043X
       details: L’Année sociologique, 1925, 156 p.

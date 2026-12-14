@@ -35,7 +35,7 @@ interviews:
 
 {% include base_path %}
 
-In the early months of 2019, I briefly worked at the <a href="https://news.itmo.ru/en/">ITMO University News Portal</a>, where I took five interviews with researchers in very different fields. They then gradually came out after I already left for JetBrains. It is interesting that this short span of interviews illustrates my own transition very well: from natural science to computer science and interdisciplinary research. In a twist of irony, I later met the last interviewee in JetBrains offices, because the company was affiliated with the Bioinformatics Institute.
+In the early months of 2019, I briefly worked at the <a href="https://news.itmo.ru/en/">ITMO University News Portal</a>, where I conducted five interviews with researchers in very different fields. They then gradually came out after I had already left for JetBrains. It is interesting that this short span of interviews illustrates my own transition very well: from natural science to computer science and interdisciplinary research. In a twist of irony, I later met the last interviewee at the JetBrains offices, because the company was affiliated with the Bioinformatics Institute.
 
 {% comment %}
   The same rows as the essays on /notes/: the researcher's photo in a circle,
