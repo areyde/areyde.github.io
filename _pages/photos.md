@@ -15,8 +15,6 @@ title_banner:
 # /images/photos/<image>.jpg (1600 px, opened in the viewer) and
 # /images/photos/<image>-800.jpg (shown on the page).
 gallery:
-  - { image: tomba, caption: "Tomba, 2026" }
-  - { image: carthage, caption: "Carthage, 2026" }
   - { image: rome, caption: "Rome, 2026" }
   - { image: rome-notebook, caption: "Rome, 2026" }
   - { image: rome-bernini, caption: "Rome, 2026" }
@@ -37,7 +35,6 @@ gallery:
   - { image: avala, caption: "Avala, 2024" }
   - { image: belgrade-chimney, caption: "Belgrade, 2024" }
   - { image: batajnica, caption: "Batajnica, 2024" }
-  - { image: jakovo, caption: "Jakovo, 2024" }
   - { image: meljak, caption: "Meljak, 2024" }
   - { image: boljevci, caption: "Boljevci, 2024" }
   - { image: urovci, caption: "Urovci, 2024" }
