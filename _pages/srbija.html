@@ -12,18 +12,24 @@ redirect_from:
 It was also here that I discovered a real passion for <b><span style="color: #8a0000">biking</span></b>.
 Exploring the wonderful nature and cultural sites of Belgrade, I set out to visit all <b><span style="color: #cd3b28">monasteries</span></b> and <b><span style="color: #6fac25">forests</span></b> in the city's vicinity.
 Later, I gradually started exploring places further away!</p>
-<ul>
-    <li><b><span style="color: #8a0000">Dark red</span></b> lines show traveling on a bicycle.</li>
-    <li><b><span style="color: #00008a">Indigo</span></b> lines show traveling on foot.</li>
-    <li><b><span style="color: #cd3b28">Red</span></b> markers indicate monasteries.</li>
-    <li><b><span style="color: #6fac25">Green</span></b> markers indicate natural wonders, mostly forests.</li>
-    <li><b><span style="color: #699fdf">Blue</span></b> markers indicate towns and villages.</li>
-</ul>
 
-<p>You can <b>click on any marker or track</b> to highlight it and show details.</p>
+<p>You can click on any marker or track to show details, and the <i>Legend</i> explains what the colors mean.</p>
 
-<iframe src="/srbija/srbija.html" height="700" width="850" style="border:none;"></iframe>
-
-<p><i>See the map in <a href="https://areyde.com/srbija/srbija.html">full screen</a>.</i></p>
+<style>
+  /* The map across the whole width of the text column; its button
+     "Full screen" spreads it over the whole window, like the map of War and Peace. */
+  .travel-map-preview { position: relative; height: clamp(440px, 72vh, 780px); margin: 1.4em 0 1.6em; }
+  .travel-map-surface { position: absolute; inset: 0; }
+  .travel-map-surface iframe { box-sizing: border-box; display: block; width: 100%; height: 100%; border: 1px solid var(--site-line); border-radius: var(--site-radius); background: var(--site-paper-tint); }
+  html:has(.travel-map-preview.is-expanded) { overflow: hidden; }
+  html:has(.travel-map-preview.is-expanded) .masthead { visibility: hidden; }
+  .travel-map-preview.is-expanded .travel-map-surface { position: fixed; inset: 0; z-index: 10000; width: 100%; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; overflow: hidden; }
+  .travel-map-preview.is-expanded iframe { border: 0; border-radius: 0; }
+</style>
+<section class="travel-map-preview" aria-label="Map of my trips over Serbia">
+  <div class="travel-map-surface">
+    <iframe src="/assets/travels/srbija.html" title="Interactive map of my trips over Serbia"></iframe>
+  </div>
+</section>
 
 <p><i>See a <a href="https://areyde.com/travels/">map of all places I've ever been to</a>.</i></p>

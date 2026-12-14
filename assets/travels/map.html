@@ -76,6 +76,32 @@
     <li><span class="legend-pins"><span class="legend-line" data-track="boat"></span></span><p>a boat.</p></li>
   </ul>
 </dialog>
+<script>
+  /* This map: its data, the kinds of places and tracks, and a globe. */
+  window.MAP = {
+    data: '/travels/travels-data.json',
+    globe: true,
+    places: {
+      home:    { color: '#cd3b28', icon: 'house',            order: 7, label: 'Home town' },
+      living:  { color: '#f4942e', icon: 'house',            order: 6, label: 'Lived there' },
+      work:    { color: '#57306f', icon: 'briefcase',        order: 5, label: 'Work' },
+      studies: { color: '#37a7da', icon: 'building-columns', order: 4, label: 'Studies' },
+      travel:  { color: '#6eaa25', icon: 'suitcase-rolling', order: 3, label: 'Travel' },
+      transit: { color: '#a0a0a0', icon: 'plane',            order: 1, label: 'Transit (airports)' },
+      train:   { color: '#a0a0a0', icon: 'train-subway',     order: 2, label: 'Transit (stations)' },
+    },
+    /* Tracks are grey until one is clicked, then in the colour of its kind. */
+    tracks: {
+      flight: { label: 'Flights', light: '#1f3fa6', dark: '#7d9bff' },
+      train:  { label: 'Trains',  light: '#9b1c1c', dark: '#ff7b7b' },
+      boat:   { label: 'Boats',   light: '#14713a', dark: '#5fd38c' },
+    },
+    plainTrack: { light: '#7b7b7b', dark: '#a9a9a9' },
+    trackWidth: [[1, 2, 3.6], [8, 4, 6]],  /* [zoom, width, width when selected] */
+    pinSize: [[0, .72], [3, .88], [6, 1]],  /* [zoom, scale] */
+    totals: (data, counts) => `${data.places.length} places · ${counts['track-flight'] ?? 0} flights · ${counts['track-train'] ?? 0} trains`,
+  };
+</script>
 <script src="maplibre-gl.js"></script>
 <script defer src="map.js"></script>
 </body>
