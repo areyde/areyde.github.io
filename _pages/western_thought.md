@@ -29,26 +29,19 @@ with some additions from various sources. The list is divided into charts as fol
 
 <p style="color:#888888;"><i>Note: some dates are only approximate, and the categorization is mostly for my own convenience and the ease of learning, not always based on the shared school of thought. Moreover, while the majority of the presented people are "philosophers" in the default sense of the word, some are not, which is why Reale and Antiseri's book is called "Western thought", not "philosophy".</i></p>
 
-<h2>Ancient thought (71 names)</h2>
-
-<img src="/images/thought_1_ancient.png" title="Timeline of Ancient Western philosophy" alt="Timeline of Ancient Western philosophy. All Ancient Western philosophers put on a chart, by school.">
-
-<h2>Medieval thought (80 names)</h2>
-
-<img src="/images/thought_2_medieval.png" title="Timeline of Medieval Western philosophy" alt="Timeline of Medieval Western philosophy. All Medieval Western philosophers put on a chart, by school.">
-
-<h2>Renaissance thought (52 names)</h2>
-
-<img src="/images/thought_3_renaissance.png" title="Timeline of Renaissance Western philosophy" alt="Timeline of Renaissance Western philosophy. All Renaissance Western philosophers put on a chart, by school.">
-
-<h2>Early Modern thought (70 names)</h2>
-
-<img src="/images/thought_4_early_modern.png" title="Timeline of Early Modern Western philosophy" alt="Timeline of Early Modern Western philosophy. All Early Modern Western philosophers put on a chart, by school.">
-
-<h2>Late Modern thought (88 names)</h2>
-
-<img src="/images/thought_5_late_modern.png" title="Timeline of Late Modern Western philosophy" alt="Timeline of Late Modern Western philosophy. All Late Modern Western philosophers put on a chart, by school.">
-
-<h2>Contemporary thought (104 names)</h2>
-
-<img src="/images/thought_6_contemporary.png" title="Timeline of Contemporary Western philosophy" alt="Timeline of Contemporary Western philosophy. All Contemporary Western philosophers put on a chart, by school.">
+<style>
+  /* The timeline across the whole width of the text column; its button
+     "Full screen" spreads it over the whole window, like the map of War and Peace. */
+  .timeline-preview { position: relative; height: clamp(480px, 78vh, 820px); margin: 1.4em 0 0; }
+  .timeline-surface { position: absolute; inset: 0; }
+  .timeline-surface iframe { box-sizing: border-box; display: block; width: 100%; height: 100%; border: 1px solid var(--site-line); border-radius: var(--site-radius); background: var(--site-paper-tint); }
+  html:has(.timeline-preview.is-expanded) { overflow: hidden; }
+  html:has(.timeline-preview.is-expanded) .masthead { visibility: hidden; }
+  .timeline-preview.is-expanded .timeline-surface { position: fixed; inset: 0; z-index: 10000; width: 100%; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; overflow: hidden; }
+  .timeline-preview.is-expanded iframe { border: 0; border-radius: 0; }
+</style>
+<section class="timeline-preview" aria-label="Timeline of Western philosophy">
+  <div class="timeline-surface">
+    <iframe src="/assets/philosophy/timeline.html" title="Interactive timeline of Western philosophy"></iframe>
+  </div>
+</section>

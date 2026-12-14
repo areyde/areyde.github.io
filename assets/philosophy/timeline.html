@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The timeline of Western philosophy</title>
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="/assets/css/areyde.css">
+<script>
+  /* Dark theme: set before the page is drawn, so it does not flash.
+     The timeline follows the choice of the page around it. */
+  (() => {
+    const apply = theme => {
+      const dark = theme === 'dark';
+      if (dark) document.documentElement.dataset.theme = 'dark';
+      else delete document.documentElement.dataset.theme;
+      document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#28282a' : '#ffffff');
+    };
+    try { apply(localStorage.getItem('areyde-theme')); } catch (error) {}
+    addEventListener('storage', event => { if (event.key === 'areyde-theme') apply(event.newValue); });
+  })();
+</script>
+<link rel="stylesheet" href="timeline.css">
+<body>
+<main class="timeline-app">
+  <div class="tools">
+    <details id="find" class="menu">
+      <summary class="tool" aria-label="Find a thinker">
+        <svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"><circle cx="6.8" cy="6.8" r="4.2"/><path d="m10 10 3.5 3.5"/></svg>
+        <span class="label">Find a thinker</span>
+      </summary>
+      <div class="menu-panel find-panel">
+        <input id="search" type="search" placeholder="Name" autocomplete="off" aria-label="Search by name">
+        <div id="results" class="results" role="list"></div>
+      </div>
+    </details>
+    <details id="eras" class="menu">
+      <summary class="tool">
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M2 4.5h12M2 8h12M2 11.5h12"/><path d="M5 3v3M9 6.5v3M12 10v3"/></svg>
+        <span class="label">Eras</span>
+      </summary>
+      <div id="eraList" class="menu-panel era-list"></div>
+    </details>
+    <span id="totals" class="totals" aria-live="polite"></span>
+    <div class="navigation">
+      <button type="button" id="zoomOut" class="tool tool--square desktop-only" aria-label="Zoom out">−</button>
+      <button type="button" id="zoomIn" class="tool tool--square desktop-only" aria-label="Zoom in">+</button>
+      <button type="button" id="fullscreen" class="tool tool--strong" aria-pressed="false">
+        <svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/></svg>
+        <span class="label">Full screen</span>
+      </button>
+    </div>
+  </div>
+  <div id="stage" class="stage" tabindex="0" aria-label="Timeline of Western philosophy">
+    <svg id="axis" class="axis" aria-hidden="true"></svg>
+    <svg id="scene" class="scene" role="img" aria-label="Lives of philosophers on a timeline, colored by group"><g id="world"></g></svg>
+    <aside id="card" class="card" hidden aria-live="polite"></aside>
+  </div>
+  <div class="statusbar">
+    <span id="status"><span class="desktop-only">Drag to move along the timeline, zoom with the mouse wheel, and click a name or a group.</span><span class="compact-only">Drag to move, pinch to zoom, tap a name.</span></span>
+    <button type="button" id="showLegend" class="tool tool--strong">
+      <svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M6.3 4h7.2M6.3 8h7.2M6.3 12h7.2"/><circle cx="3" cy="4" r="1.1" fill="currentColor" stroke="none"/><circle cx="3" cy="8" r="1.1" fill="currentColor" stroke="none"/><circle cx="3" cy="12" r="1.1" fill="currentColor" stroke="none"/></svg>
+      <span>Legend</span>
+    </button>
+  </div>
+</main>
+<!-- The legend. -->
+<dialog id="legend" class="legend" aria-labelledby="legendTitle">
+  <form method="dialog"><button type="submit" class="legend-close" aria-label="Close">×</button></form>
+  <h2 id="legendTitle">Legend</h2>
+  <ul class="legend-list">
+    <li><span class="legend-sample"><span class="legend-name">Name</span><span class="legend-bar"></span></span>
+      <p>Each line is a life, from birth to death. All of them are on one scale of years, so the distance between two people is the real time between them.</p></li>
+    <li><span class="legend-sample legend-sample--group">Group</span>
+      <p>Colors and captions show groups: schools, movements, or simply people that are easier to remember together. Names in black are people that I did not put in any group.</p></li>
+    <li><span class="legend-sample legend-sample--eras">Eras</span>
+      <p>The menu <i>Eras</i> brings you to one of the six parts of the history of thought, as divided by Reale and Antiseri.</p></li>
+  </ul>
+  <p class="legend-note">Some dates are only approximate, and the groups are mostly for my own convenience and the ease of learning, not always based on a shared school of thought.</p>
+</dialog>
+<script defer src="timeline.js"></script>
+</body>
+</html>

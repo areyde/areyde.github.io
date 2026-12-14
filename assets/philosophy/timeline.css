@@ -1,0 +1,117 @@
+/* The timeline of Western philosophy: a bar with the buttons over the
+   timeline and a line of help under it, like the maps of War and Peace and
+   of my travels. Site colours come from /assets/css/areyde.css. */
+:root {
+  --ink: var(--site-ink, #2b2824);
+  --muted: var(--site-muted, #6f665d);
+  --line: var(--site-line, #e3dbcf);
+  --paper: var(--site-paper-tint, #fbf8f2);
+  --surface: var(--site-paper, #fffdf9);
+  --soft: var(--site-sand, #f6f1e8);
+  --accent: var(--site-accent, #6b4833);
+  --grid: #e9e2d6;
+  --ruler: 30px;
+}
+html[data-theme=dark] { --grid: #3a3836; }
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body { background: var(--paper); color: var(--ink); font: 15px/1.45 system-ui, sans-serif; overflow: hidden; }
+button, summary, input { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.timeline-app { display: flex; flex-direction: column; height: 100%; }
+
+.tools, .statusbar { position: relative; flex-shrink: 0; display: flex; align-items: center; gap: .42rem; min-height: 52px; padding: 8px 12px; background: var(--paper); font-size: .84rem; }
+.tools { z-index: 4; border-bottom: 1px solid var(--line); }
+.statusbar { justify-content: space-between; gap: 12px; border-top: 1px solid var(--line); color: var(--muted); }
+.tool { display: inline-flex; align-items: center; justify-content: center; gap: .42rem; min-height: 35px; padding: .42rem .65rem; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--ink); cursor: pointer; white-space: nowrap; }
+.tool:hover { background: var(--soft); }
+.tool svg { flex: 0 0 auto; }
+.tool--square { width: 35px; padding: 0; font-size: 1.05rem; }
+.tool--strong { font-weight: 700; }
+.tool[aria-pressed=true] { border-color: var(--accent); background: var(--soft); }
+.navigation { display: flex; gap: .42rem; margin-left: auto; }
+.totals { color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; padding-inline: .25rem; }
+body.standalone #fullscreen { display: none; }
+
+.menu { position: relative; }
+.menu summary { list-style: none; }
+.menu summary::-webkit-details-marker { display: none; }
+.menu summary::after { content: '⌄'; margin-left: .1rem; color: var(--muted); }
+.menu-panel { position: absolute; z-index: 6; top: calc(100% + 5px); left: 0; width: 280px; max-height: min(440px, 70dvh); overflow: auto; overscroll-behavior: contain; padding: 6px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); box-shadow: 0 10px 26px #1f2c2830; }
+.find-panel { display: flex; flex-direction: column; gap: 6px; overflow: hidden; }
+.find-panel input { width: 100%; padding: .45rem .6rem; border: 1px solid var(--line); border-radius: 6px; background: var(--paper); }
+.results { overflow: auto; overscroll-behavior: contain; max-height: min(370px, 60dvh); }
+.option { display: flex; align-items: baseline; gap: 8px; width: 100%; padding: 6px 7px; border: 0; border-radius: 5px; background: none; text-align: left; cursor: pointer; }
+.option:hover, .option:focus-visible { background: var(--soft); }
+.option-name { flex: 1 1 auto; }
+.option-extra { color: var(--muted); font-size: .8rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.results .empty { margin: 6px 7px; color: var(--muted); font-size: .85rem; }
+
+.stage { position: relative; flex: 1 1 0; min-height: 0; overflow: hidden; background: var(--surface); cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; }
+.stage.is-dragging { cursor: grabbing; }
+.stage svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+
+/* Years: a ruler at the top and lines down the whole timeline. */
+.axis .grid { stroke: var(--grid); stroke-width: 1; }
+.axis .grid--major { stroke-dasharray: 4 4; }
+.axis .ruler { fill: var(--paper); }
+.axis .ruler-line { stroke: var(--line); }
+.axis .tick { fill: var(--muted); font: 600 11.5px system-ui, sans-serif; font-variant-numeric: tabular-nums; }
+.axis .era { fill: var(--accent); font: 700 11.5px system-ui, sans-serif; letter-spacing: .02em; text-transform: uppercase; }
+
+/* People and groups. */
+.person-name { font: 600 11px system-ui, sans-serif; }
+.group-name { font: italic 700 12px system-ui, sans-serif; }
+.person, .group-name { cursor: pointer; }
+.person .hit { fill: transparent; }
+.scene.hide-names .person-name, .scene.hide-groups .group-name { display: none; }
+.scene .dimmable { transition: opacity .2s; }
+.scene.has-focus .dimmable { opacity: .16; }
+.scene.has-focus .dimmable.is-related { opacity: 1; }
+.person.is-selected .person-name { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 2px; }
+.person.is-selected .bar { stroke: var(--ink); stroke-width: 1.2; }
+
+/* The card of a person or a group. */
+.card { position: absolute; z-index: 3; top: calc(var(--ruler) + 10px); right: 10px; width: min(300px, calc(100% - 20px)); max-height: calc(100% - var(--ruler) - 20px); overflow: auto; padding: 14px 16px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); box-shadow: 0 10px 28px #1f2c2830; cursor: auto; user-select: text; -webkit-user-select: text; }
+.card h2 { margin: 0 26px 4px 0; font: 600 19px/1.2 Georgia, serif; }
+.card .card-close { position: absolute; top: 8px; right: 8px; width: 26px; height: 26px; padding: 0; border: 0; border-radius: 5px; background: none; color: var(--muted); font-size: 18px; line-height: 26px; cursor: pointer; }
+.card .card-close:hover { color: var(--ink); }
+.card .years { margin: 0 0 8px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.card .chip { display: inline-flex; align-items: center; gap: 7px; margin: 0 0 4px; padding: 0; border: 0; background: none; font-weight: 700; cursor: pointer; text-align: left; }
+.card .chip:hover { text-decoration: underline; }
+.card .swatch { flex: 0 0 auto; width: 11px; height: 11px; border-radius: 50%; }
+.card .era-line { margin: 0 0 10px; color: var(--muted); font-size: .88rem; }
+.card h3 { margin: 12px 0 4px; color: var(--muted); font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; }
+.card .members { margin: 0; padding: 0; list-style: none; }
+.card .members .option { padding: 4px 6px; }
+.card .members .is-current { font-weight: 700; }
+
+/* The legend. */
+dialog.legend { width: min(600px, calc(100% - 1.5rem)); max-height: calc(100% - 1.5rem); padding: 22px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); color: var(--ink); box-shadow: 0 14px 42px #142a2344; }
+dialog.legend::backdrop { background: #142a2388; }
+html[data-theme=dark] dialog.legend::backdrop { background: #000a; }
+.legend h2 { margin: 0 0 12px; font: 600 22px/1.16 Georgia, serif; }
+.legend-close { float: right; width: 32px; height: 32px; padding: 0; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--muted); font-size: 18px; line-height: 1; cursor: pointer; }
+.legend-close:hover { background: var(--soft); }
+.legend-list { margin: 0; padding: 0; list-style: none; }
+.legend-list li { display: flex; align-items: flex-start; gap: 14px; padding: 6px 0; }
+.legend-list p { margin: 0; font-size: .92rem; line-height: 1.45; }
+.legend-sample { flex: 0 0 70px; display: flex; flex-direction: column; gap: 3px; padding-top: 2px; color: #226c1e; font: 600 11px system-ui, sans-serif; }
+.legend-bar { display: block; width: 64px; height: 5px; border-radius: 3px; background: #226c1e; }
+.legend-sample--group { color: #c5591d; font: italic 700 12px system-ui, sans-serif; }
+.legend-sample--eras { color: var(--accent); font: 700 11px system-ui, sans-serif; text-transform: uppercase; letter-spacing: .02em; }
+.legend-note { margin: 12px 0 0; color: var(--muted); font-size: .86rem; font-style: italic; }
+
+.compact-only { display: none; }
+@media (max-width: 600px) {
+  .tools { gap: .35rem; padding: 7px 8px; }
+  .statusbar { gap: 8px; padding: 7px 8px; font-size: .79rem; }
+  .tool { padding: .42rem .55rem; }
+  .totals, .desktop-only { display: none; }
+  .compact-only { display: inline; }
+  #find .label { display: none; }
+  .menu-panel { width: min(280px, calc(100vw - 16px)); }
+  .card { top: auto; bottom: 8px; right: 8px; left: 8px; width: auto; max-height: 55%; }
+  dialog.legend { padding: 16px; }
+}
