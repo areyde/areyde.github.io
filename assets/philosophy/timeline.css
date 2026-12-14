@@ -95,6 +95,9 @@ body.standalone #fullscreen { display: none; }
 .card .members { margin: 0; padding: 0; list-style: none; }
 .card .members .option { padding: 4px 6px; }
 .card .members .is-current { font-weight: 700; }
+.card .connection-note { margin: 6px 0 2px; color: var(--muted); font-size: .82rem; font-style: italic; }
+.card .language { display: flex; align-items: center; gap: 7px; margin: -4px 0 8px; color: var(--muted); font-size: .88rem; }
+.card .language svg { position: static; width: 15px; height: 12px; fill: currentColor; flex: 0 0 auto; }
 
 /* The legend. */
 dialog.legend { width: min(600px, calc(100% - 1.5rem)); max-height: calc(100% - 1.5rem); padding: 22px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); color: var(--ink); box-shadow: 0 14px 42px #142a2344; }

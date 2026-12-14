@@ -4,10 +4,16 @@
    a pinch, click a name or a group for its card.
 
    The data is made from philosophy/timeline.xlsx by philosophy/build_data.py:
-   {eras: [names], people: [{name, group, era, born, died, color}]}, in the
-   order of the sheets. Consecutive people of one group and era make a block;
-   blocks are laid out in that order, each in the first rows where it fits,
-   so that the timeline stays compact without changing the scale of time. */
+   {eras, traditions: [{name, color, parent}], people: [{name, group,
+   tradition, era, born, died, bornC?, diedC?, language?, links?}]}.
+
+   Every group of an era is one block, its people packed into as few rows as
+   possible. The blocks are laid out from the oldest: the first one in the
+   middle, and every next one as close as it fits to the last block of its
+   tradition, or of the tradition that its tradition grows from. So the
+   timeline grows from the middle like a tree, with related traditions near
+   each other and no rows kept empty. Groups take shades of the color of
+   their tradition. */
 
 const DATA_URL = '/assets/philosophy/timeline-data.json';
 
@@ -33,6 +39,9 @@ const ERA_ICONS = {
   'Contemporary': ['0 0 512 512', 'M256 398.8c-11.8 5.1-23.4 9.7-34.9 13.5c16.7 33.8 31 35.7 34.9 35.7s18.1-1.9 34.9-35.7c-11.4-3.9-23.1-8.4-34.9-13.5zM446 256c33 45.2 44.3 90.9 23.6 128c-20.2 36.3-62.5 49.3-115.2 43.2c-22 52.1-55.6 84.8-98.4 84.8s-76.4-32.7-98.4-84.8c-52.7 6.1-95-6.8-115.2-43.2C21.7 346.9 33 301.2 66 256c-33-45.2-44.3-90.9-23.6-128c20.2-36.3 62.5-49.3 115.2-43.2C179.6 32.7 213.2 0 256 0s76.4 32.7 98.4 84.8c52.7-6.1 95 6.8 115.2 43.2c20.7 37.1 9.4 82.8-23.6 128zm-65.8 67.4c-1.7 14.2-3.9 28-6.7 41.2c31.8 1.4 38.6-8.7 40.2-11.7c2.3-4.2 7-17.9-11.9-48.1c-6.8 6.3-14 12.5-21.6 18.6zm-6.7-175.9c2.8 13.1 5 26.9 6.7 41.2c7.6 6.1 14.8 12.3 21.6 18.6c18.9-30.2 14.2-44 11.9-48.1c-1.6-2.9-8.4-13-40.2-11.7zM290.9 99.7C274.1 65.9 259.9 64 256 64s-18.1 1.9-34.9 35.7c11.4 3.9 23.1 8.4 34.9 13.5c11.8-5.1 23.4-9.7 34.9-13.5zm-159 88.9c1.7-14.3 3.9-28 6.7-41.2c-31.8-1.4-38.6 8.7-40.2 11.7c-2.3 4.2-7 17.9 11.9 48.1c6.8-6.3 14-12.5 21.6-18.6zM110.2 304.8C91.4 335 96 348.7 98.3 352.9c1.6 2.9 8.4 13 40.2 11.7c-2.8-13.1-5-26.9-6.7-41.2c-7.6-6.1-14.8-12.3-21.6-18.6zM336 256a80 80 0 1 0 -160 0 80 80 0 1 0 160 0zm-80-32a32 32 0 1 1 0 64 32 32 0 1 1 0-64z'],  /* atom */
 };
 const MIN_SCALE = .03, MAX_SCALE = 4;
+const PULL = .6;     /* 1: next to its tradition; 0: as near the middle as it fits */
+const ROUNDS = 4;    /* rounds of moving blocks closer to their tradition */
+const NEAR = 250;    /* years: blocks of a tradition this close in time keep together */
 
 /* People still alive have no death in the data; their lines run to today. */
 const NOW = new Date().getFullYear();
@@ -63,18 +72,22 @@ if (!frameHost) document.body.classList.add('standalone');
 
 /* ---------- Years ---------- */
 
-/* Years before Christ are negative in the data; there is no year 0. */
-function yearText(year) {
-  return year < 0 ? `${-year} BC` : String(year);
+/* Years before Christ are negative in the data; there is no year 0.
+   Approximate dates are marked "c." (circa), and their ages "~". */
+function yearText(year, approximate = false) {
+  return `${approximate ? 'c. ' : ''}${year < 0 ? `${-year} BC` : year}`;
 }
-function spanText({ born, died }) {
-  if (died === null) return `${born} – today`;
-  return born < 0 && died > 0 ? `${-born} BC – ${died} AD` : born < 0 ? `${-born}–${-died} BC` : `${born}–${died}`;
+function spanText({ born, died, bornC, diedC }) {
+  const b = bornC ? 'c. ' : '', d = diedC ? 'c. ' : '', dash = b || d ? ' – ' : '–';
+  if (died === null) return `${b}${born} – today`;
+  if (born < 0 && died > 0) return `${b}${-born} BC – ${d}${died} AD`;
+  return born < 0 ? `${b}${-born}${dash}${d}${-died} BC` : `${b}${born}${dash}${d}${died}`;
 }
 function lifeText(person) {
   const { born } = person, died = end(person);
   const age = died - born - (born < 0 && died > 0 ? 1 : 0);
-  return `${spanText(person)} · ${age} years${person.died === null ? ', alive' : ''}`;
+  const about = person.bornC || person.diedC ? '~' : '';
+  return `${spanText(person)} · ${about}${age} years${person.died === null ? ', alive' : ''}`;
 }
 
 /* ---------- Colors ---------- */
@@ -104,6 +117,26 @@ function colors(hex) {
   return { text: mix(color, [20, 16, 12], t), bar: hex };
 }
 
+/* Groups of one tradition: shades of its color, lighter and darker in turn,
+   in the order in which the groups begin. */
+const SHADES = [0, .3, -.24, .5, -.4, .16, -.12, .62, .4, -.32, .08, -.04, .7, .24];
+function shade(hex, t) {
+  return t >= 0 ? mix(rgb(hex), [255, 255, 255], t) : mix(rgb(hex), [0, 0, 0], -t);
+}
+function colorGroups(people, traditions) {
+  const start = new Map();
+  for (const person of people) {
+    if (person.group) start.set(person.group, Math.min(start.get(person.group) ?? Infinity, person.born));
+  }
+  const color = new Map();
+  for (const tradition of traditions) {
+    const groups = [...new Set(people.filter(p => p.group && p.tradition === tradition.name).map(p => p.group))]
+      .sort((a, b) => start.get(a) - start.get(b));
+    groups.forEach((group, i) => color.set(group, shade(tradition.color, SHADES[i % SHADES.length])));
+  }
+  for (const person of people) person.color = person.group ? color.get(person.group) : null;
+}
+
 /* ---------- Layout ---------- */
 
 const measure = document.createElement('canvas').getContext('2d');
@@ -112,17 +145,16 @@ function textWidth(text, font) {
   return measure.measureText(text).width;
 }
 
-function layout(people) {
-  const blocks = [];
+function layout(people, traditions) {
+  const byKey = new Map();
   for (const [index, person] of people.entries()) {
-    const last = blocks.at(-1);
-    if (person.group && last?.group === person.group && last.era === person.era) last.members.push(index);
-    else blocks.push({ group: person.group, era: person.era, color: person.color, members: [index] });
+    const key = person.group ? `${person.era}|${person.group}` : `#${index}`;
+    if (!byKey.has(key)) byKey.set(key, { group: person.group, era: person.era, tradition: person.tradition, color: person.color, members: [] });
+    byKey.get(key).members.push(index);
   }
-  const rows = [];
-  const free = (row, a, b) => !(rows[row] ?? []).some(([x, y]) => a < y && b > x);
-  const take = (row, a, b) => (rows[row] ??= []).push([a, b]);
+  const blocks = [...byKey.values()];
   for (const block of blocks) {
+    block.members.sort((a, b) => people[a].born - people[b].born);
     /* Inside a block: each person in the first of its rows where it fits. */
     const inner = [];
     for (const index of block.members) {
@@ -136,25 +168,101 @@ function layout(people) {
       person.innerRow = row;
     }
     const start = Math.min(...block.members.map(index => people[index].box[0]));
-    /* The caption, in a frame, right before the first person of the middle
-       row of the block, so that it stands next to its group. */
+    /* The caption, in a frame, right before the first person of a row: of
+       the middle row, if that row starts with the block, so that the caption
+       stands next to its group, or else of the row nearest to the middle. */
     const middle = Math.floor((inner.length - 1) / 2);
-    const rowStart = Math.min(...inner[middle].map(([a]) => a));
+    const rowStart = i => Math.min(...inner[i].map(([a]) => a));
+    const labelIndex = inner.map((_, i) => i).sort((a, b) => Math.abs(a - middle) - Math.abs(b - middle))
+      .find(i => rowStart(i) <= start + 40 * YEAR) ?? 0;
     const labelWidth = block.group ? textWidth(block.group, GROUP_FONT) + 2 * GROUP_PAD : 0;
-    const label = block.group ? [rowStart - GROUP_GAP - labelWidth - 6, rowStart] : null;
-    /* The block: in the first rows from the top where all of it fits. */
-    let top = 0;
-    while (!(inner.every((spans, i) => spans.every(([a, b]) => free(top + i, a, b))) &&
-             (!label || free(top + middle, ...label)))) top += 1;
-    inner.forEach((spans, i) => spans.forEach(([a, b]) => take(top + i, a, b)));
-    if (label) take(top + middle, ...label);
-    for (const index of block.members) people[index].row = top + people[index].innerRow;
+    const labelEnd = rowStart(labelIndex) - GROUP_GAP;
     Object.assign(block, {
-      top, height: inner.length, start, labelRow: top + middle, labelEnd: rowStart - GROUP_GAP, labelWidth,
-      labelStart: label ? Math.min(label[0], start) : start,
+      inner, start, labelIndex, labelEnd, labelWidth,
+      label: block.group ? [labelEnd - labelWidth - 6, labelEnd + GROUP_GAP] : null,
+      labelStart: block.group ? Math.min(labelEnd - labelWidth - 6, start) : start,
     });
   }
-  return { blocks, rows: rows.length };
+
+  /* The blocks, from the oldest: each as close as it fits to where its
+     tradition, or the nearest tradition it grows from, was last placed. */
+  const rows = new Map();
+  const free = (row, a, b) => !(rows.get(row) ?? []).some(([x, y]) => a < y && b > x);
+  const take = (row, a, b, block) => { if (!rows.has(row)) rows.set(row, []); rows.get(row).push([a, b, block]); };
+  const place = (block, top) => {
+    block.inner.forEach((spans, i) => spans.forEach(([a, b]) => take(top + i, a, b, block)));
+    if (block.label) take(top + block.labelIndex, ...block.label, block);
+    block.top = top;
+  };
+  const lift = block => {
+    for (let i = 0; i < block.inner.length; i += 1) {
+      const row = block.top + i;
+      rows.set(row, rows.get(row).filter(span => span[2] !== block));
+    }
+  };
+  const fits = (block, top) => block.inner.every((spans, i) => spans.every(([a, b]) => free(top + i, a, b))) &&
+    (!block.label || free(top + block.labelIndex, ...block.label));
+  /* The nearest place where a block fits, from a row: of two places as far,
+     the one nearer to the middle. */
+  const nearest = (block, base, low = -Infinity, high = Infinity) => {
+    const toward = base + block.inner.length / 2 > 0 ? -1 : 1;
+    for (let d = 0; d < 4000; d += 1) {
+      for (const top of d ? [base + toward * d, base - toward * d] : [base]) {
+        if (top >= low && top <= high && fits(block, top)) return top;
+      }
+    }
+    return null;
+  };
+  const parent = new Map(traditions.map(tradition => [tradition.name, tradition.parent]));
+  const anchor = new Map();
+  blocks.sort((a, b) => a.start - b.start);
+  for (const block of blocks) {
+    let tradition = block.tradition;
+    while (tradition && !anchor.has(tradition)) tradition = parent.get(tradition);
+    const height = block.inner.length;
+    place(block, nearest(block, Math.round((anchor.get(tradition) ?? 0) * PULL - height / 2)));
+    anchor.set(block.tradition, block.top + height / 2);
+  }
+
+  /* Then a few rounds of moving every block closer to the blocks of its
+     tradition that are near it in time, within the rows already used. */
+  for (const block of blocks) block.end = Math.max(...block.inner.flat().map(([, b]) => b));
+  const centre = block => block.top + block.inner.length / 2;
+  const near = (block, tradition) => blocks.filter(other => other !== block && other.tradition === tradition &&
+    other.start < block.end + NEAR * YEAR && other.end > block.start - NEAR * YEAR);
+  const targetOf = block => {
+    let tradition = block.tradition;
+    while (tradition) {
+      const others = near(block, tradition);
+      if (others.length) return others.reduce((sum, other) => sum + centre(other), 0) / others.length;
+      tradition = parent.get(tradition);
+    }
+    return null;
+  };
+  const low = Math.min(...rows.keys()), high = Math.max(...rows.keys());
+  for (let round = 0; round < ROUNDS; round += 1) {
+    for (const block of blocks) {
+      const target = targetOf(block);
+      if (target === null) continue;
+      const before = block.top;
+      lift(block);
+      const top = nearest(block, Math.round(target - block.inner.length / 2), low, high - block.inner.length + 1);
+      const better = top !== null && Math.abs(top + block.inner.length / 2 - target) < Math.abs(before + block.inner.length / 2 - target);
+      place(block, better ? top : before);
+    }
+  }
+
+
+  /* Rows from 0. */
+  const used = [...rows].filter(([, spans]) => spans.length).map(([row]) => row);
+  const first = Math.min(...used), last = Math.max(...used);
+  for (const block of blocks) {
+    block.top -= first;
+    block.height = block.inner.length;
+    block.labelRow = block.top + block.labelIndex;
+    for (const index of block.members) people[index].row = block.top + people[index].innerRow;
+  }
+  return { blocks, rows: last - first + 1 };
 }
 
 /* ---------- Drawing ---------- */
@@ -164,13 +272,24 @@ const personElements = [], groupElements = [];
 
 function draw() {
   world.replaceChildren();
-  /* The line of a living person fades out towards today. */
+  /* Lines with soft ends: an approximate date fades a little, and the line
+     of a living person fades out towards today. */
   const defs = svg('defs', {}, world);
-  const fade = svg('linearGradient', { id: 'alive-fade' }, defs);
-  svg('stop', { offset: '.7', 'stop-color': '#fff' }, fade);
-  svg('stop', { offset: '1', 'stop-color': '#fff', 'stop-opacity': '0' }, fade);
-  const mask = svg('mask', { id: 'alive', maskContentUnits: 'objectBoundingBox' }, defs);
-  svg('rect', { width: 1, height: 1, fill: 'url(#alive-fade)' }, mask);
+  const masks = new Map();
+  const maskOf = person => {
+    const left = Boolean(person.bornC), right = person.died === null ? 'alive' : person.diedC ? 'about' : '';
+    if (!left && !right) return null;
+    const id = `fade-${left ? 'l' : ''}-${right}`;
+    if (!masks.has(id)) {
+      const gradient = svg('linearGradient', { id: `${id}-g` }, defs);
+      const stop = (offset, opacity) => svg('stop', { offset, 'stop-color': '#fff', 'stop-opacity': opacity }, gradient);
+      if (left) { stop(0, .12); stop(.22, 1); } else stop(0, 1);
+      if (right === 'alive') { stop(.7, 1); stop(1, 0); } else if (right) { stop(.78, 1); stop(1, .12); } else stop(1, 1);
+      svg('rect', { width: 1, height: 1, fill: `url(#${id}-g)` }, svg('mask', { id, maskContentUnits: 'objectBoundingBox' }, defs));
+      masks.set(id, true);
+    }
+    return id;
+  };
   const groupsLayer = svg('g', {}, world);
   const peopleLayer = svg('g', {}, world);
   for (const block of blocks) {
@@ -197,7 +316,8 @@ function draw() {
       class: 'bar', x: person.born * YEAR, y: y + BAR_Y,
       width: Math.max(3, (end(person) - person.born) * YEAR), height: BAR_H, rx: BAR_H / 2,
     }, g);
-    if (person.died === null) bar.setAttribute('mask', 'url(#alive)');
+    const mask = maskOf(person);
+    if (mask) bar.setAttribute('mask', `url(#${mask})`);
     personElements[index] = { g, name, bar };
   }
   paint();
@@ -205,7 +325,7 @@ function draw() {
 
 function paint() {
   for (const [index, person] of data.people.entries()) {
-    const { text, bar } = colors(person.group ? person.color : isDark() ? '#e6e0d8' : '#2b2824');
+    const { text, bar } = colors(person.color ?? (isDark() ? '#e6e0d8' : '#2b2824'));
     personElements[index].name.setAttribute('fill', text);
     personElements[index].bar.setAttribute('fill', bar);
   }
@@ -396,6 +516,8 @@ function highlight(related, selected) {
   }
 }
 
+const LANGUAGE_ICON = ['0 0 640 512', 'M0 128C0 92.7 28.7 64 64 64l192 0 48 0 16 0 256 0c35.3 0 64 28.7 64 64l0 256c0 35.3-28.7 64-64 64l-256 0-16 0-48 0L64 448c-35.3 0-64-28.7-64-64L0 128zm320 0l0 256 256 0 0-256-256 0zM178.3 175.9c-3.2-7.2-10.4-11.9-18.3-11.9s-15.1 4.7-18.3 11.9l-64 144c-4.5 10.1 .1 21.9 10.2 26.4s21.9-.1 26.4-10.2l8.9-20.1 73.6 0 8.9 20.1c4.5 10.1 16.3 14.6 26.4 10.2s14.6-16.3 10.2-26.4l-64-144zM160 233.2L179 276l-38 0 19-42.8zM448 164c11 0 20 9 20 20l0 4 44 0 16 0c11 0 20 9 20 20s-9 20-20 20l-2 0-1.6 4.5c-8.9 24.4-22.4 46.6-39.6 65.4c.9 .6 1.8 1.1 2.7 1.6l18.9 11.3c9.5 5.7 12.5 18 6.9 27.4s-18 12.5-27.4 6.9l-18.9-11.3c-4.5-2.7-8.8-5.5-13.1-8.5c-10.6 7.5-21.9 14-34 19.4l-3.6 1.6c-10.1 4.5-21.9-.1-26.4-10.2s.1-21.9 10.2-26.4l3.6-1.6c6.4-2.9 12.6-6.1 18.5-9.8l-12.2-12.2c-7.8-7.8-7.8-20.5 0-28.3s20.5-7.8 28.3 0l14.6 14.6 .5 .5c12.4-13.1 22.5-28.3 29.8-45L448 228l-72 0c-11 0-20-9-20-20s9-20 20-20l52 0 0-4c0-11 9-20 20-20z'];  /* Font Awesome Free 6 "language" */
+
 function membersOf(group) {
   return data.people.map((person, index) => index).filter(index => data.people[index].group === group)
     .sort((a, b) => data.people[a].born - data.people[b].born);
@@ -433,8 +555,59 @@ function groupChip(group, color) {
   swatch.style.background = colors(color).bar;
   chip.append(swatch, html('span', group));
   chip.style.color = colors(color).text;
-  chip.addEventListener('click', () => selectGroup(group));
+  chip.addEventListener('click', () => focusGroup(group));
   return chip;
+}
+
+/* The groups connected to some people: the other groups of their tradition,
+   and the groups of other traditions that they are linked to, either way. */
+function connections(indexes, tradition) {
+  const own = new Set(indexes.map(index => data.people[index].group).filter(Boolean));
+  const linked = new Set(indexes.flatMap(index => data.people[index].links ?? []));
+  for (const person of data.people) {
+    if (person.group && !own.has(person.group) && (person.links ?? []).some(link => own.has(link))) linked.add(person.group);
+  }
+  const groups = [...blocks].filter(block => block.group && !own.has(block.group)).sort((a, b) => a.start - b.start);
+  return {
+    same: groups.filter(block => block.tradition === tradition),
+    other: groups.filter(block => block.tradition !== tradition && linked.has(block.group)),
+  };
+}
+
+function groupList(list, extra) {
+  const items = html('ul', undefined, 'members');
+  for (const block of list) {
+    const item = html('li');
+    const button = html('button', undefined, 'option');
+    button.type = 'button';
+    const swatch = html('span', undefined, 'swatch');
+    swatch.style.background = colors(block.color).bar;
+    button.append(swatch, html('span', block.group, 'option-name'), html('span', extra(block), 'option-extra'));
+    button.addEventListener('click', () => focusGroup(block.group));
+    item.append(button);
+    items.append(item);
+  }
+  return items;
+}
+
+function connectedParts(indexes, tradition) {
+  const { same, other } = connections(indexes, tradition);
+  if (!same.length && !other.length) return [];
+  const parts = [html('h3', 'Connected groups')];
+  if (same.length) parts.push(html('p', tradition, 'connection-note'), groupList(same, block => block.era));
+  for (const name of new Set(other.map(block => block.tradition))) {
+    parts.push(html('p', name, 'connection-note'), groupList(other.filter(block => block.tradition === name), block => block.era));
+  }
+  return parts;
+}
+
+function languageLine(person) {
+  const line = html('p', undefined, 'language');
+  line.title = 'Language of the works';
+  const icon = svg('svg', { viewBox: LANGUAGE_ICON[0], 'aria-hidden': 'true' });
+  svg('path', { d: LANGUAGE_ICON[1] }, icon);
+  line.append(icon, html('span', person.language));
+  return line;
 }
 
 function selectPerson(index, { focus = false } = {}) {
@@ -443,10 +616,12 @@ function selectPerson(index, { focus = false } = {}) {
   const members = person.group ? membersOf(person.group) : [index];
   highlight(new Set(members), index);
   const parts = [html('h2', person.name), html('p', lifeText(person), 'years')];
+  if (person.language) parts.push(languageLine(person));
   if (person.group) parts.push(groupChip(person.group, person.color));
   else parts.push(html('p', 'Not in a group', 'era-line'));
-  parts.push(html('p', `${person.era} thought`, 'era-line'));
+  parts.push(html('p', `${person.tradition} · ${person.era} thought`, 'era-line'));
   if (members.length > 1) parts.push(html('h3', 'In this group'), memberList(members, index));
+  parts.push(...connectedParts(person.group ? members : [index], person.tradition));
   openCard(...parts);
   if (focus) centerOn(person);
 }
@@ -455,14 +630,28 @@ function selectGroup(group) {
   selection = { group };
   const members = membersOf(group);
   highlight(new Set(members), -1);
-  const first = data.people[members[0]];
-  const born = Math.min(...members.map(i => data.people[i].born));
-  const died = Math.max(...members.map(i => end(data.people[i])));
+  const people = members.map(i => data.people[i]);
+  const first = people[0];
+  const last = people.reduce((a, b) => end(b) > end(a) ? b : a);
   const title = html('h2');
   title.append(groupChip(group, first.color));
   title.querySelector('.chip').style.font = 'inherit';
-  openCard(title, html('p', `${members.length} ${members.length === 1 ? 'person' : 'people'} · ${yearText(born)} – ${died >= NOW ? 'today' : yearText(died)}`, 'years'),
-    memberList(members, -1));
+  const until = last.died === null ? 'today' : yearText(last.died, last.diedC);
+  openCard(title,
+    html('p', `${members.length} ${members.length === 1 ? 'person' : 'people'} · ${yearText(first.born, first.bornC)} – ${until}`, 'years'),
+    html('p', `${first.tradition} · ${first.era} thought`, 'era-line'),
+    memberList(members, -1), ...connectedParts(members, first.tradition));
+}
+
+/* A group from a menu or a card: its card, and the view on all of it. */
+function focusGroup(group) {
+  selectGroup(group);
+  const block = blocks.find(b => b.group === group);
+  const people = block.members.map(index => data.people[index]);
+  animateTo(fit({
+    x1: block.labelStart, x2: Math.max(...people.map(person => person.box[1])),
+    y1: block.top * ROW, y2: (block.top + block.height) * ROW,
+  }, 1.2));
 }
 
 function clearSelection() {
@@ -520,29 +709,13 @@ function buildGroups() {
     const heading = html('p', undefined, 'menu-heading');
     heading.append(eraIcon(era.name), html('span', era.name));
     list.append(heading);
-    const seen = new Map();
     for (const block of [...blocks].filter(b => b.era === era.name && b.group).sort((a, b) => a.start - b.start)) {
-      if (!seen.has(block.group)) seen.set(block.group, []);
-      seen.get(block.group).push(block);
-    }
-    for (const [group, inEra] of seen) {
       const button = html('button', undefined, 'option');
       button.type = 'button';
       const swatch = html('span', undefined, 'swatch');
-      swatch.style.background = colors(inEra[0].color).bar;
-      const count = inEra.reduce((sum, block) => sum + block.members.length, 0);
-      button.append(swatch, html('span', group, 'option-name'), html('span', String(count), 'option-extra'));
-      button.addEventListener('click', () => {
-        $('groups').open = false;
-        selectGroup(group);
-        const people = inEra.flatMap(block => block.members.map(index => data.people[index]));
-        animateTo(fit({
-          x1: Math.min(...inEra.map(block => block.labelStart)),
-          x2: Math.max(...people.map(person => person.box[1])),
-          y1: Math.min(...inEra.map(block => block.top)) * ROW,
-          y2: Math.max(...inEra.map(block => block.top + block.height)) * ROW,
-        }, 1.2));
-      });
+      swatch.style.background = colors(block.color).bar;
+      button.append(swatch, html('span', block.group, 'option-name'), html('span', String(block.members.length), 'option-extra'));
+      button.addEventListener('click', () => { $('groups').open = false; focusGroup(block.group); });
       list.append(button);
     }
   }
@@ -616,7 +789,8 @@ new ResizeObserver(() => {
 
 fetch(DATA_URL).then(response => response.json()).then(loaded => {
   data = loaded;
-  const result = layout(data.people);
+  colorGroups(data.people, data.traditions);
+  const result = layout(data.people, data.traditions);
   blocks = result.blocks;
   const x1 = Math.min(...blocks.map(block => block.labelStart));
   const x2 = Math.max(...data.people.map(person => person.box[1]));
@@ -640,9 +814,11 @@ fetch(DATA_URL).then(response => response.json()).then(loaded => {
   const groups = new Set(data.people.map(person => person.group).filter(Boolean));
   $('totals').textContent = `${data.people.length} thinkers · ${groups.size} groups`;
   /* The first view: the beginning of history, at full size. */
+  const first = Math.min(...data.people.map(person => person.born));
+  const oldest = data.people.filter(person => person.born < first + 200).map(person => person.row);
   view.s = 1;
   view.x = 24 - bounds.x1;
-  view.y = RULER + 14;
+  view.y = RULER + (size()[1] - RULER) / 2 - (Math.min(...oldest) + Math.max(...oldest) + 1) / 2 * ROW;
   lastSize = size().join('x');
   apply();
   document.body.classList.add('is-ready');
