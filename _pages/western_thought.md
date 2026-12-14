@@ -11,9 +11,12 @@ redirect_from:
 
 {% include base_path %}
 
-On this page, you can find a timeline of all the major Western thinkers. The list is mostly based on Reale and Antiseri's <i><a href="https://www.amazon.it/pensiero-occidentale-dalle-origini-Magistrali/">"Il pensiero occidentale dalle origini ad oggi"</a></i> in three volumes, with some additions from various sources. Some dates are only approximate, and the categorization was mostly done for my own convenience and the ease of learning, not always based on the shared school of thought. While the majority of the presented people are "philosophers" in the common sense of the word, some are not, which is why Reale and Antiseri's book is called "Western thought", not "philosophy".
+On this page, you can find a timeline of all the major Western thinkers. The list is mostly based on Reale and Antiseri's <i><a href="https://www.amazon.it/pensiero-occidentale-dalle-origini-Magistrali/">"Il pensiero occidentale dalle origini ad oggi"</a></i> in three volumes, with some additions from various sources. Some dates are only approximate, and the categorization was mostly done for my own convenience and the ease of learning, not always based on the shared school of thought. While the majority of the presented people are "philosophers" in the common sense of the word, some are not, which is why Reale and Antiseri's book is called "Western thought", not "philosophy". <span class="timeline-wide-only">The timeline is easiest to explore in full screen.</span><span class="timeline-narrow-only">It works on phones too and can be expanded to full screen, but the timeline is best explored on a computer.</span>
 
 <style>
+  /* The last sentence of the text above: one for computers, one for phones. */
+  .timeline-narrow-only { display: none; }
+  @media (max-width: 660px) { .timeline-wide-only { display: none; } .timeline-narrow-only { display: inline; } }
   /* The timeline across the whole width of the text column; its button
      "Full screen" spreads it over the whole window, like the map of War and Peace. */
   .timeline-preview { position: relative; height: clamp(480px, 78vh, 820px); margin: 1.4em 0 1.8em; }
