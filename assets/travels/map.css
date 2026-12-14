@@ -69,8 +69,10 @@ html[data-theme=dark] .legend-line--plain { border-color: #a9a9a9; }
 .legend a { color: var(--accent); }
 
 /* Popups and controls in the colours of the site. */
-.maplibregl-popup-content { padding: 9px 13px; border-radius: 7px; background: var(--surface); color: var(--ink); font: 14px/1.4 system-ui, sans-serif; box-shadow: 0 6px 20px #1f2c2838; }
-.maplibregl-popup-close-button { width: 22px; height: 22px; color: var(--muted); font-size: 17px; }
+.maplibregl-popup-content { padding: 9px 30px 9px 13px; border-radius: 7px; background: var(--surface); color: var(--ink); font: 14px/1.4 system-ui, sans-serif; box-shadow: 0 6px 20px #1f2c2838; }
+/* The cross keeps to its own corner, clear of the text, and only darkens on hover. */
+.maplibregl-popup-close-button { top: 4px; right: 4px; width: 22px; height: 22px; padding: 0; border: 0; border-radius: 4px; background: transparent; color: var(--muted); font-size: 18px; line-height: 22px; }
+.maplibregl-popup-close-button:hover, .maplibregl-popup-close-button:focus { background: transparent; color: var(--ink); }
 .maplibregl-popup-anchor-bottom .maplibregl-popup-tip { border-top-color: var(--surface); }
 .maplibregl-popup-anchor-top .maplibregl-popup-tip { border-bottom-color: var(--surface); }
 .maplibregl-popup-anchor-left .maplibregl-popup-tip { border-right-color: var(--surface); }

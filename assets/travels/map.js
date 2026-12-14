@@ -1,5 +1,5 @@
 /* The map of my travels (/travels/): every place I have been to and every
-   plane, train and ship track, as a flat map or as a globe.
+   plane, train and boat track, as a flat map or as a globe.
 
    The data comes from travels/talkmap.ipynb, whose last cell writes
    /travels/travels-data.json from the same markers and tracks as the old
@@ -25,7 +25,7 @@ const PLACES = {
 const TRACKS = {
   flight: { label: 'Flights', light: '#1f3fa6', dark: '#7d9bff' },
   train:  { label: 'Trains',  light: '#9b1c1c', dark: '#ff7b7b' },
-  ship:   { label: 'Ships',   light: '#14713a', dark: '#5fd38c' },
+  boat:   { label: 'Boats',   light: '#14713a', dark: '#5fd38c' },
 };
 /* Font Awesome Free 6 solid: house, house, briefcase, building-columns,
    suitcase-rolling, plane, train-subway. */
@@ -192,7 +192,7 @@ function addData() {
 function trackColor() {
   const theme = isDark() ? 'dark' : 'light';
   return ['case', ['boolean', ['feature-state', 'selected'], false],
-    ['match', ['get', 'kind'], 'train', TRACKS.train[theme], 'ship', TRACKS.ship[theme], TRACKS.flight[theme]],
+    ['match', ['get', 'kind'], 'train', TRACKS.train[theme], 'boat', TRACKS.boat[theme], TRACKS.flight[theme]],
     isDark() ? '#a9a9a9' : '#7b7b7b'];
 }
 
@@ -214,15 +214,12 @@ map.on('click', event => {
   if (track) toggleTrack(track.id, event.lngLat);
 });
 
-/* A track is selected by a click and unselected by another; several can be
-   selected at once, each with its own popup. */
+/* A track is selected by a click and unselected by another; a click on
+   another track moves the selection there. */
 function toggleTrack(id, lngLat) {
-  if (selected.has(id)) {
-    const open = selected.get(id);
-    selected.delete(id);
-    open.remove();
-    return;
-  }
+  const wasSelected = selected.has(id);
+  for (const open of [...selected.values()]) open.remove();
+  if (wasSelected) return;
   map.setFeatureState({ source: 'tracks', id }, { selected: true });
   const open = popup(lngLat, data.tracks[id].popup, { closeOnClick: false });
   open.on('close', () => {
