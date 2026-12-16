@@ -2192,21 +2192,12 @@ html[data-theme="dark"] .archive .page__banner-title {
 }
 
 /* Two columns on wide screens, read top to bottom. */
-.phil-list,
-.everything-index .poem-list {
+.phil-list {
   columns: 2 17rem;
   column-gap: 2rem;
-}
-
-.phil-list {
   margin: 0;
   padding: 0;
   list-style: none;
-}
-
-.phil-item,
-.everything-index .poem-item {
-  break-inside: avoid;
 }
 
 .phil-item {
@@ -2215,6 +2206,7 @@ html[data-theme="dark"] .archive .page__banner-title {
   gap: 0.9rem;
   margin: 0;
   padding: 0.4rem 0;
+  break-inside: avoid;
 }
 
 /* The picture in a ring of the tier's metal. */
@@ -2310,9 +2302,30 @@ html[data-theme="dark"] .poetry-year .poem-item__icon img[src*="/esotericism/"] 
 
 
 /* Everything (_pages/miscellaneous.md) */
+.everything-index {
+  container: everything / inline-size;
+}
+
+/* Use the same minimum column width and gap as the philosophers list. */
+@container everything (min-width: 36rem) {
+  .everything-index .poem-list {
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(var(--everything-rows), auto);
+    column-gap: 2rem;
+  }
+}
+
 .archive .everything-index .poetry-year__title {
   text-align: left;
   text-wrap: wrap;
+}
+
+.everything-index .archive__item-flag {
+  display: inline-block;
+  vertical-align: -0.05em;
+  cursor: inherit;
 }
 
 .everything-index .poem-item__icon {

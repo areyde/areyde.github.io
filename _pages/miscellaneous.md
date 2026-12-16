@@ -39,11 +39,12 @@ groups:
         image: /images/everything/chinese.webp
         crop: [216.598, -58.402, -52.049]
       - title: 'Timeline of Western thought'
-        description: 'major philosophers, religious and esoteric thinkers on one timeline'
+        description: 'philosophers, religious, and esoteric thinkers on one timeline'
         url: /western_thought/
         image: /images/everything/western-thought.webp
         crop: [109.408, -6.794, -45.122]
-      - title: 'Character map of Leo Tolstoy''s *War and Peace*'
+      - title: 'Character map of'
+        title_emphasis: 'War and Peace'
         description: 'all named characters and all connections between them'
         url: /war_and_peace/
         image: /images/everything/war-and-peace.webp
@@ -131,7 +132,7 @@ groups:
         image: /images/everything/brics.webp
         crop: [154.301, -26.882, -24.194]
       - title: '"Pathologic"'
-        description: 'a translation of a cult classic Russian video game I took part in (2015)'
+        description: 'translation of a cult classic video game I took part in (2015)'
         url: /pathologic/
         image: /images/everything/pathologic.webp
         crop: [393.571, -278.333, -6.429]
@@ -148,9 +149,10 @@ groups:
 
 <div class="everything-index" markdown="0">
 {% for group in page.groups %}
+  {% assign left_count = group.items.size | plus: 1 | divided_by: 2 %}
   <section class="poetry-year" aria-labelledby="everything-group-{{ forloop.index }}">
     <h2 class="poetry-year__title" id="everything-group-{{ forloop.index }}"{% if group.lang %} lang="{{ group.lang }}"{% endif %}>{{ group.title | escape }}</h2>
-    <ul class="poem-list" role="list">
+    <ul class="poem-list" role="list" style="--everything-rows: {{ left_count }}">
     {% for item in group.items %}
       <li class="poem-item">
         <span class="poem-item__icon{% if item.chart %} everything-index__chart{% endif %}" aria-hidden="true">
@@ -159,7 +161,7 @@ groups:
           {% if item.chart %}</span>{% endif %}
         </span>
         <div class="poem-item__body">
-          <a class="poem-item__title" href="{{ base_path }}{{ item.url }}"{% if item.lang %} lang="{{ item.lang }}"{% endif %}>{{ item.title | escape }}</a>
+          <a class="poem-item__title" href="{{ base_path }}{{ item.url }}"{% if item.lang %} lang="{{ item.lang }}"{% endif %}>{{ item.title | escape }}{% if item.title_emphasis %} <em>{{ item.title_emphasis | escape }}</em>{% endif %}{% if item.lang == 'ru' %}&nbsp;{% include russian-flag.html %}{% endif %}</a>
           <span class="poem-item__meta"{% if item.lang == 'ru' %} lang="ru"{% endif %}>{{ item.description | escape }}</span>
         </div>
       </li>
