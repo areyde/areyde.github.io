@@ -46,7 +46,7 @@ groups:
       - title: 'Character map of'
         title_emphasis: 'War and Peace'
         description: 'all named characters and all connections between them'
-        url: /war_and_peace/
+        url: /war_and_peace/?lang=en
         image: /images/everything/war-and-peace.webp
         crop: [170.946, -31.486, -26.486]
       - title: 'Rockin'' All Over the World'
@@ -161,7 +161,7 @@ groups:
           {% if item.chart %}</span>{% endif %}
         </span>
         <div class="poem-item__body">
-          <a class="poem-item__title" href="{{ base_path }}{{ item.url }}"{% if item.lang %} lang="{{ item.lang }}"{% endif %}>{{ item.title | escape }}{% if item.title_emphasis %} <em>{{ item.title_emphasis | escape }}</em>{% endif %}{% if item.lang == 'ru' %}&nbsp;{% include russian-flag.html %}{% endif %}</a>
+          <a class="poem-item__title" href="{{ base_path }}{{ item.url }}"{% if item.lang %} lang="{{ item.lang }}"{% endif %}>{{ item.title | escape }}{% if item.title_emphasis %} <em>{{ item.title_emphasis | escape }}</em>{% endif %}</a>
           <span class="poem-item__meta"{% if item.lang == 'ru' %} lang="ru"{% endif %}>{{ item.description | escape }}</span>
         </div>
       </li>

@@ -2322,12 +2322,6 @@ html[data-theme="dark"] .poetry-year .poem-item__icon img[src*="/esotericism/"] 
   text-wrap: wrap;
 }
 
-.everything-index .archive__item-flag {
-  display: inline-block;
-  vertical-align: -0.05em;
-  cursor: inherit;
-}
-
 .everything-index .poem-item__icon {
   position: relative;
   width: 56px;
