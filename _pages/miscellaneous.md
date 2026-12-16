@@ -4,69 +4,167 @@ title: '(Almost) everything'
 description: "A map of all the pages on the website."
 permalink: /everything/
 author_profile: true
+
+# A crop lists the image width and its left and top offsets as percentages
+# of the circular thumbnail. The source image keeps its proportions.
+groups:
+  - title: 'Research'
+    items:
+      - title: 'Publications'
+        description: 'all my papers, pre-prints, and theses, mostly in SE and AI, but also a bit of laser physics and humanities.'
+        url: /publications/
+        chart: true
+        image: /images/everything/publications.webp
+        crop: [103.808, -1.325, -96.543]
+      - title: 'Academic work'
+        description: 'participation in the conferences, program committees and review, as well as teaching.'
+        url: /academic_work/
+        image: /images/everything/academic-work.webp
+        crop: [174.957, -37.179, -9.487]
+      - title: 'Datasets, benchmarks, & tools'
+        description: 'reusable artifacts from my research.'
+        url: /datasets_and_tools/
+        image: /images/everything/datasets-and-tools.webp
+        crop: [155.507, -10.87, -14.493]
+      - title: 'Abstracts on Laser Technologies without publications'
+        description: 'at various local conferences in Russia.'
+        url: /physics_conferences/
+        image: /images/everything/physics-conferences.webp
+        crop: [308.434, -164.458, -22.892]
+  - title: 'Data & Visualizations'
+    items:
+      - title: 'Chinese language database'
+        description: 'a resource for researching and learning Chinese.'
+        url: /chinese/
+        image: /images/everything/chinese.webp
+        crop: [216.598, -58.402, -52.049]
+      - title: 'The timeline of Western thought'
+        description: 'major Western philosophers, religious and esoteric thinkers on one timeline.'
+        url: /western_thought/
+        image: /images/everything/western-thought.webp
+        crop: [109.408, -6.794, -45.122]
+      - title: 'Character map of Leo Tolstoy''s War and Peace'
+        description: 'all named characters and all connections between them.'
+        url: /war_and_peace/
+        image: /images/everything/war-and-peace.webp
+        crop: [170.946, -31.486, -26.486]
+      - title: 'Rockin'' All Over the World'
+        description: 'every single place where I have ever been on a map, with all plane trails.'
+        url: /travels/
+        image: /images/everything/travels.webp
+        crop: [142.157, -18.039, -5.686]
+      - title: 'Istraživanje mesta u Srbiji'
+        description: 'exploring places around Belgrade and Novi Sad.'
+        url: /srbija/
+        lang: sr-Latn
+        image: /images/everything/srbija.webp
+        crop: [139.862, -15.517, -23.103]
+  - title: 'Творчество'
+    lang: ru
+    items:
+      - title: '«О природе»'
+        description: 'бесконечно обновляемый сборник стихов.'
+        url: /poetry/
+        lang: ru
+        image: /images/everything/poetry.webp
+        crop: [322.581, -130.645, -79.839]
+      - title: 'Записки'
+        description: 'эссе на случайные темы.'
+        url: /notes/
+        lang: ru
+        image: /images/everything/notes.webp
+        crop: [814.595, -152.568, -141.216]
+      - title: 'Photography'
+        description: 'some of my favorite photos that I ever made.'
+        url: /photos/
+        image: /images/everything/photos.webp
+        crop: [153.651, -13.175, -5.556]
+      - title: '«Дети»'
+        description: 'музыкальный альбом, записанный с друзьями.'
+        url: /music/
+        lang: ru
+        image: /images/everything/music.webp
+        crop: [110.345, -5.31, -3.655]
+  - title: 'Humanities'
+    items:
+      - title: 'Эзотериология и востоковедение'
+        description: 'семинары и научные конференции по восточной культуре и эзотеризму.'
+        url: /esotericism_and_eastern_studies/
+        lang: ru
+        image: /images/esotericism/aiem.jpg
+      - title: 'Library of humanities'
+        description: 'my virtual library of books on humanities.'
+        url: /library/
+        image: /images/everything/library.webp
+        crop: [109.915, -5.949, -21.671]
+      - title: 'Favorite philosophers'
+        description: 'a completely unnecessary list of my favorite thinkers that I learned about.'
+        url: /favorite_philosophers/
+        image: /images/everything/favorite-philosophers.webp
+        crop: [184.466, -29.903, -2.718]
+  - title: 'Older & miscellaneous'
+    items:
+      - title: 'Interviews with researchers'
+        description: 'my brief work at ITMO University (2019).'
+        url: /interviews/
+        image: /images/everything/interviews.webp
+        crop: [190.476, -87.143, -10.476]
+      - title: 'Редактура книг'
+        description: 'для одного анонимного подполковника (2017–2020).'
+        url: /editorship/
+        lang: ru
+        image: /images/everything/editorship.webp
+        crop: [157.143, -28.571, -40.286]
+      - title: 'WorldSkills'
+        description: 'my participation in a contest in Laser Technologies (2017).'
+        url: /worldskills/
+        image: /images/everything/worldskills.webp
+        crop: [281.69, -99.296, -6.69]
+      - title: 'Summer camps'
+        description: 'my summer work with kids (2016–2018).'
+        url: /summer_camps/
+        image: /images/everything/summer-camps.webp
+        crop: [196.923, -70.769, -6.769]
+      - title: 'THE BRICS & Emerging Economies Universities Summit'
+        description: 'where I was a representative of Russian students (2016).'
+        url: /brics/
+        image: /images/everything/brics.webp
+        crop: [154.301, -26.882, -24.194]
+      - title: '"Pathologic"'
+        description: 'a translation of a cult classic Russian video game I took part in (2015).'
+        url: /pathologic/
+        image: /images/everything/pathologic.webp
+        crop: [393.571, -278.333, -6.429]
+      - title: '"Areyde"'
+        description: 'where the name comes from (2008).'
+        url: /areyde/
+        image: /images/everything/areyde.webp
+        crop: [198.947, -43.86, -19.825]
 ---
 
 {% include base_path %}
 
-<i>Here lies (almost) everything that I consider to be myself.</i>
+<p><i>Here lies (almost) everything that I consider to be myself.</i></p>
 
-<b>Research & work:</b>
-
-<ul>
-  <li><b><a href="https://areyde.com/publications/">Publications</a></b> — papers about software engineering and laser physics. <b style="color:#888888;">(2015–...)</b></li>
-  <li><b><a href="https://areyde.com/academic_work/">Academic work</a></b> — conferences, journals, service, teaching. <b style="color:#888888;">(2014–...)</b></li>
-  <li><b><a href="https://areyde.com/datasets_and_tools/">Datasets, benchmarks, & tools</a></b> — reusable artifacts from my research. <b style="color:#888888;">(2019–...)</b></li>
-  <li><b><a href="https://areyde.com/physics_conferences/">Conference talks without publications</a></b> — at various local conferences about laser technologies. <b style="color:#888888;">(2014–2020)</b></li>
-</ul>
-
-<b>Творчество:</b>
-
-<ul>
-  <li><b><a href="https://areyde.com/poetry/">«О природе»</a></b> — бесконечно обновляемый сборник стихов. <b style="color:#888888;">(2019–...)</b></li>
-  <li><b><a href="https://areyde.com/notes/">Записки</a></b> — эссе на случайные темы. <b style="color:#888888;">(2024–...)</b></li>
-  <li><b><a href="https://areyde.com/music/">«Дети»</a></b> — музыкальный альбом, записанный с друзьями. <b style="color:#888888;">(2017–2019)</b></li>
-  <li><b><a href="https://areyde.com/photos/">Photography</a></b> — some of my favorite photos that I ever made. <b style="color:#888888;">(2017–...)</b></li>
-</ul>
-
-<b>Languages, philosophy, & humanities:</b>
-
-<ul>
-  <li><b><a href="https://areyde.com/chinese/">Chinese language database</a></b> — a resource for studying and learning Chinese. <b style="color:#888888;">(2018–...)</b></li>
-  <li><b><a href="https://areyde.com/esotericism_and_eastern_studies/">«Ориентир» и АИЭМ</a></b> — семинары и научные конференции по восточной культуре и эзотеризму. <b style="color:#888888;">(2023–...)</b></li>
-  <li><b><a href="https://areyde.com/library/">Library of humanities</a></b> — my virtual library of books on humanities. <b style="color:#888888;">(2015–...)</b></li>
-  <li><b><a href="https://areyde.com/favorite_philosophers/">Favorite philosophers</a></b> — a list of my favorite thinkers that I learned about. <b style="color:#888888;">(2024)</b></li>
-  <li><b><a href="https://areyde.com/western_thought/">The timeline of Western thought</a></b> — major Western philosophers, religious and esoteric thinkers on one timeline. <b style="color:#888888;">(2023)</b></li>
-</ul>
-
-<b>Travels:</b>
-
-<ul>
-  <li><b><a href="https://areyde.com/travels/">Over the world</a></b> — every single place where I have ever been. <b style="color:#888888;">(1997–..., I guess)</b></li>
-  <li><b><a href="https://areyde.com/srbija/">Istraživanje mesta u Srbiji</a></b> — exploring places around Belgrade and Novi Sad. <b style="color:#888888;">(2024–...)</b></li>
-</ul>
-
-<b>Older & miscellaneous:</b>
-
-<ul>
-  <li><b><a href="https://areyde.com/interviews/">Interviews with researchers</a></b> — my brief work at ITMO University. <b style="color:#888888;">(2019)</b></li>
-  <li><b><a href="https://areyde.com/editorship/">Редактура книг</a></b> — для одного анонимного подполковника. <b style="color:#888888;">(2017–2020)</b></li>
-  <li><b><a href="https://areyde.com/worldskills/">WorldSkills</a></b> — my participation in a contest in Laser Technologies. <b style="color:#888888;">(2017)</b></li>
-  <li><b><a href="https://areyde.com/summer_camps/">Summer camps</a></b> — my summer work with kids. <b style="color:#888888;">(2016–2018)</b></li>
-  <li><b><a href="https://areyde.com/brics/">THE BRICS & Emerging Economies Universities Summit</a></b> — where I was a representative of Russian students. <b style="color:#888888;">(2016)</b></li>
-  <li><b><a href="https://areyde.com/pathologic/">"Pathologic"</a></b> — a translation of a video game I took part in. <b style="color:#888888;">(2015)</b></li>
-  <li><b><a href="https://areyde.com/war_and_peace/">Схема героев романа «Война и мир»</a></b> — школьный научный проект. <b style="color:#888888;">(2013)</b></li>
-  <li><b><a href="https://areyde.com/areyde/">"Areyde"</a></b> — where the name comes from. <b style="color:#888888;">(2008)</b></li>
-</ul>
-
-
-
-
-
-
-
-
-
-
-
-
-
+<div class="everything-index" markdown="0">
+{% for group in page.groups %}
+  <section class="poetry-year" aria-labelledby="everything-group-{{ forloop.index }}">
+    <h2 class="poetry-year__title" id="everything-group-{{ forloop.index }}"{% if group.lang %} lang="{{ group.lang }}"{% endif %}>{{ group.title | escape }}</h2>
+    <ul class="poem-list" role="list">
+    {% for item in group.items %}
+      <li class="poem-item">
+        <span class="poem-item__icon{% if item.chart %} everything-index__chart{% endif %}" aria-hidden="true">
+          {% if item.chart %}<span class="everything-index__chart-viewport">{% endif %}
+          <img{% if item.crop %} class="everything-index__crop" style="--crop-width: {{ item.crop[0] }}%; --crop-left: {{ item.crop[1] }}%; --crop-top: {{ item.crop[2] }}%"{% endif %} src="{{ base_path }}{{ item.image }}" alt="" loading="lazy" decoding="async">
+          {% if item.chart %}</span>{% endif %}
+        </span>
+        <div class="poem-item__body">
+          <a class="poem-item__title" href="{{ base_path }}{{ item.url }}"{% if item.lang %} lang="{{ item.lang }}"{% endif %}>{{ item.title | escape }}</a>
+          <span class="poem-item__meta"{% if item.lang == 'ru' %} lang="ru"{% endif %}>{{ item.description | escape }}</span>
+        </div>
+      </li>
+    {% endfor %}
+    </ul>
+  </section>
+{% endfor %}
+</div>

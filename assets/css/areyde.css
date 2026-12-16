@@ -2301,6 +2301,50 @@ html[data-theme="dark"] .poetry-year .poem-item__icon img[src*="/esotericism/"] 
 }
 
 
+/* Everything (_pages/miscellaneous.md) */
+.archive .everything-index .poetry-year__title {
+  text-align: left;
+  text-wrap: wrap;
+}
+
+.everything-index .poem-item__icon {
+  position: relative;
+  width: 56px;
+  height: 56px;
+}
+
+.everything-index img.everything-index__crop {
+  position: absolute;
+  top: var(--crop-top);
+  left: var(--crop-left);
+  width: var(--crop-width);
+  max-width: none;
+  height: auto;
+}
+
+.everything-index .everything-index__chart {
+  background: #fdfdfd;
+}
+
+/* Fit the chart, including both axes, inside the circle. */
+.everything-index__chart-viewport {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 83%;
+  aspect-ratio: 604 / 376;
+  transform: translate(-50%, -50%);
+  overflow: hidden;
+}
+
+@media (max-width: 600px) {
+  .everything-index .poem-item__icon {
+    width: 48px;
+    height: 48px;
+  }
+}
+
+
 /* ==========================================================================
    Book editing (_pages/editorship.md): the three title pages in a row, each
    in a frame like the paintings by the poems; one under another on phones.
