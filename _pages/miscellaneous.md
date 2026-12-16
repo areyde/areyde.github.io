@@ -8,6 +8,13 @@ author_profile: true
 # A crop lists the image width and its left and top offsets as percentages
 # of the circular thumbnail. The source image keeps its proportions.
 groups:
+  - items:
+      - title: 'About me'
+        description: 'everything that you should know about me (if you care)'
+        url: /about/
+      - title: 'Professional experience'
+        description: 'my career history and CVs'
+        url: /career/
   - title: 'Research'
     items:
       - title: 'Publications'
@@ -148,17 +155,23 @@ groups:
 <p><i>Here lies (almost) everything that I consider to be myself.</i></p>
 
 <div class="everything-index" markdown="0">
+{% assign heading_index = 0 %}
 {% for group in page.groups %}
   {% assign left_count = group.items.size | plus: 1 | divided_by: 2 %}
-  <section class="poetry-year" aria-labelledby="everything-group-{{ forloop.index }}">
-    <h2 class="poetry-year__title" id="everything-group-{{ forloop.index }}"{% if group.lang %} lang="{{ group.lang }}"{% endif %}>{{ group.title | escape }}</h2>
+  {% if group.title %}
+  {% assign heading_index = heading_index | plus: 1 %}
+  <section class="poetry-year" aria-labelledby="everything-group-{{ heading_index }}">
+    <h2 class="poetry-year__title" id="everything-group-{{ heading_index }}"{% if group.lang %} lang="{{ group.lang }}"{% endif %}>{{ group.title | escape }}</h2>
+  {% endif %}
     <ul class="poem-list" role="list" style="--everything-rows: {{ left_count }}">
     {% for item in group.items %}
       <li class="poem-item">
         <span class="poem-item__icon{% if item.chart %} everything-index__chart{% endif %}" aria-hidden="true">
-          {% if item.chart %}<span class="everything-index__chart-viewport">{% endif %}
-          <img{% if item.crop %} class="everything-index__crop" style="--crop-width: {{ item.crop[0] }}%; --crop-left: {{ item.crop[1] }}%; --crop-top: {{ item.crop[2] }}%"{% endif %} src="{{ base_path }}{{ item.image }}" alt="" loading="lazy" decoding="async">
-          {% if item.chart %}</span>{% endif %}
+          {% if item.image %}
+            {% if item.chart %}<span class="everything-index__chart-viewport">{% endif %}
+            <img{% if item.crop %} class="everything-index__crop" style="--crop-width: {{ item.crop[0] }}%; --crop-left: {{ item.crop[1] }}%; --crop-top: {{ item.crop[2] }}%"{% endif %} src="{{ base_path }}{{ item.image }}" alt="" loading="lazy" decoding="async">
+            {% if item.chart %}</span>{% endif %}
+          {% endif %}
         </span>
         <div class="poem-item__body">
           <a class="poem-item__title" href="{{ base_path }}{{ item.url }}"{% if item.lang %} lang="{{ item.lang }}"{% endif %}>{{ item.title | escape }}{% if item.title_emphasis %} <em>{{ item.title_emphasis | escape }}</em>{% endif %}</a>
@@ -167,6 +180,8 @@ groups:
       </li>
     {% endfor %}
     </ul>
+  {% if group.title %}
   </section>
+  {% endif %}
 {% endfor %}
 </div>

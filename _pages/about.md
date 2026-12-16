@@ -1,10 +1,9 @@
 ---
-permalink: /
-title: "Hi there!"
+permalink: /about/
+title: "About me"
 description: "The personal website of Yaroslav Golubev, a Research Administrator from JetBrains Research. The website collects everything that I consider important in my life: research work, poetry, travels, and various random things I contributed to."
 author_profile: true
-redirect_from: 
-  - /about/
+redirect_from:
   - /about.html
 ---
 
