@@ -2191,13 +2191,22 @@ html[data-theme="dark"] .archive .page__banner-title {
   letter-spacing: -0.5px;
 }
 
-/* Two columns on wide screens, read top to bottom, like the lists before. */
-.phil-list {
+/* Two columns on wide screens, read top to bottom. */
+.phil-list,
+.everything-index .poem-list {
   columns: 2 17rem;
   column-gap: 2rem;
+}
+
+.phil-list {
   margin: 0;
   padding: 0;
   list-style: none;
+}
+
+.phil-item,
+.everything-index .poem-item {
+  break-inside: avoid;
 }
 
 .phil-item {
@@ -2206,7 +2215,6 @@ html[data-theme="dark"] .archive .page__banner-title {
   gap: 0.9rem;
   margin: 0;
   padding: 0.4rem 0;
-  break-inside: avoid;
 }
 
 /* The picture in a ring of the tier's metal. */
