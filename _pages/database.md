@@ -12,7 +12,7 @@ photo_viewer: true
 <style>
   .chinese-intro {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
     align-items: center;
     gap: 1.2rem 1.75rem;
     margin-bottom: 1.75rem;
@@ -57,8 +57,8 @@ photo_viewer: true
 
   .chinese-figures {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.35rem 1rem;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.35rem;
     margin: 1.2rem 0 2rem;
   }
 
@@ -67,8 +67,14 @@ photo_viewer: true
     margin: 0;
   }
 
-  .chinese-figures__wide {
-    grid-column: 1 / -1;
+  .chinese-figures__pair {
+    display: flex;
+    gap: 1rem;
+  }
+
+  .chinese-figures__pair > figure {
+    flex: var(--ratio) 1 0;
+    min-width: 0;
   }
 
   .chinese-figures .photo-link,
@@ -100,9 +106,17 @@ photo_viewer: true
   }
 
   @media (max-width: 679px) {
-    .chinese-intro,
-    .chinese-figures {
+    .chinese-intro {
       grid-template-columns: minmax(0, 1fr);
+    }
+
+    .chinese-figures__pair {
+      flex-direction: column;
+      gap: 1.35rem;
+    }
+
+    .chinese-figures__pair > figure {
+      flex: none;
     }
   }
 
@@ -114,8 +128,8 @@ photo_viewer: true
 </style>
 
 <div class="chinese-intro">
-  <p>I am very passionate about the Chinese language, and in my studies, compiled a database of everything needed for researching and learning it. I posted it on Reddit in 2019 (<a href="https://www.reddit.com/r/languagelearning/comments/d9m29t/even_more_chinese_characters_statistics_from_a/">[1]</a>, <a href="https://www.reddit.com/r/duolingo/comments/d9lso9/even_more_chinese_characters_statistics_from_a/">[2]</a>, <a href="https://www.reddit.com/r/datasets/comments/d9mxiy/i_have_compiled_a_dataset_of_11062_chinese/">[3]</a>), but it is now updated with 2025 syllabus. Below, I explain what the database contains, and sources are listed in the expandable section. Feel free to use to your heart's desire!</p>
-  <a class="chinese-intro__link" href="https://docs.google.com/spreadsheets/d/1SxoqHYYJOBF0TBHHkFJfwIR6RuQzfbr5c4wXn8cR54M/edit?gid=1640890650#gid=1640890650">
+  <p>I am very passionate about the Chinese language, and in my studies, compiled a database of everything needed for researching and learning it. I posted it on Reddit in 2019 (<a href="https://www.reddit.com/r/languagelearning/comments/d9m29t/even_more_chinese_characters_statistics_from_a/">1</a>, <a href="https://www.reddit.com/r/duolingo/comments/d9lso9/even_more_chinese_characters_statistics_from_a/">2</a>, <a href="https://www.reddit.com/r/datasets/comments/d9mxiy/i_have_compiled_a_dataset_of_11062_chinese/">3</a>), but it is now updated with 2025 syllabus. Below, I explain what the database contains, and sources are listed in the expandable section. Feel free to use to your heart's desire!</p>
+  <a class="chinese-intro__link" target="_blank" rel="noopener" href="https://docs.google.com/spreadsheets/d/1SxoqHYYJOBF0TBHHkFJfwIR6RuQzfbr5c4wXn8cR54M/edit?gid=1640890650#gid=1640890650">
     Google Sheet with the Chinese database
     <span>Better viewed on computer!</span>
   </a>
@@ -126,24 +140,26 @@ photo_viewer: true
 The first part contains extensive lists of Chinese characters and words with statistics for them. This includes the lists of characters and words by frequency, characters in General Standard, HSK levels, etc. For all the characters in the lists, the database provides pronunciation, meaning, dictionary keys, and stroke count. For most of the words, pronunciations and meanings are also available. This general information can be used for various analyses or just for exploration: I attach some fun statistics below.
 
 <div class="chinese-figures" data-photo-viewer>
-  <figure class="chinese-figures__wide">
+  <figure>
     <a class="photo-link" href="{{ base_path }}/images/chinese/character-frequency-table.png">
       <img src="{{ base_path }}/images/chinese/character-frequency-table.png" width="1357" height="692" alt="The ten most frequent Chinese characters, with their frequency, radicals, HSK levels, stroke counts, pronunciation and meaning." loading="lazy" decoding="async">
     </a>
     <figcaption>List of the most frequent characters</figcaption>
   </figure>
-  <figure>
-    <a class="photo-link" href="{{ base_path }}/images/chinese/character-coverage.png">
-      <img src="{{ base_path }}/images/chinese/character-coverage.png" width="1200" height="832" alt="A line chart showing cumulative language coverage as more characters are included in frequency order." loading="lazy" decoding="async">
-    </a>
-    <figcaption>Language coverage by character frequency</figcaption>
-  </figure>
-  <figure>
-    <a class="photo-link" href="{{ base_path }}/images/chinese/characters-by-stroke-count.png">
-      <img src="{{ base_path }}/images/chinese/characters-by-stroke-count.png" width="1193" height="819" alt="A bar chart showing how many characters have each stroke count, with a peak at 11 strokes." loading="lazy" decoding="async">
-    </a>
-    <figcaption>Characters by stroke count</figcaption>
-  </figure>
+  <div class="chinese-figures__pair">
+    <figure style="--ratio: calc(1200 / 832)">
+      <a class="photo-link" href="{{ base_path }}/images/chinese/character-coverage.png">
+        <img src="{{ base_path }}/images/chinese/character-coverage.png" width="1200" height="832" alt="A line chart showing cumulative language coverage as more characters are included in frequency order." loading="lazy" decoding="async">
+      </a>
+      <figcaption>Language coverage by character frequency</figcaption>
+    </figure>
+    <figure style="--ratio: calc(1193 / 819)">
+      <a class="photo-link" href="{{ base_path }}/images/chinese/characters-by-stroke-count.png">
+        <img src="{{ base_path }}/images/chinese/characters-by-stroke-count.png" width="1193" height="819" alt="A bar chart showing how many characters have each stroke count, with a peak at 11 strokes." loading="lazy" decoding="async">
+      </a>
+      <figcaption>Characters by stroke count</figcaption>
+    </figure>
+  </div>
 </div>
 
 ## Learning progress
@@ -151,24 +167,26 @@ The first part contains extensive lists of Chinese characters and words with sta
 The second part of the database describes my own learning progress and can be of use to anyone who decides to learn the language. The main sheets list all the characters that I learned, their distribution among the frequency and the HSK levels, as well as the learned words. Additionally, the database tracks the progress in the set out goals — for example, learning all the HSK characters, learning 3,000 most frequent characters, etc. — and visualizes them in a fun manner. You can delete my progress and start tracking your own!
 
 <div class="chinese-figures" data-photo-viewer>
-  <figure class="chinese-figures__wide">
+  <figure>
     <a class="photo-link" href="{{ base_path }}/images/chinese/learned-characters.png">
       <img src="{{ base_path }}/images/chinese/learned-characters.png" width="2096" height="865" alt="The learned characters sheet with vocabulary entries, learning goals and a bar chart of progress by frequency." loading="lazy" decoding="async">
     </a>
     <figcaption>Tracking my learned characters</figcaption>
   </figure>
-  <figure>
-    <a class="photo-link" href="{{ base_path }}/images/chinese/words-by-hsk-band.png">
-      <img src="{{ base_path }}/images/chinese/words-by-hsk-band.png" width="807" height="803" alt="A stacked bar chart of learned and unlearned words in each HSK 3.0 band." loading="lazy" decoding="async">
-    </a>
-    <figcaption>The proportion of multi-character words I learned in HSK 3.0 levels (post-2025).</figcaption>
-  </figure>
-  <figure>
-    <a class="photo-link" href="{{ base_path }}/images/chinese/unlocked-characters.png">
-      <img src="{{ base_path }}/images/chinese/unlocked-characters.png" width="1057" height="995" alt="A grid showing learned Chinese characters by frequency rank, with red crosses for characters yet to be learned." loading="lazy" decoding="async">
-    </a>
-    <figcaption>You can see which characters you "unlocked" like pokemons.</figcaption>
-  </figure>
+  <div class="chinese-figures__pair">
+    <figure style="--ratio: calc(807 / 803)">
+      <a class="photo-link" href="{{ base_path }}/images/chinese/words-by-hsk-band.png">
+        <img src="{{ base_path }}/images/chinese/words-by-hsk-band.png" width="807" height="803" alt="A stacked bar chart of learned and unlearned words in each HSK 3.0 band." loading="lazy" decoding="async">
+      </a>
+      <figcaption>The proportion of multi-character words I learned in HSK 3.0 levels (post-2025).</figcaption>
+    </figure>
+    <figure style="--ratio: calc(1057 / 995)">
+      <a class="photo-link" href="{{ base_path }}/images/chinese/unlocked-characters.png">
+        <img src="{{ base_path }}/images/chinese/unlocked-characters.png" width="1057" height="995" alt="A grid showing learned Chinese characters by frequency rank, with red crosses for characters yet to be learned." loading="lazy" decoding="async">
+      </a>
+      <figcaption>You can see which characters you "unlocked" like pokemons.</figcaption>
+    </figure>
+  </div>
 </div>
 
 <details class="site-story chinese-history">
