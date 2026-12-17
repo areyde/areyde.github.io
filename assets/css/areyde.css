@@ -2697,7 +2697,8 @@ html.photo-viewer-open body {
    poems (_pages/pathologic.md).
    ========================================================================== */
 
-.archive .framed-picture {
+.archive .framed-picture,
+.page__content .framed-picture {
   display: block;  /* the theme makes every figure a flex row */
   margin: 1.5em 0 0;
   padding: 10px;
@@ -2713,6 +2714,62 @@ html.photo-viewer-open body {
   margin: 0;
   border-radius: 0;
   box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12);
+}
+
+
+/* About (_pages/about.md) */
+.about-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) min(40%, 18rem);
+  align-items: start;
+  gap: 1.75rem;
+  margin-bottom: 1.75rem;
+}
+
+.page__content .about-intro__portrait {
+  margin: 0;
+}
+
+.page__content .about-education {
+  display: grid;
+  gap: 1.15rem;
+  margin: 0 0 1.25em;
+  padding: 0;
+  list-style: none;
+}
+
+.page__content .about-education__entry {
+  display: grid;
+  grid-template-columns: clamp(2.75rem, 9vw, 3.5rem) minmax(0, 1fr);
+  align-items: start;
+  gap: 0.8rem;
+  margin: 0;
+}
+
+.about-intro__text > :last-child,
+.about-education__entry > div > :last-child {
+  margin-bottom: 0;
+}
+
+.about-education__logo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--site-radius);
+  background: #fff;
+  box-shadow: 0 0 0 1px var(--site-line);
+}
+
+@media (max-width: 679px) {
+  .about-intro {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .about-intro__portrait {
+    justify-self: center;
+    width: min(100%, 18rem);
+  }
 }
 
 

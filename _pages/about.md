@@ -7,31 +7,69 @@ redirect_from:
   - /about.html
 ---
 
+{% include base_path %}
+
+<div class="about-intro">
+<div class="about-intro__text" markdown="1">
+
 My name is Yaroslav Golubev, I am a research administrator and a data analyst at
 [JetBrains Research](https://research.jetbrains.org/), led by [Dr. Timofey Bryksin](https://jzuken.github.io/). 
 I also enjoy philosophy, linguistics, history, Chinese language and culture, and writing poetry. Feel free to [drop me a line](mailto:yarogolubev@gmail.com)!
 
+</div>
+<figure class="framed-picture about-intro__portrait">
+  <img src="{{ base_path }}/images/about/portrait.webp" width="960" height="1200" alt="Yaroslav Golubev outdoors beside a bouquet of dried flowers">
+</figure>
+</div>
+
 <h2 style="margin-top: -5px;">Background & Education</h2>
 
 Born and raised in Saint Petersburg, Russia.
+
+<ul class="about-education" role="list">
+<li class="about-education__entry">
+<img class="about-education__logo" src="{{ base_path }}/assets/career/itmo.png" width="192" height="192" alt="" loading="lazy">
+<div markdown="1">
 
 In 2018, I obtained a Bachelor's degree in <b>Applied Physics</b> from [ITMO University](https://en.itmo.ru/), with a major in laser
 technologies, and planned to become a researcher. While there, I worked as a lab assistant, a guide in the educational museum of optics, as well as a
 secretary in the International Students office, and participated in the [THE BRICS & Emerging Economies Universities Summit](https://areyde.com/brics/)
 as a representative of Russian students. Every summer, I also worked as a camp counselor.
 
+</div>
+</li>
+<li class="about-education__entry">
+<img class="about-education__logo" src="{{ base_path }}/assets/career/itmo.png" width="192" height="192" alt="" loading="lazy">
+<div markdown="1">
+
 In 2020, I obtained a Master's degree with honors in <b>Laser Technologies</b> from the same university,
 with a major in biological and medical applications. During the first year, I worked as an engineer in the lab and a 
 [scientific interviewer](https://areyde.com/interviews/) at the university's news portal, and also led the School of Laser Technologies for high school students. 
 While studying there, I was lucky to join JetBrains and fell in love with data science.
+
+</div>
+</li>
+<li class="about-education__entry">
+<img class="about-education__logo" src="{{ base_path }}/assets/career/herzen.png" width="192" height="192" alt="" loading="lazy">
+<div markdown="1">
 
 In 2025, I obtained a Bachelor's degree with honors in <b>Philosophy</b> from [Herzen University](https://en.hspu.org/), with a major in philosophical anthropology.
 I personally focused on religious teachings, Eastern, and especially Chinese philosophy. 
 During this time, I studied the Chinese language and [served as an administrator](https://areyde.com/esotericism_and_eastern_studies/)  in research centers dedicated to Eastern culture and mysticism.
 In 2022, I moved to the lovely Belgrade, Serbia, and thus finished my education remotely.
 
+</div>
+</li>
+<li class="about-education__entry">
+<img class="about-education__logo" src="{{ base_path }}/assets/career/rcah.png" width="192" height="192" alt="" loading="lazy">
+<div markdown="1">
+
 Since 2025, I have been getting a remote Master's degree in <b>Religious Studies</b> from the [Russian Christian Academy for Humanities](https://rhga.ru/?siteLang=en), with a major
 in the history and anthropology of mystical and esoteric traditions. I still help out with running conferences in the same research centers.
+
+</div>
+</li>
+</ul>
 
 I strongly believe that everyone benefits from fundamental and diverse knowledge, and that both technical skills and humanities are required to flourish and reach your true potential.
 All my life is centered around education, and I try to provide it to the future generation too.
