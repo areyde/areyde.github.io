@@ -11,10 +11,11 @@ intro: >-
 directions:
   - id: research-operations
     title: Research Operations Lead
-    intro: 'At JetBrains, I maintain the operation of our research department of 10 labs and 100+ people, working on the intersection of academic and executive worlds.'
-    points:
-      - 'I integrate our industrial research into academia: advising on research projects, organizing conferences, writing papers, and supporting the publishing process. I am very proud of the IDE Worksop that I co-created and that became a popular research venue.'
-      - 'I am a member of the department''s Executive team. In addition to covering the academic aspects, I organize and facilitate internal events, maintain documentation, and prepare reports for the company''s management. For a year, I led a functional cross-lab team of designated research administrators. My main focus is always the people''s well-being.'
+    intro: 'For the last three years, I maintained the operation of JetBrains Research, which consisted of ~10 labs and 100+ people. My work existed on the intersection of academic, administrative, and executive worlds.
+    
+    Firstly, I [integrated our industrial research into academia](https://scholar.google.com/citations?user=D5Fw5_AAAAAJ&hl=en): advising on research projects, organizing conferences, writing papers, and supporting the publishing process. I am very proud of the [IDE Workshop](https://ide-workshop.github.io/) that I co-created and that became a popular research venue.
+    
+    Secondly, I was a member of the department''s Executive team. In addition to covering the academic aspects, I organized and facilitated internal events, maintained documentation, and prepared reports for the company''s management. For a year, I led a functional cross-lab team of designated research administrators.'
   - id: data-analysis
     title: Data Analyst
     intro: 'I apply my experience of studying open-source repositories to more practical product-related problems. In this role, I support many different JetBrains products.'
