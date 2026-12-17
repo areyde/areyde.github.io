@@ -62,19 +62,19 @@ experience:
           - |-
             Led a functional cross-lab team of designated research administrators for one year, providing guidance and contributing to performance reviews.
           - |-
-            Planned, organized, and facilitated internal conferences and gatherings for up to 100 participants.
+            Planned, organized, and facilitated internal conferences and gatherings. The largest one was a week-long event for ~100 people, for which we rented almost an entire floor of a business center.
           - |-
-            Co-authored 20 papers about various aspects of software engineering, AI, and computer science education, contributing to research design, data collection, evaluation, and writing. Co-led a study of how AI assistants are used in practice that quickly gained 250+ citations and became impactful.
+            [Co-authored 20 papers](https://areyde.com/publications/) about various aspects of software engineering, AI, and computer science education, contributing to research design, data collection, evaluation, and writing. Co-led a [study](https://areyde.com/publications/2025-02-01-ai-assistants-in-sdlc) of how AI assistants are used in practice that quickly gained 250+ citations and became impactful.
           - |-
             Oversaw academic aspects of research work: registrations, publishing, public speaking, etc.
           - |-
-            Co-created and served as the General chair of the IDE Workshop co-located with ICSE, which grew to be a recurring and popular event, served in organizing committees of other academic events.
+            Co-created and served as the General chair of the [IDE Workshop](https://ide-workshop.github.io/) co-located with ICSE, which grew to be a recurring and popular event, [served](https://areyde.com/academic_work/#service) in organizing committees of other academic events.
           - |-
-            Served on the program committees of many major SE conferences (ICSE, FSE, ASE, etc.), reviewed papers for all the major SE journals (TSE, TOSEM, EMSE, etc.), reviewed students' theses. Received the Distinguished Reviewer Award at ASE'26.
+            [Served](https://areyde.com/academic_work/#service) on the program committees of many major SE conferences (ICSE, FSE, ASE, etc.), reviewed papers for all the major SE journals (TSE, TOSEM, EMSE, etc.), reviewed students' theses. Received the Distinguished Reviewer Award at ASE'26.
           - |-
-            Contributed to an online course on Data Visualization (general program and some specific tasks) and gave classes on Data Visualization at Constructor University.
+            Contributed to an [online course](https://plugins.jetbrains.com/plugin/27941-data-visualization-with-python) on Data Visualization (general program and some specific tasks) and [gave classes](https://areyde.com/academic_work/#education) on Data Visualization at Constructor University.
           - |-
-            Wrote and edited a wide variety of texts, reports, including both internal and external communication.
+            Wrote and edited a wide variety of texts, reports, including both internal and external communication (for example, a [blog post](https://blog.jetbrains.com/ai/2024/08/long-code-arena-how-well-can-ai-models-understand-your-entire-project/) about our popular work).
         links:
           - title: IDE Workshop
             url: https://ide-workshop.github.io/
