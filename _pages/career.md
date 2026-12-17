@@ -6,7 +6,7 @@ author_profile: true
 description: 'My professional experience in research operations, data analysis, software engineering research, and education.'
 
 intro: |-
-  I joined JetBrains to help write papers in its six-person Machine Learning for Software Engineering lab. Eight years later, I left as a Research Operations Lead of the 100-person JetBrains Research department. In between, just like the team itself, I did a lot of different and exciting things that are somewhat difficult to unify under a single name. On this page, you can find a shorter and longer version of my overall CV, a brief summary of the four main directions of my work, and below that — a more detailed breakdown of my career and education.
+  I joined JetBrains to help write papers in its six-person Machine Learning for Software Engineering lab. Eight years later, I left as a Research Operations Lead of the 100-person JetBrains Research department. In between, just like the team itself, I did a lot of different and exciting things that are somewhat difficult to unify under a single name. On this page, you can find a shorter and longer version of my overall CV, a brief summary of the four main directions of my work, and a more detailed breakdown of my career and education.
 
 directions:
   - id: research-operations
