@@ -14,11 +14,11 @@ directions:
     intro: |-
       For the last three years, I maintained the operation of [JetBrains Research](https://kairos.jetbrains.com/research), which consisted of ~10 labs and 100+ people. My work was positioned on the intersection of academic, administrative, and executive worlds.
 
-      Firstly, I [integrated our industrial research into academia](https://scholar.google.com/citations?user=D5Fw5_AAAAAJ&hl=en): advising on research projects, organizing conferences, writing papers, and supporting the publishing process. I am very proud of the [IDE Workshop](https://ide-workshop.github.io/) that I co-created and that became a popular research venue.
+      On the one hand, I [integrated our industrial research into academia](https://scholar.google.com/citations?user=D5Fw5_AAAAAJ&hl=en): advising on research projects, organizing conferences, writing papers, and supporting the publishing process. I am very proud of the [IDE Workshop](https://ide-workshop.github.io/) that I co-created and that became a popular research venue.
 
-      Secondly, I was a member of the department's Executive team. In addition to covering the academic aspects, I organized and facilitated internal events, maintained documentation, and prepared reports for the company's management. For a year, I led a functional cross-lab team of designated research administrators.
+      On the other hand, I was a member of the department's Executive team. In addition to covering the academic aspects, I organized and facilitated internal events, maintained documentation, and prepared reports for the company's management. For a year, I led a functional cross-lab team of designated research administrators.
       
-      Check out more details [here](https://areyde.com/career/#career-role-research-operations-lead) and also see my [academic work](https://areyde.com/academic_work/).
+      I think we built an awesome thing there. Check out more details [here](https://areyde.com/career/#career-role-research-operations-lead) and also see my [academic work](https://areyde.com/academic_work/).
   - id: data-analysis
     title: Data Analyst
     intro: |-
@@ -32,7 +32,7 @@ directions:
     intro: |-
       I spent all my adult life in research, a total of ten years. Before joining the department leadership, I focused on my own research, mainly large-scale studies of software engineering & AI practices. I published at leading SE conferences (ASE, FSE, ICSE, etc.), amassing [1,200+ citations](https://scholar.google.com/citations?user=qb_dl6AAAAAJ&hl=en), received Distinguished Paper and Distinguished Reviewer awards. Our 2025 empirical [study](https://areyde.com/publications/2025-02-01-ai-assistants-in-sdlc) of how AI assistants are used in practice gained 250+ citations and remains one of the most detailed of its kind.
       
-      Before venturing into SE, I carried out research in [laser physics](https://areyde.com/physics_conferences/). Even in my secondary education in humanities, I help [run conferences](https://areyde.com/esotericism_and_eastern_studies/) (in Russian).
+      Before venturing into SE, I carried out research in [laser physics](https://areyde.com/physics_conferences/), and even in my secondary education in humanities, I help [run conferences](https://areyde.com/esotericism_and_eastern_studies/) (in Russian). I just really like exploring stuff!
       
       Check out more details [here](https://areyde.com/career/#career-role-senior-researcher), see also my [list of publications](https://areyde.com/publications/) and [academic work](https://areyde.com/academic_work/).
   - id: education-and-communication
