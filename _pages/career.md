@@ -12,11 +12,13 @@ directions:
   - id: research-operations
     title: Research Operations Lead
     intro: |-
-      For the last three years, I maintained the operation of JetBrains Research, which consisted of ~10 labs and 100+ people. My work existed on the intersection of academic, administrative, and executive worlds.
+      For the last three years, I maintained the operation of [JetBrains Research](https://kairos.jetbrains.com/research), which consisted of ~10 labs and 100+ people. My work was positioned on the intersection of academic, administrative, and executive worlds.
 
       Firstly, I [integrated our industrial research into academia](https://scholar.google.com/citations?user=D5Fw5_AAAAAJ&hl=en): advising on research projects, organizing conferences, writing papers, and supporting the publishing process. I am very proud of the [IDE Workshop](https://ide-workshop.github.io/) that I co-created and that became a popular research venue.
 
       Secondly, I was a member of the department's Executive team. In addition to covering the academic aspects, I organized and facilitated internal events, maintained documentation, and prepared reports for the company's management. For a year, I led a functional cross-lab team of designated research administrators.
+      
+      Check out more details [here](https://areyde.com/career/#career-role-research-operations-lead) and also see my [academic work](https://areyde.com/academic_work/).
   - id: data-analysis
     title: Data Analyst
     intro: |-
