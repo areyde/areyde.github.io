@@ -15,6 +15,7 @@ groups:
       - title: 'Professional experience'
         description: 'my career history and CVs'
         url: /career/
+        image: /assets/career/jetbrains.png
   - title: 'Research'
     items:
       - title: 'Publications'
