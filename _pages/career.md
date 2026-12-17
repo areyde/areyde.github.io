@@ -18,13 +18,13 @@ directions:
 
       On the other hand, I was a member of the department's Executive team. In addition to covering the academic aspects, I organized and facilitated internal events, maintained documentation, and prepared reports for the company's management. For a year, I led a functional cross-lab team of designated research administrators.
       
-      I think we built an awesome thing there. Check out more details [here](https://areyde.com/career/#career-role-research-operations-lead) and also see my [academic work](https://areyde.com/academic_work/).
+      I think we built an awesome thing there. Check out more details [here](https://areyde.com/career/#career-role-research-operations-lead) and see also my [academic work](https://areyde.com/academic_work/).
   - id: data-analysis
     title: Data Analyst
     intro: |-
       To bring quicker and more concrete value, for the last 3.5 years I applied my experience of studying open-source repositories to more practical product-related problems. In this role, I supported many different JetBrains products.
     
-      Using SQL and Python, I studied the structure and features of millions of projects in Kotlin, Java, Python, JavaScript, Go, and other languages. Through this research, I helped Kotlin, nearly all JetBrains IDEs, and some AI Products make concrete decisions: e.g., sunset Kotlin features, define the project structure in our build system, and prioritize AI libraries to support. For the last two years, I maintained the entire analytical pipeline by myself: finding tasks, coming up with metrics, communicating the results, and following up to make sure they are useful.
+      Using SQL and Python, I studied the structure and features of millions of projects in Kotlin, Java, Python, JavaScript, Go, and other languages. Through this research, I helped Kotlin itself, nearly all JetBrains IDEs, and some AI Products make concrete decisions: e.g., sunset Kotlin features, define the project structure in our build system, and prioritize AI libraries to support. For the last two years, I maintained the entire analytical pipeline by myself: finding tasks, coming up with metrics, communicating the results, and following up to make sure they are useful.
       
       You can find more details about product analytics [here](https://areyde.com/career/#career-role-data-analyst), but more generally, I am simply a huge fan of diving into the data and making cool visualizations! Check out some of them [here]().
   - id: research
@@ -38,12 +38,11 @@ directions:
   - id: education-and-communication
     title: Educator & Communicator
     intro: |-
-      Beyond research, all my life is connected to education.
-    points:
-      - |-
-        I completed degrees in applied physics, laser technologies in biomedicine, philosophy, and am now finishing one in religious studies. I believe that everyone benefits from fundamental and diverse knowledge, and that both technical skills and humanities are required for a modern professional.
-      - |-
-        Since my undergraduate years, I’ve always tried to give back, having taught in high schools, extra-curricular classes, and universities, mostly data science and machine learning, but also a bit of physics and literature.
+      Education has always been a part of my life as a continuation of research and learning. I completed degrees in applied physics, laser technologies in biomedicine, philosophy, and am now finishing one in religious studies. I believe that everyone benefits from fundamental and diverse knowledge, and that both technical skills and humanities are required for a modern professional. I always tried to give back, having taught in high schools, extra-curricular classes, and universities, mostly data science and machine learning, but also a bit of physics and literature.
+      
+      In addition to "traditional" teaching, I always enjoyed popularizing science and communicating it. In ITMO University, I briefly worked as a [scientific interviewer](https://areyde.com/interviews/), worked with foreign students, and [represented Russian students](https://areyde.com/brics/) at an educational summit. At some point in JetBrains Research, I also wrote popular digests of our work and external [blog posts](https://blog.jetbrains.com/ai/2024/08/long-code-arena-how-well-can-ai-models-understand-your-entire-project/).
+      
+      Check out my [educational history](https://areyde.com/career/#career-education) and [educational work](https://areyde.com/academic_work/#education).
 
 experience:
   - name: JetBrains
@@ -193,10 +192,10 @@ experience:
         dates: 'Jan 2019 – Feb 2019'
         metadata: 'Part-time · Saint Petersburg, Russia'
         description: |-
-          Briefly worked as a scientific communicator at ITMO.News, focusing mostly on interviews with university's scientists. My job was to ask them about their work and make it interesting for the readers.
-        links:
-          - title: My interviews at ITMO.News
-            url: /interviews/
+          Briefly worked as a scientific communicator at ITMO.News, focusing mostly on [interviews with university's scientists](https://areyde.com/interviews/). My job was to ask them about their work and make it interesting for the readers.
+#        links:
+#          - title: My interviews at ITMO.News
+#            url: /interviews/
       - title: 'Research Engineer @ Department of Laser Technologies and Systems'
         id: research-engineer
         dates: 'Oct 2018 – Dec 2018'
@@ -217,12 +216,12 @@ experience:
           Supported administrative operations involving international students, helped them with their documents, developing early experience in institutional coordination in the process.
         points:
           - |-
-            Visited the THE BRICS & EE Universities Summit in Johannesburg as a representative of Russian students.
+            [Visited](https://areyde.com/brics/) the THE BRICS & EE Universities Summit in Johannesburg as a representative of Russian students.
           - |-
             Visited the International Council of ITMO University in Brussels as a representative of students.
-        links:
-          - title: BRICS summit student panel
-            url: /brics/
+#        links:
+#          - title: BRICS summit student panel
+#            url: /brics/
 
 education:
   - id: religious-studies
