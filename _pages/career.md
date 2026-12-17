@@ -40,7 +40,7 @@ directions:
     intro: |-
       Education has always been a part of my life as a continuation of research and learning. I completed degrees in applied physics, laser technologies in biomedicine, philosophy, and am now finishing one in religious studies. I believe that everyone benefits from fundamental and diverse knowledge, and that both technical skills and humanities are required for a modern professional. I always tried to give back, having taught in high schools, extra-curricular classes, and universities, mostly data science and machine learning, but also a bit of physics and literature.
       
-      In addition to "traditional" teaching, I always enjoyed popularizing science and communicating it. In ITMO University, I briefly worked as a [scientific interviewer](https://areyde.com/interviews/), worked with foreign students, and [represented Russian students](https://areyde.com/brics/) at an educational summit. At some point in JetBrains Research, I also wrote popular digests of our work and external [blog posts](https://blog.jetbrains.com/ai/2024/08/long-code-arena-how-well-can-ai-models-understand-your-entire-project/).
+      In addition to "traditional" teaching, I enjoy popularizing science and communicating it. At ITMO University, I briefly worked as a [scientific interviewer](https://areyde.com/interviews/), worked with foreign students, and [represented Russian students](https://areyde.com/brics/) at an educational summit. In JetBrains Research, I also wrote popular digests of our work and external [blog posts](https://blog.jetbrains.com/ai/2024/08/long-code-arena-how-well-can-ai-models-understand-your-entire-project/).
       
       Check out my [educational history](https://areyde.com/career/#career-education) and [educational work](https://areyde.com/academic_work/#education).
 
@@ -242,10 +242,10 @@ education:
       - |-
         Carried out research about esoteric practices within Russian emigration in Yugoslavia.
       - |-
-        Helped with organizing research conferences in the Association for the Study of Esotericism and Mysticism, edited videos, served as a secretary at two conferences and an assistant at a round table.
-    links:
-      - title: Esotericism and Eastern studies events
-        url: /esotericism_and_eastern_studies/
+        Helped with [organizing research conferences](https://areyde.com/esotericism_and_eastern_studies/) in the Association for the Study of Esotericism and Mysticism, edited videos, served as a secretary at two conferences and an assistant at a round table.
+#    links:
+#      - title: Esotericism and Eastern studies events
+#        url: /esotericism_and_eastern_studies/
   - id: philosophy
     school: Herzen State Pedagogical University of Russia
     logo: herzen.png
@@ -260,18 +260,18 @@ education:
       Fulfilled my life-long dream of getting an education in humanities. While the courses were mainly about Western philosophy and gnoseology, I personally also studied Chinese philosophy and the Chinese language. Additionally, I helped my advisor run his conferences and seminars about Eastern culture.
     points:
       - |-
-        Studied the history of philosophy, with a major in philosophical anthropology and a particular personal focus on Chinese philosophy and Taoism, learned the Chinese language and linguistics.
+        Studied the history of philosophy, with a major in philosophical anthropology and a particular personal focus on Chinese philosophy and Taoism, learned the [Chinese language](https://areyde.com/chinese/) and linguistics.
       - |-
-        Did a thesis on "Relativism in the Zhuangzi", conducted research about how relativity is represented in several ancient Taoist texts.
+        Did a thesis on ["Relativism in the Zhuangzi"](https://areyde.com/files/bachelor2.pdf), conducted research about how relativity is represented in several ancient Taoist texts.
       - |-
-        Served as an administrator in the scientific and educational center "Oriens" dedicated to Eastern culture, helped with organizing seminars and editing videos.
-    links:
-      - title: Relativism in the Zhuangzi
-        url: /publications/2025-06-10-bachelors-thesis-2
-      - title: Oriens seminars
-        url: /esotericism_and_eastern_studies/
-      - title: Timeline of Western thought
-        url: /western_thought/
+        [Served as an administrator](https://areyde.com/esotericism_and_eastern_studies/) in the scientific and educational center "Oriens" dedicated to Eastern culture, helped with organizing seminars and editing videos.
+#    links:
+#      - title: Relativism in the Zhuangzi
+#        url: /publications/2025-06-10-bachelors-thesis-2
+#      - title: Oriens seminars
+#        url: /esotericism_and_eastern_studies/
+#      - title: Timeline of Western thought
+#        url: /western_thought/
   - id: laser-technologies
     school: ITMO University
     logo: itmo.png
@@ -288,20 +288,20 @@ education:
       - |-
         Studied laser technologies, biology, lasers in medicine, advanced laser-matter interaction, etc.
       - |-
-        Did a thesis on "Synthesizing selenium nanomaterials with antibacterial properties using laser ablation in liquid", briefly carried out research about combatting viruses, authored one paper.
+        Did a thesis on ["Synthesizing selenium nanomaterials with antibacterial properties using laser ablation in liquid"](https://areyde.com/files/master.pdf), briefly carried out research about combatting viruses, authored one paper.
       - |-
-        Presented four talks/posters at various conferences.
+        [Presented](https://areyde.com/physics_conferences/) four talks/posters at various conferences.
       - |-
-        Worked as an engineer in the laboratory, as well as an interviewer in the university's news portal.
+        Worked as an engineer in the laboratory, as well as an [interviewer](https://areyde.com/interviews/) in the university's news portal.
       - |-
         Led the School of Laser Technologies for highschoolers.
       - |-
         Gave classes at my local high school about laser physics, computer science, and classical Russian literature.
-    links:
-      - title: Master’s thesis
-        url: /publications/2020-06-18-masters-thesis
-      - title: My interviews at ITMO.News
-        url: /interviews/
+#    links:
+#      - title: Master’s thesis
+#        url: /publications/2020-06-18-masters-thesis
+#      - title: My interviews at ITMO.News
+#        url: /interviews/
   - id: applied-physics
     school: ITMO University
     logo: itmo.png
@@ -316,26 +316,26 @@ education:
       Learned how to be a researcher, studied laser-matter interaction, published my first ever papers. Also worked several research and educational part-time jobs, taught kids, and had an amazing time!
     points:
       - |-
-        Did a thesis on "Studying the influence of double-pulse femtosecond laser irradiation on the surface of metals", studied the formation of nanoparticles with excimer lasers, authored two papers.
+        Did a thesis on ["Studying the influence of double-pulse femtosecond laser irradiation on the surface of metals"](https://areyde.com/files/bachelor.pdf), studied the formation of nanoparticles with excimer lasers, authored two papers.
       - |-
-        Presented six talks/posters at various conferences, won several minor local awards.
+        [Presented](https://areyde.com/physics_conferences/) six talks/posters at various conferences, won several minor local awards.
       - |-
         Worked as a laboratory assistant, a secretary in the International Students office, and a guide in the educational museum of optics.
       - |-
         Led the School of Laser Technologies for highschoolers, advised on a project about laser spectroscopy of pharmaceutical products.
       - |-
-        Visited the THE BRICS & EE Universities Summit as a representative of Russian students, participated in the WorldSkills championship.
+        Visited the [THE BRICS & EE Universities Summit](https://areyde.com/brics/) as a representative of Russian students, participated in the [WorldSkills](https://areyde.com/worldskills/) championship.
       - |-
         Gave classes at my local high school about laser physics, linguistics, and classical Russian literature.
-    links:
-      - title: Bachelor’s thesis
-        url: /publications/2018-06-14-bachelors-thesis
-      - title: Extended paper based on the thesis
-        url: /publications/2021-01-30-femtosecond
-      - title: BRICS summit student panel
-        url: /brics/
-      - title: WorldSkills
-        url: /worldskills/
+#    links:
+#      - title: Bachelor’s thesis
+#        url: /publications/2018-06-14-bachelors-thesis
+#      - title: Extended paper based on the thesis
+#        url: /publications/2021-01-30-femtosecond
+#      - title: BRICS summit student panel
+#        url: /brics/
+#      - title: WorldSkills
+#        url: /worldskills/
 ---
 
 {% include base_path %}
