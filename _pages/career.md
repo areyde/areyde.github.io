@@ -55,7 +55,7 @@ experience:
         dates: 'Dec 2023 – Jan 2027'
         metadata: 'Full-time · Belgrade, Serbia'
         summary: |-
-          When JetBrains Research was reformed into a dedicated department of ~100 people, I joined its executive team as the research operations lead. On the academic side, I contribute to framing and writing the papers, organize conferences, and interact with the academia. In leadership, I coordinate the documentation flow, prepare reports, facilitate internal events, and try to improve people's overall well-being.
+          When JetBrains Research was reformed into a dedicated department of ~100 people, I joined its executive team as the Research Operations Lead. On the academic side, I contributed to framing and writing the papers, organized conferences, and interacted with the academia. In leadership, I coordinated the documentation flow, prepared reports, facilitated internal events, and tried to improve people's overall well-being.
         points:
           - |-
             Coordinated administration in ~10 labs, orchestrated and aggregated the information flow, maintained various documentation (staff, research artifacts, PR activities), prepared reports and presentations for the company management.
