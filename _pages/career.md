@@ -6,7 +6,7 @@ author_profile: true
 description: 'My professional experience in research operations, data analysis, software engineering research, and education.'
 
 intro: |-
-  I joined JetBrains to help write papers in its six-person Machine Learning for Software Engineering lab. Eight years later, I left as a Research Operations Lead of the 100-people JetBrains Research department. In between, just like the team itself, I did a lot of different and exciting things that are somewhat difficult to unify under a single name. On this page, you can find a shorter and longer version of my overall CV, a brief summary of the four main directions of my work, and below that — a more detailed breakdown of my career and education.
+  I joined JetBrains to help write papers in its six-person Machine Learning for Software Engineering lab. Eight years later, I left as a Research Operations Lead of the 100-person JetBrains Research department. In between, just like the team itself, I did a lot of different and exciting things that are somewhat difficult to unify under a single name. On this page, you can find a shorter and longer version of my overall CV, a brief summary of the four main directions of my work, and below that — a more detailed breakdown of my career and education.
 
 directions:
   - id: research-operations
@@ -22,7 +22,7 @@ directions:
   - id: data-analysis
     title: Data Analyst
     intro: |-
-      To bring quicker and more concrete value, for the last 3.5 years I applied my experience of studying open-source repositories to more practical product-related problems. In this role, I supported many different JetBrains products.
+      For the last 3.5 years, I applied my experience of studying open-source repositories to more practical and product-related problems. In this role, I supported many different JetBrains products.
     
       Using SQL and Python, I studied the structure and features of millions of projects in Kotlin, Java, Python, JavaScript, Go, and other languages. Through this research, I helped Kotlin itself, nearly all JetBrains IDEs, and some AI Products make concrete decisions: e.g., sunset Kotlin features, define the project structure in our build system, and prioritize AI libraries to support. For the last two years, I maintained the entire analytical pipeline by myself: finding tasks, coming up with metrics, communicating the results, and following up to make sure they are useful.
       
@@ -32,7 +32,7 @@ directions:
     intro: |-
       I spent all my adult life in research, a total of ten years. Before joining the department leadership, I focused on my own research, mainly large-scale studies of software engineering & AI practices. I published at leading SE conferences (ASE, FSE, ICSE, etc.), amassing [1,200+ citations](https://scholar.google.com/citations?user=qb_dl6AAAAAJ&hl=en), and received Distinguished Paper & Distinguished Reviewer awards. Our 2025 empirical [study](https://areyde.com/publications/2025-02-01-ai-assistants-in-sdlc) of how AI assistants are used in practice gained 250+ citations and remains one of the most detailed of its kind.
       
-      Before venturing into SE, I carried out research in [laser physics](https://areyde.com/physics_conferences/), and even while pursuing my further degrees in the humanities, I help [run conferences](https://areyde.com/esotericism_and_eastern_studies/) (in Russian). I just really like exploring stuff!
+      Before venturing into SE, I carried out research in [laser physics](https://areyde.com/physics_conferences/), and even in my further degrees in the humanities, I help [run conferences](https://areyde.com/esotericism_and_eastern_studies/) (in Russian). I just really like exploring stuff!
       
       Check out more details [about the role](https://areyde.com/career/#career-role-senior-researcher), see also my [list of publications](https://areyde.com/publications/) and [academic work](https://areyde.com/academic_work/).
   - id: education-and-communication
@@ -100,7 +100,7 @@ experience:
           - |-
             Example 1: my analysis of the project layout in Gradle, Maven, and Cargo systems directly informed the development of [Amper](https://blog.jetbrains.com/amper/), our build system.
           - |-
-            Example 2: when LLMs were picking up steam, I studied the dynamics of the popularity of more classical ML imports versus LLM-related imports in Python projects, informing the prioritization of our AI tools.
+            Example 2: when LLMs were picking up steam, I tracked how Python projects’ imports shifted between traditional ML libraries and LLM-related libraries, informing the prioritization of our AI tools.
           - |-
             For the last two years, I maintained the entire analytical pipeline by myself: finding tasks, coming up with metrics, communicating the results, and following up to make sure they are useful.
       - title: 'Senior Researcher @ ML4SE Lab'
@@ -149,7 +149,7 @@ experience:
           - |-
             Reviewed Bachelor's theses, sub-reviewed research papers.
           - |-
-            Wrote digests, blogposts, held seminars and reading clubs.
+            Wrote digests, blog posts, held seminars and reading clubs.
 #        links:
 #          - title: Buckwheat
 #            url: https://github.com/JetBrains-Research/buckwheat
@@ -158,7 +158,7 @@ experience:
         dates: 'Mar 2019 – Mar 2020'
         metadata: 'Part-time · Saint Petersburg, Russia'
         summary: |-
-          Hired initially as a scientific communicator for the ML4SE lab, I spent the first year learning programming and how to be a researcher in SE. I contributed to a couple papers, wrote blogposts and some documentation, and in the end published the first piece of my own research about software clones and licenses.
+          Hired initially as a scientific communicator for the ML4SE lab, I spent the first year learning programming and how to be a researcher in SE. I contributed to a couple papers, wrote blog posts and some documentation, and in the end published the first piece of my own research about software clones and licenses.
         points:
           - |-
             Obtained the first experience with Python, AWS, data science, and large-scale code analysis.
@@ -201,13 +201,13 @@ experience:
         dates: 'Oct 2018 – Dec 2018'
         metadata: 'Part-time · Saint Petersburg, Russia'
         description: |-
-          I was doing academic writing (editing and translating papers about laser physics), some lab work, and promoting our lab to highschoolers at various open days.
+          I was doing academic writing (editing and translating papers about laser physics), some lab work, and promoting our lab to high school students at various open days.
       - title: 'Research Assistant @ Department of Laser Technologies and Systems'
         id: research-assistant
         dates: 'Oct 2017 – Dec 2017'
         metadata: 'Part-time · Saint Petersburg, Russia'
         description: |-
-          I was doing academic writing (editing and translating papers about laser physics), some lab work, and promoting our lab to highschoolers at various open days.
+          I was doing academic writing (editing and translating papers about laser physics), some lab work, and promoting our lab to high school students at various open days.
       - title: 'Secretary @ International Students Office'
         id: international-students-office-secretary
         dates: 'Oct 2016 – Feb 2017'
@@ -218,7 +218,7 @@ experience:
           - |-
             [Represented](https://areyde.com/brics/) Russian students at the summit in Johannesburg.
           - |-
-            Represented students at the the International Council of ITMO University in Brussels.
+            Represented students at the International Council of ITMO University in Brussels.
 #        links:
 #          - title: BRICS summit student panel
 #            url: /brics/
@@ -240,7 +240,7 @@ education:
       - |-
         Studied the general principles of religious studies, the history of major religions, as well as the history and anthropology of various specific mystical currents (e.g., Gnosticism).
       - |-
-        Carried out research about esoteric practices within Russian émigrés in Yugoslavia.
+        Carried out research about esoteric practices among Russian émigrés in Yugoslavia.
       - |-
         Helped with [organizing research conferences](https://areyde.com/esotericism_and_eastern_studies/) in the Association for the Study of Esotericism and Mysticism, edited videos, served as a secretary at two conferences and an assistant at a round table.
 #    links:
@@ -294,7 +294,7 @@ education:
       - |-
         Worked as an engineer in the laboratory, as well as an [interviewer](https://areyde.com/interviews/) in the university's news portal.
       - |-
-        Led the School of Laser Technologies for highschoolers.
+        Led the School of Laser Technologies for high school students.
       - |-
         Gave classes at my local high school about laser physics, computer science, and classical Russian literature.
 #    links:
@@ -322,7 +322,7 @@ education:
       - |-
         Worked as a laboratory assistant, a secretary in the International Students office, and a guide in the educational museum of optics.
       - |-
-        Led the School of Laser Technologies for highschoolers, advised on a project about laser spectroscopy of pharmaceutical products.
+        Led the School of Laser Technologies for high school students, advised on a project about laser spectroscopy of pharmaceutical products.
       - |-
         Visited the [THE BRICS & EE Universities Summit](https://areyde.com/brics/) as a representative of Russian students, participated in the [WorldSkills](https://areyde.com/worldskills/) championship.
       - |-

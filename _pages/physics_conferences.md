@@ -75,7 +75,7 @@ Here, I collected all my posters and short talks from such conferences.</p>
         <a class="physics-talk__title" href="https://areyde.com/files/cys2018/advisory.pdf">Studying the Spectra of Laser-induced Plasma of Pharmaceuticals for Their Analysis</a>
         <span class="physics-talk__authors">Sofia Sviridova, Ekaterina Karpova, Ivan Yakovlev, and Yaroslav Golubev</span>
         <span class="physics-talk__meta">Presented on April 20th, 2018, at <a href="https://kmu.itmo.ru/static/English/54/English">CYS'18</a> <span class="archive__item-flag" data-tip="In Russian"><svg viewBox="0 0 9 6" role="img" aria-label="In Russian"><rect width="9" height="2" fill="#eeeeee"/><rect y="2" width="9" height="2" fill="#018de9"/><rect y="4" width="9" height="2" fill="#db0d20"/></svg></span></span>
-        <span class="physics-talk__award site-award">🏆 Gratitude Award at the Section for Highschoolers 🏆</span>
+        <span class="physics-talk__award site-award">🏆 Gratitude Award at the Section for High School Students 🏆</span>
       </li>
       <li>
         <a class="physics-talk__title" href="https://areyde.com/files/cys2018/abstract.pdf">The Dynamics of Laser Ablation Thresholds of Bulk and Thin-film Aluminum Targets under the Influence of Double Femtosecond Laser Pulses</a>
