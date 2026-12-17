@@ -22,14 +22,11 @@ directions:
   - id: data-analysis
     title: Data Analyst
     intro: |-
-      I apply my experience of studying open-source repositories to more practical product-related problems. In this role, I support many different JetBrains products.
-    points:
-      - |-
-        Using SQL and Python, I studied the structure and features of millions of projects in Kotlin, Java, Python, JavaScript, Go, and other languages.
-      - |-
-        Through this research, I helped Kotlin, nearly all JetBrains IDEs, and some AI Products make concrete decisions: e.g., sunset Kotlin features, define the project structure in our build system, and prioritize AI libraries to support.
-      - |-
-        For the last two years, I maintain the entire analytical pipeline by myself: finding tasks, operationalizing them, coming up with metrics, communicating the results, and following up to make sure they are useful.
+      To bring quicker and more concrete value, for the last 3.5 years I applied my experience of studying open-source repositories to more practical product-related problems. In this role, I supported many different JetBrains products.
+    
+      Using SQL and Python, I studied the structure and features of millions of projects in Kotlin, Java, Python, JavaScript, Go, and other languages. Through this research, I helped Kotlin, nearly all JetBrains IDEs, and some AI Products make concrete decisions: e.g., sunset Kotlin features, define the project structure in our build system, and prioritize AI libraries to support. For the last two years, I maintained the entire analytical pipeline by myself: finding tasks, coming up with metrics, communicating the results, and following up to make sure they are useful.
+      
+      You can find more details about product analytics [here](https://areyde.com/career/#career-role-data-analyst), but more generally, I am simply a huge fan of diving into the data and making cool visualizations! Check out some of them [here]().
   - id: research
     title: Researcher
     intro: |-
@@ -75,22 +72,22 @@ experience:
             Contributed to an [online course](https://plugins.jetbrains.com/plugin/27941-data-visualization-with-python) on Data Visualization (general program and some specific tasks) and [gave classes](https://areyde.com/academic_work/#education) on Data Visualization at Constructor University.
           - |-
             Wrote and edited a wide variety of texts, reports, including both internal and external communication (for example, a [blog post](https://blog.jetbrains.com/ai/2024/08/long-code-arena-how-well-can-ai-models-understand-your-entire-project/) about our popular work).
-        links:
-          - title: IDE Workshop
-            url: https://ide-workshop.github.io/
-          - title: Study of how AI assistants are used in practice
-            url: /publications/2025-02-01-ai-assistants-in-sdlc
-          - title: Academic work
-            url: /academic_work/
+#        links:
+#          - title: IDE Workshop
+#            url: https://ide-workshop.github.io/
+#          - title: Study of how AI assistants are used in practice
+#            url: /publications/2025-02-01-ai-assistants-in-sdlc
+#          - title: Academic work
+#            url: /academic_work/
       - title: 'Data Analyst @ BigCode'
         id: data-analyst
         dates: 'Jun 2023 – Jan 2027'
         metadata: 'Part-time · Belgrade, Serbia'
         summary: |-
-          Given my research expertise in studying open-source repositories, I apply it to more practical and product-related problems as a data analyst. I study the structure and features of millions of projects to inform specific product decisions — which features are prevalent, what tools to target first, etc. For the last two years, I maintain the entire analytical pipeline by myself.
+          Given my research expertise in studying open-source repositories, I applied it to more practical and product-related problems as a data analyst. I studied the structure and features of millions of projects to inform specific product decisions — which features are prevalent, what tools to target first, etc. For the last two years, I maintained the entire analytical pipeline by myself.
         points:
           - |-
-            Ran SQL and Python queries over hundreds of millions of files stored in AWS Athena tables, improved skills with AI-assisted code generation and large-scale analysis.
+            Ran SQL and Python queries over hundreds of millions of files stored in AWS Athena tables, employed AI-assisted and agentic analysis.
           - |-
             Solved many individual research tasks that related to parsing the source code of open-source repositories and extracting the information about specific code constructions, structure, dependencies, etc.
           - |-
@@ -98,11 +95,11 @@ experience:
           - |-
             The results of some analyses led directly to product decisions or were integrated into products (Kotlin, IntelliJ IDEA, PyCharm, CLion, GoLand, DataGrip, WebStorm, PhpStorm, Rider, ReSharper, TeamCity, Amper, AI Products). This included the prioritization of different tools, preparations for sunsetting Kotlin features, targeting specific groups of users, finding unusual cases for stress-testing, etc.
           - |-
-            Example 1: my analysis of the project layout in Gradle, Maven, and Cargo systems directly informed the development of Amper, our build system.
+            Example 1: my analysis of the project layout in Gradle, Maven, and Cargo systems directly informed the development of [Amper](https://blog.jetbrains.com/amper/), our build system.
           - |-
             Example 2: when LLMs were picking up steam, I studied the dynamics of the popularity of more classical ML imports versus LLM-related imports in Python projects, informing the prioritization of our AI tools.
           - |-
-            For the last two years, I maintain the entire analytical pipeline by myself: finding tasks, operationalizing them, coming up with metrics, communicating the results, and following up to make sure they are useful.
+            For the last two years, I maintained the entire analytical pipeline by myself: finding tasks, coming up with metrics, communicating the results, and following up to make sure they are useful.
       - title: 'Senior Researcher @ ML4SE Lab'
         id: senior-researcher
         dates: 'Jul 2021 – Dec 2023'
