@@ -6,52 +6,52 @@ author_profile: true
 description: 'My professional experience in research operations, data analysis, software engineering research, and education.'
 
 intro: >-
-  I joined JetBrains to help with writing papers in the Machine Learning for Software Engineering lab, consisting then of six people. Eight years later, I left as a Research Operations Lead of the entire 100-people JetBrains Research department. In between, just like the team itself, I did a lot of different and exciting things, which are somewhat hard to unify under a single name. On the right, you can find a shorter and longer version of my overall CV. In the box below, you can see a brief summary of the four main directions of my work. Below that is a more detailed breakdown of my career and education.
+  I came to JetBrains to help with writing papers in the Machine Learning for Software Engineering lab, consisting then of six people. Eight years later, I left as a Research Operations Lead of the 100-people JetBrains Research department. In between, just like the team itself, I did a lot of different and exciting things that are somewhat difficult to unify under a single name. On the right, you can find a shorter and longer version of my overall CV. In the box below, you can see a brief summary of the four main directions of my work. Below that is a more detailed breakdown of my career and education.
 
 directions:
   - id: research-operations
     title: Research Operations Lead
-    intro: 'At JetBrains, I helped run a research department of 10 labs and 100+ people, working at the intersection of academia and department leadership.'
+    intro: 'At JetBrains, I maintain the operation of our research department of 10 labs and 100+ people, working on the intersection of academic and executive worlds.'
     points:
-      - 'I helped connect our industrial research with academia by advising on research projects, organizing conferences, writing papers, and supporting the publishing process. I am particularly proud of co-creating the IDE Workshop, which became a recurring research venue.'
-      - 'On the department’s executive team, I organized and facilitated internal events, maintained documentation, and prepared reports for company management. For a year, I led a cross-lab team of designated research administrators. My main focus was the well-being of the people in the department.'
+      - 'I integrate our industrial research into academia: advising on research projects, organizing conferences, writing papers, and supporting the publishing process. I am very proud of the IDE Worksop that I co-created and that became a popular research venue.'
+      - 'I am a member of the department''s Executive team. In addition to covering the academic aspects, I organize and facilitate internal events, maintain documentation, and prepare reports for the company''s management. For a year, I led a functional cross-lab team of designated research administrators. My main focus is always the people''s well-being.'
   - id: data-analysis
     title: Data Analyst
-    intro: 'I applied my experience studying open-source repositories to practical questions across JetBrains products.'
+    intro: 'I apply my experience of studying open-source repositories to more practical product-related problems. In this role, I support many different JetBrains products.'
     points:
       - 'Using SQL and Python, I studied the structure and features of millions of projects in Kotlin, Java, Python, JavaScript, Go, and other languages.'
-      - 'The results helped Kotlin, most JetBrains IDEs, and several AI products make decisions such as which Kotlin features to retire, what project structure to support in our build system, and which AI libraries to prioritize.'
-      - 'For the last two years, I ran the full analytical pipeline myself, from finding questions and choosing metrics to communicating the results and following up on their use.'
+      - 'Through this research, I helped Kotlin, nearly all JetBrains IDEs, and some AI Products make concrete decisions: e.g., sunset Kotlin features, define the project structure in our build system, and prioritize AI libraries to support.'
+      - 'For the last two years, I maintain the entire analytical pipeline by myself: finding tasks, operationalizing them, coming up with metrics, communicating the results, and following up to make sure they are useful.'
   - id: research
     title: Researcher
-    intro: 'Before joining department leadership, I carried out large-scale studies of software engineering practices. I published at conferences including ASE, FSE, and ICSE, received Distinguished Paper and Distinguished Reviewer awards, and accumulated 1,200+ citations. Our 2025 empirical study of how AI assistants are used in practice received 250+ citations.'
+    intro: 'Before joining the department leadership, I carried out my own research, mainly large-scale studies of SE practices. I published at leading SE conferences (ASE, FSE, ICSE, etc.), amassing 1,200+ citations, received Distinguished Paper and Distinguished Reviewer awards. Our 2025 empirical study of how AI assistants are used in practice gained 250+ citations and remains one of the most detailed of its kind.'
   - id: education-and-communication
     title: Educator & Communicator
-    intro: 'Education has been a constant alongside my research.'
+    intro: 'Beyond research, all my life is connected to education.'
     points:
-      - 'I completed degrees in applied physics, laser technologies in biomedicine, and philosophy, and am now studying religious studies. I believe that a broad education in both technical subjects and the humanities benefits any professional.'
-      - 'Since my undergraduate years, I have taught in schools, extracurricular programs, and universities, mostly in data science and machine learning, with some physics and literature. I have also interviewed researchers and written and edited technical material for different audiences.'
+      - 'I completed degrees in applied physics, laser technologies in biomedicine, philosophy, and am now finishing one in religious studies. I believe that everyone benefits from fundamental and diverse knowledge, and that both technical skills and humanities are required for a modern professional.'
+      - 'Since my undergraduate years, I’ve always tried to give back, having taught in high schools, extra-curricular classes, and universities, mostly data science and machine learning, but also a bit of physics and literature.'
 
 experience:
   - name: JetBrains
     id: jetbrains
     logo: jetbrains.png
-    metadata: '7 yrs 10 mos · Hybrid'
+    metadata: '7 yrs 11 mos · Hybrid'
     roles:
       - title: 'Research Operations Lead @ JetBrains Research'
-        dates: 'From Dec 2023'
+        dates: 'Dec 2023 – Jan 2027'
         metadata: 'Full-time · Belgrade, Serbia'
-        summary: 'When JetBrains Research became a dedicated department of around 100 people, I joined its executive team as Research Operations Lead. I helped shape and write papers, organized conferences, and worked with academic partners. Within the department, I coordinated documentation, prepared reports, facilitated events, and worked to improve people’s well-being.'
+        summary: 'When JetBrains Research was reformed into a dedicated department of ~100 people, I joined its executive team as the research operations lead. On the academic side, I contribute to framing and writing the papers, organize conferences, and interact with the academia. In leadership, I coordinate the documentation flow, prepare reports, facilitate internal events, and try to improve people''s overall well-being.'
         points:
-          - 'Coordinated administration across around 10 labs, maintained documentation on staff, research artifacts, and PR activities, and prepared reports and presentations for company management.'
-          - 'Led a cross-lab team of research administrators for one year, providing guidance and contributing to performance reviews.'
+          - 'Coordinated administration in ~10 labs, orchestrated and aggregated the information flow, maintained various documentation (staff, research artifacts, PR activities), prepared reports and presentations for the company management.'
+          - 'Led a functional cross-lab team of designated research administrators for one year, providing guidance and contributing to performance reviews.'
           - 'Planned, organized, and facilitated internal conferences and gatherings for up to 100 participants.'
-          - 'Co-authored 20 papers on software engineering, AI, and computer science education, contributing to research design, data collection, evaluation, and writing. Co-led a study of how AI assistants are used in practice that received 250+ citations.'
-          - 'Oversaw academic aspects of the department’s work, including registrations, publishing, and public speaking.'
-          - 'Co-created and served as general chair of the IDE Workshop, co-located with ICSE, and served on organizing committees for other academic events.'
-          - 'Served on program committees for ICSE, FSE, ASE, and other conferences. Reviewed for journals including TSE, TOSEM, and EMSE, and reviewed students’ theses. Received a Distinguished Reviewer Award at ASE 2026.'
-          - 'Helped design an online Data Visualization course and taught Data Visualization classes at Constructor University.'
-          - 'Wrote and edited reports and other material for both internal and external audiences.'
+          - 'Co-authored 20 papers about various aspects of software engineering, AI, and computer science education, contributing to research design, data collection, evaluation, and writing. Co-led a study of how AI assistants are used in practice that quickly gained 250+ citations and became impactful.'
+          - 'Oversaw academic aspects of research work: registrations, publishing, public speaking, etc.'
+          - 'Co-created and served as the General chair of the IDE Workshop co-located with ICSE, which grew to be a recurring and popular event, served in organizing committees of other academic events.'
+          - 'Served on the program committees of many major SE conferences (ICSE, FSE, ASE, etc.), reviewed papers for all the major SE journals (TSE, TOSEM, EMSE, etc.), reviewed students'' theses. Received the Distinguished Reviewer Award at ASE''26.'
+          - 'Contributed to an online course on Data Visualization (general program and some specific tasks) and gave classes on Data Visualization at Constructor University.'
+          - 'Wrote and edited a wide variety of texts, reports, including both internal and external communication.'
         links:
           - title: IDE Workshop
             url: https://ide-workshop.github.io/
@@ -60,55 +60,56 @@ experience:
           - title: Academic work
             url: /academic_work/
       - title: 'Data Analyst @ BigCode'
-        dates: 'From Jun 2023'
+        dates: 'Jun 2023 – Jan 2027'
         metadata: 'Part-time · Belgrade, Serbia'
-        summary: 'I studied the structure and features of millions of open-source projects to inform decisions about product features and tools. For the last two years, I ran the full analytical pipeline myself.'
+        summary: 'Given my research expertise in studying open-source repositories, I apply it to more practical and product-related problems as a data analyst. I study the structure and features of millions of projects to inform specific product decisions — which features are prevalent, what tools to target first, etc. For the last two years, I maintain the entire analytical pipeline by myself.'
         points:
-          - 'Ran SQL and Python queries over hundreds of millions of files stored in AWS Athena tables and developed my skills in AI-assisted code generation and large-scale analysis.'
-          - 'Analyzed source code to answer targeted questions about code constructs, project structure, and dependencies.'
-          - 'Studied ecosystems and tools for Kotlin, Java, Python, C#, Go, JavaScript, TypeScript, PHP, C++, Dart, Rust, and Scala.'
-          - 'Informed decisions or contributed results used by Kotlin, IntelliJ IDEA, PyCharm, CLion, GoLand, DataGrip, WebStorm, PhpStorm, Rider, ReSharper, TeamCity, Amper, and AI products. The work included prioritizing tools, planning feature retirements, identifying user groups, and finding unusual cases for stress tests.'
-          - 'Compared project layouts in Gradle, Maven, and Cargo to inform the development of Amper.'
-          - 'Compared trends in imports of established machine learning libraries and newer LLM-related libraries in Python projects, informing the prioritization of AI tools.'
-          - 'Owned the full workflow, from defining questions and metrics to communicating results and following up with product teams.'
+          - 'Ran SQL and Python queries over hundreds of millions of files stored in AWS Athena tables, improved skills with AI-assisted code generation and large-scale analysis.'
+          - 'Solved many individual research tasks that related to parsing the source code of open-source repositories and extracting the information about specific code constructions, structure, dependencies, etc.'
+          - 'Studied projects in many languages (Kotlin, Java, Python, C#, Go, JavaScript, TypeScript, PHP, C++, Dart, Rust, Scala), encountered varied ecosystems and tools.'
+          - 'The results of some analyses led directly to product decisions or were integrated into products (Kotlin, IntelliJ IDEA, PyCharm, CLion, GoLand, DataGrip, WebStorm, PhpStorm, Rider, ReSharper, TeamCity, Amper, AI Products). This included the prioritization of different tools, preparations for sunsetting Kotlin features, targeting specific groups of users, finding unusual cases for stress-testing, etc.'
+          - 'Example 1: my analysis of the project layout in Gradle, Maven, and Cargo systems directly informed the development of Amper, our build system.'
+          - 'Example 2: when LLMs were picking up steam, I studied the dynamics of the popularity of more classical ML imports versus LLM-related imports in Python projects, informing the prioritization of our AI tools.'
+          - 'For the last two years, I maintain the entire analytical pipeline by myself: finding tasks, operationalizing them, coming up with metrics, communicating the results, and following up to make sure they are useful.'
       - title: 'Senior Researcher @ ML4SE Lab'
         dates: 'Jul 2021 – Dec 2023'
         metadata: 'Full-time · Belgrade, Serbia'
-        summary: 'As the lab grew to more than 20 people, I shifted from leading my own studies to supporting colleagues. I helped frame research questions, collect and analyze data, and write papers. I also managed the lab’s public presence, served on program committees, and taught courses.'
+        summary: 'By 2021, our lab grew to 20+ people, and so I switched from doing my own projects to supporting others. I contributed to framing the research, formulating questions, collecting and analyzing the data, and writing the papers. I also managed the external visibility of the lab. Finally, I became much closer to the academia by serving on program committees and teaching courses.'
         points:
-          - 'Advised and mentored researchers working on test smells and refactorings.'
-          - 'Co-authored 13 papers on program analysis, refactorings, Jupyter notebooks, code completion, bug triage, plugin development, code quality, code clones, and psychology in software engineering.'
-          - 'Received an ACM SIGSOFT Distinguished Paper Award at MSR for a comparison of Python code in Jupyter notebooks and scripts.'
-          - 'Served on program committees for ICSME, ISSTA, MSR, SANER, and SIGCSE, organized the IWoR workshop, and reviewed for EMSE, SCICO, and TOSEM.'
-          - 'Lectured and assisted in classes at a university and two high schools. Courses included Structures and Algorithms for Computer Data Processing and Basics of Machine Learning.'
-          - 'Wrote and edited digests and other material, and managed the lab’s public presence.'
+          - 'Developed organizational and communication skills, shifted from leading research efforts to supporting the research of others in the Machine Learning for Software Engineering lab.'
+          - 'Was a scientific advisor and mentor on research projects about test smells and refactorings.'
+          - 'Co-authored 13 papers on a wide variety of topics: program analysis, refactorings, Jupyter notebooks, code completion, bug triage, plugin development, code quality, code clones, and psychology in software engineering. I contributed to framing the research and formulating research questions, advised on collecting the data and analyzing it.'
+          - 'Received the ACM SIGSOFT Distinguished Paper Award from MSR.'
+          - 'Served on the program committees of A-level conferences (ICSME, ISSTA, MSR, SANER, SIGCSE) and on the organizational committee of a workshop (IWoR), reviewed papers for three journals (EMSE, SCICO, TOSEM).'
+          - 'Gave lectures and assisted with classes in a university and two high schools. The classes were “Structures and Algorithms for Computer Data Processing” and "Basics of Machine Learning".'
+          - 'Wrote and edited a lot of digests and texts, managed the external presence of the lab.'
         links:
           - title: ACM SIGSOFT Distinguished Paper Award paper
             url: /publications/2022-05-18-jupyter-analysis
       - title: 'Researcher @ ML4SE Lab'
         dates: 'Mar 2020 – Jul 2021'
         metadata: 'Full-time · Saint Petersburg, Russia'
-        summary: 'I led large-scale descriptive studies of software engineering practices and published most of my first-author papers during this period. I also supervised research projects and interns, and began reviewing papers.'
+        summary: 'This was the main period when I carried out my own research — large-scale descriptive studies of various software engineering practices, — and published the most first-author papers. I also directly supervised research projects and had interns, as well as made the first steps in the community, e.g., sub-reviewing papers.'
         points:
-          - 'Conducted qualitative and quantitative analyses, including a survey of more than 1,000 people and multi-objective analysis, and applied statistical testing.'
-          - 'Led four publications on code clones, refactorings, test smells, code changes, and library embeddings, including a paper in the ASE main track.'
-          - 'Developed Buckwheat, a multi-language tokenizer for extracting identifiers from source code.'
-          - 'Advised projects on refactorings and program analysis and supervised work on a bachelor’s thesis.'
-          - 'Co-authored five more papers on topic modeling, software licenses, code changes, and serverless computing, helping frame the research and collect and analyze data.'
-          - 'Received the Best Tool Demo Award at ICSME.'
-          - 'Reviewed bachelor’s theses and sub-reviewed research papers.'
-          - 'Wrote digests and blog posts and ran seminars and reading groups.'
+          - 'Carried out qualitative and quantitative analysis, including a survey of 1,000+ people and multi-objective analysis, learned and applied statistical testing.'
+          - 'Conducted research about code clones, refactorings, test smells, code changes, and library embeddings, led four publications, including the main track of an A*-level conference (ASE).'
+          - 'Developed Buckwheat, a multi-language tokenizer for extracting identifiers from source code, improving practical Python skills in the process.'
+          - 'Advised on research projects about refactorings and program analysis, advised on a Bachelor''s thesis.'
+          - 'Co-authored five more papers about topic modeling, software licenses, code changes, and serverless computing, contributing to framing, data collection, and analysis. In one paper, I served as the research advisor.'
+          - 'Received the Best Tool Demo Award from ICSME.'
+          - 'Reviewed Bachelor''s theses, sub-reviewed research papers.'
+          - 'Wrote digests, blogposts, held seminars and reading clubs.'
         links:
           - title: Buckwheat
             url: https://github.com/JetBrains-Research/buckwheat
       - title: 'Junior Researcher @ ML4SE Lab'
         dates: 'Mar 2019 – Mar 2020'
         metadata: 'Part-time · Saint Petersburg, Russia'
-        summary: 'I was hired as a scientific communicator and spent my first year learning programming and software engineering research. I contributed to papers, wrote blog posts and documentation, and published my first study on code clones and software licenses.'
+        summary: 'Hired initially as a scientific communicator for the ML4SE lab, I spent the first year learning programming and how to be a researcher in SE. I contributed to a couple papers, wrote blogposts and some documentation, and in the end published the first piece of my own research about software clones and licenses.'
         points:
-          - 'Gained my first experience with Python, AWS, data science, and large-scale source-code analysis.'
-          - 'Led an MSR study on code clones and licensing violations in Java projects. The results were later integrated into a production tool.'
-          - 'Co-authored two more papers on serverless computing and refactorings, contributing to validation and writing. Wrote and proofread technical material.'
+          - 'Obtained the first experience with Python, AWS, data science, and large-scale code analysis.'
+          - 'Conducted a large study about code clones and licensing violations in the Java code, led a publication to an A-level conference (MSR), the results were later integrated into a production tool.'
+          - 'Co-authored two more papers about serverless computing and refactorings, contributing to validation and writing. Proofread and wrote a lot of technical texts.'
         links:
           - title: First software engineering paper
             url: /publications/2020-06-29-license-violations
@@ -120,7 +121,10 @@ experience:
       - title: Invited Lecturer & Teaching Assistant
         dates: 'Sep 2021 – May 2022'
         metadata: 'Contract · Saint Petersburg, Russia'
-        description: 'Co-taught Basics of Machine Learning to around 30 final-year high school students. I prepared and delivered lectures, helped students in class, and graded homework. We also ran the course for around 10 students at the Physics and Technology School.'
+        description: |-
+          Co-ran a course on "Basics of Machine Learning" for ~30 last-year highschoolers. I prepared and read several lectures, helped the students work in the class, checked and graded their homework.
+
+          We also ran this course for ~10 students at an Academic Lyceum "Physics and Technology School".
   - name: ITMO University
     id: itmo
     logo: itmo.png
@@ -129,25 +133,25 @@ experience:
       - title: 'Scientific Communicator @ ITMO.News'
         dates: 'Jan 2019 – Feb 2019'
         metadata: 'Part-time · Saint Petersburg, Russia'
-        description: 'Interviewed university researchers and turned their work into stories for a general audience. I researched, conducted, photographed, wrote, edited, translated, and published five interviews.'
+        description: 'Briefly worked as a scientific communicator at ITMO.News, focusing mostly on interviews with university''s scientists. My job was to ask them about their work and make it interesting for the readers.'
         links:
           - title: My interviews at ITMO.News
             url: /interviews/
       - title: 'Research Engineer @ Department of Laser Technologies and Systems'
         dates: 'Oct 2018 – Dec 2018'
         metadata: 'Part-time · Saint Petersburg, Russia'
-        description: 'Edited and translated laser-physics papers, worked in the lab, and introduced high school students to our research at open days.'
+        description: 'I was doing academic writing (editing and translating papers about laser physics), some lab work, and promoting our lab to highschoolers at various open days.'
       - title: 'Research Assistant @ Department of Laser Technologies and Systems'
         dates: 'Oct 2017 – Dec 2017'
         metadata: 'Part-time · Saint Petersburg, Russia'
-        description: 'Edited and translated laser-physics papers, worked in the lab, and introduced high school students to our research at open days.'
+        description: 'I was doing academic writing (editing and translating papers about laser physics), some lab work, and promoting our lab to highschoolers at various open days.'
       - title: 'Secretary @ International Students Office'
         dates: 'Oct 2016 – Feb 2017'
         metadata: 'Part-time · Saint Petersburg, Russia'
-        description: 'Supported the office’s administrative work and helped international students with their documents.'
+        description: 'Supported administrative operations involving international students, helped them with their documents, developing early experience in institutional coordination in the process.'
         points:
-          - 'Represented Russian students at the THE BRICS & Emerging Economies Universities Summit in Johannesburg.'
-          - 'Represented students at ITMO University’s International Council in Brussels.'
+          - 'Visited the THE BRICS & EE Universities Summit in Johannesburg as a representative of Russian students.'
+          - 'Visited the International Council of ITMO University in Brussels as a representative of students.'
         links:
           - title: BRICS summit student panel
             url: /brics/
@@ -159,13 +163,13 @@ education:
     degree: "Master’s degree in Religious Studies (remote)"
     major: Mystical and Esoteric Traditions
     dates: 'Sep 2025 – Dec 2027 (expected)'
-    grade: '5.0 / 5.0 so far'
+    grade: '5.0 / 5.0 (so far)'
     activities: Association for the Study of Esotericism and Mysticism
-    summary: 'Alongside my technical career, I continued my humanities education in a program focused on the history and anthropology of mystical and religious traditions.'
+    summary: 'Alongside my technical career, I continued my studies in humanities with religious studies. The program focuses on the historical and anthropological studies of the mystical side of people''s religious life, which I believe to be very topical in our day and age.'
     points:
-      - 'Studied religious studies, the history of major religions, and the history and anthropology of mystical currents such as Gnosticism.'
-      - 'Researched esoteric practices within Russian emigration in Yugoslavia.'
-      - 'Helped organize research conferences, edited videos, served as secretary at two conferences, and assisted at a round table.'
+      - 'Studied the general principles of religious studies, the history of major religions, as well as the history and anthropology of various specific mystical currents (e.g., Gnosticism).'
+      - 'Carried out research about esoteric practices within Russian emigration in Yugoslavia.'
+      - 'Helped with organizing research conferences in the Association for the Study of Esotericism and Mysticism, edited videos, served as a secretary at two conferences and an assistant at a round table.'
     links:
       - title: Esotericism and Eastern studies events
         url: /esotericism_and_eastern_studies/
@@ -176,12 +180,12 @@ education:
     major: Philosophical Anthropology
     dates: 'Sep 2020 – Aug 2025'
     grade: '5.0 / 5.0'
-    activities: Scientific and Educational Center “Oriens”
-    summary: 'I followed a long-standing interest in the humanities. Much of the coursework focused on Western philosophy and epistemology, while I also studied Chinese philosophy and the Chinese language. I helped my advisor run conferences and seminars on Eastern culture.'
+    activities: 'Scientific and Educational Center "Oriens"'
+    summary: 'Fulfilled my life-long dream of getting an education in humanities. While the courses were mainly about Western philosophy and gnoseology, I personally also studied Chinese philosophy and the Chinese language. Additionally, I helped my advisor run his conferences and seminars about Eastern culture.'
     points:
-      - 'Studied the history of philosophy, with a focus on philosophical anthropology, Chinese philosophy, and Taoism. Also studied the Chinese language and linguistics.'
-      - 'Wrote a thesis on relativism in the Zhuangzi and researched how relativity is represented in ancient Taoist texts.'
-      - 'Served as an administrator at Oriens, helping organize seminars and edit videos.'
+      - 'Studied the history of philosophy, with a major in philosophical anthropology and a particular personal focus on Chinese philosophy and Taoism, learned the Chinese language and linguistics.'
+      - 'Did a thesis on "Relativism in the Zhuangzi", conducted research about how relativity is represented in several ancient Taoist texts.'
+      - 'Served as an administrator in the scientific and educational center "Oriens" dedicated to Eastern culture, helped with organizing seminars and editing videos.'
     links:
       - title: Relativism in the Zhuangzi
         url: /publications/2025-06-10-bachelors-thesis-2
@@ -197,14 +201,14 @@ education:
     dates: 'Sep 2018 – Aug 2020'
     grade: '5.0 / 5.0'
     activities: 'International Laboratory of Laser Micro- and Nanotechnologies, School of Laser Technologies, ITMO.News'
-    summary: 'I specialized in biological and medical applications of lasers and studied laser–virus interactions at the start of the COVID-19 pandemic.'
+    summary: 'Chose to specialize in the medical and biological applications of lasers, just in time for COVID: when the pandemic was starting, I investigated laser-virus interaction.'
     points:
-      - 'Studied laser technologies, biology, medical applications of lasers, and advanced laser–matter interaction.'
-      - 'Wrote my thesis on selenium nanomaterials with antibacterial properties, studied laser–virus interactions, and authored one paper.'
-      - 'Presented four talks or posters at conferences.'
-      - 'Worked as a lab engineer and interviewed researchers for the university news portal.'
-      - 'Led the School of Laser Technologies for high school students.'
-      - 'Taught classes at my local high school on laser physics, computer science, and classical Russian literature.'
+      - 'Studied laser technologies, biology, lasers in medicine, advanced laser-matter interaction, etc.'
+      - 'Did a thesis on "Synthesizing selenium nanomaterials with antibacterial properties using laser ablation in liquid", briefly carried out research about combatting viruses, authored one paper.'
+      - 'Presented four talks/posters at various conferences.'
+      - 'Worked as an engineer in the laboratory, as well as an interviewer in the university''s news portal.'
+      - 'Led the School of Laser Technologies for highschoolers.'
+      - 'Gave classes at my local high school about laser physics, computer science, and classical Russian literature.'
     links:
       - title: Master’s thesis
         url: /publications/2020-06-18-masters-thesis
@@ -218,14 +222,14 @@ education:
     dates: 'Sep 2014 – Aug 2018'
     grade: '4.5 / 5.0'
     activities: 'International Laboratory of Laser Micro- and Nanotechnologies, School of Laser Technologies, International Students Office, Museum of Optics'
-    summary: 'I learned how to do research, studied laser–matter interaction, and published my first papers. I also worked part-time in research and education and taught high school students.'
+    summary: 'Learned how to be a researcher, studied laser-matter interaction, published my first ever papers. Also worked several research and educational part-time jobs, taught kids, and had an amazing time!'
     points:
-      - 'Wrote a thesis on how double-pulse femtosecond laser irradiation influences metal surfaces, studied nanoparticle formation, and authored two papers.'
-      - 'Presented six talks or posters at conferences and received several local awards.'
-      - 'Worked as a lab assistant, an International Students Office secretary, and a guide at the Museum of Optics.'
-      - 'Led the School of Laser Technologies for high school students and advised a project on laser spectroscopy of pharmaceutical products.'
-      - 'Represented Russian students at the THE BRICS & Emerging Economies Universities Summit and competed in WorldSkills.'
-      - 'Taught classes at my local high school on laser physics, linguistics, and classical Russian literature.'
+      - 'Did a thesis on "Studying the influence of double-pulse femtosecond laser irradiation on the surface of metals", studied the formation of nanoparticles with excimer lasers, authored two papers.'
+      - 'Presented six talks/posters at various conferences, won several minor local awards.'
+      - 'Worked as a laboratory assistant, a secretary in the International Students office, and a guide in the educational museum of optics.'
+      - 'Led the School of Laser Technologies for highschoolers, advised on a project about laser spectroscopy of pharmaceutical products.'
+      - 'Visited the THE BRICS & EE Universities Summit as a representative of Russian students, participated in the WorldSkills championship.'
+      - 'Gave classes at my local high school about laser physics, linguistics, and classical Russian literature.'
     links:
       - title: Bachelor’s thesis
         url: /publications/2018-06-14-bachelors-thesis
@@ -270,7 +274,7 @@ education:
       <p>{{ direction.intro | escape }}</p>
       {% if direction.points %}
       <ul class="career-points">
-        {% for point in direction.points %}<li>{{ point | escape }}</li>{% endfor %}
+        {% for point in direction.points %}<li>{{ point | markdownify | remove_first: '<p>' | remove_first: '</p>' | strip }}</li>{% endfor %}
       </ul>
       {% endif %}
     </section>
@@ -293,11 +297,11 @@ education:
         <li class="career-role">
           <h4>{{ role.title | escape }}</h4>
           <p class="career-meta career-role__meta"><span>{{ role.dates | escape }}</span><span>{{ role.metadata | escape }}</span></p>
-          {% if role.summary %}<p class="career-tldr"><strong>TL;DR</strong> {{ role.summary | escape }}</p>{% endif %}
-          {% if role.description %}<p>{{ role.description | escape }}</p>{% endif %}
+          {% if role.summary %}<p class="career-tldr"><strong>TL;DR.</strong> {{ role.summary | escape }}</p>{% endif %}
+          {% if role.description %}<p>{{ role.description | escape | newline_to_br }}</p>{% endif %}
           {% if role.points %}
           <ul class="career-points">
-            {% for point in role.points %}<li>{{ point | escape }}</li>{% endfor %}
+            {% for point in role.points %}<li>{{ point | markdownify | remove_first: '<p>' | remove_first: '</p>' | strip }}</li>{% endfor %}
           </ul>
           {% endif %}
           {% if role.links %}
@@ -331,9 +335,9 @@ education:
           <div><dt>Grade</dt><dd>{{ study.grade | escape }}</dd></div>
           <div><dt>Activities and societies</dt><dd>{{ study.activities | escape }}</dd></div>
         </dl>
-        <p class="career-tldr"><strong>TL;DR</strong> {{ study.summary | escape }}</p>
+        <p class="career-tldr"><strong>TL;DR.</strong> {{ study.summary | escape }}</p>
         <ul class="career-points">
-          {% for point in study.points %}<li>{{ point | escape }}</li>{% endfor %}
+          {% for point in study.points %}<li>{{ point | markdownify | remove_first: '<p>' | remove_first: '</p>' | strip }}</li>{% endfor %}
         </ul>
         {% if study.links %}
         <ul class="career-links" role="list">
