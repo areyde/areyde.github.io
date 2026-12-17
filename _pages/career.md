@@ -30,7 +30,11 @@ directions:
   - id: research
     title: Researcher
     intro: |-
-      Before joining the department leadership, I carried out my own research, mainly large-scale studies of SE practices. I published at leading SE conferences (ASE, FSE, ICSE, etc.), amassing 1,200+ citations, received Distinguished Paper and Distinguished Reviewer awards. Our 2025 empirical study of how AI assistants are used in practice gained 250+ citations and remains one of the most detailed of its kind.
+      I spent all my adult life in research, a total of ten years. Before joining the department leadership, I focused on my own research, mainly large-scale studies of software engineering & AI practices. I published at leading SE conferences (ASE, FSE, ICSE, etc.), amassing [1,200+ citations](https://scholar.google.com/citations?user=qb_dl6AAAAAJ&hl=en), received Distinguished Paper and Distinguished Reviewer awards. Our 2025 empirical [study](https://areyde.com/publications/2025-02-01-ai-assistants-in-sdlc) of how AI assistants are used in practice gained 250+ citations and remains one of the most detailed of its kind.
+      
+      Before venturing into SE, I carried out research in [laser physics](https://areyde.com/physics_conferences/). Even in my secondary education in humanities, I help [run conferences](https://areyde.com/esotericism_and_eastern_studies/) (in Russian).
+      
+      Check out more details [here](https://areyde.com/career/#career-role-senior-researcher), see also my [list of publications](https://areyde.com/publications/) and [academic work](https://areyde.com/academic_work/).
   - id: education-and-communication
     title: Educator & Communicator
     intro: |-
@@ -110,20 +114,20 @@ experience:
           - |-
             Developed organizational and communication skills, shifted from leading research efforts to supporting the research of others in the Machine Learning for Software Engineering lab.
           - |-
-            Was a scientific advisor and mentor on research projects about test smells and refactorings.
+            Was a scientific advisor and mentor on research projects about [test smells](https://github.com/JetBrains-Research/PyNose) and [refactorings](https://areyde.com/publications/2022-10-10-anti-copy-paster).
           - |-
-            Co-authored 13 papers on a wide variety of topics: program analysis, refactorings, Jupyter notebooks, code completion, bug triage, plugin development, code quality, code clones, and psychology in software engineering. I contributed to framing the research and formulating research questions, advised on collecting the data and analyzing it.
+            [Co-authored 13 papers](https://areyde.com/publications/) on a wide variety of topics: program analysis, refactorings, Jupyter notebooks, code completion, bug triage, plugin development, code quality, code clones, and psychology in software engineering. I contributed to framing the research and formulating research questions, advised on collecting the data and analyzing it.
           - |-
             Received the ACM SIGSOFT Distinguished Paper Award from MSR.
           - |-
-            Served on the program committees of A-level conferences (ICSME, ISSTA, MSR, SANER, SIGCSE) and on the organizational committee of a workshop (IWoR), reviewed papers for three journals (EMSE, SCICO, TOSEM).
+            [Served](https://areyde.com/academic_work/#service) on the program committees of A-level conferences (ICSME, ISSTA, MSR, SANER, SIGCSE) and on the organizational committee of a workshop (IWoR), reviewed papers for three journals (EMSE, SCICO, TOSEM).
           - |-
-            Gave lectures and assisted with classes in a university and two high schools. The classes were “Structures and Algorithms for Computer Data Processing” and "Basics of Machine Learning".
+            [Gave lectures](https://areyde.com/academic_work/#education) and assisted with classes in a university and two high schools. The classes were “Structures and Algorithms for Computer Data Processing” and "Basics of Machine Learning".
           - |-
             Wrote and edited a lot of digests and texts, managed the external presence of the lab.
-        links:
-          - title: ACM SIGSOFT Distinguished Paper Award paper
-            url: /publications/2022-05-18-jupyter-analysis
+#        links:
+#          - title: ACM SIGSOFT Distinguished Paper Award paper
+#            url: /publications/2022-05-18-jupyter-analysis
       - title: 'Researcher @ ML4SE Lab'
         id: researcher
         dates: 'Mar 2020 – Jul 2021'
@@ -132,24 +136,24 @@ experience:
           This was the main period when I carried out my own research — large-scale descriptive studies of various software engineering practices, — and published the most first-author papers. I also directly supervised research projects and had interns, as well as made the first steps in the community, e.g., sub-reviewing papers.
         points:
           - |-
-            Carried out qualitative and quantitative analysis, including a survey of 1,000+ people and multi-objective analysis, learned and applied statistical testing.
+            Carried out qualitative and quantitative analysis, including a [survey of 1,000+ people](https://areyde.com/publications/2021-08-25-refactoring-survey) and [multi-objective analysis](https://areyde.com/publications/2021-03-11-parametric-curve), learned and applied statistical testing.
           - |-
-            Conducted research about code clones, refactorings, test smells, code changes, and library embeddings, led four publications, including the main track of an A*-level conference (ASE).
+            Conducted research about code clones, refactorings, test smells, code changes, and library embeddings, [led four publications](https://areyde.com/publications/), including the main track of an A*-level conference (ASE).
           - |-
-            Developed Buckwheat, a multi-language tokenizer for extracting identifiers from source code, improving practical Python skills in the process.
+            Developed [Buckwheat](https://areyde.com/tools/buckwheat), a multi-language tokenizer for extracting identifiers from source code, improving practical Python skills in the process.
           - |-
             Advised on research projects about refactorings and program analysis, advised on a Bachelor's thesis.
           - |-
-            Co-authored five more papers about topic modeling, software licenses, code changes, and serverless computing, contributing to framing, data collection, and analysis. In one paper, I served as the research advisor.
+            [Co-authored](https://areyde.com/publications/) five more papers about topic modeling, software licenses, code changes, and serverless computing, contributing to framing, data collection, and analysis. In one paper, I served as the research advisor.
           - |-
             Received the Best Tool Demo Award from ICSME.
           - |-
             Reviewed Bachelor's theses, sub-reviewed research papers.
           - |-
             Wrote digests, blogposts, held seminars and reading clubs.
-        links:
-          - title: Buckwheat
-            url: https://github.com/JetBrains-Research/buckwheat
+#        links:
+#          - title: Buckwheat
+#            url: https://github.com/JetBrains-Research/buckwheat
       - title: 'Junior Researcher @ ML4SE Lab'
         id: junior-researcher
         dates: 'Mar 2019 – Mar 2020'
@@ -160,12 +164,12 @@ experience:
           - |-
             Obtained the first experience with Python, AWS, data science, and large-scale code analysis.
           - |-
-            Conducted a large study about code clones and licensing violations in the Java code, led a publication to an A-level conference (MSR), the results were later integrated into a production tool.
+            Conducted a [large study](https://areyde.com/publications/2020-06-29-license-violations) about code clones and licensing violations in the Java code, led a publication to an A-level conference (MSR), the results were later integrated into a production tool.
           - |-
-            Co-authored two more papers about serverless computing and refactorings, contributing to validation and writing. Proofread and wrote a lot of technical texts.
-        links:
-          - title: First software engineering paper
-            url: /publications/2020-06-29-license-violations
+            [Co-authored](https://areyde.com/publications/) two more papers about serverless computing and refactorings, contributing to validation and writing. Proofread and wrote a lot of technical texts.
+#        links:
+#          - title: First software engineering paper
+#            url: /publications/2020-06-29-license-violations
   - name: Saint Petersburg Lyceum 239
     id: lyceum-239
     logo: lyceum-239.png
