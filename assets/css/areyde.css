@@ -752,7 +752,8 @@ a.site-highlight.site-highlight--stat:hover {
   cursor: pointer;
 }
 
-.site-switch button[aria-pressed="true"] {
+.site-switch button[aria-pressed="true"],
+.site-switch button[aria-selected="true"] {
   background: var(--site-paper);
   color: var(--site-ink);
   box-shadow: 0 1px 3px var(--site-shadow);
