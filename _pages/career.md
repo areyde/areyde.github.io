@@ -6,19 +6,19 @@ author_profile: true
 description: 'My professional experience in research operations, data analysis, software engineering research, and education.'
 
 intro: |-
-  I came to JetBrains to help with writing papers in the Machine Learning for Software Engineering lab, consisting then of six people. Eight years later, I left as a Research Operations Lead of the 100-people JetBrains Research department. In between, just like the team itself, I did a lot of different and exciting things that are somewhat difficult to unify under a single name. On the right, you can find a shorter and longer version of my overall CV. In the box below, you can see a brief summary of the four main directions of my work. Below that is a more detailed breakdown of my career and education.
+  I joined JetBrains to help write papers in its six-person Machine Learning for Software Engineering lab. Eight years later, I left as a Research Operations Lead of the 100-people JetBrains Research department. In between, just like the team itself, I did a lot of different and exciting things that are somewhat difficult to unify under a single name. On this page, you can find a shorter and longer version of my overall CV, a brief summary of the four main directions of my work, and below that — a more detailed breakdown of my career and education.
 
 directions:
   - id: research-operations
     title: Research Operations Lead
     intro: |-
-      For the last three years, I maintained the operation of [JetBrains Research](https://kairos.jetbrains.com/research), which consisted of ~10 labs and 100+ people. My work was positioned on the intersection of academic, administrative, and executive worlds.
+      For the last three years, I helped run [JetBrains Research](https://kairos.jetbrains.com/research), which consisted of ~10 labs and 100+ people. My role sat at the intersection of academic, administrative, and executive worlds.
 
       On the one hand, I [integrated our industrial research into academia](https://scholar.google.com/citations?user=D5Fw5_AAAAAJ&hl=en): advising on research projects, organizing conferences, writing papers, and supporting the publishing process. I am very proud of the [IDE Workshop](https://ide-workshop.github.io/) that I co-created and that became a popular research venue.
 
       On the other hand, I was a member of the department's Executive team. In addition to covering the academic aspects, I organized and facilitated internal events, maintained documentation, and prepared reports for the company's management. For a year, I led a functional cross-lab team of designated research administrators.
       
-      I think we built an awesome thing there. Check out more details [here](https://areyde.com/career/#career-role-research-operations-lead) and see also my [academic work](https://areyde.com/academic_work/).
+      I think we built an awesome thing there. Check out more details [about the role](https://areyde.com/career/#career-role-research-operations-lead) and see also my [academic work](https://areyde.com/academic_work/).
   - id: data-analysis
     title: Data Analyst
     intro: |-
@@ -26,21 +26,21 @@ directions:
     
       Using SQL and Python, I studied the structure and features of millions of projects in Kotlin, Java, Python, JavaScript, Go, and other languages. Through this research, I helped Kotlin itself, nearly all JetBrains IDEs, and some AI Products make concrete decisions: e.g., sunset Kotlin features, define the project structure in our build system, and prioritize AI libraries to support. For the last two years, I maintained the entire analytical pipeline by myself: finding tasks, coming up with metrics, communicating the results, and following up to make sure they are useful.
       
-      You can find more details about product analytics [here](https://areyde.com/career/#career-role-data-analyst), but more generally, I am simply a huge fan of diving into the data and making cool visualizations! Check out some of them [here]().
+      Check out more details about [product analytics](https://areyde.com/career/#career-role-data-analyst), but more generally, I am simply a huge fan of diving into the data and making cool visualizations! Check out some of them [here](TODO).
   - id: research
     title: Researcher
     intro: |-
-      I spent all my adult life in research, a total of ten years. Before joining the department leadership, I focused on my own research, mainly large-scale studies of software engineering & AI practices. I published at leading SE conferences (ASE, FSE, ICSE, etc.), amassing [1,200+ citations](https://scholar.google.com/citations?user=qb_dl6AAAAAJ&hl=en), received Distinguished Paper and Distinguished Reviewer awards. Our 2025 empirical [study](https://areyde.com/publications/2025-02-01-ai-assistants-in-sdlc) of how AI assistants are used in practice gained 250+ citations and remains one of the most detailed of its kind.
+      I spent all my adult life in research, a total of ten years. Before joining the department leadership, I focused on my own research, mainly large-scale studies of software engineering & AI practices. I published at leading SE conferences (ASE, FSE, ICSE, etc.), amassing [1,200+ citations](https://scholar.google.com/citations?user=qb_dl6AAAAAJ&hl=en), and received Distinguished Paper & Distinguished Reviewer awards. Our 2025 empirical [study](https://areyde.com/publications/2025-02-01-ai-assistants-in-sdlc) of how AI assistants are used in practice gained 250+ citations and remains one of the most detailed of its kind.
       
-      Before venturing into SE, I carried out research in [laser physics](https://areyde.com/physics_conferences/), and even in my secondary education in humanities, I help [run conferences](https://areyde.com/esotericism_and_eastern_studies/) (in Russian). I just really like exploring stuff!
+      Before venturing into SE, I carried out research in [laser physics](https://areyde.com/physics_conferences/), and even while pursuing my further degrees in the humanities, I help [run conferences](https://areyde.com/esotericism_and_eastern_studies/) (in Russian). I just really like exploring stuff!
       
-      Check out more details [here](https://areyde.com/career/#career-role-senior-researcher), see also my [list of publications](https://areyde.com/publications/) and [academic work](https://areyde.com/academic_work/).
+      Check out more details [about the role](https://areyde.com/career/#career-role-senior-researcher), see also my [list of publications](https://areyde.com/publications/) and [academic work](https://areyde.com/academic_work/).
   - id: education-and-communication
     title: Educator & Communicator
     intro: |-
       Education has always been a part of my life as a continuation of research and learning. I completed degrees in applied physics, laser technologies in biomedicine, philosophy, and am now finishing one in religious studies. I believe that everyone benefits from fundamental and diverse knowledge, and that both technical skills and humanities are required for a modern professional. I always tried to give back, having taught in high schools, extra-curricular classes, and universities, mostly data science and machine learning, but also a bit of physics and literature.
       
-      In addition to "traditional" teaching, I enjoy popularizing science and communicating it. At ITMO University, I briefly worked as a [scientific interviewer](https://areyde.com/interviews/), worked with foreign students, and [represented Russian students](https://areyde.com/brics/) at an educational summit. In JetBrains Research, I also wrote popular digests of our work and external [blog posts](https://blog.jetbrains.com/ai/2024/08/long-code-arena-how-well-can-ai-models-understand-your-entire-project/).
+      In addition to "traditional" teaching, I enjoy popularizing science and communicating it. At ITMO University, I briefly worked as a [scientific interviewer](https://areyde.com/interviews/), worked with international students, and [represented Russian students](https://areyde.com/brics/) at an educational summit. In JetBrains Research, I also wrote popular digests of our work and external [blog posts](https://blog.jetbrains.com/ai/2024/08/long-code-arena-how-well-can-ai-models-understand-your-entire-project/).
       
       Check out my [educational history](https://areyde.com/career/#career-education) and [educational work](https://areyde.com/academic_work/#education).
 
@@ -55,14 +55,14 @@ experience:
         dates: 'Dec 2023 – Jan 2027'
         metadata: 'Full-time · Belgrade, Serbia'
         summary: |-
-          When JetBrains Research was reformed into a dedicated department of ~100 people, I joined its executive team as the Research Operations Lead. On the academic side, I contributed to framing and writing the papers, organized conferences, and interacted with the academia. In leadership, I coordinated the documentation flow, prepared reports, facilitated internal events, and tried to improve people's overall well-being.
+          When JetBrains Research was reformed into a dedicated department of ~100 people, I joined its executive team as the Research Operations Lead. On the academic side, I contributed to framing and writing the papers, organized conferences, and interacted with academia. In leadership, I coordinated the documentation flow, prepared reports, facilitated internal events, and tried to improve people's overall well-being.
         points:
           - |-
             Coordinated administration in ~10 labs, orchestrated and aggregated the information flow, maintained various documentation (staff, research artifacts, PR activities), prepared reports and presentations for the company management.
           - |-
             Led a functional cross-lab team of designated research administrators for one year, providing guidance and contributing to performance reviews.
           - |-
-            Planned, organized, and facilitated internal conferences and gatherings. The largest one was a week-long event for ~100 people, for which we rented almost an entire floor of a business center.
+            Planned, organized, and facilitated internal conferences and gatherings. The largest ones were week-long events for ~100 people.
           - |-
             [Co-authored 20 papers](https://areyde.com/publications/) about various aspects of software engineering, AI, and computer science education, contributing to research design, data collection, evaluation, and writing. Co-led a [study](https://areyde.com/publications/2025-02-01-ai-assistants-in-sdlc) of how AI assistants are used in practice that quickly gained 250+ citations and became impactful.
           - |-
@@ -108,7 +108,7 @@ experience:
         dates: 'Jul 2021 – Dec 2023'
         metadata: 'Full-time · Belgrade, Serbia'
         summary: |-
-          By 2021, our lab grew to 20+ people, and so I switched from doing my own projects to supporting others. I contributed to framing the research, formulating questions, collecting and analyzing the data, and writing the papers. I also managed the external visibility of the lab. Finally, I became much closer to the academia by serving on program committees and teaching courses.
+          By 2021, our lab grew to 20+ people, and so I switched from doing my own projects to supporting others. I contributed to framing the research, formulating questions, collecting and analyzing the data, and writing the papers. I also managed the external visibility of the lab. Finally, I became much closer to academia by serving on program committees and teaching courses.
         points:
           - |-
             Developed organizational and communication skills, shifted from leading research efforts to supporting the research of others in the Machine Learning for Software Engineering lab.
@@ -132,7 +132,7 @@ experience:
         dates: 'Mar 2020 – Jul 2021'
         metadata: 'Full-time · Saint Petersburg, Russia'
         summary: |-
-          This was the main period when I carried out my own research — large-scale descriptive studies of various software engineering practices, — and published the most first-author papers. I also directly supervised research projects and had interns, as well as made the first steps in the community, e.g., sub-reviewing papers.
+          This was the main period when I carried out my own research — large-scale descriptive studies of various software engineering practices, — and published most of my first-author papers. I also directly supervised research projects and had interns, as well as made the first steps in the community, e.g., sub-reviewing papers.
         points:
           - |-
             Carried out qualitative and quantitative analysis, including a [survey of 1,000+ people](https://areyde.com/publications/2021-08-25-refactoring-survey) and [multi-objective analysis](https://areyde.com/publications/2021-03-11-parametric-curve), learned and applied statistical testing.
@@ -179,7 +179,7 @@ experience:
         dates: 'Sep 2021 – May 2022'
         metadata: 'Contract · Saint Petersburg, Russia'
         description: |-
-          Co-ran a course on "Basics of Machine Learning" for ~30 last-year highschoolers. I prepared and read several lectures, helped the students work in the class, checked and graded their homework.
+          Co-ran a course on "Basics of Machine Learning" for ~30 final-year high school students. I prepared and gave several lectures, helped the students work in the class, checked and graded their homework.
 
           We also ran this course for ~10 students at an Academic Lyceum "Physics and Technology School".
   - name: ITMO University
@@ -192,7 +192,7 @@ experience:
         dates: 'Jan 2019 – Feb 2019'
         metadata: 'Part-time · Saint Petersburg, Russia'
         description: |-
-          Briefly worked as a scientific communicator at ITMO.News, focusing mostly on [interviews with university's scientists](https://areyde.com/interviews/). My job was to ask them about their work and make it interesting for the readers.
+          Briefly worked as a scientific communicator at ITMO.News, focusing mostly on [interviews with the university's scientists](https://areyde.com/interviews/). My job was to ask them about their work and make it interesting for the readers.
 #        links:
 #          - title: My interviews at ITMO.News
 #            url: /interviews/
@@ -216,9 +216,9 @@ experience:
           Supported administrative operations involving international students, helped them with their documents, developing early experience in institutional coordination in the process.
         points:
           - |-
-            [Visited](https://areyde.com/brics/) the THE BRICS & EE Universities Summit in Johannesburg as a representative of Russian students.
+            [Represented](https://areyde.com/brics/) Russian students at the summit in Johannesburg.
           - |-
-            Visited the International Council of ITMO University in Brussels as a representative of students.
+            Represented students at the the International Council of ITMO University in Brussels.
 #        links:
 #          - title: BRICS summit student panel
 #            url: /brics/
@@ -240,7 +240,7 @@ education:
       - |-
         Studied the general principles of religious studies, the history of major religions, as well as the history and anthropology of various specific mystical currents (e.g., Gnosticism).
       - |-
-        Carried out research about esoteric practices within Russian emigration in Yugoslavia.
+        Carried out research about esoteric practices within Russian émigrés in Yugoslavia.
       - |-
         Helped with [organizing research conferences](https://areyde.com/esotericism_and_eastern_studies/) in the Association for the Study of Esotericism and Mysticism, edited videos, served as a secretary at two conferences and an assistant at a round table.
 #    links:
