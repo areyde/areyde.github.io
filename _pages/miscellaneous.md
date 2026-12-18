@@ -10,11 +10,11 @@ author_profile: true
 groups:
   - items:
       - title: 'About me'
-        description: 'everything that you should know about me (if you care)'
+        description: 'everything important in one short text'
         url: /about/
         image: /images/everything/about.webp
       - title: 'Professional experience'
-        description: 'my career history and CVs'
+        description: 'my work history and CVs'
         url: /career/
         image: /assets/career/jetbrains.png
   - title: 'Research'

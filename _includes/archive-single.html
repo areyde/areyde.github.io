@@ -74,12 +74,11 @@
           {% comment %}
             One row under the authors: where it was published (with its level) and the
             citations on the left, the links on the right. On phones the links go
-            to a second line. The date and the journal-first venue (j1venue) stay in
-            the front matter but are not shown: the year is already in the list.
-            The tags come from publication-facts.html.
+            to a second line. Year-grouped lists omit the date by default.
+            Pass date=true to add the month and year to the publication facts.
           {% endcomment %}
           <div class="archive__item-row">
-            {% include publication-facts.html item=post citations=true %}
+            {% include publication-facts.html item=post citations=true date=include.date %}
             <div class="archive__item-links">
               {% if post.paperurl %}<a class="btn--research" href="{{ post.paperurl }}">{% if post.status == "thesis" %}Text{% else %}Paper{% endif %}</a>{% endif %}
               {% if post.pdf %}<a class="btn--research" href="{{ post.pdf }}">Pre-print</a>{% endif %}
