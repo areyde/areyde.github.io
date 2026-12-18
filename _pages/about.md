@@ -21,7 +21,7 @@ This page is more of an informal write-up of most things important to me, you ca
 <nav class="site-chips" aria-label="Sections">
   <a href="#background-education">Background &amp; Education</a>
   <a href="#research">Research</a>
-   <a href="#beyond-work">Beyond work</a>
+   <a href="#hobbies">Hobbies</a>
 </nav>
 
 </div>
@@ -75,12 +75,12 @@ I like teaching too! I gave lectures in a couple of universities and high school
 
 <h2 id="research">Research</h2>
 
-<div class="about-research" markdown="1">
-<figure class="framed-picture about-research__photo">
+<div class="about-photo-section" markdown="1">
+<figure class="framed-picture about-photo-section__photo">
   <img src="{{ base_path }}/images/about/research.webp" width="960" height="1201" alt="Yaroslav Golubev in a tuxedo and bow tie" loading="lazy">
 </figure>
 
-Given how much I like learning, it kind of makes sense that fate brought me into research. In a way, everything in my life revolves around it in one way or another.
+Given how much I like learning, it kind of makes sense that fate brought me into research. In a way, everything in my life revolves around it.
 
 <h3>Software Engineering & AI</h3>
 
@@ -100,7 +100,12 @@ If we extend research to mean more than formal academic and scientific research,
 
 </div>
 
-<h2 id="beyond-work" style="margin-top: -5px;">Beyond work</h2>
+<h2 id="hobbies">Hobbies</h2>
+
+<div class="about-photo-section" markdown="1">
+<figure class="framed-picture about-photo-section__photo">
+  <img src="{{ base_path }}/images/about/hobbies.webp" width="960" height="1200" alt="Black-and-white close-up of hands adjusting an embroidered robe" loading="lazy">
+</figure>
 
 **Writing**. I am, and always was, a very text-based person. I think in text, perceive the world in text, and that's how I started writing papers in the first place.
 If I had to choose the most important thing I do in my life, that would be [writing poetry](https://areyde.com/poetry/). 
@@ -118,3 +123,5 @@ It can be used to both analyze the language and learn it.
 
 **Travel**. I like physical sports, in particular, [walking and biking](https://areyde.com/srbija/) a lot (and putting it on a map, of course).
 I also wrote down and visualized [all the places where I have ever been](https://areyde.com/travels/): more than 350 cities and towns in 28 countries. Luckily, their number can only go up!
+
+</div>

@@ -2719,7 +2719,7 @@ html.photo-viewer-open body {
 
 /* About (_pages/about.md) */
 .about-intro,
-.about-research {
+.about-photo-section {
   --about-photo-width: min(40%, 18rem);
 }
 
@@ -2735,11 +2735,11 @@ html.photo-viewer-open body {
   margin: 0;
 }
 
-.about-research {
+.about-photo-section {
   display: flow-root;
 }
 
-.page__content .about-research__photo {
+.page__content .about-photo-section__photo {
   float: right;
   width: var(--about-photo-width);
   margin: 0 0 1rem 1.75rem;
@@ -2783,7 +2783,7 @@ html.photo-viewer-open body {
 
 @media (max-width: 679px) {
   .about-intro,
-  .about-research {
+  .about-photo-section {
     --about-photo-width: min(100%, 18rem);
   }
 
@@ -2797,7 +2797,7 @@ html.photo-viewer-open body {
     width: var(--about-photo-width);
   }
 
-  .page__content .about-research__photo {
+  .page__content .about-photo-section__photo {
     float: none;
     margin: 0 auto 1rem;
   }
