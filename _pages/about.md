@@ -124,4 +124,4 @@ While we are on the topic of maps (which are themselves a hobby of mine), I also
 
 </div>
 
-If you are reading this, thank you very much for your time and attention! I don't know what exactly brought you here (I hope it wasn't me telling you to check out the website), but please write to me if there's anything I can help with — I am very much open to *anything* in life and always looking for new meaningful things! 
+If you are reading this, thank you very much for your time and attention! I don't know what exactly brought you here (I hope it wasn't me telling you to check out the website), but please write to me if there's anything I can help with — I am very much open to *everything* in life and always looking for new meaningful things! 
