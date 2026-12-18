@@ -16,7 +16,7 @@ Hi, nice to meet you! My name is Yaroslav Golubev. Until recently, I worked as a
 
 I was born and raised in Saint Petersburg, the most beautiful city in the world. After the war started, I left Russia, traveled all the continents thanks to my work, and currently live in the lovely Belgrade, Serbia. I love philosophy, linguistics, history, Chinese language, and writing poetry. 
 
-This page is more of an informal write-up of most things important to me, you can find my work history and CVs on a [separate page](https://areyde.com/career/). And, of course, feel free to [drop me a line](mailto:yarogolubev@gmail.com)!
+This page is more of an informal write-up of most things important to me, you can find my work history and CVs on a [separate page](https://areyde.com/career/). And, of course, feel free to drop me a line  on [email](mailto:yarogolubev@gmail.com) or [Telegram](https://t.me/areyde)!
 
 <nav class="site-chips" aria-label="Sections">
   <a href="#background-education">Background &amp; Education</a>
