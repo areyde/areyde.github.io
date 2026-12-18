@@ -2760,6 +2760,12 @@ html.photo-viewer-open body {
   box-shadow: 0 0 0 1px var(--site-line);
 }
 
+@media (min-width: 925px) {
+  .page__content .about-education__entry {
+    grid-template-columns: 7rem minmax(0, 1fr);
+  }
+}
+
 @media (max-width: 679px) {
   .about-intro {
     grid-template-columns: minmax(0, 1fr);
