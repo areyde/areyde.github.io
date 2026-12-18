@@ -83,7 +83,7 @@ Given how much I like learning, it kind of makes sense that fate brought me into
 
 <h3>Software Engineering & AI</h3>
 
-The overarching theme of my studies in software engineering was mining large corpora of existing source code and analyzing them to identify patterns and better understand how developers write software. While I was lucky to participate in a number of practical collaborations, I was always drawn to the analytical and descriptive side of the work. I researched code clones, open-source software licenses, code changes, refactorings, and the usage of AI. The paper that I am most proud of is our 2025 [study](https://areyde.com/publications/2025-02-01-ai-assistants-in-sdlc) of how AI assistants are used in practice.
+The overarching theme of my studies in software engineering was mining large corpora of existing source code and analyzing them to identify patterns and better understand how developers write software. While I was lucky to participate in a number of practical collaborations, I was always drawn to the more analytical and descriptive side of the work. I researched code clones, open-source software licenses, code changes, refactorings, and, more recently, the usage of AI. The paper that I am most proud of is our 2025 [study](https://areyde.com/publications/2025-02-01-ai-assistants-in-sdlc) of how AI assistants are used in practice.
 
 At some point, I realized that I enjoy helping other people more than working on my research alone, and this is how I became Research Operations Lead. Or rather, this position kind of slowly grew around me. Throughout the years, this enabled me to touch on all kinds of subjects, including computer science education, Jupyter notebooks, psychology of programming, and many more. This is also when I started doing a lot of academic work, organizing conferences and such, and thus doing research gradually flowed into promoting research, which I like even more.
 
@@ -120,8 +120,8 @@ I guess I kind of spilled into hobbies already with the projects above, but that
 
 I like sports, doing mostly very basic weightlifting, aerobics, and stretching. Even more, though, I like walking long distances and biking! I biked more than 2,000 kilometers around Belgrade and Novi Sad, and biked along the coast of Montenegro. I even have it on a [map](https://areyde.com/srbija/)! I try to walk every day, and my single-day record is 56 km (it was February 27th, 2022).
 
-While we are on the topic of maps (which themselves are a hobby of mine), I also wrote down and visualized [all the places where I have ever been](https://areyde.com/travels/): more than 350 cities and towns in 28 countries. Luckily, their number can only go up!
+While we are on the topic of maps (which are themselves a hobby of mine), I also wrote down and visualized [all the places where I have ever been](https://areyde.com/travels/): more than 350 cities and towns in 28 countries. Luckily, this number can only go up!
 
 </div>
 
-If you are reading this, thank you very much for your time and attention! Please write to me if there's anything I can help with — I would love to chat.
+If you are reading this, thank you very much for your time and attention! I don't know what brought you here (I hope it wasn't me telling you to check out the website), but please write to me if there's anything I can help with — I would love to chat!
