@@ -12,7 +12,7 @@ redirect_from:
 <div class="about-intro">
 <div class="about-intro__text" markdown="1">
 
-Hi, nice to meet you! My name is Yaroslav Golubev. Until recently, I worked as a Research Operations Lead and Data Analyst at [JetBrains Research](https://research.jetbrains.org/). I am also currently finishing a Master's degree in Religious studies of mystical and esoteric traditions.
+Hi, nice to meet you! My name is Yaroslav Golubev. Until recently, I worked as a Research Operations Lead and Data Analyst at [JetBrains Research](https://research.jetbrains.org/), where we built something really cool. I am also currently finishing a Master's degree in Religious studies of mystical and esoteric traditions.
 
 I was born and raised in Saint Petersburg, the most beautiful city in the world. After the war started, I left Russia, traveled all the continents thanks to my work, and currently live in the lovely Belgrade, Serbia. I love philosophy, linguistics, history, Chinese language, and writing poetry. 
 
@@ -33,7 +33,7 @@ This page is more of an informal write-up of most things important to me, you ca
 
 <h2 id="background-education" style="margin-top: -5px;">Background & Education</h2>
 
-Studying is my core passion. For a long time, I tried to answer to myself *why* exactly it is necessary, but at some point I stopped and realized that I simply love learning stuff for the sake of learning it. This, of course, does not make it useless — I think the world is becoming so mixed that being a jack of all trades in both technical sciences and humanities is finally actually valuable.
+Studying is my core passion. For a long time, I tried to answer to myself *why* exactly it is necessary, but at some point I stopped and realized that I simply love learning stuff for the sake of learning it. This, of course, does not make it useless — I think the world is becoming so mixed that knowing both technical sciences and humanities is finally actually valuable.
 
 <ul class="about-education" role="list">
 <li class="about-education__entry">
@@ -66,14 +66,13 @@ In 2025, I obtained a Bachelor's degree with honors in <b>Philosophy</b> from th
 <img class="about-education__logo" src="{{ base_path }}/assets/career/rcah.png" width="192" height="192" alt="" loading="lazy">
 <div markdown="1">
 
-Since 2025, I have been getting a remote Master's degree in <b>Religious Studies</b> from the [Russian Christian Academy for Humanities](https://rhga.ru/?siteLang=en), with a major in the history and anthropology of mystical and esoteric traditions. We live in a time of crisis, and it does not seem like it's goona end any time soon. Besides, secularization as initially envisioned never really happened, which is why I think this topic is as timely as it gets. I also [help out](https://areyde.com/esotericism_and_eastern_studies/) with running research conferences in this field.
+Since 2025, I have been getting a remote Master's degree in <b>Religious Studies</b> from the [Russian Christian Academy for Humanities](https://rhga.ru/?siteLang=en), with a major in the history and anthropology of mystical and esoteric traditions. We live in a time of crisis, and it does not seem like it's goona end any time soon. Besides, secularization as initially envisioned never really happened, which is why I think this topic is as timely as it gets. I also [help out](https://areyde.com/esotericism_and_eastern_studies/) with running research conferences in the Association for the Study of Esotericism and Mysticism.
 
 </div>
 </li>
 </ul>
 
-
-All my life is centered around education, and I try to provide it to the future generation too.
+I like teaching too! I gave lectures in a couple of universities and high schools as part of my main job, but I also managed a School of Laser Technologies for high school students and gave classes about Russian literature in the school where I graduated from. I really like public speaking in general and had the pleasure of giving talks on basically all topics mentioned above. And would love to do some more!
 
 <h2 id="research" style="margin-top: -5px;">Research</h2>
 
