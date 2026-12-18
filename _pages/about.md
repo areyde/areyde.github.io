@@ -14,7 +14,7 @@ redirect_from:
 
 Hi, nice to meet you! My name is Yaroslav Golubev. Until recently, I worked as a Research Operations Lead and Data Analyst at [JetBrains Research](https://research.jetbrains.org/). I am also currently finishing a Master's degree in Religious studies of mystical and esoteric traditions.
 
-I was born and raised in Saint Petersburg, the most beautiful city in the world. After the war started, I left Russia, traveled all the continents, and currently live in the lovely Belgrade, Serbia. I love philosophy, linguistics, history, Chinese language, and writing poetry. 
+I was born and raised in Saint Petersburg, the most beautiful city in the world. After the war started, I left Russia, traveled all the continents thanks to my work, and currently live in the lovely Belgrade, Serbia. I love philosophy, linguistics, history, Chinese language, and writing poetry. 
 
 This page is more of an informal write-up of all things important to me, you can find my work history and CVs on a [separate page](https://areyde.com/career/). And, of course, feel free to [drop me a line](mailto:yarogolubev@gmail.com)!
 
@@ -33,17 +33,14 @@ This page is more of an informal write-up of all things important to me, you can
 
 <h2 id="background-education" style="margin-top: -5px;">Background & Education</h2>
 
-Born and raised in Saint Petersburg, Russia.
+I strongly believe that everyone benefits from fundamental and diverse knowledge, and that both technical skills and humanities are required to flourish and reach your true potential.
 
 <ul class="about-education" role="list">
 <li class="about-education__entry">
 <img class="about-education__logo" src="{{ base_path }}/assets/career/itmo.png" width="192" height="192" alt="" loading="lazy">
 <div markdown="1">
 
-In 2018, I obtained a Bachelor's degree in <b>Applied Physics</b> from [ITMO University](https://en.itmo.ru/), with a major in laser
-technologies, and planned to become a researcher. While there, I worked as a lab assistant, a guide in the educational museum of optics, as well as a
-secretary in the International Students office, and participated in the [THE BRICS & Emerging Economies Universities Summit](https://areyde.com/brics/)
-as a representative of Russian students. Every summer, I also worked as a camp counselor.
+In 2018, I obtained a Bachelor's degree in <b>Applied Physics</b> from [ITMO University](https://en.itmo.ru/), with a major in laser technologies, and planned to become a researcher. While there, I worked as a lab assistant, a guide in the educational museum of optics, as well as a secretary in the International Students office, and [represented Russian students](https://areyde.com/brics/) at an educational summit in Johannesburg. Every summer, I also worked with kids as a [camp counselor](https://areyde.com/summer_camps/).
 
 </div>
 </li>
@@ -53,8 +50,7 @@ as a representative of Russian students. Every summer, I also worked as a camp c
 
 In 2020, I obtained a Master's degree with honors in <b>Laser Technologies</b> from the same university,
 with a major in biological and medical applications. During the first year, I worked as an engineer in the lab and a 
-[scientific interviewer](https://areyde.com/interviews/) at the university's news portal, and also led the School of Laser Technologies for high school students. 
-While studying there, I was lucky to join JetBrains and fell in love with data science.
+[scientific interviewer](https://areyde.com/interviews/) at the university's news portal, and also led the School of Laser Technologies for high school students. The timing was perfect: when the pandemic was starting, I investigated laser-virus interaction (to no great avail). While studying there, I joined JetBrains and started research in SE & AI.
 
 </div>
 </li>
@@ -80,7 +76,7 @@ in the history and anthropology of mystical and esoteric traditions. I still hel
 </li>
 </ul>
 
-I strongly believe that everyone benefits from fundamental and diverse knowledge, and that both technical skills and humanities are required to flourish and reach your true potential.
+
 All my life is centered around education, and I try to provide it to the future generation too.
 
 <h2 id="research" style="margin-top: -5px;">Research</h2>
