@@ -38,7 +38,7 @@ directions:
   - id: education-and-communication
     title: Educator & Communicator
     intro: |-
-      Education has always been a part of my life as a continuation of research and learning. I completed degrees in applied physics, laser technologies in biomedicine, philosophy, and am now finishing one in religious studies. I believe that everyone benefits from fundamental and diverse knowledge, and that both technical skills and humanities are required for a modern professional. I always tried to give back, having taught in high schools, extra-curricular classes, and universities, mostly data science and machine learning, but also a bit of physics and literature.
+      Education has always been a part of my life. I completed degrees in applied physics, laser technologies in biomedicine, philosophy (in a pedagogical university), and am now finishing one in religious studies. I believe that everyone benefits from diverse knowledge, and that both technical skills and humanities are required for a modern professional. I always tried to give back, having taught in high schools, extra-curricular classes, and universities, mostly data science and machine learning, but also a bit of physics and literature.
       
       In addition to "traditional" teaching, I enjoy popularizing science and communicating it. At ITMO University, I briefly worked as a [scientific interviewer](https://areyde.com/interviews/), worked with international students, and [represented Russian students](https://areyde.com/brics/) at an educational summit. In JetBrains Research, I also wrote popular digests of our work and external [blog posts](https://blog.jetbrains.com/ai/2024/08/long-code-arena-how-well-can-ai-models-understand-your-entire-project/).
       

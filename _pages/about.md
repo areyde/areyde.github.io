@@ -16,7 +16,7 @@ Hi, nice to meet you! My name is Yaroslav Golubev. Until recently, I worked as a
 
 I was born and raised in Saint Petersburg, the most beautiful city in the world. After the war started, I left Russia, traveled all the continents thanks to my work, and currently live in the lovely Belgrade, Serbia. I love philosophy, linguistics, history, Chinese language, and writing poetry. 
 
-This page is more of an informal write-up of all things important to me, you can find my work history and CVs on a [separate page](https://areyde.com/career/). And, of course, feel free to [drop me a line](mailto:yarogolubev@gmail.com)!
+This page is more of an informal write-up of most things important to me, you can find my work history and CVs on a [separate page](https://areyde.com/career/). And, of course, feel free to [drop me a line](mailto:yarogolubev@gmail.com)!
 
 <nav class="site-chips" aria-label="Sections">
   <a href="#background-education">Background &amp; Education</a>
@@ -33,14 +33,14 @@ This page is more of an informal write-up of all things important to me, you can
 
 <h2 id="background-education" style="margin-top: -5px;">Background & Education</h2>
 
-I strongly believe that everyone benefits from fundamental and diverse knowledge, and that both technical skills and humanities are required to flourish and reach your true potential.
+Studying is my core passion. For a long time, I tried to answer to myself *why* exactly it is necessary, but at some point I stopped and realized that I simply love learning stuff for the sake of learning it. This, of course, does not make it useless — I think the world is becoming so mixed that being a jack of all trades in both technical sciences and humanities is finally actually valuable.
 
 <ul class="about-education" role="list">
 <li class="about-education__entry">
 <img class="about-education__logo" src="{{ base_path }}/assets/career/itmo.png" width="192" height="192" alt="" loading="lazy">
 <div markdown="1">
 
-In 2018, I obtained a Bachelor's degree in <b>Applied Physics</b> from [ITMO University](https://en.itmo.ru/), with a major in laser technologies, and planned to become a researcher. While there, I worked as a lab assistant, a guide in the educational museum of optics, as well as a secretary in the International Students office, and [represented Russian students](https://areyde.com/brics/) at an educational summit in Johannesburg. Every summer, I also worked with kids as a [camp counselor](https://areyde.com/summer_camps/).
+In 2018, I obtained a Bachelor's degree in <b>Applied Physics</b> from [ITMO University](https://en.itmo.ru/), with a major in laser technologies, wrote my first papers, and planned to become a researcher. While there, I worked as a lab assistant, a guide in the educational museum of optics, as well as a secretary in the International Students office. As part of that last one, I [represented Russian students](https://areyde.com/brics/) at an educational summit in Johannesburg. Every summer, I also worked with kids as a [camp counselor](https://areyde.com/summer_camps/).
 
 </div>
 </li>
@@ -58,10 +58,7 @@ with a major in biological and medical applications. During the first year, I wo
 <img class="about-education__logo" src="{{ base_path }}/assets/career/herzen.png" width="192" height="192" alt="" loading="lazy">
 <div markdown="1">
 
-In 2025, I obtained a Bachelor's degree with honors in <b>Philosophy</b> from [Herzen University](https://en.hspu.org/), with a major in philosophical anthropology.
-I personally focused on religious teachings, Eastern, and especially Chinese philosophy. 
-During this time, I studied the Chinese language and [served as an administrator](https://areyde.com/esotericism_and_eastern_studies/)  in research centers dedicated to Eastern culture and mysticism.
-In 2022, I moved to the lovely Belgrade, Serbia, and thus finished my education remotely.
+In 2025, I obtained a Bachelor's degree with honors in <b>Philosophy</b> from the pedagogical [Herzen University](https://en.hspu.org/), with a major in philosophical anthropology. I personally focused on religious teachings, Eastern, and especially Chinese philosophy. During this time, I studied the [Chinese language](https://areyde.com/chinese/) and [served as an administrator](https://areyde.com/esotericism_and_eastern_studies/) in a research center dedicated to Eastern culture. In 2022, I moved to Belgrade and thus finished my education remotely.
 
 </div>
 </li>
@@ -69,8 +66,7 @@ In 2022, I moved to the lovely Belgrade, Serbia, and thus finished my education 
 <img class="about-education__logo" src="{{ base_path }}/assets/career/rcah.png" width="192" height="192" alt="" loading="lazy">
 <div markdown="1">
 
-Since 2025, I have been getting a remote Master's degree in <b>Religious Studies</b> from the [Russian Christian Academy for Humanities](https://rhga.ru/?siteLang=en), with a major
-in the history and anthropology of mystical and esoteric traditions. I still help out with running conferences in the same research centers.
+Since 2025, I have been getting a remote Master's degree in <b>Religious Studies</b> from the [Russian Christian Academy for Humanities](https://rhga.ru/?siteLang=en), with a major in the history and anthropology of mystical and esoteric traditions. We live in a time of crisis, and it does not seem like it's goona end any time soon. Besides, secularization as initially envisioned never really happened, which is why I think this topic is as timely as it gets. I also [help out](https://areyde.com/esotericism_and_eastern_studies/) with running research conferences in this field.
 
 </div>
 </li>
