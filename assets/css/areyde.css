@@ -2718,6 +2718,14 @@ html.photo-viewer-open body {
 
 
 /* About (_pages/about.md) */
+.page__content:has(> .about-intro) h2 {
+  margin-top: 1.5rem;
+}
+
+.page__content:has(> .about-intro) h3 {
+  margin-top: 0.9rem;
+}
+
 .about-intro,
 .about-photo-section {
   --about-photo-width: min(40%, 18rem);

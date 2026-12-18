@@ -94,9 +94,9 @@ All in all, it was pretty much by chance that I ended up in JetBrains. [Timofey]
 
 <h3>Humanities</h3>
 
-My research in this regard exists mostly as part of my education. In my philosophical degree, I studied Taoism a lot, especially Zhuangzi, and conducted research about the concept of relativity in ancient Taoist texts. Now, as part of my religious studies, I am exploring esoteric practices among Russian émigrés in Yugoslavia a hundred years ago.
+My research in humanities exists mostly as part of my education. In my Bachelor's, I studied Taoism a lot, especially Zhuangzi, and conducted research about the concept of relativity in ancient Taoist texts. Now, as part of my religious studies, I am exploring esoteric practices among Russian émigrés in Yugoslavia a hundred years ago.
 
-If we extend research to mean more than formal academic and scientific research, then I love analyzing things related to humanities in a quantitative way. I maintain a detailed [database](https://areyde.com/chinese/) of all Chinese characters and words, which can be used for researching and learning the language, and I also visualized [all major Western thinkers](https://areyde.com/western_thought/) and [all characters from *War and Peace*](https://areyde.com/war_and_peace/?lang=en). Not sure why I like this so much, there is something beautiful about taking an inherently holistic thing and breaking it down into gears and bolts. I think the holistic nature then becomes only more pronounced!
+If we extend research to mean more than formal academic and scientific research, then I must say that I just love analyzing things related to humanities in a quantitative way. I maintain a detailed [database](https://areyde.com/chinese/) of all Chinese characters and words, which can be used for researching and learning the language, and I also visualized [all major Western thinkers](https://areyde.com/western_thought/) and [all characters from *War and Peace*](https://areyde.com/war_and_peace/?lang=en). Not sure why I like this so much, there is something beautiful about taking an inherently holistic thing and breaking it down into gears and bolts. I think the holistic nature then becomes only more pronounced!
 
 </div>
 
@@ -107,21 +107,22 @@ If we extend research to mean more than formal academic and scientific research,
   <img src="{{ base_path }}/images/about/hobbies.webp" width="960" height="1200" alt="Black-and-white close-up of hands adjusting an embroidered robe" loading="lazy">
 </figure>
 
-**Writing**. I am, and always was, a very text-based person. I think in text, perceive the world in text, and that's how I started writing papers in the first place.
-If I had to choose the most important thing I do in my life, that would be [writing poetry](https://areyde.com/poetry/). 
-For inspiration, I draw on my favorite literature, namely, the Russian classics of the second half of the 19th century.
-Sometimes I put random thoughts into [essays](https://areyde.com/notes/) and in my _days of yore_ I wrote and recorded a couple of [songs](https://areyde.com/music/).
+I guess I kind of spilled into hobbies already with the projects above, but that is simply because research is so fun that the line between work and recreation gets really obscure. But there is more stuff that I do!
 
-**Even more humanities**. In addition to my philosophical and religious studies, more recently I also fell in love with history, from the dawn of time to ≈1929 (I really do not get along with the 20th century).
-I particularly like Chinese history, the history of West Asia in the first centuries CE, Early Medieval times (Islam and the Tang dynasty), and the steppe history of Central Asia.
-A narrow period from ≈1860s to the end of the First World War is my main inspiration and passion in everything — history, poetry, prose, paintings, classical music, and overall aesthetics.
+<h3>Even more humanities</h3>
 
-**Chinese language**. Another major love of mine is the Chinese language. 
-I learned it for my studies, but I also love analyzing its content, history, and evolution.
-I created and maintain the [Chinese language database](https://areyde.com/chinese/), which includes character and word frequency lists, HSK 2.0 and HSK 3.0 levels, pinyin, meanings, radicals, and stroke counts.
-It can be used to both analyze the language and learn it.
+**Writing**. I am, and always was, a very text-based person. You are suffering the consequences of that right now. I think in text, perceive the world in text, and that's how I started writing papers in the first place. If I had to choose the most important thing I do in my life, that would be [writing poetry](https://areyde.com/poetry/). For inspiration, I draw on my favorite literature, namely, the Russian classics of the second half of the 19th century. Sometimes I put random thoughts into [essays](https://areyde.com/notes/) and in my _days of yore_ I wrote and recorded a couple of [songs](https://areyde.com/music/).
 
-**Travel**. I like physical sports, in particular, [walking and biking](https://areyde.com/srbija/) a lot (and putting it on a map, of course).
-I also wrote down and visualized [all the places where I have ever been](https://areyde.com/travels/): more than 350 cities and towns in 28 countries. Luckily, their number can only go up!
+**Languages**. Above, I already mentioned my database of the Chinese language, and indeed, this is my favourite language in the world! I don't even remember now whether I came to Chinese philosophy via the language or vice versa, but in any case, through all of that I started dreaming of interacting with the Chinese culture more. I also taught kids several courses of lectures on amateur linguistics and even (very briefly) participated in the [translation of a video game](https://areyde.com/pathologic/).
+
+**History**. In the last several years I also fell in love with history, from the dawn of time to ≈1929 (I really do not get along with the 20th century). I particularly like Chinese history, the history of West Asia in the first centuries CE, Early Medieval times (Islam and the Tang dynasty), and the steppe history of Central Asia. A narrow period from ≈1860s to the end of the First World War is my main inspiration and passion in everything — history, poetry, prose, paintings, classical music, and overall aesthetics.
+
+<h3>Physical activities</h3>
+
+I like sports, doing mostly very basic weightlifting, aerobics, and stretching. Even more, though, I like walking long distances and biking! I biked more than 2,500 kilometers around Belgrade and Novi Sad, and biked along the coast of Montenegro. I even have it on a [map](https://areyde.com/srbija/)! I try to walk every day, and my single-day record is 56 km (it was February 27th, 2022).
+
+While we are on a topic of maps (which themselves are a hobby of mine), I also wrote down and visualized [all the places where I have ever been](https://areyde.com/travels/): more than 350 cities and towns in 28 countries. Luckily, their number can only go up!
 
 </div>
+
+If you are reading this, thank you very much for your time and attention! Like I mention at the start of the page, please write to me if there's anything I can help with — I would love to chat.
