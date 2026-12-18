@@ -2717,6 +2717,135 @@ html.photo-viewer-open body {
 }
 
 
+/* Home (index.md) */
+.home-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1rem, 3vw, 2.5rem);
+}
+
+.page__content .home-intro__text {
+  margin: 0;
+}
+
+.home-intro__links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(0.55rem, 1.4vw, 1rem);
+  width: 100%;
+  max-width: 27rem;
+  justify-self: end;
+}
+
+.page__content .home-card {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: end;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border: 1px solid var(--site-line);
+  border-radius: var(--site-radius);
+  background: var(--site-paper);
+  text-decoration: none;
+}
+
+.home-card__photo,
+.home-card::after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.home-card__photo {
+  display: block;
+  object-fit: cover;
+  opacity: 0.78;
+  filter: brightness(1.04) saturate(1.15);
+  transform: scale(1.25);
+  transform-origin: 40% 5%;
+  transition: filter 180ms ease;
+}
+
+.home-card--about .home-card__photo {
+  object-position: center 53%;
+}
+
+.home-card--career .home-card__photo {
+  object-position: center 6%;
+}
+
+.home-card::after {
+  content: "";
+  background: linear-gradient(
+    to bottom,
+    color-mix(in srgb, var(--site-paper) 25%, transparent),
+    color-mix(in srgb, var(--site-paper) 40%, transparent) 38%,
+    color-mix(in srgb, var(--site-paper) 91%, transparent) 68%,
+    var(--site-paper)
+  );
+  pointer-events: none;
+}
+
+.home-card__copy {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 0.25rem;
+  padding: clamp(0.5rem, 1.5vw, 1rem);
+  text-align: center;
+}
+
+.home-card__title {
+  color: var(--site-ink);
+  font-size: clamp(0.92rem, 1.7vw, 1.2rem);
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+.home-card__description {
+  color: var(--site-ink-soft);
+  font-size: clamp(0.72rem, 1.15vw, 0.88rem);
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+.page__content .home-card:is(:hover, :focus-visible) {
+  border-color: var(--site-accent);
+}
+
+.home-card:is(:hover, :focus-visible) .home-card__photo {
+  filter: brightness(1.2) saturate(1.24);
+}
+
+.home-card:focus-visible {
+  outline: 2px solid var(--site-accent);
+  outline-offset: 3px;
+}
+
+.page__content .home-research {
+  margin-top: 1.8rem;
+}
+
+@media (max-width: 740px) {
+  .home-intro {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .home-intro__links {
+    justify-self: start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-card__photo {
+    transition: none;
+  }
+}
+
 /* About (_pages/about.md) */
 .page__content:has(> .about-intro) h2 {
   margin-top: 1.5rem;
