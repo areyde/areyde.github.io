@@ -21,8 +21,7 @@ This page is more of an informal write-up of most things important to me, you ca
 <nav class="site-chips" aria-label="Sections">
   <a href="#background-education">Background &amp; Education</a>
   <a href="#research">Research</a>
-  <a href="#other-work">Other work</a>
-  <a href="#beyond-work">Beyond work</a>
+   <a href="#beyond-work">Beyond work</a>
 </nav>
 
 </div>
@@ -31,7 +30,7 @@ This page is more of an informal write-up of most things important to me, you ca
 </figure>
 </div>
 
-<h2 id="background-education" style="margin-top: -5px;">Background & Education</h2>
+<h2 id="background-education">Background & Education</h2>
 
 Studying is my core passion. For a long time, I tried to answer to myself *why* exactly it is necessary, but at some point I stopped and realized that I simply love learning stuff for the sake of learning it. This, of course, does not make it useless — I think the world is becoming so mixed that knowing both technical sciences and humanities is finally actually valuable.
 
@@ -74,61 +73,32 @@ Since 2025, I have been getting a remote Master's degree in <b>Religious Studies
 
 I like teaching too! I gave lectures in a couple of universities and high schools as part of my main job, but I also managed a School of Laser Technologies for high school students and gave classes about Russian literature in the school that I graduated from. I really like public speaking in general and had the pleasure of giving talks on basically all topics mentioned above. Would love to do some more!
 
-<h2 id="research" style="margin-top: -5px;">Research</h2>
+<h2 id="research">Research</h2>
 
 <div class="about-research" markdown="1">
 <figure class="framed-picture about-research__photo">
   <img src="{{ base_path }}/images/about/research.webp" width="960" height="1201" alt="Yaroslav Golubev in a tuxedo and bow tie" loading="lazy">
 </figure>
 
-<h3 style="margin-top: -1px;">Software Engineering & AI</h3>
+Given how much I like learning, it kind of makes sense that fate brought me into research. In a way, everything in my life revolves around it in one way or another.
 
-While I used to carry out research of my own, I realized that I enjoy helping other people more, and became a <b>research administrator</b>, with the goal of supporting other researchers, both administratively and academically.
-Nowadays, I mostly assist in different stages of projects: planning the work, conceptualizing research questions, conducting evaluations, analyzing data, and writing up the results. Throughout the years, this enabled me to touch on [all kinds of subjects](https://areyde.com/publications/), including AI in programming, computer science education, stack trace processing, Jupyter notebooks, code completion, code quality, serverless computing, psychology of programming, and others.
-It is a great privilege to learn more about these areas from my colleagues. I also do a lot of [academic work](https://areyde.com/academic_work/) like reviewing papers and organizing conferences. The [IDE Workshop](https://ide-workshop.github.io/) is my greatest pride in this regard. 
-While I used to teach more, I still occasionally give classes.
+<h3>Software Engineering & AI</h3>
 
-The overarching theme of <b>my own studies</b> in software engineering was mining large corpora of existing source code and analyzing them to discover various
-patterns, as well as better understand how developers write software. While
-I was lucky to participate in a number of [practical collaborations](https://areyde.com/datasets_and_tools/), my personal interest always leaned closer
-to the analytical and the descriptive side of things. Specific topics of my research were:
+The overarching theme of my studies in software engineering was mining large corpora of existing source code and analyzing them to discover various patterns, as well as better understand how developers write software. While I was lucky to participate in a number of practical collaborations, my personal interest always leaned closer to the analytical and the descriptive side of things. I researched code clones, open-source software licenses, code changes, refactorings, and the usage of AI. The paper that I am most proud of is our 2025 [study](https://areyde.com/publications/2025-02-01-ai-assistants-in-sdlc) of how AI assistants are used in practice.
 
-* code clones,
-* open-source software licenses,
-* code changes (patterns and automatic fixes),
-* refactorings,
-* code and test smells,
-* evolution of software ecosystems,
-* AI assistants.
+At some point, I realized that I enjoy helping other people more than working on my research alone, and this is how I became Research Operations Lead. Or rather, this position kind of slowly grew around me. Throughout the years, this enabled me to touch on all kinds of subjects, including computer science education, Jupyter notebooks, psychology of programming, and many more. This is also when I started doing a lot of academic work, organizing conferences and such, and thus doing research gradually flowed into promoting research, which I like even more.
 
-<h3 style="margin-top: -1px;">Laser Technologies</h3>
+<h3 >Laser Technologies</h3>
 
-Before my work in software engineering, I used to [do research](https://areyde.com/physics_conferences/) in the field of laser physics.
-While I did not get far, my studies related to laser-matter interaction, specifically, laser irradiation with ultra-short (femtosecond) pulses. 
-With a major in laser technologies in biological and medical applications, my last studies were dedicated to combatting viruses, as well as creating colloidal solutions of nanoparticles with antibacterial properties (topical in 2020).
+All in all, it was pretty much by chance that I ended up in JetBrains. [Timofey](https://bryksin.me/) was looking for someone to help write papers, and this happened to be me. Originally, I planned to be a researcher in laser physics! My studies back then related to laser-matter interaction, specifically, laser irradiation with ultra-short (femtosecond) pulses. With a major in laser technologies in biological and medical applications, my last projects were dedicated to combatting viruses, as well as creating colloidal solutions of nanoparticles with antibacterial properties (topical in 2020). Here's a [cool video](https://www.youtube.com/watch?v=aRgsWx5LwP8) of my laser working underwater that for some reason gained 2k views.
 
-<h3 style="margin-top: -3px;">Humanities</h3>
+<h3>Humanities</h3>
 
-Humanities are an important part of my life that takes place in parallel to my main job. My research in this regard exists mostly
-as part of my education. In my philosophical degree, I studied Taoism a lot, especially Zhuangzi,
-and conducted research about the concept of relativity in ancient Taoist texts. Now, as part of my religious studies,
-I am exploring esoteric practices within Russian emigration in Yugoslavia a hundred years ago.
+My research in this regard exists mostly as part of my education. In my philosophical degree, I studied Taoism a lot, especially Zhuangzi, and conducted research about the concept of relativity in ancient Taoist texts. Now, as part of my religious studies, I am exploring esoteric practices among Russian émigrés in Yugoslavia a hundred years ago.
 
-<a href="https://scholar.google.com/citations?user=qb_dl6AAAAAJ&hl=en">Google Scholar</a> says I have <b>{{ site.data.citations.total }}</b> citations and an h-index of <b>{{ site.data.citations.h_index }}</b>. Cool! (I wrote this auto-scraper, I am very proud of it, and I want to use it to the fullest!)
+If we extend research to mean more than formal academic and scientific research, then I love analyzing things related to humanities in a quantitative way. I maintain a detailed [database](https://areyde.com/chinese/) of all Chinese characters and words, which can be used for researching and learning the language, and I also visualized [all major Western thinkers](https://areyde.com/western_thought/) and [all characters from *War and Peace*](https://areyde.com/war_and_peace/?lang=en). Not sure why I like this so much, there is something beautiful about taking an inherently holistic thing and breaking it down into gears and bolts. I think the holistic nature then becomes only more pronounced!
 
 </div>
-
-<h2 id="other-work" style="margin-top: -5px;">Other work</h2>
-
-Above, I mentioned the research, academic, and educational aspects of my work as the **research administrator**, but they are not the only ones.
-JetBrains Research is a fully fledged R&D department and reached ~100 people, so there is a lot of work for it to function properly.
-I serve as a secretary in the department leadership, organize internal events and facilitate them, maintain documentation, and prepare reports for the company's management.
-Most importantly, I try to improve the people's overall well-being.
-
-Additionally, I work part-time as a **data analyst**, analyzing open-source repositories to help with various product decisions.
-I studied the structure, features, dependencies, and prevalence of projects in Kotlin, Java, Python, C#, Go, JavaScript, PHP, Rust, and many other languages.
-Through this research, I helped Kotlin itself, nearly all JetBrains IDEs, and some AI Products make concrete decisions: e.g., sunset Kotlin features, define the project structure in our build system, and prioritize AI libraries to support.
-For the last two years, I have maintained the entire analytical pipeline by myself: finding tasks, operationalizing them, coming up with metrics, communicating the results, and following up to make sure they are useful.
 
 <h2 id="beyond-work" style="margin-top: -5px;">Beyond work</h2>
 
