@@ -76,7 +76,10 @@ I like teaching too! I gave lectures in a couple of universities and high school
 
 <h2 id="research" style="margin-top: -5px;">Research</h2>
 
-
+<div class="about-research" markdown="1">
+<figure class="framed-picture about-research__photo">
+  <img src="{{ base_path }}/images/about/research.webp" width="960" height="1201" alt="Yaroslav Golubev in a tuxedo and bow tie" loading="lazy">
+</figure>
 
 <h3 style="margin-top: -1px;">Software Engineering & AI</h3>
 
@@ -112,6 +115,8 @@ and conducted research about the concept of relativity in ancient Taoist texts. 
 I am exploring esoteric practices within Russian emigration in Yugoslavia a hundred years ago.
 
 <a href="https://scholar.google.com/citations?user=qb_dl6AAAAAJ&hl=en">Google Scholar</a> says I have <b>{{ site.data.citations.total }}</b> citations and an h-index of <b>{{ site.data.citations.h_index }}</b>. Cool! (I wrote this auto-scraper, I am very proud of it, and I want to use it to the fullest!)
+
+</div>
 
 <h2 id="other-work" style="margin-top: -5px;">Other work</h2>
 

@@ -2718,9 +2718,14 @@ html.photo-viewer-open body {
 
 
 /* About (_pages/about.md) */
+.about-intro,
+.about-research {
+  --about-photo-width: min(40%, 18rem);
+}
+
 .about-intro {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) min(40%, 18rem);
+  grid-template-columns: minmax(0, 1fr) var(--about-photo-width);
   align-items: start;
   gap: 1.75rem;
   margin-bottom: 1.75rem;
@@ -2728,6 +2733,16 @@ html.photo-viewer-open body {
 
 .page__content .about-intro__portrait {
   margin: 0;
+}
+
+.about-research {
+  display: flow-root;
+}
+
+.page__content .about-research__photo {
+  float: right;
+  width: var(--about-photo-width);
+  margin: 0 0 1rem 1.75rem;
 }
 
 .page__content .about-education {
@@ -2767,6 +2782,11 @@ html.photo-viewer-open body {
 }
 
 @media (max-width: 679px) {
+  .about-intro,
+  .about-research {
+    --about-photo-width: min(100%, 18rem);
+  }
+
   .about-intro {
     grid-template-columns: minmax(0, 1fr);
     gap: 1rem;
@@ -2774,7 +2794,12 @@ html.photo-viewer-open body {
 
   .about-intro__portrait {
     justify-self: center;
-    width: min(100%, 18rem);
+    width: var(--about-photo-width);
+  }
+
+  .page__content .about-research__photo {
+    float: none;
+    margin: 0 auto 1rem;
   }
 }
 
