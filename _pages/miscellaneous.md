@@ -12,6 +12,7 @@ groups:
       - title: 'About me'
         description: 'everything that you should know about me (if you care)'
         url: /about/
+        image: /images/everything/about.webp
       - title: 'Professional experience'
         description: 'my career history and CVs'
         url: /career/
