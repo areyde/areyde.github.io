@@ -1041,12 +1041,12 @@ html {
 
   /* The theme's script hides this list on narrow screens; keep it visible.
      One row of equal circles: they share the width of a phone screen and stop
-     growing at 2.6rem on wider screens. */
+     growing at 2.3rem on wider screens. */
   .sidebar .author__urls {
     position: static;
     display: grid !important;
     grid-auto-flow: column;
-    grid-auto-columns: minmax(0, 2.6rem);
+    grid-auto-columns: minmax(0, 2.3rem);
     justify-content: start;
     gap: 0.3rem;
     margin: 0;
@@ -1096,7 +1096,7 @@ html {
 
   .sidebar .author__urls a i {
     color: inherit;
-    font-size: 1.05rem;
+    font-size: 1rem;
     line-height: 1;
   }
 }

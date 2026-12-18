@@ -32,12 +32,6 @@
       <li style="margin-bottom:12px;"><i class="flag-icon flag-icon-chn" aria-hidden="true"></i>&nbsp&nbsp{{ author.chinese }}</li>
       {% endif %}
 
-      {% if author.position %}
-        <li><i class="fa fa-fw fa-user" aria-hidden="true"></i>&nbsp&nbsp{{ author.position }}</li>
-      {% endif %}
-      {% if author.employer %}
-        <li><i class="fa fa-fw fa-briefcase" aria-hidden="true"></i>&nbsp&nbsp{{ author.employer }}</li>
-      {% endif %}
       {% if author.location %}
         <li ><i class="fa fa-fw fa-map-marked-alt" aria-hidden="true"></i>&nbsp&nbsp{{ author.location }}</li>
       {% endif %}
@@ -50,6 +44,9 @@
       {% endif %}
       {% if author.linkedin %}
       <li><a href="https://www.linkedin.com/in/{{ author.linkedin }}"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i>&nbsp&nbspLinkedIn</a></li>
+      {% endif %}
+      {% if author.telegram %}
+      <li><a href="{{ author.telegram | escape }}"><i class="fab fa-fw fa-telegram-plane" aria-hidden="true"></i>&nbsp;&nbsp;Telegram</a></li>
       {% endif %}
       {% if author.twitter %}
       <li><a href="https://twitter.com/{{ author.twitter }}"><i class="fab fa-fw fa-twitter" aria-hidden="true"></i>&nbsp&nbspTwitter</a></li>

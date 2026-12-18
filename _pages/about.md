@@ -72,9 +72,11 @@ Since 2025, I have been getting a remote Master's degree in <b>Religious Studies
 </li>
 </ul>
 
-I like teaching too! I gave lectures in a couple of universities and high schools as part of my main job, but I also managed a School of Laser Technologies for high school students and gave classes about Russian literature in the school where I graduated from. I really like public speaking in general and had the pleasure of giving talks on basically all topics mentioned above. And would love to do some more!
+I like teaching too! I gave lectures in a couple of universities and high schools as part of my main job, but I also managed a School of Laser Technologies for high school students and gave classes about Russian literature in the school that I graduated from. I really like public speaking in general and had the pleasure of giving talks on basically all topics mentioned above. Would love to do some more!
 
 <h2 id="research" style="margin-top: -5px;">Research</h2>
+
+
 
 <h3 style="margin-top: -1px;">Software Engineering & AI</h3>
 
