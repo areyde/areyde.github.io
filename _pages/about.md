@@ -12,9 +12,18 @@ redirect_from:
 <div class="about-intro">
 <div class="about-intro__text" markdown="1">
 
-My name is Yaroslav Golubev, I am a research administrator and a data analyst at
-[JetBrains Research](https://research.jetbrains.org/), led by [Dr. Timofey Bryksin](https://jzuken.github.io/). 
-I also enjoy philosophy, linguistics, history, Chinese language and culture, and writing poetry. Feel free to [drop me a line](mailto:yarogolubev@gmail.com)!
+Hi, nice to meet you! My name is Yaroslav Golubev. Until recently, I worked as a Research Operations Lead and Data Analyst at [JetBrains Research](https://research.jetbrains.org/). I am also currently finishing a Master's degree in Religious studies of mystical and esoteric traditions.
+
+I was born and raised in Saint Petersburg, the most beautiful city in the world. After the war started, I left Russia, traveled all the continents, and currently live in the lovely Belgrade, Serbia. I love philosophy, linguistics, history, Chinese language, and writing poetry. 
+
+This page is more of an informal write-up of all things important to me, you can find my work history and CVs on a [separate page](https://areyde.com/career/). And, of course, feel free to [drop me a line](mailto:yarogolubev@gmail.com)!
+
+<nav class="site-chips" aria-label="Sections">
+  <a href="#background-education">Background &amp; Education</a>
+  <a href="#research">Research</a>
+  <a href="#other-work">Other work</a>
+  <a href="#beyond-work">Beyond work</a>
+</nav>
 
 </div>
 <figure class="framed-picture about-intro__portrait">
@@ -22,7 +31,7 @@ I also enjoy philosophy, linguistics, history, Chinese language and culture, and
 </figure>
 </div>
 
-<h2 style="margin-top: -5px;">Background & Education</h2>
+<h2 id="background-education" style="margin-top: -5px;">Background & Education</h2>
 
 Born and raised in Saint Petersburg, Russia.
 
@@ -74,7 +83,7 @@ in the history and anthropology of mystical and esoteric traditions. I still hel
 I strongly believe that everyone benefits from fundamental and diverse knowledge, and that both technical skills and humanities are required to flourish and reach your true potential.
 All my life is centered around education, and I try to provide it to the future generation too.
 
-<h2 style="margin-top: -5px;">Research</h2>
+<h2 id="research" style="margin-top: -5px;">Research</h2>
 
 <h3 style="margin-top: -1px;">Software Engineering & AI</h3>
 
@@ -111,7 +120,7 @@ I am exploring esoteric practices within Russian emigration in Yugoslavia a hund
 
 <a href="https://scholar.google.com/citations?user=qb_dl6AAAAAJ&hl=en">Google Scholar</a> says I have <b>{{ site.data.citations.total }}</b> citations and an h-index of <b>{{ site.data.citations.h_index }}</b>. Cool! (I wrote this auto-scraper, I am very proud of it, and I want to use it to the fullest!)
 
-<h2 style="margin-top: -5px;">Other work</h2>
+<h2 id="other-work" style="margin-top: -5px;">Other work</h2>
 
 Above, I mentioned the research, academic, and educational aspects of my work as the **research administrator**, but they are not the only ones.
 JetBrains Research is a fully fledged R&D department and reached ~100 people, so there is a lot of work for it to function properly.
@@ -123,7 +132,7 @@ I studied the structure, features, dependencies, and prevalence of projects in K
 Through this research, I helped Kotlin itself, nearly all JetBrains IDEs, and some AI Products make concrete decisions: e.g., sunset Kotlin features, define the project structure in our build system, and prioritize AI libraries to support.
 For the last two years, I have maintained the entire analytical pipeline by myself: finding tasks, operationalizing them, coming up with metrics, communicating the results, and following up to make sure they are useful.
 
-<h2 style="margin-top: -5px;">Beyond work</h2>
+<h2 id="beyond-work" style="margin-top: -5px;">Beyond work</h2>
 
 **Writing**. I am, and always was, a very text-based person. I think in text, perceive the world in text, and that's how I started writing papers in the first place.
 If I had to choose the most important thing I do in my life, that would be [writing poetry](https://areyde.com/poetry/). 
