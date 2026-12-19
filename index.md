@@ -43,7 +43,7 @@ humanities_cards:
     <a class="home-card home-card--career" href="{{ base_path }}/career/">
       <img class="home-card__photo" src="{{ base_path }}/images/about/research.webp" alt="" width="960" height="1201">
       <span class="home-card__copy">
-        <strong class="home-card__title">Professional experience</strong>
+        <strong class="home-card__title">Professional<br>experience</strong>
         <span class="home-card__description">My work history &amp; CVs</span>
       </span>
     </a>
