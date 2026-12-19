@@ -35,7 +35,8 @@
       description: 'on laser physics at various local conferences in Russia'
       url: /physics_conferences/
       image: /images/everything/physics-conferences.webp
-      crop: [127.66, -27.66, -14.362]
+      crop: [96, -8, 0]
+      extend_edges: true
 - title: 'Data & Visualizations'
   items:
     - title: 'Chinese language database'
@@ -64,7 +65,7 @@
       url: /srbija/
       lang: sr-Latn
       image: /images/everything/srbija.webp
-      crop: [199.153, -17.797, -80.508]
+      crop: [199.153, -17.797, -75.508]
 - title: 'Творчество'
   lang: ru
   items:
@@ -143,7 +144,7 @@
       year: '2015'
       url: /pathologic/
       image: /images/everything/pathologic.webp
-      crop: [371.348, -261.236, -4.775]
+      crop: [384.302, -268.605, 0]
     - title: '"Areyde"'
       description: 'where the name comes from'
       year: '2008'
@@ -151,7 +152,7 @@
       image: /images/everything/areyde.webp
       crop: [238.571, -62.857, -31.429]
     - title: 'Alphyna'
-      description: 'my beloved sister, the most talented person in the world'
+      description: 'my sister, the most talented person in the world'
       year: '1990'
       url: https://alphyna.org/
       new_tab: true

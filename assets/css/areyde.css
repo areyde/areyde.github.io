@@ -2335,7 +2335,7 @@ html[data-theme="dark"] .poetry-year .poem-item__icon img[src*="/esotericism/"] 
     var(--crop-top)
     calc(100% - var(--crop-width) - var(--crop-left) + 1px)
     calc(100% - var(--crop-width) - var(--crop-top) + 1px)
-    calc(var(--crop-left) + 1px) stretch;
+    max(0px, calc(var(--crop-left) + 1px)) stretch;
   clip-path: circle();
 }
 
