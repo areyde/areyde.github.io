@@ -30,7 +30,7 @@ humanities_cards:
 {% include base_path %}
 
 <div class="home-intro">
-  <p class="home-intro__text">Hi, nice to meet you! My name is Yaroslav Golubev. I am a researcher and educator in the areas of software engineering and AI, having spent the last eight years at JetBrains Research, most recently as the Research Operations Lead. I am also in love with humanities: poetry, philosophy, linguistics, history, and everything in between. Check out the write-ups about me in more personal and more professional style, and below, I briefly list all the various things I did that you might find interesting.</p>
+  <p class="home-intro__text">Hi, nice to meet you! My name is Yaroslav Golubev. I am a researcher and educator in the areas of software engineering and AI, having spent the last eight years at JetBrains Research, most recently as the Research Operations Lead. I am also in love with humanities: poetry, philosophy, linguistics, history, and everything in between. More about me is available in more personal and more professional style, and below, I briefly list various things I did that you might find interesting.</p>
 
   <nav class="home-intro__links" aria-label="About and career">
     <a class="home-card home-card--about" href="{{ base_path }}/about/">

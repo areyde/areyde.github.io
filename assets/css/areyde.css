@@ -2800,7 +2800,7 @@ html.photo-viewer-open body {
 }
 
 .home-card--about .home-card__photo {
-  object-position: left 10%;
+  object-position: left 23%;
 }
 
 .home-card--career .home-card__photo {
@@ -2825,10 +2825,10 @@ html.photo-viewer-open body {
 
 .home-intro__links .home-card::after {
   background: radial-gradient(
-    ellipse 70% 49% at center 76%,
-    rgba(13, 9, 10, 0.7) 10%,
-    rgba(13, 9, 10, 0.56) 60%,
-    transparent 95%
+    ellipse 67% 29% at center 83%,
+    rgba(13, 9, 10, 0.3),
+    rgba(13, 9, 10, 0.18) 55%,
+    transparent
   );
 }
 
@@ -2856,16 +2856,16 @@ html.photo-viewer-open body {
 }
 
 .home-intro__links .home-card__title {
-  font-size: clamp(0.85rem, 1.35vw, 1.03rem);
+  font-size: clamp(0.8rem, 1.16vw, 0.91rem);
 }
 
 .home-intro__links .home-card__description {
-  font-size: clamp(0.7rem, 0.98vw, 0.78rem);
+  font-size: clamp(0.67rem, 0.89vw, 0.73rem);
 }
 
 .home-intro__links :is(.home-card__title, .home-card__description) {
   color: #fff;
-  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.7);
 }
 
 .page__content .home-card:is(:hover, :focus-visible) {
