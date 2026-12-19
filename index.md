@@ -64,40 +64,43 @@ humanities_cards:
 
 <div class="home-research" markdown="0">
   <section class="home-research__publications" aria-labelledby="home-publications">
-    <h3 class="home-research__publications-title" id="home-publications">
-      <a class="home-research__link" href="{{ base_path }}{{ home_publications_link.url }}">
-        {% include highlight-icon.html name="papers" %}
-        <span>
-          <strong>{{ home_publications_link.title | escape }}</strong>
-          <span class="home-research__link-description">{{ home_publications_link.description | escape }}</span>
+    {% comment %}
+      The header of the block: the link to Publications, and on wider screens
+      the Scholar box inside it on the right (a separate link next to it, not
+      inside it; on phones it goes under the header).
+    {% endcomment %}
+    <div class="home-research__head">
+      <h3 class="home-research__publications-title" id="home-publications">
+        <a class="home-research__link home-research__link--publications" href="{{ base_path }}{{ home_publications_link.url }}">
+          {% include highlight-icon.html name="papers" %}
+          <span>
+            <strong>{{ home_publications_link.title | escape }}</strong>
+            <span class="home-research__link-description">{{ home_publications_link.description | escape }}</span>
+          </span>
+        </a>
+      </h3>
+      <a class="home-research__scholar" href="{{ site.author.googlescholar }}">
+        <span class="site-highlight__label">Google Scholar</span>
+        <span class="home-research__scholar-metrics">
+          <span><strong>{% include number.html value=site.data.citations.total %}</strong> citations</span>
+          <span>h-index <strong>{{ site.data.citations.h_index }}</strong></span>
         </span>
+        {% comment %} Citations per year, as on the Scholar profile (per_year in _data/citations.yml). {% endcomment %}
+        {% assign scholar_years = site.data.citations.per_year %}
+        {% if scholar_years %}
+          {% assign scholar_max = 1 %}
+          {% for year in scholar_years %}{% if year[1] > scholar_max %}{% assign scholar_max = year[1] %}{% endif %}{% endfor %}
+        <span class="home-research__scholar-chart" aria-hidden="true">
+          {% for year in scholar_years %}
+            {% assign year_label = year[0] | append: "" | slice: 2, 2 %}
+          <span class="home-research__scholar-year" title="{{ year[0] }}: {{ year[1] }} citations"><span class="home-research__scholar-bar" style="--bar: {{ year[1] | times: 100 | divided_by: scholar_max }}"></span>'{{ year_label }}</span>
+          {% endfor %}
+        </span>
+        {% endif %}
       </a>
-    </h3>
+    </div>
 
     <div>
-      <div class="home-research__summary">
-        <p>In total, I published <strong>{{ home_papers.size }} papers and preprints</strong>, including all the main software engineering venues like ICSE, FSE, and ASE. The full list includes my theses too.</p>
-        <a class="home-research__scholar" href="{{ site.author.googlescholar }}">
-          <span class="site-highlight__label">Google Scholar</span>
-          <span class="home-research__scholar-metrics">
-            <span><strong>{% include number.html value=site.data.citations.total %}</strong> citations</span>
-            <span>h-index <strong>{{ site.data.citations.h_index }}</strong></span>
-          </span>
-          {% comment %} Citations per year, as on the Scholar profile (per_year in _data/citations.yml). {% endcomment %}
-          {% assign scholar_years = site.data.citations.per_year %}
-          {% if scholar_years %}
-            {% assign scholar_max = 1 %}
-            {% for year in scholar_years %}{% if year[1] > scholar_max %}{% assign scholar_max = year[1] %}{% endif %}{% endfor %}
-          <span class="home-research__scholar-chart" aria-hidden="true">
-            {% for year in scholar_years %}
-              {% assign year_label = year[0] | append: "" | slice: 2, 2 %}
-            <span class="home-research__scholar-year" title="{{ year[0] }}: {{ year[1] }} citations"><span class="home-research__scholar-bar" style="--bar: {{ year[1] | times: 100 | divided_by: scholar_max }}"></span>'{{ year_label }}</span>
-            {% endfor %}
-          </span>
-          {% endif %}
-        </a>
-      </div>
-
       <section class="home-research__papers" aria-labelledby="home-latest-papers">
         <p class="home-research__papers-label" id="home-latest-papers">Three latest papers:</p>
         {% for post in home_latest_papers limit: 3 %}
