@@ -3197,13 +3197,11 @@ html.photo-viewer-open body {
 
 .page__content .home-beyond .home-image-banner {
   height: clamp(8.4rem, 12vw, 9.3rem);
-  justify-content: flex-end;
   gap: 0.25rem;
-  padding-bottom: 0.6rem;
 }
 
 .home-beyond .home-image-banner::after {
-  background: linear-gradient(to top, rgba(5, 8, 18, 0.8), rgba(5, 8, 18, 0.2) 44%, transparent 72%);
+  background: radial-gradient(ellipse at center, rgba(5, 8, 18, 0.55), rgba(5, 8, 18, 0.24) 48%, transparent 84%);
 }
 
 .home-beyond .page__banner-title {
@@ -3224,11 +3222,13 @@ html.photo-viewer-open body {
 }
 
 .home-beyond__alphyna {
+  container-type: inline-size;
   background: #263317;
 }
 
 .home-beyond__alphyna .page__banner-image {
-  object-position: center 45%;
+  /* Raise the faces above the title and keep the pointing hand in view. */
+  object-position: center max(72%, -18cqw);
 }
 
 @media (max-width: 740px) {
