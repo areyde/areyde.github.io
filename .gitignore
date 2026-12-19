@@ -1,2 +1,5 @@
 _site/
 
+# Editor and notebook files
+.idea/
+.ipynb_checkpoints/

@@ -3288,6 +3288,12 @@ html.photo-viewer-open body {
 }
 
 @media (max-width: 740px) {
+  /* On phones the text sits as far above the bottom edge as the description
+     sits below the title. */
+  .home-intro__links .home-card__copy {
+    padding-block-end: 0.4rem;
+  }
+
   .home-beyond {
     grid-template-columns: minmax(0, 1fr);
   }
