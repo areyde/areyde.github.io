@@ -135,10 +135,10 @@ humanities_cards:
 <div class="home-creativity" lang="ru" markdown="0">
   <section class="home-creativity__poetry" aria-labelledby="home-poetry-title">
     <h3 class="home-creativity__poetry-heading" id="home-poetry-title">
-      <a class="page__banner home-creativity__banner" href="{{ base_path }}{{ home_poetry.url }}">
+      <a class="page__banner home-image-banner" href="{{ base_path }}{{ home_poetry.url }}">
         <img class="page__banner-image" src="{{ base_path }}{{ home_poetry.title_banner.image_small | default: home_poetry.title_banner.image }}" style="object-position: {{ home_poetry.title_banner.position }}" alt="" loading="lazy">
         <span class="page__banner-title">{{ home_poetry.title_banner.text | escape }}</span>
-        <span class="home-creativity__caption">{{ home_poetry_card.description | escape }}</span>
+        <span class="home-image-banner__caption">{{ home_poetry_card.description | escape }}</span>
       </a>
     </h3>
 
@@ -173,19 +173,19 @@ humanities_cards:
       {% assign banner = project.title_banner %}
       {% assign banner_image = banner.image_small | default: banner.image %}
       {% if url == "/music/" %}
-        <a class="page__banner home-creativity__banner home-creativity__album" href="{{ base_path }}{{ project.url }}" aria-label="{{ banner.text | escape }} — {{ project_card.description | escape }}">
+        <a class="page__banner home-image-banner home-creativity__album" href="{{ base_path }}{{ project.url }}" aria-label="{{ banner.text | escape }} — {{ project_card.description | escape }}">
           <picture>
             <source media="(max-width: 740px)" srcset="{{ base_path }}{{ banner_image }}">
             <img class="page__banner-image" src="{{ base_path }}/images/home/children-album.webp" alt="" loading="lazy">
           </picture>
           <span class="page__banner-title">{{ banner.text | escape }}</span>
-          <span class="home-creativity__caption">{{ project_card.description | escape }}</span>
+          <span class="home-image-banner__caption">{{ project_card.description | escape }}</span>
         </a>
       {% else %}
-        <a class="page__banner home-creativity__banner" href="{{ base_path }}{{ project.url }}"{% if url == "/photos/" %} lang="en"{% endif %}>
+        <a class="page__banner home-image-banner" href="{{ base_path }}{{ project.url }}"{% if url == "/photos/" %} lang="en"{% endif %}>
           <img class="page__banner-image" src="{{ base_path }}{{ banner_image }}" style="object-position: {{ banner.position }}" alt="" loading="lazy">
           <span class="page__banner-title">{{ banner.text | escape }}</span>
-          <span class="home-creativity__caption">{{ project_card.description | escape }}</span>
+          <span class="home-image-banner__caption">{{ project_card.description | escape }}</span>
         </a>
       {% endif %}
     {% endfor %}
@@ -225,4 +225,23 @@ humanities_cards:
       </span>
     </a>
   {% endfor %}
+</nav>
+
+<h2 class="home-section-heading" id="beyond">Beyond</h2>
+
+{% comment %}
+Night sky photograph by Jeremy Thomas, CC0, cropped to the sky.
+https://commons.wikimedia.org/wiki/File:Rocky_Mountain_National_Park,_United_States_(Unsplash_pq2DJBntZW0).jpg
+{% endcomment %}
+<nav class="home-beyond" aria-labelledby="beyond" markdown="0">
+  <a class="page__banner home-image-banner home-beyond__stars" href="{{ base_path }}/everything/">
+    <img class="page__banner-image" src="{{ base_path }}/images/home/beyond-stars.webp" alt="" width="1440" height="593" loading="lazy" decoding="async">
+    <span class="page__banner-title">Everything else</span>
+    <span class="home-image-banner__caption">because even here, everything can't be listed</span>
+  </a>
+  <a class="page__banner home-image-banner home-beyond__alphyna" href="https://alphyna.org/">
+    <img class="page__banner-image" src="{{ base_path }}/images/home/alphyna.webp" alt="" width="1280" height="846" loading="lazy" decoding="async">
+    <span class="page__banner-title">Alphyna</span>
+    <span class="home-image-banner__caption">my beloved sister, the most talented person in the world</span>
+  </a>
 </nav>

@@ -1743,7 +1743,7 @@ html[data-theme="dark"] .page__banner--empty {
 
 .archive .page__banner-title,
 html[data-theme="dark"] .archive .page__banner-title,
-.home-creativity .page__banner-title {
+.home-image-banner .page__banner-title {
   position: relative;
   z-index: 1;
   margin: 0;
@@ -2743,7 +2743,7 @@ html.photo-viewer-open body {
   position: relative;
   isolation: isolate;
   display: grid;
-  align-items: end;
+  align-items: center;
   aspect-ratio: 1;
   overflow: hidden;
   border: 1px solid var(--site-line);
@@ -2778,12 +2778,11 @@ html.photo-viewer-open body {
 
 .home-card::after {
   content: "";
-  background: linear-gradient(
-    to bottom,
-    color-mix(in srgb, var(--site-paper) 25%, transparent),
-    color-mix(in srgb, var(--site-paper) 40%, transparent) 38%,
-    color-mix(in srgb, var(--site-paper) 91%, transparent) 68%,
-    var(--site-paper)
+  background: radial-gradient(
+    ellipse at center,
+    color-mix(in srgb, var(--site-paper) 90%, transparent) 22%,
+    color-mix(in srgb, var(--site-paper) 78%, transparent) 53%,
+    color-mix(in srgb, var(--site-paper) 35%, transparent)
   );
   pointer-events: none;
 }
@@ -2996,23 +2995,24 @@ html.photo-viewer-open body {
 }
 
 .home-visualizations,
-.home-humanities {
+.home-humanities,
+.home-creativity,
+.home-beyond {
   display: grid;
   gap: 0.85rem;
 }
 
 :is(.home-visualizations, .home-humanities) > .home-card {
   min-height: clamp(6.75rem, 10vw, 8.1rem);
-  align-items: center;
   aspect-ratio: auto;
 }
 
 :is(.home-visualizations, .home-humanities) > .home-card::after {
   background: radial-gradient(
     ellipse at center,
-    color-mix(in srgb, var(--site-paper) 94%, transparent) 18%,
-    color-mix(in srgb, var(--site-paper) 81%, transparent) 54%,
-    color-mix(in srgb, var(--site-paper) 49%, transparent)
+    color-mix(in srgb, var(--site-paper) 90%, transparent) 18%,
+    color-mix(in srgb, var(--site-paper) 74%, transparent) 54%,
+    color-mix(in srgb, var(--site-paper) 42%, transparent)
   );
 }
 
@@ -3021,7 +3021,7 @@ html.photo-viewer-open body {
 }
 
 :is(.home-visualizations, .home-humanities) .home-card__photo {
-  filter: brightness(1.03) saturate(0.94);
+  filter: brightness(1.03) saturate(1.04);
 }
 
 :is(.home-visualizations, .home-humanities) .home-card:is(:hover, :focus-visible) .home-card__photo {
@@ -3042,8 +3042,14 @@ html.photo-viewer-open body {
 }
 
 @media (min-width: 741px) {
-  .home-humanities {
+  .home-humanities,
+  .home-creativity {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .home-creativity__poetry {
+    grid-column: span 2;
+    min-width: 0;
   }
 
   .home-humanities > .home-card {
@@ -3065,16 +3071,14 @@ html.photo-viewer-open body {
 }
 
 .home-creativity {
-  display: grid;
-  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
-  gap: clamp(0.9rem, 2vw, 1.4rem);
+  --home-poetry-banner-height: clamp(7.5rem, 14vw, 10rem);
 }
 
 .home-creativity__poetry-heading {
   margin: 0 0 1rem;
 }
 
-.page__content a.home-creativity__banner {
+.page__content a.home-image-banner {
   flex-direction: column;
   gap: 0.4rem;
   margin: 0;
@@ -3082,28 +3086,28 @@ html.photo-viewer-open body {
   text-decoration: none;
 }
 
-.home-creativity__banner:focus-visible {
+.home-image-banner:focus-visible {
   outline: 2px solid var(--site-accent);
   outline-offset: 3px;
 }
 
-.home-creativity__banner .page__banner-image {
+.home-image-banner .page__banner-image {
   transition: filter 180ms ease;
 }
 
-.home-creativity__banner:is(:hover, :focus-visible) .page__banner-image {
+.home-image-banner:is(:hover, :focus-visible) .page__banner-image {
   filter: brightness(1.1);
 }
 
 .home-creativity__poetry-heading .page__banner {
-  height: clamp(7.5rem, 14vw, 10rem);
+  height: var(--home-poetry-banner-height);
 }
 
 .home-creativity .home-creativity__poetry-heading .page__banner-title {
   font-size: clamp(2rem, 4.8vw, 3rem);
 }
 
-.home-creativity__caption {
+.home-image-banner__caption {
   position: relative;
   z-index: 1;
   padding-inline: 0.65rem;
@@ -3138,7 +3142,7 @@ html.photo-viewer-open body {
 
 .home-creativity__links {
   display: grid;
-  grid-template-rows: minmax(6rem, 1fr) auto minmax(6rem, 1fr);
+  grid-template-rows: var(--home-poetry-banner-height) auto minmax(6rem, 1fr);
   gap: 0.85rem;
 }
 
@@ -3168,18 +3172,18 @@ html.photo-viewer-open body {
   display: none;
 }
 
-.home-creativity__album .home-creativity__caption {
+.home-creativity__album .home-image-banner__caption {
   position: absolute;
   top: 70%;
   max-width: 88%;
 }
 
 @media (min-width: 741px) {
-  .home-creativity__caption {
+  .home-image-banner__caption {
     font-size: 0.95rem;
   }
 
-  .home-creativity__album .home-creativity__caption {
+  .home-creativity__album .home-image-banner__caption {
     top: auto;
     bottom: 7%;
     max-width: 95%;
@@ -3187,9 +3191,53 @@ html.photo-viewer-open body {
   }
 }
 
+.home-beyond {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.page__content .home-beyond .home-image-banner {
+  height: clamp(8.4rem, 12vw, 9.3rem);
+  justify-content: flex-end;
+  gap: 0.25rem;
+  padding-bottom: 0.6rem;
+}
+
+.home-beyond .home-image-banner::after {
+  background: linear-gradient(to top, rgba(5, 8, 18, 0.8), rgba(5, 8, 18, 0.2) 44%, transparent 72%);
+}
+
+.home-beyond .page__banner-title {
+  font-size: clamp(1.65rem, 3.4vw, 2.3rem);
+}
+
+.home-beyond__stars {
+  background: #12223d;
+}
+
+.home-beyond__stars .page__banner-image {
+  object-position: center 32%;
+  filter: hue-rotate(-12deg) saturate(1.15);
+}
+
+.home-beyond__stars:is(:hover, :focus-visible) .page__banner-image {
+  filter: hue-rotate(-12deg) saturate(1.15) brightness(1.1);
+}
+
+.home-beyond__alphyna {
+  background: #263317;
+}
+
+.home-beyond__alphyna .page__banner-image {
+  object-position: center 45%;
+}
+
 @media (max-width: 740px) {
-  .home-creativity {
+  .home-beyond {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .page__content .home-beyond .home-image-banner {
+    height: clamp(8.4rem, 29vw, 10.2rem);
   }
 
   .home-creativity__links {
@@ -3208,7 +3256,7 @@ html.photo-viewer-open body {
     display: block;
   }
 
-  .home-creativity__album .home-creativity__caption {
+  .home-creativity__album .home-image-banner__caption {
     position: relative;
     top: auto;
   }
@@ -3257,7 +3305,7 @@ html.photo-viewer-open body {
 
 @media (prefers-reduced-motion: reduce) {
   .home-card__photo,
-  .home-creativity__banner .page__banner-image {
+  .home-image-banner .page__banner-image {
     transition: none;
   }
 }
