@@ -238,15 +238,16 @@ humanities_cards:
 Night sky photograph by Jeremy Thomas, CC0, cropped to the sky.
 https://commons.wikimedia.org/wiki/File:Rocky_Mountain_National_Park,_United_States_(Unsplash_pq2DJBntZW0).jpg
 {% endcomment %}
+{% assign home_alphyna = everything_items | where: "url", "https://alphyna.org/" | first %}
 <nav class="home-beyond" aria-labelledby="beyond" markdown="0">
   <a class="page__banner home-image-banner home-beyond__stars" href="{{ base_path }}/everything/">
     <img class="page__banner-image" src="{{ base_path }}/images/home/beyond-stars.webp" alt="" width="1440" height="593" loading="lazy" decoding="async">
     <span class="page__banner-title">Everything else</span>
     <span class="home-image-banner__caption">because even here, not everything can be listed</span>
   </a>
-  <a class="page__banner home-image-banner home-beyond__alphyna" href="https://alphyna.org/" target="_blank" rel="noopener">
+  <a class="page__banner home-image-banner home-beyond__alphyna" href="{{ home_alphyna.url | escape }}"{% if home_alphyna.new_tab %} target="_blank" rel="noopener"{% endif %}>
     <img class="page__banner-image" src="{{ base_path }}/images/home/alphyna.webp" alt="" width="1280" height="846" loading="lazy" decoding="async">
-    <span class="page__banner-title">Alphyna</span>
-    <span class="home-image-banner__caption">my beloved sister, the most talented person in the world</span>
+    <span class="page__banner-title">{{ home_alphyna.title | escape }}</span>
+    <span class="home-image-banner__caption">{{ home_alphyna.description | escape }}</span>
   </a>
 </nav>

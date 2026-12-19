@@ -3,6 +3,7 @@
 #
 # A crop lists the image width and its left and top offsets as percentages
 # of the circular thumbnail. The source image keeps its proportions.
+# An optional year or year range is displayed only on Everything.
 # The header marks the link whose title is the group's nav (or title) on
 # every page of the group (see _includes/masthead.html).
 - nav: 'About me'
@@ -34,6 +35,7 @@
       description: 'on laser physics at various local conferences in Russia'
       url: /physics_conferences/
       image: /images/everything/physics-conferences.webp
+      crop: [127.66, -27.66, -14.362]
 - title: 'Data & Visualizations'
   items:
     - title: 'Chinese language database'
@@ -62,7 +64,7 @@
       url: /srbija/
       lang: sr-Latn
       image: /images/everything/srbija.webp
-      crop: [199.153, -17.797, -61.017]
+      crop: [199.153, -17.797, -80.508]
 - title: 'Творчество'
   lang: ru
   items:
@@ -95,7 +97,7 @@
       description: 'семинары и научные конференции, с которыми я помогаю'
       url: /esotericism_and_eastern_studies/
       lang: ru
-      image: /images/everything/esotericism.webp
+      image: /images/home/esotericism-engraving.jpg
     - title: 'Library of humanities'
       description: 'my virtual library of finished books on humanities'
       url: /library/
@@ -107,34 +109,50 @@
 - title: 'Older & Miscellaneous'
   items:
     - title: 'Interviews with researchers'
-      description: 'my brief work at ITMO University (2019)'
+      description: 'my brief work at ITMO University'
+      year: '2019'
       url: /interviews/
       image: /images/everything/interviews.webp
       crop: [190.476, -87.143, -10.476]
     - title: 'Редактура книг'
-      description: 'для одного анонимного подполковника (2017–2020)'
+      description: 'для одного анонимного подполковника'
+      year: '2017–2020'
       url: /editorship/
       lang: ru
       image: /images/everything/editorship.webp
     - title: 'WorldSkills'
-      description: 'I participated in the Laser Technologies trade (2017)'
+      description: 'I participated in the Laser Technologies trade'
+      year: '2017'
       url: /worldskills/
-      image: /images/everything/worldskills.webp
+      image: /images/worldskills/worldskills-cube-800.jpg
+      crop: [120, -10.308, -13.538]
     - title: 'Summer camps'
-      description: 'my summer work with kids (2016–2018)'
+      description: 'my summer work with kids'
+      year: '2016–2018'
       url: /summer_camps/
       image: /images/everything/summer-camps.webp
     - title: 'THE BRICS & EE Universities Summit'
-      description: 'where I was a representative of Russian students (2016)'
+      description: 'where I was a representative of Russian students'
+      year: '2016'
       url: /brics/
       image: /images/everything/brics.webp
+      crop: [94, 3, 0]
+      extend_edges: true
     - title: '"Pathologic"'
-      description: 'translation of a cult classic video game I took part in (2015)'
+      description: 'translation of a cult classic video game I took part in'
+      year: '2015'
       url: /pathologic/
       image: /images/everything/pathologic.webp
-      crop: [371.348, -251.685, 0.0]
+      crop: [371.348, -261.236, -4.775]
     - title: '"Areyde"'
-      description: 'where the name comes from (2008)'
+      description: 'where the name comes from'
+      year: '2008'
       url: /areyde/
       image: /images/everything/areyde.webp
-      crop: [260.938, -71.875, -40.625]
+      crop: [238.571, -62.857, -31.429]
+    - title: 'Alphyna'
+      description: 'my beloved sister, the most talented person in the world'
+      year: '1990'
+      url: https://alphyna.org/
+      new_tab: true
+      image: /images/everything/alphyna.png
