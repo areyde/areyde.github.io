@@ -80,7 +80,7 @@ humanities_cards:
         <a class="home-research__scholar" href="{{ site.author.googlescholar }}">
           <span class="site-highlight__label">Google Scholar</span>
           <span class="home-research__scholar-metrics">
-            <span><strong>{{ site.data.citations.total }}</strong> citations</span>
+            <span><strong>{% include number.html value=site.data.citations.total %}</strong> citations</span>
             <span>h-index <strong>{{ site.data.citations.h_index }}</strong></span>
           </span>
         </a>
@@ -196,7 +196,7 @@ humanities_cards:
   </nav>
 </div>
 
-{% comment %} Picks three favourites again on every visit; runs right here, before the list is shown. {% endcomment %}
+{% comment %} Picks three favorites again on every visit; runs right here, before the list is shown. {% endcomment %}
 <script src="{{ base_path }}/assets/home/favorite-poems.js"></script>
 
 <h2 class="home-section-heading" id="humanities">Humanities</h2>

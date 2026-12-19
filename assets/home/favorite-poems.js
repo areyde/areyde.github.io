@@ -1,6 +1,6 @@
 'use strict';
 
-// The homepage shows three random favourite poems. Jekyll picks three when the
+// The homepage shows three random favorite poems. Jekyll picks three when the
 // site is built; on every visit this script picks three again from the full
 // list in <template id="home-favorite-poem-pool">, keeping them newest first.
 {

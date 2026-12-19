@@ -12,7 +12,7 @@ redirect_from:
 <div class="about-intro">
 <div class="about-intro__text" markdown="1">
 
-Hi, nice to meet you! My name is Yaroslav Golubev. Until recently, I worked as a Research Operations Lead and Data Analyst at [JetBrains Research](https://kairos.jetbrains.com/research), where we built something really cool. I am also currently finishing a Master's degree in Religious studies of mystical and esoteric traditions.
+My name is Yaroslav Golubev, it's a pleasure to have you here. Until recently, I worked as a Research Operations Lead and Data Analyst at [JetBrains Research](https://kairos.jetbrains.com/research), where we built something really cool. I am also currently finishing a Master's degree in Religious Studies of mystical and esoteric traditions.
 
 I was born and raised in Saint Petersburg, the most beautiful city in the world. After the war started, I left Russia, traveled the six continents thanks to my work, and currently live in the lovely Belgrade, Serbia. I love philosophy, linguistics, history, the Chinese language, and writing poetry. 
 
@@ -44,7 +44,10 @@ In 2018, I obtained a Bachelor's degree in <b>Applied Physics</b> from [ITMO Uni
 </div>
 </li>
 <li class="about-education__entry">
+<span class="about-education__sequel">
 <img class="about-education__logo" src="{{ base_path }}/images/logos/itmo.png" width="192" height="192" alt="" loading="lazy">
+<span class="about-education__sequel-mark" aria-hidden="true">Part II</span>
+</span>
 <div markdown="1">
 
 In 2020, I obtained a Master's degree with honors in <b>Laser Technologies</b> from the same university,
@@ -64,7 +67,7 @@ In 2025, I obtained a Bachelor's degree with honors in <b>Philosophy</b> from th
 <img class="about-education__logo" src="{{ base_path }}/images/logos/rcah.png" width="192" height="192" alt="" loading="lazy">
 <div markdown="1">
 
-Since 2025, I am pursuing a Master's degree in <b>Religious Studies</b> from the [Russian Christian Academy for the Humanities](https://rhga.ru/?siteLang=en), with a major in the history and anthropology of mystical and esoteric traditions. We live in a time of crisis, and it does not seem like it's going to end any time soon. Besides, secularization as initially envisioned never really happened, which is why I think this topic is as timely as it gets. I also [help out]({{ base_path }}/esotericism_and_eastern_studies/) with running research conferences in the Association for the Study of Esotericism and Mysticism.
+Since 2025, I have been pursuing a Master's degree in <b>Religious Studies</b> from the [Russian Christian Academy for the Humanities](https://rhga.ru/?siteLang=en), with a major in the history and anthropology of mystical and esoteric traditions. We live in a time of crisis, and it does not seem like it's going to end any time soon. Besides, secularization as initially envisioned never really happened, which is why I think this topic is as timely as it gets. I also [help out]({{ base_path }}/esotericism_and_eastern_studies/) with running research conferences in the Association for the Study of Esotericism and Mysticism.
 
 </div>
 </li>
@@ -81,13 +84,13 @@ I like teaching too! I gave lectures in a couple of universities and high school
 
 Given how much I like learning, it kind of makes sense that fate brought me into research. In a way, everything in my life revolves around it.
 
-<h3>Software Engineering & AI</h3>
+<h3>Software engineering & AI</h3>
 
 The overarching theme of my studies in software engineering was mining large corpora of existing source code and analyzing them to identify patterns and better understand how developers write software. While I was lucky to participate in a number of practical collaborations, I was always drawn to the more analytical and descriptive side of the work. I researched code clones, open-source software licenses, code changes, refactorings, and, more recently, the usage of AI. The paper that I am most proud of is our 2025 [study]({{ base_path }}/publications/2025-02-01-ai-assistants-in-sdlc) of how AI assistants are used in practice.
 
 At some point, I realized that I enjoy helping other people more than working on my research alone, and this is how I became Research Operations Lead. Or rather, this position kind of slowly grew around me. Throughout the years, this enabled me to touch on all kinds of subjects, including computer science education, Jupyter notebooks, psychology of programming, and many more. This is also when I started doing a lot of academic work, organizing conferences and such, and thus doing research gradually flowed into promoting research, which I like even more.
 
-<h3 >Laser Technologies</h3>
+<h3>Laser technologies</h3>
 
 All in all, it was pretty much by chance that I ended up at JetBrains. [Timofey](https://bryksin.me/) was looking for someone to help write papers, and this happened to be me. Originally, I planned to be a researcher in laser physics! My studies back then related to laser-matter interaction, specifically, laser irradiation with ultra-short (femtosecond) pulses. With a major in laser technologies in biological and medical applications, my last projects were dedicated to combatting viruses, as well as creating colloidal solutions of nanoparticles with antibacterial properties (topical in 2020). Here's a [cool video](https://www.youtube.com/watch?v=aRgsWx5LwP8) of my laser working underwater that for some reason gained 2k views.
 
@@ -112,7 +115,7 @@ I guess I kind of spilled into hobbies already with the projects above, but that
 
 **Writing**. I am, and always have been, a very text-based person. You are suffering the consequences of that right now. I think in text, perceive the world in text, and that's how I started writing papers in the first place. If I had to choose the most important thing I do in my life, that would be [writing poetry]({{ base_path }}/poetry/). For inspiration, I draw on my favorite literature, namely, the Russian classics of the second half of the 19th century. Sometimes I put random thoughts into [essays]({{ base_path }}/notes/) and in my _days of yore_ I wrote and recorded a couple of [songs]({{ base_path }}/music/).
 
-**Languages**. Above, I already mentioned my database of the Chinese language, and indeed, this is my favourite language in the world! I don't remember whether Chinese philosophy got me interested in the language or the other way around, but in any case, through all of that I started dreaming of interacting with the Chinese culture more. I also taught a few introductory linguistics courses for kids and even (very briefly) participated in the [translation of a video game]({{ base_path }}/pathologic/).
+**Languages**. Above, I already mentioned my database of the Chinese language, and indeed, this is my favorite language in the world! I don't remember whether Chinese philosophy got me interested in the language or the other way around, but in any case, through all of that I started dreaming of interacting with the Chinese culture more. I also taught a few introductory linguistics courses for kids and even (very briefly) participated in the [translation of a video game]({{ base_path }}/pathologic/).
 
 **History**. In the last several years I also fell in love with history, from the dawn of time to about 1929 (I really do not get along with the 20th century). I particularly like Chinese history, the history of West Asia in the first centuries CE, Early Medieval times (Islam and the Tang dynasty), and the steppe history of Central Asia. A narrow period from the 1860s to the end of the First World War is my main inspiration and passion in everything — history, poetry, prose, paintings, classical music, and overall aesthetics.
 
@@ -124,4 +127,6 @@ While we are on the topic of maps (which are themselves a hobby of mine), I also
 
 </div>
 
-If you are reading this, thank you very much for your time and attention! I don't know what exactly brought you here (I hope it wasn't me telling you to check out the website), but please write to me if there's anything I can help with — I am very much open to *everything* in life and always looking for new meaningful things! 
+<hr>
+
+If you are reading this, thank you very much for your time and attention! I don't know what exactly brought you here (I hope it wasn't me telling you to check out the website), but please write to me if there's anything I can help with — I am very much open to *everything* in life and always looking for new meaningful things! 

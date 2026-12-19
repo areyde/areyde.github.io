@@ -17,7 +17,7 @@ layout: default
 
   <div class="archive{% if page.archive_class %} {{ page.archive_class }}{% endif %}">
     {% if page.title_banner %}
-      {% comment %} The title written over a strip of a painting (see title_banner in the page's front matter); a plain grey strip until the painting is chosen. {% endcomment %}
+      {% comment %} The title written over a strip of a painting (see title_banner in the page's front matter); a plain gray strip until the painting is chosen. {% endcomment %}
       {% include base_path %}
       {% assign banner = page.title_banner %}
       <div class="page__banner{% unless banner.image %} page__banner--empty{% endunless %}">

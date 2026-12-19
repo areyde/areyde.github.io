@@ -2,7 +2,7 @@
  * Shared look of the site's warm, paper-like pages
  * (Library, Music, War and Peace).
  *
- * New pages should take their colours from these variables
+ * New pages should take their colors from these variables
  * instead of defining their own.
  */
 
@@ -30,14 +30,14 @@
   --site-warning: #8a0000;
   --site-award: #8f6a00;        /* awards and distinctions */
   --site-star: #d2a24a;         /* the star of a key paper */
-  --site-heart: #d8456f;        /* the heart of a favourite poem */
+  --site-heart: #d8456f;        /* the heart of a favorite poem */
   --site-role: #3b74c2;         /* my role at an event (/esotericism_and_eastern_studies/) */
 
   /* Bands behind marked entries: the same idea as key papers, but pink or blue. */
-  --site-rose-tint: #fcf1f4;    /* the band behind a favourite poem */
+  --site-rose-tint: #fcf1f4;    /* the band behind a favorite poem */
   --site-blue-tint: #edf3fb;    /* the band behind an event where I had a role */
 
-  --site-placeholder: #e6e4e1;  /* a grey stand-in for what is not there yet (a painting, a CV) */
+  --site-placeholder: #e6e4e1;  /* a gray stand-in for what is not there yet (a painting, a CV) */
 
   --site-shadow: rgba(40, 33, 30, 0.18);
   --site-radius: 8px;
@@ -190,9 +190,9 @@ a.site-highlight.site-highlight--stat:hover {
   background: var(--site-sand);
 }
 
-/* The big number and its caption on one line, the caption centred against
+/* The big number and its caption on one line, the caption centered against
    the number. The line is exactly as tall as two lines of tile text, so the
-   tile is as high as its neighbours. */
+   tile is as high as its neighbors. */
 .site-highlight__stat {
   display: flex;
   align-items: center;
@@ -200,7 +200,7 @@ a.site-highlight.site-highlight--stat:hover {
   height: calc(2 * 1.35 * 0.92rem);  /* two lines of .site-highlight__text */
 }
 
-/* A large one-colour line icon on the right, centred top to bottom;
+/* A large one-color line icon on the right, centered top to bottom;
    the tile keeps room for it (see padding-right in .site-highlight). */
 .site-highlight__icon {
   position: absolute;
@@ -215,7 +215,7 @@ a.site-highlight.site-highlight--stat:hover {
   pointer-events: none;
 }
 
-/* When the tiles are taller than two lines, keep the number centred
+/* When the tiles are taller than two lines, keep the number centered
    in the space under the label. */
 .site-highlight.site-highlight--stat {
   display: flex;
@@ -491,7 +491,7 @@ a.site-highlight.site-highlight--stat:hover {
   margin-bottom: 1.3rem;
 }
 
-/* The venue's name in bold, its level in grey. */
+/* The venue's name in bold, its level in gray. */
 .archive__item-facts > .archive__item-venue {
   color: var(--site-muted);
 }
@@ -613,7 +613,7 @@ a.site-highlight.site-highlight--stat:hover {
   }
 
   /* The line runs down the middle of the year, from the year to the end of
-     its entries; the year, on the page colour, sits on it. */
+     its entries; the year, on the page color, sits on it. */
   .publication-year-group:not(.publication-year-group--single)::after {
     content: "";
     position: absolute;
@@ -645,7 +645,7 @@ a.site-highlight.site-highlight--stat:hover {
 }
 
 /* Key papers in the publication list (key: true in the front matter):
-   no frame, just a band of colour behind the entry and a star after the
+   no frame, just a band of color behind the entry and a star after the
    title. The text stays in line with all other entries; the band
    reaches a little past it on desktop, and across the whole screen on
    phones (box-shadow draws it without moving anything). */
@@ -668,7 +668,7 @@ a.site-highlight.site-highlight--stat:hover {
 }
 
 /* A mark after a title instead of a text label (title-mark.html): a star
-   for a key paper, a heart for a favourite poem. The word itself is in a
+   for a key paper, a heart for a favorite poem. The word itself is in a
    popup on hover and read out by screen readers. */
 .title-mark {
   display: inline-block;
@@ -850,7 +850,8 @@ a.site-highlight.site-highlight--stat:hover {
   color: var(--site-link);
 }
 
-.site-header__nav a[aria-current="page"] {
+/* The current page, or the section it belongs to (see masthead.html). */
+.site-header__nav a[aria-current] {
   border-bottom-color: var(--site-link);
   color: var(--site-ink);
 }
@@ -976,7 +977,7 @@ html {
   }
 }
 
-/* Author card on desktop: avatar, name and motto centred over the column. */
+/* Author card on desktop: avatar, name and motto centered over the column. */
 @media (min-width: 925px) {
   .sidebar .author__avatar img {
     display: block;
@@ -989,7 +990,7 @@ html {
   }
 
   /* The motto ends with "。", whose ink sits in the left part of its square;
-     the indent shifts the line so that the visible characters are centred. */
+     the indent shifts the line so that the visible characters are centered. */
   .sidebar .author__bio {
     text-indent: 0.6em;
   }
@@ -1106,7 +1107,7 @@ html {
 }
 
 /* ==========================================================================
-   Site footer: one line as tall as the header, in the same colours.
+   Site footer: one line as tall as the header, in the same colors.
    Profiles on the left, the credits in the middle, "To the top" on the
    right, under "Everything".
    ========================================================================== */
@@ -1143,7 +1144,7 @@ body:has(> .page__footer) {
 
 /* The same for the last entry of a list of publications or datasets, and
    for the last row of a list of poems, essays or events (unless it has a
-   band of colour, which needs its padding). */
+   band of color, which needs its padding). */
 #main > .archive:last-child > .list__item:nth-last-child(1 of :not(script, style)) .archive__item > :last-child,
 #main > .archive:last-child > .publication-timeline:nth-last-child(1 of :not(script, style)) > .publication-year-group:last-child .list__item:last-child .archive__item > :last-child {
   margin-bottom: 0;
@@ -1311,9 +1312,9 @@ body:has(> .page__footer) {
    data-theme="dark" on <html> and remembers the choice (see the scripts in
    _includes/head/custom.html and _includes/scripts.html).
 
-   The page itself is a mid-dark grey, and everything that is a tinted
+   The page itself is a mid-dark gray, and everything that is a tinted
    surface in the light theme (header, footer, tiles, chips, cards, players)
-   becomes a darker grey. Brown accents turn into a warm light tan, so links
+   becomes a darker gray. Brown accents turn into a warm light tan, so links
    stay distinct from the text. Images are left as they are.
    ========================================================================== */
 
@@ -1352,7 +1353,7 @@ html[data-theme="dark"] {
   background-color: var(--site-page);
 }
 
-/* What the theme (main.css) colours directly. */
+/* What the theme (main.css) colors directly. */
 html[data-theme="dark"] body {
   background-color: var(--site-page);
   color: var(--site-ink-soft);
@@ -1658,14 +1659,14 @@ html[data-theme="dark"] .site-theme.is-open .site-theme__note {
    (_layouts/poem.html, _includes/poetry-list.html, _includes/poem-*.html).
    ========================================================================== */
 
-/* The row of years above the list, centred like the years' own lines. */
+/* The row of years above the list, centered like the years' own lines. */
 .poetry-years-nav {
   justify-content: center;
   margin: 1.8em 0 0;
 }
 
 /* On phones the years wrap into an even grid of four columns, so every row
-   lines up with the one above it instead of being centred on its own. */
+   lines up with the one above it instead of being centered on its own. */
 @media (max-width: 600px) {
   .poetry-years-nav {
     display: grid;
@@ -1685,7 +1686,7 @@ html[data-theme="dark"] .site-theme.is-open .site-theme__note {
 
 /* A page title written over a strip of a painting (title_banner in the
    front matter). The strip keeps its height and shows the middle of the
-   picture on narrow screens; the title stays centred. */
+   picture on narrow screens; the title stays centered. */
 .page__banner {
   position: relative;
   display: flex;
@@ -1695,7 +1696,7 @@ html[data-theme="dark"] .site-theme.is-open .site-theme__note {
   margin: 0 0 1.6rem;
   overflow: hidden;
   border-radius: var(--site-radius);
-  background: #c8a850;  /* the colour of the rye, while the picture loads */
+  background: #c8a850;  /* the color of the rye, while the picture loads */
 }
 
 .page__banner-image {
@@ -1706,7 +1707,7 @@ html[data-theme="dark"] .site-theme.is-open .site-theme__note {
   object-fit: cover;
 }
 
-/* A banner whose painting is not chosen yet: a plain grey strip. */
+/* A banner whose painting is not chosen yet: a plain gray strip. */
 .page__banner--empty {
   background: #b5afa5;
 }
@@ -1847,7 +1848,7 @@ html[data-theme="dark"] .archive .page__banner-title,
   margin-top: 1.8em;
 }
 
-/* A favourite poem: a pink band behind it (reaching a little past the text
+/* A favorite poem: a pink band behind it (reaching a little past the text
    on desktop, across the screen on phones) and a heart after the title. */
 .poem-item--favorite {
   margin: 0.35rem 0;
@@ -2259,7 +2260,7 @@ html[data-theme="dark"] .archive .page__banner-title,
 /* ==========================================================================
    Esotericism and Eastern studies (_pages/esotericism_and_eastern_studies.html):
    the rows of the poems, with the emblems of АИЭМ and «Ориентир»; an event
-   where I had a role gets a blue band, as a favourite poem gets a pink one.
+   where I had a role gets a blue band, as a favorite poem gets a pink one.
    ========================================================================== */
 
 .event-list {
@@ -3026,8 +3027,9 @@ html.photo-viewer-open body {
   background: var(--site-sand);
 }
 
-/* Data & Visualizations and Humanities: wide cards with the picture behind
-   a pale shade, so the text reads on any picture. */
+/* Data & Visualizations and Humanities: the picture under a light shade,
+   and a paler halo right behind the text, so both the picture and the text
+   read. */
 .home-visualizations,
 .home-humanities,
 .home-creativity,
@@ -3042,12 +3044,7 @@ html.photo-viewer-open body {
 }
 
 :is(.home-visualizations, .home-humanities) > .home-card::after {
-  background: radial-gradient(
-    ellipse at center,
-    color-mix(in srgb, var(--site-paper) 90%, transparent) 18%,
-    color-mix(in srgb, var(--site-paper) 74%, transparent) 54%,
-    color-mix(in srgb, var(--site-paper) 42%, transparent)
-  );
+  background: color-mix(in srgb, var(--site-paper) 22%, transparent);
 }
 
 .home-visualizations .home-card__photo {
@@ -3055,7 +3052,8 @@ html.photo-viewer-open body {
 }
 
 :is(.home-visualizations, .home-humanities) .home-card__photo {
-  filter: brightness(1.03) saturate(1.04);
+  opacity: 1;
+  filter: saturate(1.05);
 }
 
 :is(.home-visualizations, .home-humanities) .home-card:is(:hover, :focus-visible) .home-card__photo {
@@ -3064,23 +3062,22 @@ html.photo-viewer-open body {
 
 :is(.home-visualizations, .home-humanities) .home-card__copy {
   justify-self: center;
-}
-
-.home-humanities > .home-card--bright-art::after {
+  padding: 1.4rem 2.2rem;
   background: radial-gradient(
-    ellipse at center,
-    color-mix(in srgb, var(--site-paper) 90%, transparent) 18%,
-    color-mix(in srgb, var(--site-paper) 70%, transparent) 54%,
-    color-mix(in srgb, var(--site-paper) 26%, transparent)
+    closest-side,
+    color-mix(in srgb, var(--site-paper) 90%, transparent) 45%,
+    color-mix(in srgb, var(--site-paper) 62%, transparent) 72%,
+    transparent
   );
 }
 
+/* Dark paintings: a little lighter, so the halo does not look like a fog. */
 .home-humanities .home-card--bright-art .home-card__photo {
-  filter: brightness(1.29) saturate(1.12);
+  filter: brightness(1.18) saturate(1.05);
 }
 
 .home-humanities .home-card--bright-art:is(:hover, :focus-visible) .home-card__photo {
-  filter: brightness(1.4) saturate(1.2);
+  filter: brightness(1.3) saturate(1.15);
 }
 
 .home-humanities__art {
@@ -3262,8 +3259,12 @@ html.photo-viewer-open body {
   background: radial-gradient(ellipse at center, rgba(5, 8, 18, 0.55), rgba(5, 8, 18, 0.24) 48%, transparent 84%);
 }
 
+/* Not banners of real pages, so the titles are in the font of the cards. */
 .home-beyond .page__banner-title {
-  font-size: clamp(1.65rem, 3.4vw, 2.3rem);
+  font-family: inherit;
+  font-size: clamp(1.45rem, 2.9vw, 1.95rem);
+  font-weight: 700;
+  letter-spacing: normal;
 }
 
 .home-beyond__stars {
@@ -3457,6 +3458,24 @@ html.photo-viewer-open body {
   border-radius: var(--site-radius);
   background: #fff;
   box-shadow: 0 0 0 1px var(--site-line);
+}
+
+/* The same university for the Master's: the logo returns as a sequel. */
+.about-education__sequel {
+  position: relative;
+  display: block;
+  container-type: inline-size;
+}
+
+.about-education__sequel-mark {
+  position: absolute;
+  top: 13%;
+  right: 11%;
+  color: #fff;
+  font-family: var(--site-serif);
+  font-size: 15cqw;
+  font-style: italic;
+  line-height: 1;
 }
 
 @media (min-width: 925px) {

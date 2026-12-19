@@ -96,7 +96,7 @@ author_profile: true
 
 <h2 id="service">Service</h2>
 
-<h3>Program Committees and Reviews at Conferences</h3>
+<h3>Program committees and reviews at conferences</h3>
 
 <dl class="site-timeline">
   <dt>2027</dt>
@@ -115,7 +115,7 @@ author_profile: true
   <dd><a href="https://icsme2021.github.io/cfp/AEandROSETrack.html">ICSME</a> <span class="site-muted">(Artifact Evaluation Track PC)</span>, <a href="https://2021.msrconf.org/track/msr-2021-shadow-pc?">MSR</a> <span class="site-muted">(Shadow PC)</span></dd>
 </dl>
 
-<h3>Organization and Chairing</h3>
+<h3>Organization and chairing</h3>
 
 <dl class="site-timeline">
   <dt>2027</dt>

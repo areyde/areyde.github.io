@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Chinese Character & Word Database"
+title: "Chinese character & word database"
 description: "A free Mandarin Chinese database with character and word frequency lists, HSK 2.0 and HSK 3.0 levels, pinyin, meanings, radicals, and stroke counts."
 permalink: /chinese/
 author_profile: true
@@ -10,10 +10,10 @@ photo_viewer: true
 {% include base_path %}
 
 <div class="chinese-intro">
-  <p>I am very passionate about the Chinese language, and in my studies, compiled a database of everything needed for researching and learning it. I posted it on Reddit in 2019 (<a href="https://www.reddit.com/r/languagelearning/comments/d9m29t/even_more_chinese_characters_statistics_from_a/">1</a>, <a href="https://www.reddit.com/r/duolingo/comments/d9lso9/even_more_chinese_characters_statistics_from_a/">2</a>, <a href="https://www.reddit.com/r/datasets/comments/d9mxiy/i_have_compiled_a_dataset_of_11062_chinese/">3</a>), but it is now updated with 2025 syllabus. Below, I explain what the database contains, and sources are listed in the expandable section. Feel free to use to your heart's desire!</p>
+  <p>I am very passionate about the Chinese language, and in my studies, compiled a database of everything needed for researching and learning it. I posted it on Reddit in 2019 (<a href="https://www.reddit.com/r/languagelearning/comments/d9m29t/even_more_chinese_characters_statistics_from_a/">1</a>, <a href="https://www.reddit.com/r/duolingo/comments/d9lso9/even_more_chinese_characters_statistics_from_a/">2</a>, <a href="https://www.reddit.com/r/datasets/comments/d9mxiy/i_have_compiled_a_dataset_of_11062_chinese/">3</a>), but it is now updated with the 2025 syllabus. Below, I explain what the database contains, and sources are listed in the expandable section. Feel free to use it to your heart's content!</p>
   <a class="chinese-intro__link" target="_blank" rel="noopener" href="https://docs.google.com/spreadsheets/d/1SxoqHYYJOBF0TBHHkFJfwIR6RuQzfbr5c4wXn8cR54M/edit?gid=1640890650#gid=1640890650">
     Google Sheet with the Chinese database
-    <span>Better viewed on computer!</span>
+    <span>Better viewed on a computer!</span>
   </a>
 </div>
 

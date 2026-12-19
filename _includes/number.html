@@ -1,0 +1,10 @@
+{%- comment -%}
+  A whole number with a comma between the thousands, e.g. 1303 as 1,303
+  (up to 999,999). Usage: {% include number.html value=site.data.citations.total %}
+{%- endcomment -%}
+{%- assign number_value = include.value | plus: 0 -%}
+{%- if number_value >= 1000 -%}
+{{- number_value | divided_by: 1000 }},{{ number_value | modulo: 1000 | plus: 1000 | append: "" | slice: 1, 3 -}}
+{%- else -%}
+{{- number_value -}}
+{%- endif -%}

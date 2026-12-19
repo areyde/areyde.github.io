@@ -3,7 +3,10 @@
 #
 # A crop lists the image width and its left and top offsets as percentages
 # of the circular thumbnail. The source image keeps its proportions.
-- items:
+# The header marks the link whose title is the group's nav (or title) on
+# every page of the group (see _includes/masthead.html).
+- nav: 'About me'
+  items:
     - title: 'About me'
       description: 'everything important in one short text'
       url: /about/
@@ -105,7 +108,7 @@
       description: 'a completely unnecessary list of my favorite thinkers'
       url: /favorite_philosophers/
       image: /images/everything/philosophers-painting.jpg
-- title: 'Older & miscellaneous'
+- title: 'Older & Miscellaneous'
   items:
     - title: 'Interviews with researchers'
       description: 'my brief work at ITMO University (2019)'

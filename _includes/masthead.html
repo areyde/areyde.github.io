@@ -5,13 +5,30 @@
     <a class="site-header__home" href="{{ base_path }}/" title="{{ site.title }}" aria-label="{{ site.title }}: home page"><img class="site-mark" src="{{ base_path }}/images/main.png" alt="" width="40" height="40"></a>
     {% include section-back.html %}
     {% if section_back_url != "" %}<a class="site-header__back" href="{{ base_path }}{{ section_back_url }}">‹&nbsp;{{ section_back_label }}</a>{% endif %}
+    {% comment %}
+      The section this page belongs to: the group of _data/everything.yml that
+      lists it (or, for a poem, a paper or a dataset, the list it belongs to).
+      Its link in the header is marked like the current page.
+    {% endcomment %}
+    {% assign nav_page_url = section_back_url | split: "#" | first | default: page.url %}
+    {% assign nav_section = "" %}
+    {% for group in site.data.everything %}
+      {% assign group_nav = group.nav | default: group.title %}
+      {% if group_nav %}
+        {% for item in group.items %}
+          {% assign item_url = item.url | split: "?" | first %}
+          {% assign item_start = nav_page_url | slice: 0, item_url.size %}
+          {% if item_start == item_url %}{% assign nav_section = group_nav %}{% endif %}
+        {% endfor %}
+      {% endif %}
+    {% endfor %}
     <nav class="site-header__nav" aria-label="Sections">
       <ul>
         {% for link in site.data.navigation.main %}
           {% unless link.pinned %}
             {% if link.url contains 'http' %}{% assign domain = '' %}{% else %}{% assign domain = base_path %}{% endif %}
             {% assign url_start = page.url | slice: 0, link.url.size %}
-            <li><a href="{{ domain }}{{ link.url }}"{% if url_start == link.url %} aria-current="page"{% endif %}>{% if link.icon %}{% include highlight-icon.html name=link.icon icon_class="site-header__nav-icon" %}{% endif %}{{ link.title }}</a></li>
+            <li><a href="{{ domain }}{{ link.url }}"{% if url_start == link.url %} aria-current="page"{% elsif link.title == nav_section %} aria-current="true"{% endif %}>{% if link.icon %}{% include highlight-icon.html name=link.icon icon_class="site-header__nav-icon" %}{% endif %}{{ link.title }}</a></li>
           {% endunless %}
         {% endfor %}
       </ul>
