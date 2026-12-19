@@ -90,7 +90,7 @@ groups:
         image: /images/everything/photos.webp
         crop: [153.651, -13.175, -5.556]
       - title: '«Дети»'
-        description: 'музыкальный альбом, записанный с друзьями в 2017–2019'
+        description: 'музыка, записанная с друзьями в 2017–2019 годах'
         url: /music/
         lang: ru
         image: /images/everything/music.webp

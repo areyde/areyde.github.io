@@ -2773,6 +2773,7 @@ html.photo-viewer-open body {
 }
 
 .page__content .home-intro__links .home-card {
+  align-items: end;
   background: #211c1a;
 }
 
@@ -2787,7 +2788,7 @@ html.photo-viewer-open body {
 
 .home-intro__links .home-card::after {
   background: radial-gradient(
-    ellipse 70% 49% at center,
+    ellipse 70% 49% at center 76%,
     rgba(13, 9, 10, 0.7) 10%,
     rgba(13, 9, 10, 0.56) 60%,
     transparent 95%
@@ -3042,6 +3043,23 @@ html.photo-viewer-open body {
 
 :is(.home-visualizations, .home-humanities) .home-card__copy {
   justify-self: center;
+}
+
+.home-humanities > .home-card--bright-art::after {
+  background: radial-gradient(
+    ellipse at center,
+    color-mix(in srgb, var(--site-paper) 90%, transparent) 18%,
+    color-mix(in srgb, var(--site-paper) 70%, transparent) 54%,
+    color-mix(in srgb, var(--site-paper) 26%, transparent)
+  );
+}
+
+.home-humanities .home-card--bright-art .home-card__photo {
+  filter: brightness(1.29) saturate(1.12);
+}
+
+.home-humanities .home-card--bright-art:is(:hover, :focus-visible) .home-card__photo {
+  filter: brightness(1.4) saturate(1.2);
 }
 
 .home-humanities__art {

@@ -20,8 +20,10 @@ humanities_cards:
     mobile_image: /images/home/esotericism-engraving-mobile.jpg
   - url: /library/
     image: /images/home/library-interior.jpg
+    brighten_image: true
   - url: /favorite_philosophers/
     image: /images/home/philosophers-painting.jpg
+    brighten_image: true
     mobile_image: /images/home/philosophers-painting-mobile.jpg
 ---
 
@@ -70,7 +72,7 @@ humanities_cards:
 
     <div>
       <div class="home-research__summary">
-        <p>In total, I published <strong>{{ home_papers.size }} papers and preprints</strong>, including all the main software engineering venues like ICSE, FSE, and ASE. Some papers received awards. The list also contains my theses.</p>
+        <p>In total, I published <strong>{{ home_papers.size }} papers and preprints</strong>, including all the main software engineering venues like ICSE, FSE, and ASE. Some papers even received awards!</p>
         <a class="home-research__scholar" href="{{ site.author.googlescholar }}">
           <span class="site-highlight__label">Google Scholar</span>
           <span class="home-research__scholar-metrics">
@@ -215,7 +217,7 @@ humanities_cards:
 <nav class="home-humanities" aria-labelledby="humanities" markdown="0">
   {% for card in page.humanities_cards %}
     {% assign item = home_humanities.items | where: "url", card.url | first %}
-    <a class="home-card" href="{{ base_path }}{{ item.url }}"{% if item.lang %} lang="{{ item.lang }}"{% endif %}>
+    <a class="home-card{% if card.brighten_image %} home-card--bright-art{% endif %}" href="{{ base_path }}{{ item.url }}"{% if item.lang %} lang="{{ item.lang }}"{% endif %}>
       <picture class="home-humanities__art">
         {% if card.mobile_image %}<source media="(max-width: 740px)" srcset="{{ base_path }}{{ card.mobile_image }}">{% endif %}
         <img class="home-card__photo" src="{{ base_path }}{{ card.image | default: item.image }}" alt="" loading="lazy" decoding="async">
@@ -240,7 +242,7 @@ https://commons.wikimedia.org/wiki/File:Rocky_Mountain_National_Park,_United_Sta
     <span class="page__banner-title">Everything else</span>
     <span class="home-image-banner__caption">because even here, everything can't be listed</span>
   </a>
-  <a class="page__banner home-image-banner home-beyond__alphyna" href="https://alphyna.org/">
+  <a class="page__banner home-image-banner home-beyond__alphyna" href="https://alphyna.org/" target="_blank" rel="noopener">
     <img class="page__banner-image" src="{{ base_path }}/images/home/alphyna.webp" alt="" width="1280" height="846" loading="lazy" decoding="async">
     <span class="page__banner-title">Alphyna</span>
     <span class="home-image-banner__caption">my beloved sister, the most talented person in the world</span>
