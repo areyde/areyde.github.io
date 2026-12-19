@@ -16,7 +16,8 @@ groups:
       - title: 'Professional experience'
         description: 'my work history and CVs'
         url: /career/
-        image: /assets/career/jetbrains.png
+        image: /images/everything/academic-work.webp
+        crop: [174.957, -37.179, -9.487]
   - title: 'Research'
     items:
       - title: 'Publications'
@@ -28,8 +29,7 @@ groups:
       - title: 'Academic work'
         description: 'conferences, service, review, and teaching'
         url: /academic_work/
-        image: /images/everything/academic-work.webp
-        crop: [174.957, -37.179, -9.487]
+        image: /images/everything/academic-work-talk.jpg
       - title: 'Datasets, benchmarks, & tools'
         description: 'reusable artifacts from my research'
         url: /datasets_and_tools/
