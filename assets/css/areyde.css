@@ -821,7 +821,8 @@ a.site-highlight.site-highlight--stat:hover {
 .site-header__nav ul {
   display: flex;
   flex-wrap: wrap;
-  column-gap: 1.6rem;
+  justify-content: center;
+  column-gap: clamp(1.6rem, 2.4vw, 2.15rem);
   margin: 0;
   padding: 0 0.2rem;
   list-style: none;
@@ -3067,10 +3068,6 @@ html.photo-viewer-open body {
   inset: 0;
 }
 
-.home-visualization--featured .home-card__title {
-  font-size: clamp(1.15rem, 2.1vw, 1.55rem);
-}
-
 @media (min-width: 741px) {
   .home-humanities,
   .home-creativity {
@@ -3097,6 +3094,10 @@ html.photo-viewer-open body {
   .home-visualizations > .home-visualization--featured {
     grid-column: 2;
     grid-row: 1 / span 3;
+  }
+
+  .home-visualization--featured .home-card__title {
+    font-size: clamp(1.15rem, 2.1vw, 1.55rem);
   }
 }
 
@@ -3331,7 +3332,24 @@ html.photo-viewer-open body {
   }
 
   .home-research__scholar {
-    justify-self: start;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 2.75rem;
+    padding-inline: 0.65rem;
+  }
+
+  .home-research__scholar .site-highlight__label {
+    margin: 0;
+  }
+
+  .home-research__scholar-metrics {
+    justify-content: flex-end;
+  }
+
+  .home-research__scholar-metrics > span {
+    white-space: nowrap;
   }
 }
 
