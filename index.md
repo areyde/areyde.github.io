@@ -103,3 +103,85 @@ visualization_cards:
     </a>
   {% endfor %}
 </nav>
+
+<h2 class="home-section-heading" id="creativity" lang="ru">Творчество</h2>
+
+{% assign home_poetry = site.pages | where: "url", "/poetry/" | first %}
+{% assign home_poems = site.pages | where: "layout", "poem" | sort: "date" | reverse %}
+{% assign home_favorites = home_poems | where: "favorite", true %}
+{% assign home_favorite_sample = home_favorites | sample: 3 | sort: "date" | reverse %}
+{% assign home_creative_links = "/notes/|/music/|/photos/" | split: "|" %}
+
+<div class="home-creativity" lang="ru" markdown="0">
+  <section class="home-creativity__poetry" aria-labelledby="home-poetry-title">
+    <h3 class="home-creativity__poetry-heading" id="home-poetry-title">
+      <a class="page__banner home-creativity__banner" href="{{ base_path }}{{ home_poetry.url }}">
+        <img class="page__banner-image" src="{{ base_path }}{{ home_poetry.title_banner.image_small | default: home_poetry.title_banner.image }}" style="object-position: {{ home_poetry.title_banner.position }}" alt="" loading="lazy">
+        <span class="page__banner-title">{{ home_poetry.title_banner.text | escape }}</span>
+      </a>
+    </h3>
+    <p class="home-creativity__description">бесконечно обновляемый сборник стихов</p>
+
+    <section class="home-creativity__poems" aria-labelledby="home-new-poems-title">
+      <h4 id="home-new-poems-title">Последние три стиха</h4>
+      <ul class="poem-list" role="list">
+        {% for poem in home_poems limit: 3 %}
+          {% include poetry-item.html poem=poem %}
+        {% endfor %}
+      </ul>
+    </section>
+
+    <section class="home-creativity__poems" aria-labelledby="home-favorite-poems-title">
+      <h4 id="home-favorite-poems-title">Три случайных любимых стиха</h4>
+      <ul class="poem-list" id="home-favorite-poems" role="list">
+        {% for poem in home_favorite_sample %}
+          {% include poetry-item.html poem=poem %}
+        {% endfor %}
+      </ul>
+      <template id="home-favorite-poem-pool">
+        {% for poem in home_favorites %}
+          {% include poetry-item.html poem=poem %}
+        {% endfor %}
+      </template>
+    </section>
+  </section>
+
+  <nav class="home-creativity__links" aria-label="Другие творческие проекты">
+    {% for url in home_creative_links %}
+      {% assign project = site.pages | where: "url", url | first %}
+      {% assign banner = project.title_banner %}
+      {% assign banner_image = banner.image_small | default: banner.image %}
+      {% if url == "/music/" %}
+        <a class="page__banner home-creativity__banner home-creativity__album" href="{{ base_path }}{{ project.url }}" aria-label="«Дети» — музыкальный альбом, записанный с друзьями в 2017–2019">
+          <picture>
+            <source media="(max-width: 740px)" srcset="{{ base_path }}{{ banner_image }}">
+            <img class="page__banner-image" src="{{ base_path }}/images/home/children-album.webp" alt="" loading="lazy">
+          </picture>
+          <span class="page__banner-title">{{ banner.text | escape }}</span>
+          <span class="home-creativity__album-description">музыкальный альбом, записанный с друзьями в 2017–2019</span>
+        </a>
+      {% else %}
+        <a class="page__banner home-creativity__banner" href="{{ base_path }}{{ project.url }}"{% if url == "/photos/" %} lang="en"{% endif %}>
+          <img class="page__banner-image" src="{{ base_path }}{{ banner_image }}" style="object-position: {{ banner.position }}" alt="" loading="lazy">
+          <span class="page__banner-title">{{ banner.text | escape }}</span>
+        </a>
+      {% endif %}
+    {% endfor %}
+  </nav>
+</div>
+
+<script>
+(() => {
+  const list = document.getElementById('home-favorite-poems');
+  const template = document.getElementById('home-favorite-poem-pool');
+  const poems = Array.from(template.content.children);
+  const remaining = poems.map((_, index) => index);
+  const selected = [];
+  while (selected.length < 3 && remaining.length) {
+    const index = Math.floor(Math.random() * remaining.length);
+    selected.push(remaining.splice(index, 1)[0]);
+  }
+  selected.sort((a, b) => a - b);
+  list.replaceChildren(...selected.map(index => poems[index]));
+})();
+</script>

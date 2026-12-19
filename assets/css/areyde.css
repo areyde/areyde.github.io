@@ -1742,7 +1742,8 @@ html[data-theme="dark"] .page__banner--empty {
 }
 
 .archive .page__banner-title,
-html[data-theme="dark"] .archive .page__banner-title {
+html[data-theme="dark"] .archive .page__banner-title,
+.home-creativity .page__banner-title {
   position: relative;
   z-index: 1;
   margin: 0;
@@ -2825,6 +2826,7 @@ html.photo-viewer-open body {
 
 .page__content .home-section-heading {
   margin-top: 1.8rem;
+  text-align: center;
 }
 
 .home-research__publications {
@@ -3032,7 +3034,139 @@ html.photo-viewer-open body {
   }
 }
 
+.home-creativity {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: clamp(0.9rem, 2vw, 1.4rem);
+}
+
+.home-creativity__poetry-heading {
+  margin: 0;
+}
+
+.page__content a.home-creativity__banner {
+  margin: 0;
+  color: #fff;
+  text-decoration: none;
+}
+
+.home-creativity__banner:focus-visible {
+  outline: 2px solid var(--site-accent);
+  outline-offset: 3px;
+}
+
+.home-creativity__banner .page__banner-image {
+  transition: filter 180ms ease;
+}
+
+.home-creativity__banner:is(:hover, :focus-visible) .page__banner-image {
+  filter: brightness(1.1);
+}
+
+.home-creativity__poetry-heading .page__banner {
+  height: clamp(7.5rem, 14vw, 10rem);
+}
+
+.home-creativity .home-creativity__poetry-heading .page__banner-title {
+  font-size: clamp(2rem, 4.8vw, 3rem);
+}
+
+.page__content .home-creativity__description {
+  margin: 0.65rem 0 1.05rem;
+  color: var(--site-ink-soft);
+}
+
+.home-creativity__poems + .home-creativity__poems {
+  margin-top: 1rem;
+}
+
+.home-creativity__poems h4 {
+  margin: 0 0 0.25rem;
+  font-size: 1rem;
+}
+
+.home-creativity__poems .poem-item {
+  padding-inline: 0.45rem;
+}
+
+.home-creativity__poems .poem-item--favorite {
+  border-radius: var(--site-radius);
+  box-shadow: none;
+  clip-path: none;
+}
+
+.home-creativity__links {
+  display: grid;
+  grid-template-rows: minmax(6rem, 1fr) auto minmax(6rem, 1fr);
+  gap: 0.85rem;
+}
+
+.home-creativity__links .page__banner {
+  height: auto;
+  min-width: 0;
+}
+
+.home-creativity .home-creativity__links .page__banner-title {
+  font-size: clamp(1.45rem, 3vw, 2.15rem);
+}
+
+.home-creativity__album {
+  aspect-ratio: 1;
+}
+
+.home-creativity__album::after {
+  content: none;
+}
+
+.home-creativity__album .page__banner-title {
+  display: none;
+}
+
+.home-creativity__album-description {
+  position: absolute;
+  z-index: 1;
+  top: 64%;
+  max-width: 87%;
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+  background: rgba(32, 24, 17, 0.82);
+  color: #fff;
+  font-size: 0.76rem;
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
 @media (max-width: 740px) {
+  .home-creativity {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .home-creativity__links {
+    grid-template-rows: repeat(3, 7rem);
+  }
+
+  .home-creativity__album {
+    aspect-ratio: auto;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+
+  .home-creativity__album::after {
+    content: "";
+  }
+
+  .home-creativity__album .page__banner-title {
+    display: block;
+  }
+
+  .home-creativity__album-description {
+    position: relative;
+    top: auto;
+    background: none;
+    text-shadow: 0 1px 3px #281c0a, 0 0 10px #281c0a;
+  }
+
   .home-visualizations {
     grid-auto-rows: 1fr;
   }
@@ -3057,7 +3191,8 @@ html.photo-viewer-open body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .home-card__photo {
+  .home-card__photo,
+  .home-creativity__banner .page__banner-image {
     transition: none;
   }
 }
