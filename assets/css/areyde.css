@@ -3222,13 +3222,11 @@ html.photo-viewer-open body {
 }
 
 .home-beyond__alphyna {
-  container-type: inline-size;
   background: #263317;
 }
 
 .home-beyond__alphyna .page__banner-image {
-  /* Raise the faces above the title and keep the pointing hand in view. */
-  object-position: center max(72%, -18cqw);
+  object-position: center 45%;
 }
 
 @media (max-width: 740px) {
