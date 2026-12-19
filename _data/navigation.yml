@@ -1,19 +1,19 @@
 # main links links
 main:
-  - title: "Publications"
-    url: /publications/
+  - title: "About me"
+    url: /about/
 
-  - title: "Academic work"
-    url: /academic_work/
+  - title: "Research"
+    url: "/#research"
 
-  - title: 'Стихи'
-    url: /poetry/
+  - title: "Data & Visualizations"
+    url: "/#data-visualizations"
 
-  - title: "Chinese language"
-    url: /chinese/
+  - title: "Творчество"
+    url: "/#creativity"
 
-  - title: "Travels"
-    url: /travels/
+  - title: "Humanities"
+    url: "/#humanities"
 
   - title: 'Everything'
     url: /everything/

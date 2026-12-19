@@ -3174,6 +3174,19 @@ html.photo-viewer-open body {
   max-width: 88%;
 }
 
+@media (min-width: 741px) {
+  .home-creativity__caption {
+    font-size: 0.95rem;
+  }
+
+  .home-creativity__album .home-creativity__caption {
+    top: auto;
+    bottom: 7%;
+    max-width: 95%;
+    padding-inline: 0.25rem;
+  }
+}
+
 @media (max-width: 740px) {
   .home-creativity {
     grid-template-columns: minmax(0, 1fr);

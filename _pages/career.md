@@ -26,7 +26,7 @@ directions:
     
       Using SQL and Python, I studied the structure and features of millions of projects in Kotlin, Java, Python, JavaScript, Go, and other languages. Through this research, I helped Kotlin itself, nearly all JetBrains IDEs, and some AI Products make concrete decisions: e.g., sunset Kotlin features, define the project structure in our build system, and prioritize AI libraries to support. For the last two years, I maintained the entire analytical pipeline by myself: finding tasks, coming up with metrics, communicating the results, and following up to make sure they are useful.
       
-      Check out more details about [product analytics](https://areyde.com/career/#career-role-data-analyst), but more generally, I am simply a huge fan of diving into the data and making cool visualizations! Check out some of them [here](TODO).
+      Check out more details about [product analytics](https://areyde.com/career/#career-role-data-analyst), but more generally, I am simply a huge fan of diving into the data and making cool visualizations! Check out some of them [here](/#data-visualizations).
   - id: research
     title: Researcher
     intro: |-
