@@ -14,6 +14,14 @@ visualization_cards:
     image: /images/home/war-and-peace.webp
   - url: /travels/
     image: /images/home/travels.webp
+humanities_cards:
+  - url: /esotericism_and_eastern_studies/
+  - url: /library/
+    image: /images/home/library-shelves.webp
+    mobile_image: /images/library/library-og.jpg
+  - url: /favorite_philosophers/
+    image: /images/home/philosophers-tiers.webp
+    mobile_image: /images/philosophers/philosophers-og.jpg
 ---
 
 {% include base_path %}
@@ -41,44 +49,55 @@ visualization_cards:
 
 <h2 class="home-section-heading" id="research">Research</h2>
 
+{% assign everything = site.pages | where: "url", "/everything/" | first %}
+{% assign home_research_group = everything.groups | where: "title", "Research" | first %}
+{% assign home_publications_link = home_research_group.items | where: "url", "/publications/" | first %}
 {% assign home_papers = site.publications | concat: site.publicationsphilosophy | concat: site.publicationsphysics | where_exp: "paper", "paper.status != 'thesis'" %}
 {% assign home_latest_papers = home_papers | sort: "date" | reverse %}
 
 <div class="home-research" markdown="0">
   <section class="home-research__publications" aria-labelledby="home-publications">
     <h3 class="home-research__publications-title" id="home-publications">
-      <a class="home-research__link" href="{{ base_path }}/publications/">
-        <span>Publications</span>
+      <a class="home-research__link" href="{{ base_path }}{{ home_publications_link.url }}">
+        {% include highlight-icon.html name="papers" %}
+        <span>
+          <strong>{{ home_publications_link.title | escape }}</strong>
+          <span class="home-research__link-description">{{ home_publications_link.description | escape }}</span>
+        </span>
       </a>
     </h3>
 
-    <div class="home-research__summary">
-      <p>In total, I published <strong>{{ home_papers.size }} papers and preprints</strong>, mostly in software engineering and AI, with a couple in laser physics. The list also contains my theses.</p>
-      <a class="home-research__scholar" href="{{ site.author.googlescholar }}">
-        <span class="site-highlight__label">Google Scholar</span>
-        <span class="home-research__scholar-metrics">
-          <span><strong>{{ site.data.citations.total }}</strong> citations</span>
-          <span>h-index <strong>{{ site.data.citations.h_index }}</strong></span>
-        </span>
-      </a>
-    </div>
+    <div>
+      <div class="home-research__summary">
+        <p>In total, I published <strong>{{ home_papers.size }} papers and preprints</strong>, mostly in software engineering and AI, with a couple in laser physics. The list also contains my theses.</p>
+        <a class="home-research__scholar" href="{{ site.author.googlescholar }}">
+          <span class="site-highlight__label">Google Scholar</span>
+          <span class="home-research__scholar-metrics">
+            <span><strong>{{ site.data.citations.total }}</strong> citations</span>
+            <span>h-index <strong>{{ site.data.citations.h_index }}</strong></span>
+          </span>
+        </a>
+      </div>
 
-    <section class="home-research__papers" aria-labelledby="home-latest-papers">
-      <p class="home-research__papers-label" id="home-latest-papers">Three latest papers:</p>
-      {% for post in home_latest_papers limit: 3 %}
-        {% include archive-single.html date=true %}
-      {% endfor %}
-    </section>
+      <section class="home-research__papers" aria-labelledby="home-latest-papers">
+        <p class="home-research__papers-label" id="home-latest-papers">Three latest papers:</p>
+        {% for post in home_latest_papers limit: 3 %}
+          {% include archive-single.html date=true %}
+        {% endfor %}
+      </section>
+    </div>
   </section>
 
   <nav class="home-research__links" aria-label="More research">
     <a class="home-research__link" href="{{ base_path }}/academic_work/">
+      {% include highlight-icon.html name="teaching" %}
       <span>
         <strong>Academic work</strong>
         <span class="home-research__link-description">conferences, service, review, and teaching</span>
       </span>
     </a>
     <a class="home-research__link" href="{{ base_path }}/datasets_and_tools/">
+      {% include highlight-icon.html name="scale" %}
       <span>
         <strong>Datasets, benchmarks, &amp; tools</strong>
         <span class="home-research__link-description">reusable artifacts from my research</span>
@@ -89,7 +108,6 @@ visualization_cards:
 
 <h2 class="home-section-heading" id="data-visualizations">Data &amp; Visualizations</h2>
 
-{% assign everything = site.pages | where: "url", "/everything/" | first %}
 {% assign visualization_group = everything.groups | where: "title", "Data & Visualizations" | first %}
 <nav class="home-visualizations" aria-labelledby="data-visualizations" markdown="0">
   {% for card in page.visualization_cards %}
@@ -106,6 +124,8 @@ visualization_cards:
 
 <h2 class="home-section-heading" id="creativity" lang="ru">Творчество</h2>
 
+{% assign home_creativity_group = everything.groups | where: "title", "Творчество" | first %}
+{% assign home_poetry_card = home_creativity_group.items | where: "url", "/poetry/" | first %}
 {% assign home_poetry = site.pages | where: "url", "/poetry/" | first %}
 {% assign home_poems = site.pages | where: "layout", "poem" | sort: "date" | reverse %}
 {% assign home_favorites = home_poems | where: "favorite", true %}
@@ -118,9 +138,9 @@ visualization_cards:
       <a class="page__banner home-creativity__banner" href="{{ base_path }}{{ home_poetry.url }}">
         <img class="page__banner-image" src="{{ base_path }}{{ home_poetry.title_banner.image_small | default: home_poetry.title_banner.image }}" style="object-position: {{ home_poetry.title_banner.position }}" alt="" loading="lazy">
         <span class="page__banner-title">{{ home_poetry.title_banner.text | escape }}</span>
+        <span class="home-creativity__caption">{{ home_poetry_card.description | escape }}</span>
       </a>
     </h3>
-    <p class="home-creativity__description">бесконечно обновляемый сборник стихов</p>
 
     <section class="home-creativity__poems" aria-labelledby="home-new-poems-title">
       <h4 id="home-new-poems-title">Последние три стиха</h4>
@@ -149,21 +169,23 @@ visualization_cards:
   <nav class="home-creativity__links" aria-label="Другие творческие проекты">
     {% for url in home_creative_links %}
       {% assign project = site.pages | where: "url", url | first %}
+      {% assign project_card = home_creativity_group.items | where: "url", url | first %}
       {% assign banner = project.title_banner %}
       {% assign banner_image = banner.image_small | default: banner.image %}
       {% if url == "/music/" %}
-        <a class="page__banner home-creativity__banner home-creativity__album" href="{{ base_path }}{{ project.url }}" aria-label="«Дети» — музыкальный альбом, записанный с друзьями в 2017–2019">
+        <a class="page__banner home-creativity__banner home-creativity__album" href="{{ base_path }}{{ project.url }}" aria-label="{{ banner.text | escape }} — {{ project_card.description | escape }}">
           <picture>
             <source media="(max-width: 740px)" srcset="{{ base_path }}{{ banner_image }}">
             <img class="page__banner-image" src="{{ base_path }}/images/home/children-album.webp" alt="" loading="lazy">
           </picture>
           <span class="page__banner-title">{{ banner.text | escape }}</span>
-          <span class="home-creativity__album-description">музыкальный альбом, записанный с друзьями в 2017–2019</span>
+          <span class="home-creativity__caption">{{ project_card.description | escape }}</span>
         </a>
       {% else %}
         <a class="page__banner home-creativity__banner" href="{{ base_path }}{{ project.url }}"{% if url == "/photos/" %} lang="en"{% endif %}>
           <img class="page__banner-image" src="{{ base_path }}{{ banner_image }}" style="object-position: {{ banner.position }}" alt="" loading="lazy">
           <span class="page__banner-title">{{ banner.text | escape }}</span>
+          <span class="home-creativity__caption">{{ project_card.description | escape }}</span>
         </a>
       {% endif %}
     {% endfor %}
@@ -185,3 +207,22 @@ visualization_cards:
   list.replaceChildren(...selected.map(index => poems[index]));
 })();
 </script>
+
+<h2 class="home-section-heading" id="humanities">Humanities</h2>
+
+{% assign home_humanities = everything.groups | where: "title", "Humanities" | first %}
+<nav class="home-humanities" aria-labelledby="humanities" markdown="0">
+  {% for card in page.humanities_cards %}
+    {% assign item = home_humanities.items | where: "url", card.url | first %}
+    <a class="home-card" href="{{ base_path }}{{ item.url }}"{% if item.lang %} lang="{{ item.lang }}"{% endif %}>
+      <picture class="home-humanities__art">
+        {% if card.mobile_image %}<source media="(max-width: 740px)" srcset="{{ base_path }}{{ card.mobile_image }}">{% endif %}
+        <img class="home-card__photo" src="{{ base_path }}{{ card.image | default: item.image }}" alt="" loading="lazy" decoding="async">
+      </picture>
+      <span class="home-card__copy">
+        <strong class="home-card__title">{{ item.title | escape }}</strong>
+        <span class="home-card__description">{{ item.description | escape }}</span>
+      </span>
+    </a>
+  {% endfor %}
+</nav>
