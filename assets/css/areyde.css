@@ -2806,7 +2806,7 @@ html.photo-viewer-open body {
 .home-card--career .home-card__photo {
   object-position: center 23%;
   transform: scale(1.55);
-  transform-origin: center top;
+  transform-origin: 42% top;
 }
 
 .page__content .home-intro__links .home-card {
@@ -2855,8 +2855,16 @@ html.photo-viewer-open body {
   text-wrap: balance;
 }
 
+.home-intro__links .home-card__copy {
+  padding-block-end: clamp(0.3rem, 1vw, 0.65rem);
+}
+
 .home-intro__links .home-card__title {
   font-size: clamp(0.8rem, 1.16vw, 0.91rem);
+}
+
+.home-card--career .home-card__title {
+  line-height: 1.08;
 }
 
 .home-intro__links .home-card__description {
