@@ -3027,9 +3027,10 @@ html.photo-viewer-open body {
   background: var(--site-sand);
 }
 
-/* Data & Visualizations and Humanities: the picture under a light shade,
-   and a paler halo right behind the text, so both the picture and the text
-   read. */
+/* Data & Visualizations and Humanities: the picture under a pale shade,
+   paler in the middle and fading out gradually towards the edges, so the
+   picture shows but the section stays calm next to the bright Творчество.
+   A soft glow of the page color around the letters keeps the text readable. */
 .home-visualizations,
 .home-humanities,
 .home-creativity,
@@ -3044,7 +3045,12 @@ html.photo-viewer-open body {
 }
 
 :is(.home-visualizations, .home-humanities) > .home-card::after {
-  background: color-mix(in srgb, var(--site-paper) 22%, transparent);
+  background: radial-gradient(
+    ellipse 80% 75% at center,
+    color-mix(in srgb, var(--site-paper) 76%, transparent),
+    color-mix(in srgb, var(--site-paper) 60%, transparent) 55%,
+    color-mix(in srgb, var(--site-paper) 42%, transparent)
+  );
 }
 
 .home-visualizations .home-card__photo {
@@ -3062,22 +3068,19 @@ html.photo-viewer-open body {
 
 :is(.home-visualizations, .home-humanities) .home-card__copy {
   justify-self: center;
-  padding: 1.4rem 2.2rem;
-  background: radial-gradient(
-    closest-side,
-    color-mix(in srgb, var(--site-paper) 90%, transparent) 45%,
-    color-mix(in srgb, var(--site-paper) 62%, transparent) 72%,
-    transparent
-  );
 }
 
-/* Dark paintings: a little lighter, so the halo does not look like a fog. */
+:is(.home-visualizations, .home-humanities) :is(.home-card__title, .home-card__description) {
+  text-shadow: 0 0 6px var(--site-paper), 0 0 2px var(--site-paper);
+}
+
+/* Dark paintings: a little lighter, so they do not turn muddy under the shade. */
 .home-humanities .home-card--bright-art .home-card__photo {
-  filter: brightness(1.18) saturate(1.05);
+  filter: brightness(1.12) saturate(1.05);
 }
 
 .home-humanities .home-card--bright-art:is(:hover, :focus-visible) .home-card__photo {
-  filter: brightness(1.3) saturate(1.15);
+  filter: brightness(1.24) saturate(1.15);
 }
 
 .home-humanities__art {
@@ -3333,8 +3336,10 @@ html.photo-viewer-open body {
     gap: 1rem;
   }
 
+  /* Under the text, the two cards stand in the middle (on tablets they do
+     not fill the width). */
   .home-intro__links {
-    justify-self: start;
+    justify-self: center;
   }
 
   .home-research {
