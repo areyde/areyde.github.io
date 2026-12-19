@@ -1,9 +1,13 @@
 {%- comment -%}
-  A large line icon for a highlight tile, included with name="papers" and so on.
-  One colour (currentColor), drawn on a 24x24 grid; areyde.css places it on the right of the tile.
+  A line icon drawn on a 24x24 grid using currentColor.
+  Pass icon_class to use it outside highlight tiles.
 {%- endcomment -%}
-<svg class="site-highlight__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<svg class="{{ include.icon_class | default: 'site-highlight__icon' }}" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
 {%- case include.name -%}
+{%- when "person" -%}
+<circle cx="12" cy="7.5" r="3.3"/><path d="M5 21v-1.8a7 7 0 0 1 14 0V21"/>
+{%- when "pen" -%}
+<path d="M12 19h8M4 20l1.1-4.8L15.7 4.6a1.8 1.8 0 0 1 2.5 0l1.2 1.2a1.8 1.8 0 0 1 0 2.5L8.8 18.9 4 20ZM14.3 6l3.7 3.7"/>
 {%- when "papers" -%}
 <path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h5M10 15h5M10 18h3"/>
 {%- when "awards" -%}

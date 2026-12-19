@@ -2,18 +2,23 @@
 main:
   - title: "About me"
     url: /about/
+    icon: person
 
   - title: "Research"
     url: "/#research"
+    icon: reviewing
 
   - title: "Data & Visualizations"
     url: "/#data-visualizations"
+    icon: visualization
 
   - title: "Творчество"
     url: "/#creativity"
+    icon: pen
 
   - title: "Humanities"
     url: "/#humanities"
+    icon: humanities
 
   - title: 'Everything'
     url: /everything/

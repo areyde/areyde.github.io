@@ -11,7 +11,7 @@
           {% unless link.pinned %}
             {% if link.url contains 'http' %}{% assign domain = '' %}{% else %}{% assign domain = base_path %}{% endif %}
             {% assign url_start = page.url | slice: 0, link.url.size %}
-            <li><a href="{{ domain }}{{ link.url }}"{% if url_start == link.url %} aria-current="page"{% endif %}>{{ link.title }}</a></li>
+            <li><a href="{{ domain }}{{ link.url }}"{% if url_start == link.url %} aria-current="page"{% endif %}>{% if link.icon %}{% include highlight-icon.html name=link.icon icon_class="site-header__nav-icon" %}{% endif %}{{ link.title }}</a></li>
           {% endunless %}
         {% endfor %}
       </ul>

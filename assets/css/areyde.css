@@ -821,8 +821,7 @@ a.site-highlight.site-highlight--stat:hover {
 .site-header__nav ul {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
-  column-gap: clamp(1.6rem, 2.4vw, 2.15rem);
+  column-gap: clamp(0.65rem, 3vw - 1rem, 1.55rem);
   margin: 0;
   padding: 0 0.2rem;
   list-style: none;
@@ -836,12 +835,24 @@ a.site-highlight.site-highlight--stat:hover {
 }
 
 .site-header__nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
   padding: 0.2rem 0;
   border-bottom: 2px solid transparent;
   color: var(--site-ink-soft);
   font-size: 0.9rem;
   white-space: nowrap;
   transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.site-header__nav-icon {
+  flex: none;
+  width: 1.05rem;
+  height: 1.05rem;
+  color: var(--site-link);
+  opacity: 0.78;
+  stroke-width: 1.65;
 }
 
 .site-header__nav a:hover {
@@ -934,6 +945,25 @@ html {
    the Я, on phones only (on wider screens it is under the text). */
 .site-header__back {
   display: none;
+}
+
+@media (601px <= width <= 1024px) {
+  .site-header .site-header__inner {
+    gap: 0.8rem;
+  }
+
+  .site-header__nav ul {
+    column-gap: 0.5rem;
+  }
+
+  .site-header__nav a {
+    gap: 0.25rem;
+  }
+
+  .site-header__nav-icon {
+    width: 0.9rem;
+    height: 0.9rem;
+  }
 }
 
 /* On phones: only the mark, the way back and "Everything else". */
