@@ -2804,9 +2804,9 @@ html.photo-viewer-open body {
 }
 
 .home-card--career .home-card__photo {
-  object-position: center 26%;
-  transform: scale(1.53);
-  transform-origin: 42% top;
+  object-position: center 24%;
+  transform: scale(1.46);
+  transform-origin: 39% top;
 }
 
 .page__content .home-intro__links .home-card {
