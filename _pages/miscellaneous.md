@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: '(Almost) everything'
+title: 'Everything'
 description: "A map of all the pages on the website."
 permalink: /everything/
 author_profile: true
@@ -20,7 +20,7 @@ groups:
   - title: 'Research'
     items:
       - title: 'Publications'
-        description: 'all my papers — AI & SE, lasers, and a bit of humanities'
+        description: 'all my papers — AI & SE, lasers, and a pinch of humanities'
         url: /publications/
         chart: true
         image: /images/everything/publications.webp
@@ -105,13 +105,11 @@ groups:
       - title: 'Library of humanities'
         description: 'my virtual library of finished books on humanities'
         url: /library/
-        image: /images/everything/library.webp
-        crop: [109.915, -5.949, -21.671]
+        image: /images/everything/library-interior.jpg
       - title: 'Favorite philosophers'
         description: 'a completely unnecessary list of my favorite thinkers'
         url: /favorite_philosophers/
-        image: /images/everything/favorite-philosophers.webp
-        crop: [184.466, -29.903, -2.718]
+        image: /images/everything/philosophers-painting.jpg
   - title: 'Older & miscellaneous'
     items:
       - title: 'Interviews with researchers'

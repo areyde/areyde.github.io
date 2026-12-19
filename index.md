@@ -16,12 +16,13 @@ visualization_cards:
     image: /images/home/travels.webp
 humanities_cards:
   - url: /esotericism_and_eastern_studies/
+    image: /images/home/esotericism-engraving.jpg
+    mobile_image: /images/home/esotericism-engraving-mobile.jpg
   - url: /library/
-    image: /images/home/library-shelves.webp
-    mobile_image: /images/library/library-og.jpg
+    image: /images/home/library-interior.jpg
   - url: /favorite_philosophers/
-    image: /images/home/philosophers-tiers.webp
-    mobile_image: /images/philosophers/philosophers-og.jpg
+    image: /images/home/philosophers-painting.jpg
+    mobile_image: /images/home/philosophers-painting-mobile.jpg
 ---
 
 {% include base_path %}
@@ -69,7 +70,7 @@ humanities_cards:
 
     <div>
       <div class="home-research__summary">
-        <p>In total, I published <strong>{{ home_papers.size }} papers and preprints</strong>, mostly in software engineering and AI, with a couple in laser physics. The list also contains my theses.</p>
+        <p>In total, I published <strong>{{ home_papers.size }} papers and preprints</strong>, including all the main software engineering venues like ICSE, FSE, and ASE. Some papers received awards. The list also contains my theses.</p>
         <a class="home-research__scholar" href="{{ site.author.googlescholar }}">
           <span class="site-highlight__label">Google Scholar</span>
           <span class="home-research__scholar-metrics">

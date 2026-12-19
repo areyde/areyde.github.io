@@ -2772,19 +2772,26 @@ html.photo-viewer-open body {
   object-position: left 10%;
 }
 
-.home-card--career .home-card__photo {
-  opacity: 0.57;
+.page__content .home-intro__links .home-card {
+  background: #211c1a;
+}
+
+.home-intro__links .home-card__photo {
+  opacity: 1;
 }
 
 .home-card::after {
   content: "";
-  background: radial-gradient(
-    ellipse at center,
-    color-mix(in srgb, var(--site-paper) 90%, transparent) 22%,
-    color-mix(in srgb, var(--site-paper) 78%, transparent) 53%,
-    color-mix(in srgb, var(--site-paper) 35%, transparent)
-  );
   pointer-events: none;
+}
+
+.home-intro__links .home-card::after {
+  background: radial-gradient(
+    ellipse 70% 49% at center,
+    rgba(13, 9, 10, 0.7) 10%,
+    rgba(13, 9, 10, 0.56) 60%,
+    transparent 95%
+  );
 }
 
 .home-card__copy {
@@ -2808,6 +2815,11 @@ html.photo-viewer-open body {
   font-size: clamp(0.72rem, 1.15vw, 0.88rem);
   line-height: 1.25;
   text-wrap: balance;
+}
+
+.home-intro__links :is(.home-card__title, .home-card__description) {
+  color: #fff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
 }
 
 .page__content .home-card:is(:hover, :focus-visible) {
@@ -3179,6 +3191,10 @@ html.photo-viewer-open body {
 }
 
 @media (min-width: 741px) {
+  #home-favorite-poems > :last-child {
+    margin-block-end: 0;
+  }
+
   .home-image-banner__caption {
     font-size: 0.95rem;
   }

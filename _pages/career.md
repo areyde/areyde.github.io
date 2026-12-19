@@ -30,7 +30,7 @@ directions:
   - id: research
     title: Researcher
     intro: |-
-      I spent all my adult life in research, a total of ten years. Before joining the department leadership, I focused on my own research, mainly large-scale studies of software engineering & AI practices. I published at leading SE conferences (ASE, FSE, ICSE, etc.), amassing [1,200+ citations](https://scholar.google.com/citations?user=qb_dl6AAAAAJ&hl=en), and received Distinguished Paper & Distinguished Reviewer awards. Our 2025 empirical [study](https://areyde.com/publications/2025-02-01-ai-assistants-in-sdlc) of how AI assistants are used in practice gained 250+ citations and remains one of the most detailed of its kind.
+      I spent all my adult life in research, a total of ten years. Before joining the department leadership, I focused on my own research, mainly large-scale studies of software engineering & AI practices. I published at leading SE conferences (ASE, FSE, ICSE, etc.), amassing [1,300+ citations](https://scholar.google.com/citations?user=qb_dl6AAAAAJ&hl=en), and received Distinguished Paper & Distinguished Reviewer awards. Our 2025 empirical [study](https://areyde.com/publications/2025-02-01-ai-assistants-in-sdlc) of how AI assistants are used in practice gained 250+ citations and remains one of the most detailed of its kind.
       
       Before venturing into SE, I carried out research in [laser physics](https://areyde.com/physics_conferences/), and even in my further degrees in the humanities, I help [run conferences](https://areyde.com/esotericism_and_eastern_studies/) (in Russian). I just really like exploring stuff!
       
