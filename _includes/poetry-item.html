@@ -1,0 +1,9 @@
+{% assign poetry_item = include.poem %}
+{% assign poem_icon = poetry_item.painting.icon | default: poetry_item.painting.image %}
+<li class="poem-item{% if poetry_item.favorite %} poem-item--favorite{% endif %}">
+  <a class="poem-item__icon" href="{{ base_path }}{{ poetry_item.url }}" tabindex="-1" aria-hidden="true">{% if poem_icon %}<img src="{{ base_path }}{{ poem_icon }}" alt="" loading="lazy">{% endif %}</a>
+  <div class="poem-item__body">
+    <a class="poem-item__title" href="{{ base_path }}{{ poetry_item.url }}">{% if poetry_item.favorite %}{% include title-with-mark.html text=poetry_item.title name="heart" label="Любимое" %}{% else %}{{ poetry_item.title }}{% endif %}</a>
+    <span class="poem-item__meta">{{ poetry_item.date | date: "%d.%m.%Y" }}{% if poetry_item.city %}, {{ poetry_item.city }}{% endif %}</span>
+  </div>
+</li>
