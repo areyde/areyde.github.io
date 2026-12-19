@@ -2,9 +2,10 @@
 """
 update_citations.py  ·  GitHub Actions helper for Jekyll
 
-• Fetches total citation count from Google Scholar
+• Fetches the total citation count, the h-index, and the citations per year
+  (the bar chart on the profile) from Google Scholar
 • Retries through a small pool of free HTTPS proxies
-• Updates _data/citations.yml only when the number changes
+• Updates _data/citations.yml only when something changes
 """
 
 import logging
@@ -45,7 +46,7 @@ def fetch_metrics_with_retries(
     user_id: str,
     max_attempts: int = MAX_ATTEMPTS,
     wait_max_sec: int = WAIT_MAX_SEC,
-) -> tuple[int, int]:
+) -> tuple[int, int, dict[int, int]]:
 
     proxies = fetch_free_proxies(max_attempts)
 
@@ -70,19 +71,25 @@ def fetch_metrics_with_retries(
             # First lightweight profile fetch.
             profile = scholarly.search_author_id(user_id)
 
-            # Fetch ONLY the Scholar indices, not the entire profile.
-            profile = scholarly.fill(profile, sections=["indices"])
+            # Fetch ONLY the Scholar indices and the citations per year,
+            # not the entire profile (no publications).
+            profile = scholarly.fill(profile, sections=["indices", "counts"])
 
             total = profile["citedby"]
             h_index = profile["hindex"]
+            per_year = {
+                int(year): int(count)
+                for year, count in sorted(profile.get("cites_per_year", {}).items())
+            }
 
             logging.info(
-                "Success! Total citations = %s, h-index = %s",
+                "Success! Total citations = %s, h-index = %s, per year = %s",
                 total,
                 h_index,
+                per_year,
             )
 
-            return total, h_index
+            return total, h_index, per_year
 
         except Exception as e:
             logging.warning(
@@ -101,10 +108,7 @@ def fetch_metrics_with_retries(
 # ──────────────────────────── main routine ───────────────────────────── #
 
 def main() -> None:
-    total, h_index = fetch_metrics_with_retries(SCHOLAR_USER_ID)
-
-    # Prepare new data
-    new_data = {"total": total, "h_index": h_index}
+    total, h_index, per_year = fetch_metrics_with_retries(SCHOLAR_USER_ID)
 
     # Ensure _data directory exists
     CITATION_YAML.parent.mkdir(parents=True, exist_ok=True)
@@ -114,8 +118,18 @@ def main() -> None:
     if CITATION_YAML.exists():
         old_data = yaml.safe_load(CITATION_YAML.read_text()) or {}
 
+    # If Scholar returned no chart this time, keep the years we already have
+    # rather than wiping the chart on the homepage.
+    if not per_year:
+        per_year = old_data.get("per_year") or {}
+
+    # Prepare new data
+    new_data = {"total": total, "h_index": h_index}
+    if per_year:
+        new_data["per_year"] = per_year
+
     # Check if anything actually changed
-    if old_data.get("total") == total and old_data.get("h_index") == h_index:
+    if old_data == new_data:
         logging.info("Citation data unchanged – nothing to commit.")
         return
 

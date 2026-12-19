@@ -21,9 +21,7 @@
     - title: 'Publications'
       description: 'all my papers — AI & SE, lasers, and a pinch of humanities'
       url: /publications/
-      chart: true
       image: /images/everything/publications.webp
-      crop: [103.808, -1.325, -96.543]
     - title: 'Academic work'
       description: 'conferences, service, review, and teaching'
       url: /academic_work/
@@ -32,12 +30,10 @@
       description: 'reusable artifacts from my research'
       url: /datasets_and_tools/
       image: /images/everything/datasets-and-tools.webp
-      crop: [155.507, -10.87, -14.493]
     - title: 'Abstracts without proceedings'
       description: 'on laser physics at various local conferences in Russia'
       url: /physics_conferences/
       image: /images/everything/physics-conferences.webp
-      crop: [308.434, -164.458, -22.892]
 - title: 'Data & Visualizations'
   items:
     - title: 'Chinese language database'
@@ -60,13 +56,13 @@
       description: 'every place where I have ever been, with real plane trails'
       url: /travels/
       image: /images/everything/travels.webp
-      crop: [142.157, -18.039, -5.686]
+      crop: [142.262, -18.036, -10.714]
     - title: 'Istraživanje mesta u Srbiji'
       description: 'biking around Belgrade and Novi Sad'
       url: /srbija/
       lang: sr-Latn
       image: /images/everything/srbija.webp
-      crop: [139.862, -15.517, -23.103]
+      crop: [199.153, -17.797, -61.017]
 - title: 'Творчество'
   lang: ru
   items:
@@ -86,7 +82,7 @@
       description: 'some of my favorite photos that I ever made'
       url: /photos/
       image: /images/everything/photos.webp
-      crop: [153.651, -13.175, -5.556]
+      crop: [139.459, -7.297, -0.541]
     - title: '«Дети»'
       description: 'музыка, записанная с друзьями в 2017–2019 годах'
       url: /music/
@@ -99,7 +95,7 @@
       description: 'семинары и научные конференции, с которыми я помогаю'
       url: /esotericism_and_eastern_studies/
       lang: ru
-      image: /images/esotericism/aiem.jpg
+      image: /images/everything/esotericism.webp
     - title: 'Library of humanities'
       description: 'my virtual library of finished books on humanities'
       url: /library/
@@ -120,29 +116,25 @@
       url: /editorship/
       lang: ru
       image: /images/everything/editorship.webp
-      crop: [157.143, -28.571, -40.286]
     - title: 'WorldSkills'
       description: 'I participated in the Laser Technologies trade (2017)'
       url: /worldskills/
       image: /images/everything/worldskills.webp
-      crop: [281.69, -99.296, -6.69]
     - title: 'Summer camps'
       description: 'my summer work with kids (2016–2018)'
       url: /summer_camps/
       image: /images/everything/summer-camps.webp
-      crop: [196.923, -70.769, -6.769]
     - title: 'THE BRICS & EE Universities Summit'
       description: 'where I was a representative of Russian students (2016)'
       url: /brics/
       image: /images/everything/brics.webp
-      crop: [154.301, -26.882, -24.194]
     - title: '"Pathologic"'
       description: 'translation of a cult classic video game I took part in (2015)'
       url: /pathologic/
       image: /images/everything/pathologic.webp
-      crop: [393.571, -278.333, -6.429]
+      crop: [371.348, -251.685, 0.0]
     - title: '"Areyde"'
       description: 'where the name comes from (2008)'
       url: /areyde/
       image: /images/everything/areyde.webp
-      crop: [198.947, -43.86, -19.825]
+      crop: [260.938, -71.875, -40.625]
