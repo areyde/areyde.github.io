@@ -72,7 +72,7 @@ humanities_cards:
 
     <div>
       <div class="home-research__summary">
-        <p>In total, I published <strong>{{ home_papers.size }} papers and preprints</strong>, including all the main software engineering venues like ICSE, FSE, and ASE. Some papers even received awards!</p>
+        <p>In total, I published <strong>{{ home_papers.size }} papers and preprints</strong>, including all the main software engineering venues like ICSE, FSE, and ASE. The full list includes my theses too.</p>
         <a class="home-research__scholar" href="{{ site.author.googlescholar }}">
           <span class="site-highlight__label">Google Scholar</span>
           <span class="home-research__scholar-metrics">
