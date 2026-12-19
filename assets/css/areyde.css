@@ -2955,17 +2955,66 @@ html.photo-viewer-open body {
   margin: 0;
 }
 
+/* The Scholar box: the label and the two numbers on the left, the
+   citations per year as small bars on the right. */
 .home-research__scholar {
-  display: block;
-  padding: 0.65rem 0.8rem;
+  display: grid;
+  grid-template-columns: auto minmax(6.5rem, 1fr);
+  align-items: end;
+  column-gap: 1.1rem;
+  width: 18.5rem;
+  padding: 0.65rem 0.8rem 0.55rem;
+}
+
+.home-research__scholar .site-highlight__label {
+  grid-column: 1;
+  align-self: start;
 }
 
 .home-research__scholar-metrics {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.25rem 0.75rem;
+  flex-direction: column;
+  gap: 0.1rem;
+  grid-column: 1;
   color: var(--site-ink-soft);
   font-size: 0.82rem;
+  white-space: nowrap;
+}
+
+.home-research__scholar-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.2rem;
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  justify-self: end;
+  width: 100%;
+  max-width: 11rem;
+}
+
+.home-research__scholar-year {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  color: var(--site-muted);
+  font-size: 0.6rem;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+/* --bar: the year's citations as a share of the best year, 0 to 100. */
+.home-research__scholar-bar {
+  width: 100%;
+  height: calc(var(--bar) * 0.026rem);
+  min-height: 2px;
+  border-radius: 2px 2px 0 0;
+  background: color-mix(in srgb, var(--site-link) 55%, transparent);
+}
+
+.home-research__scholar-year:last-child .home-research__scholar-bar {
+  background: var(--site-link);
 }
 
 .home-research__scholar-metrics strong {
@@ -3015,6 +3064,68 @@ html.photo-viewer-open body {
   margin: 0 0 0.55rem;
 }
 
+/* The latest papers: a round picture from each paper on the left, like the
+   paintings of the poems (icon in the paper's front matter). */
+.archive__item--icon {
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr);
+  column-gap: 0.9rem;
+}
+
+.archive__item--icon > * {
+  grid-column: 2;
+}
+
+.archive__item--icon > .archive__item-icon {
+  grid-column: 1;
+  grid-row: 1 / span 3;
+  align-self: start;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  overflow: hidden;
+  border-radius: 50%;
+  background: var(--site-sand);
+  box-shadow: 0 0 0 1px var(--site-line);
+  color: var(--site-muted);
+}
+
+.archive__item-icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.archive__item-icon-fallback {
+  width: 55%;
+  height: 55%;
+}
+
+html[data-theme="dark"] .archive__item-icon img {
+  filter: brightness(0.88);
+}
+
+@media (max-width: 600px) {
+  .archive__item--icon {
+    grid-template-columns: 44px minmax(0, 1fr);
+    column-gap: 0.75rem;
+  }
+
+  /* The icon beside the title and the authors; the venue and the links
+     take the whole width under them. */
+  .archive__item--icon > .archive__item-icon {
+    grid-row: 1 / span 2;
+    width: 44px;
+    height: 44px;
+  }
+
+  .archive__item--icon > :not(.archive__item-icon, .archive__item-title, .archive__item-meta) {
+    grid-column: 1 / -1;
+  }
+}
+
 .home-research__papers .archive__item--key {
   margin-top: 0;
   padding: 0;
@@ -3047,10 +3158,10 @@ html.photo-viewer-open body {
 :is(.home-visualizations, .home-humanities) > .home-card::after {
   background: radial-gradient(
     ellipse 80% 75% at center,
-    color-mix(in srgb, var(--site-paper) 90%, transparent),
-    color-mix(in srgb, var(--site-paper) 83%, transparent) 35%,
-    color-mix(in srgb, var(--site-paper) 65%, transparent) 70%,
-    color-mix(in srgb, var(--site-paper) 50%, transparent)
+    color-mix(in srgb, var(--site-paper) 94%, transparent),
+    color-mix(in srgb, var(--site-paper) 89%, transparent) 35%,
+    color-mix(in srgb, var(--site-paper) 72%, transparent) 70%,
+    color-mix(in srgb, var(--site-paper) 56%, transparent)
   );
 }
 
@@ -3363,24 +3474,7 @@ html.photo-viewer-open body {
   }
 
   .home-research__scholar {
-    display: grid;
-    grid-template-columns: auto minmax(0, 1fr);
-    align-items: center;
-    gap: 0.5rem;
-    min-height: 2.75rem;
-    padding-inline: 0.65rem;
-  }
-
-  .home-research__scholar .site-highlight__label {
-    margin: 0;
-  }
-
-  .home-research__scholar-metrics {
-    justify-content: flex-end;
-  }
-
-  .home-research__scholar-metrics > span {
-    white-space: nowrap;
+    width: min(100%, 22rem);
   }
 }
 

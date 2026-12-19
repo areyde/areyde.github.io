@@ -83,13 +83,25 @@ humanities_cards:
             <span><strong>{% include number.html value=site.data.citations.total %}</strong> citations</span>
             <span>h-index <strong>{{ site.data.citations.h_index }}</strong></span>
           </span>
+          {% comment %} Citations per year, as on the Scholar profile (per_year in _data/citations.yml). {% endcomment %}
+          {% assign scholar_years = site.data.citations.per_year %}
+          {% if scholar_years %}
+            {% assign scholar_max = 1 %}
+            {% for year in scholar_years %}{% if year[1] > scholar_max %}{% assign scholar_max = year[1] %}{% endif %}{% endfor %}
+          <span class="home-research__scholar-chart" aria-hidden="true">
+            {% for year in scholar_years %}
+              {% assign year_label = year[0] | append: "" | slice: 2, 2 %}
+            <span class="home-research__scholar-year" title="{{ year[0] }}: {{ year[1] }} citations"><span class="home-research__scholar-bar" style="--bar: {{ year[1] | times: 100 | divided_by: scholar_max }}"></span>'{{ year_label }}</span>
+            {% endfor %}
+          </span>
+          {% endif %}
         </a>
       </div>
 
       <section class="home-research__papers" aria-labelledby="home-latest-papers">
         <p class="home-research__papers-label" id="home-latest-papers">Three latest papers:</p>
         {% for post in home_latest_papers limit: 3 %}
-          {% include archive-single.html date=true citations=false %}
+          {% include archive-single.html date=true citations=false icon=true %}
         {% endfor %}
       </section>
     </div>
