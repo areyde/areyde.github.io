@@ -29,7 +29,7 @@ author_profile: true
 {% include base_path %}
 
 <p class="site-muted">While doing my Bachelor's and Master's degrees in Laser Technologies at <a href="https://en.itmo.ru/">ITMO University</a>, I participated in various conferences.
-Most of them did not have indexed <a href="https://areyde.com/publications/">publications or proceedings</a> per se, they only published books of abstracts.
+Most of them did not have indexed <a href="{{ base_path }}/publications/">publications or proceedings</a> per se, they only published books of abstracts.
 Here, I collected all my posters and short talks from such conferences.</p>
 
 <dl class="site-timeline physics-timeline">
@@ -72,13 +72,13 @@ Here, I collected all my posters and short talks from such conferences.</p>
         <span class="physics-talk__meta">Presented on October 2nd, 2018, at <a href="https://ultrafastlight.lebedev.ru/">UltrafastLight'18</a>.</span>
       </li>
       <li>
-        <a class="physics-talk__title" href="https://areyde.com/files/cys2018/advisory.pdf">Studying the Spectra of Laser-induced Plasma of Pharmaceuticals for Their Analysis</a>
+        <a class="physics-talk__title" href="{{ base_path }}/files/cys2018/advisory.pdf">Studying the Spectra of Laser-induced Plasma of Pharmaceuticals for Their Analysis</a>
         <span class="physics-talk__authors">Sofia Sviridova, Ekaterina Karpova, Ivan Yakovlev, and Yaroslav Golubev</span>
         <span class="physics-talk__meta">Presented on April 20th, 2018, at <a href="https://kmu.itmo.ru/static/English/54/English">CYS'18</a> <span class="archive__item-flag" data-tip="In Russian"><svg viewBox="0 0 9 6" role="img" aria-label="In Russian"><rect width="9" height="2" fill="#eeeeee"/><rect y="2" width="9" height="2" fill="#018de9"/><rect y="4" width="9" height="2" fill="#db0d20"/></svg></span></span>
         <span class="physics-talk__award site-award">🏆 Gratitude Award at the Section for High School Students 🏆</span>
       </li>
       <li>
-        <a class="physics-talk__title" href="https://areyde.com/files/cys2018/abstract.pdf">The Dynamics of Laser Ablation Thresholds of Bulk and Thin-film Aluminum Targets under the Influence of Double Femtosecond Laser Pulses</a>
+        <a class="physics-talk__title" href="{{ base_path }}/files/cys2018/abstract.pdf">The Dynamics of Laser Ablation Thresholds of Bulk and Thin-film Aluminum Targets under the Influence of Double Femtosecond Laser Pulses</a>
         <span class="physics-talk__authors">Yaroslav Golubev and Andrey Samokhvalov</span>
         <span class="physics-talk__meta">Presented on April 19th, 2018, at <a href="https://kmu.itmo.ru/static/English/54/English">CYS'18</a> <span class="archive__item-flag" data-tip="In Russian"><svg viewBox="0 0 9 6" role="img" aria-label="In Russian"><rect width="9" height="2" fill="#eeeeee"/><rect y="2" width="9" height="2" fill="#018de9"/><rect y="4" width="9" height="2" fill="#db0d20"/></svg></span></span>
         <span class="physics-talk__award site-award">🏆 Winner of the Contest for Getting into the Master's Program 🏆</span>
@@ -89,7 +89,7 @@ Here, I collected all my posters and short talks from such conferences.</p>
   <dd>
     <ul class="physics-talks">
       <li>
-        <a class="physics-talk__title" href="https://areyde.com/files/cys2017/abstract.pdf">Laser-induced Formation of Nanostructures from Silver Films under the Influence of Nanosecond Pulses</a>
+        <a class="physics-talk__title" href="{{ base_path }}/files/cys2017/abstract.pdf">Laser-induced Formation of Nanostructures from Silver Films under the Influence of Nanosecond Pulses</a>
         <span class="physics-talk__authors">Pavel Varlamov, Yaroslav Golubev, Ilnur Aminov, and Eduard Ageev</span>
         <span class="physics-talk__meta">Presented on April 20th, 2017, at <a href="https://kmu.itmo.ru/static/English/54/English">CYS'17</a> <span class="archive__item-flag" data-tip="In Russian"><svg viewBox="0 0 9 6" role="img" aria-label="In Russian"><rect width="9" height="2" fill="#eeeeee"/><rect y="2" width="9" height="2" fill="#018de9"/><rect y="4" width="9" height="2" fill="#db0d20"/></svg></span></span>
         <span class="physics-talk__award site-award">🏆 Best Student's Talk Award 🏆</span>
@@ -100,7 +100,7 @@ Here, I collected all my posters and short talks from such conferences.</p>
   <dd>
     <ul class="physics-talks">
       <li>
-        <a class="physics-talk__title" href="https://areyde.com/files/flamn2016/book_of_abstracts.pdf#page=138">Laser-induced Formation of Nanoparticles from the Ultra-thin Metal Films in the Air</a>
+        <a class="physics-talk__title" href="{{ base_path }}/files/flamn2016/book_of_abstracts.pdf#page=138">Laser-induced Formation of Nanoparticles from the Ultra-thin Metal Films in the Air</a>
         <span class="physics-talk__authors">Yaroslav Golubev, Pavel Varlamov, Ilnur Aminov, Eduard Ageev, and Galina Odintsova</span>
         <span class="physics-talk__meta">Presented on June 30th, 2016, at <a href="https://flamn.itmo.ru/">FLAMN'16</a>.</span>
       </li>
@@ -110,7 +110,7 @@ Here, I collected all my posters and short talks from such conferences.</p>
   <dd>
     <ul class="physics-talks">
       <li>
-        <a class="physics-talk__title" href="https://areyde.com/files/cys2014/abstract.pdf">Applying Fabry–Pérot Interferometer in the Sensory Element of a Static Gravimeter</a>
+        <a class="physics-talk__title" href="{{ base_path }}/files/cys2014/abstract.pdf">Applying Fabry–Pérot Interferometer in the Sensory Element of a Static Gravimeter</a>
         <span class="physics-talk__authors">Yaroslav Golubev, Timur Efimov, and Anastasiya Smirnova</span>
         <span class="physics-talk__meta">Presented on April 10th, 2014, at <a href="https://kmu.itmo.ru/static/English/54/English">CYS'14</a> <span class="archive__item-flag" data-tip="In Russian"><svg viewBox="0 0 9 6" role="img" aria-label="In Russian"><rect width="9" height="2" fill="#eeeeee"/><rect y="2" width="9" height="2" fill="#018de9"/><rect y="4" width="9" height="2" fill="#db0d20"/></svg></span></span>
       </li>

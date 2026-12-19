@@ -39,9 +39,9 @@ From the very start, JetBrains Research published everything we were legally all
 <h2 id="tools">Tools</h2>
 
 <p class="site-muted">In my research, I have personally developed and maintained only one tool: 
-<a href="https://areyde.com/tools/buckwheat"><b>Buckwheat</b></a>, a multi-language tokenizer for extracting identifiers from source code.
+<a href="{{ base_path }}/tools/buckwheat"><b>Buckwheat</b></a>, a multi-language tokenizer for extracting identifiers from source code.
 However, I participated in the development of several other tools or applied them for the analysis of large corpora of code.</p>
 
 {% for post in site.tools %}
 {% include archive-single.html %}
-{% endfor %}
+{% endfor %}

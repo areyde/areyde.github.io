@@ -6,6 +6,8 @@ permalink: /academic_work/
 author_profile: true
 ---
 
+{% include base_path %}
+
 <style>
   /* Sub-reviewing roles stay visibly secondary, but readable. */
   .academic-sub, .academic-sub a { color: var(--site-muted); }
@@ -20,7 +22,7 @@ author_profile: true
   <div class="site-highlight">{% include highlight-icon.html name="awards" %}<span class="site-highlight__label">Awards</span><span class="site-highlight__text">SIGSOFT Distinguished Paper, Best Tool Demo, Distinguished Reviewer</span></div>
   <div class="site-highlight">{% include highlight-icon.html name="teaching" %}<span class="site-highlight__label">Teaching</span><span class="site-highlight__text">Gave classes at Constructor University and SPbU, advised for an <a href="https://plugins.jetbrains.com/plugin/27941-data-visualization-in-python">in-IDE course</a></span></div>
   <div class="site-highlight">{% include highlight-icon.html name="mentorship" %}<span class="site-highlight__label">Mentorship</span><span class="site-highlight__text">Managed the ITMO School of Laser Technologies for high school students</span></div>
-  <div class="site-highlight">{% include highlight-icon.html name="representation" %}<span class="site-highlight__label">Representation</span><span class="site-highlight__text">Represented Russian students at <a href="https://areyde.com/brics/">THE BRICS &amp; EE Universities Summit 2016</a></span></div>
+  <div class="site-highlight">{% include highlight-icon.html name="representation" %}<span class="site-highlight__label">Representation</span><span class="site-highlight__text">Represented Russian students at <a href="{{ base_path }}/brics/">THE BRICS &amp; EE Universities Summit 2016</a></span></div>
 </div>
 
 <nav class="site-chips" aria-label="Sections">
@@ -64,7 +66,7 @@ author_profile: true
   <dd><a href="https://kmu.itmo.ru/static/English/54/English">CYS</a></dd>
 </dl>
 
-<p class="site-muted"><i>Note: some conferences related to laser physics did not have publications or proceedings, see the full list of such talks <a href="https://areyde.com/physics_conferences/">here</a>.</i></p>
+<p class="site-muted"><i>Note: some conferences related to laser physics did not have publications or proceedings, see the full list of such talks <a href="{{ base_path }}/physics_conferences/">here</a>.</i></p>
 
 <h3>Journals</h3>
 
@@ -184,13 +186,13 @@ author_profile: true
   <dt>2026</dt>
   <dd><span class="site-award">Distinguished Reviewer Award</span> at <a href="https://conf.researchr.org/track/ase-2026/ase-2026-research-track">ASE</a></dd>
   <dt>2022</dt>
-  <dd><span class="site-award">ACM SIGSOFT Distinguished Paper Award</span> at <a href="https://conf.researchr.org/home/msr-2022">MSR</a> (for the paper <i><a href="https://areyde.com/publications/2022-05-18-jupyter-analysis">"A Large-Scale Comparison of Python Code in Jupyter Notebooks and Scripts"</a></i>)</dd>
+  <dd><span class="site-award">ACM SIGSOFT Distinguished Paper Award</span> at <a href="https://conf.researchr.org/home/msr-2022">MSR</a> (for the paper <i><a href="{{ base_path }}/publications/2022-05-18-jupyter-analysis">"A Large-Scale Comparison of Python Code in Jupyter Notebooks and Scripts"</a></i>)</dd>
   <dt>2021</dt>
-  <dd><span class="site-award">Best Tool Demo Award</span> at <a href="https://icsme2021.github.io/">ICSME</a> (for the paper <i><a href="https://areyde.com/publications/2021-09-27-sorrel">"Sorrel: an IDE Plugin for Managing Licenses and Detecting License Incompatibilities"</a></i>)</dd>
+  <dd><span class="site-award">Best Tool Demo Award</span> at <a href="https://icsme2021.github.io/">ICSME</a> (for the paper <i><a href="{{ base_path }}/publications/2021-09-27-sorrel">"Sorrel: an IDE Plugin for Managing Licenses and Detecting License Incompatibilities"</a></i>)</dd>
   <dt>2018</dt>
-  <dd><ul><li><span class="site-award">Winner of the Contest for Getting into the Master's Program</span> at <a href="https://kmu.itmo.ru/static/English/54/English">CYS</a> (for the talk <i><a href="https://areyde.com/files/cys2018/abstract.pdf">"The Dynamics of Laser Ablation Thresholds of Bulk and Thin-film Aluminum Targets under the Influence of Double Femtosecond Laser Pulses"</a></i>, in Russian)</li><li><span class="site-award">Gratitude Award</span> at the Section for High School Students at <a href="https://kmu.itmo.ru/static/English/54/English">CYS</a> (for the talk <i><a href="https://areyde.com/files/cys2018/advisory.pdf">"Studying the Spectra of Laser-induced Plasma of Pharmaceuticals for Their Analysis"</a></i>, in Russian)</li></ul></dd>
+  <dd><ul><li><span class="site-award">Winner of the Contest for Getting into the Master's Program</span> at <a href="https://kmu.itmo.ru/static/English/54/English">CYS</a> (for the talk <i><a href="{{ base_path }}/files/cys2018/abstract.pdf">"The Dynamics of Laser Ablation Thresholds of Bulk and Thin-film Aluminum Targets under the Influence of Double Femtosecond Laser Pulses"</a></i>, in Russian)</li><li><span class="site-award">Gratitude Award</span> at the Section for High School Students at <a href="https://kmu.itmo.ru/static/English/54/English">CYS</a> (for the talk <i><a href="{{ base_path }}/files/cys2018/advisory.pdf">"Studying the Spectra of Laser-induced Plasma of Pharmaceuticals for Their Analysis"</a></i>, in Russian)</li></ul></dd>
   <dt>2017</dt>
-  <dd><span class="site-award">Best Student's Talk Award</span> at <a href="https://kmu.itmo.ru/static/English/54/English">CYS</a> (for the talk <i><a href="https://areyde.com/files/cys2017/abstract.pdf">"Laser-induced Formation of Nanostructures from Silver Films under the Influence of Nanosecond Pulses"</a></i>, in Russian)</dd>
+  <dd><span class="site-award">Best Student's Talk Award</span> at <a href="https://kmu.itmo.ru/static/English/54/English">CYS</a> (for the talk <i><a href="{{ base_path }}/files/cys2017/abstract.pdf">"Laser-induced Formation of Nanostructures from Silver Films under the Influence of Nanosecond Pulses"</a></i>, in Russian)</dd>
 </dl>
 
 <h2 id="miscellaneous">Miscellaneous</h2>
@@ -199,5 +201,5 @@ author_profile: true
   <dt>2017<span class="site-timeline__dash">–</span>2018</dt>
   <dd>For short periods of time, worked as an assistant and an engineer in the <a href="https://en.itmo.ru/en/department/516/International_Research_Laboratory_for_Micro-_and_Nanotechnology_Lasers.htm">International Laboratory of Laser Micro- and Nanotechnologies</a> at <a href="https://en.itmo.ru/">ITMO University</a>, mostly helping with the writing of academic papers.</dd>
   <dt>2016<span class="site-timeline__dash">–</span>2017</dt>
-  <dd>Briefly worked as a secretary in the <a href="https://int.itmo.ru/en/departments/structure/17">International Students office</a> at <a href="https://en.itmo.ru/">ITMO University</a>. As part of this, participated in the meeting of <a href="https://en.itmo.ru/en/page/249/The_International_Council.htm">ITMO University's International Council</a>, as well as the <a href="https://areyde.com/brics/">THE BRICS & Emerging Economies Universities Summit</a> as a representative of Russian students.</dd>
+  <dd>Briefly worked as a secretary in the <a href="https://int.itmo.ru/en/departments/structure/17">International Students office</a> at <a href="https://en.itmo.ru/">ITMO University</a>. As part of this, participated in the meeting of <a href="https://en.itmo.ru/en/page/249/The_International_Council.htm">ITMO University's International Council</a>, as well as the <a href="{{ base_path }}/brics/">THE BRICS & Emerging Economies Universities Summit</a> as a representative of Russian students.</dd>
 </dl>

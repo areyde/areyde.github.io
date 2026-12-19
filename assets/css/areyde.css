@@ -33,8 +33,15 @@
   --site-heart: #d8456f;        /* the heart of a favourite poem */
   --site-role: #3b74c2;         /* my role at an event (/esotericism_and_eastern_studies/) */
 
+  /* Bands behind marked entries: the same idea as key papers, but pink or blue. */
+  --site-rose-tint: #fcf1f4;    /* the band behind a favourite poem */
+  --site-blue-tint: #edf3fb;    /* the band behind an event where I had a role */
+
+  --site-placeholder: #e6e4e1;  /* a grey stand-in for what is not there yet (a painting, a CV) */
+
   --site-shadow: rgba(40, 33, 30, 0.18);
   --site-radius: 8px;
+  --site-serif: Georgia, "Noto Serif", "PT Serif", "Times New Roman", serif;
 }
 
 /* Secondary text: notes, venue ranks, languages. */
@@ -56,11 +63,6 @@
   margin: 1em 0 1.3em;
 }
 
-.site-chips__label {
-  margin-right: 0.15rem;
-  font-weight: 700;
-}
-
 .site-chips a {
   display: block;
   padding: 0.3rem 0.7rem;
@@ -74,12 +76,6 @@
 
 .site-chips a:hover {
   background: var(--site-sand-strong);
-}
-
-@media (max-width: 600px) {
-  .site-chips__label {
-    flex-basis: 100%;
-  }
 }
 
 /* A list by year: the years in their own column, the entries wrapping next to them. */
@@ -161,11 +157,6 @@
 }
 
 /* A row of small highlight tiles at the top of a page. */
-.site-highlights__title {
-  margin: 1.1em 0 1.2rem;  /* the same gap as below the tiles */
-  color: var(--site-link);
-}
-
 .site-highlights {
   container: highlights / inline-size;
   display: flex;
@@ -921,33 +912,15 @@ html {
   }
 }
 
-/* Variant: a white header with a line only as wide as the content. */
-.site-header--plain {
-  background: transparent;
-  border-bottom: 0;
-}
-
-.site-header--plain .site-header__inner {
-  position: relative;
-}
-
-.site-header--plain .site-header__inner::after {
-  content: "";
-  display: block;
-  position: absolute;
-  right: 1em;
-  bottom: 0;
-  left: 1em;
-  border-bottom: 1px solid var(--site-line);
-}
-
 /* On a single poem, essay, publication or dataset: "‹ section" right of
    the Я, on phones only (on wider screens it is under the text). */
 .site-header__back {
   display: none;
 }
 
-@media (601px <= width <= 1024px) {
+/* Tablets: the full header with its icons barely fits, so the gaps and the
+   icons get smaller. */
+@media (min-width: 601px) and (max-width: 1024px) {
   .site-header .site-header__inner {
     gap: 0.8rem;
   }
@@ -1369,6 +1342,11 @@ html[data-theme="dark"] {
   --site-heart: #ef87a7;
   --site-role: #8db6ee;
 
+  --site-rose-tint: #4b3440;
+  --site-blue-tint: #2c3a4f;
+
+  --site-placeholder: #4a4a4e;
+
   --site-shadow: rgba(0, 0, 0, 0.45);
 
   background-color: var(--site-page);
@@ -1402,13 +1380,8 @@ html[data-theme="dark"] b {
   color: var(--site-ink);
 }
 
-html[data-theme="dark"] .site-highlights__title {
-  color: var(--site-link);
-}
-
 html[data-theme="dark"] hr,
 html[data-theme="dark"] .page__content h2,
-html[data-theme="dark"] .archive__subtitle,
 html[data-theme="dark"] .publication-year,
 html[data-theme="dark"] .page__share,
 html[data-theme="dark"] .page__related {
@@ -1452,11 +1425,9 @@ html[data-theme="dark"] figcaption,
 html[data-theme="dark"] .page__meta,
 html[data-theme="dark"] .footnote,
 html[data-theme="dark"] .footnotes,
-html[data-theme="dark"] .archive__subtitle,
 html[data-theme="dark"] .publication-year,
 html[data-theme="dark"] .publication-note,
-html[data-theme="dark"] .author__bio,
-html[data-theme="dark"] .author__languages {
+html[data-theme="dark"] .author__bio {
   color: var(--site-muted);
 }
 
@@ -1484,15 +1455,13 @@ html[data-theme="dark"] .author__avatar img {
 }
 
 /* The theme sets these buttons' background with !important. */
-html[data-theme="dark"] .btn--research,
-html[data-theme="dark"] .btn--researchpreprint {
+html[data-theme="dark"] .btn--research {
   border-color: #6d5a49;
   background-color: transparent !important;
   color: var(--site-link);
 }
 
-html[data-theme="dark"] .btn--research:hover,
-html[data-theme="dark"] .btn--researchpreprint:hover {
+html[data-theme="dark"] .btn--research:hover {
   border-color: var(--site-link);
   background-color: var(--site-sand) !important;
   color: var(--site-link);
@@ -1688,23 +1657,6 @@ html[data-theme="dark"] .site-theme.is-open .site-theme__note {
    Poetry: the collection (/poetry/) and the pages of single poems
    (_layouts/poem.html, _includes/poetry-list.html, _includes/poem-*.html).
    ========================================================================== */
-
-:root {
-  --site-serif: Georgia, "Noto Serif", "PT Serif", "Times New Roman", serif;
-
-  /* Favourite poems: the same idea as key papers, but pink. */
-  --site-rose-tint: #fcf1f4;    /* the band behind a favourite poem */
-  --site-blue-tint: #edf3fb;    /* the band behind an event where I had a role */
-
-  --site-placeholder: #e6e4e1;  /* a grey stand-in for a painting not chosen yet */
-}
-
-html[data-theme="dark"] {
-  --site-rose-tint: #4b3440;
-  --site-blue-tint: #2c3a4f;
-
-  --site-placeholder: #4a4a4e;
-}
 
 /* The row of years above the list, centred like the years' own lines. */
 .poetry-years-nav {
@@ -2334,7 +2286,12 @@ html[data-theme="dark"] .poetry-year .poem-item__icon img[src*="/esotericism/"] 
 }
 
 
-/* Everything (_pages/miscellaneous.md) */
+/* ==========================================================================
+   Everything (_pages/miscellaneous.md, the list itself in
+   _data/everything.yml): the rows of the poetry list, in two columns when
+   there is room, read top to bottom.
+   ========================================================================== */
+
 .everything-index {
   container: everything / inline-size;
 }
@@ -2748,8 +2705,12 @@ html.photo-viewer-open body {
   box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12);
 }
 
+/* ==========================================================================
+   Home (index.md): a short intro with two square cards (About and Career),
+   then one block per section of the site. The cards take their titles and
+   descriptions from _data/everything.yml.
+   ========================================================================== */
 
-/* Home (index.md) */
 .home-intro {
   display: grid;
   grid-template-columns: minmax(0, 1fr) min(45%, 24rem);
@@ -2783,12 +2744,19 @@ html.photo-viewer-open body {
   text-decoration: none;
 }
 
+/* A card: a photo under the whole card, a shade over it (::after), and the
+   text on top. */
 .home-card__photo,
 .home-card::after {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
+}
+
+.home-card::after {
+  content: "";
+  pointer-events: none;
 }
 
 .home-card__photo {
@@ -2816,11 +2784,6 @@ html.photo-viewer-open body {
 
 .home-intro__links .home-card__photo {
   opacity: 1;
-}
-
-.home-card::after {
-  content: "";
-  pointer-events: none;
 }
 
 .home-intro__links .home-card::after {
@@ -2863,7 +2826,10 @@ html.photo-viewer-open body {
   font-size: clamp(0.8rem, 1.16vw, 0.91rem);
 }
 
+/* "Professional experience" always on two lines, one word on each. */
 .home-card--career .home-card__title {
+  justify-self: center;
+  width: min-content;
   line-height: 1.08;
 }
 
@@ -3060,6 +3026,8 @@ html.photo-viewer-open body {
   background: var(--site-sand);
 }
 
+/* Data & Visualizations and Humanities: wide cards with the picture behind
+   a pale shade, so the text reads on any picture. */
 .home-visualizations,
 .home-humanities,
 .home-creativity,
@@ -3120,39 +3088,8 @@ html.photo-viewer-open body {
   inset: 0;
 }
 
-@media (min-width: 741px) {
-  .home-humanities,
-  .home-creativity {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  .home-creativity__poetry {
-    grid-column: span 2;
-    min-width: 0;
-  }
-
-  .home-humanities > .home-card {
-    aspect-ratio: 1;
-  }
-
-  .home-visualizations {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .home-visualizations > .home-card {
-    grid-column: 1;
-  }
-
-  .home-visualizations > .home-visualization--featured {
-    grid-column: 2;
-    grid-row: 1 / span 3;
-  }
-
-  .home-visualization--featured .home-card__title {
-    font-size: clamp(1.15rem, 2.1vw, 1.55rem);
-  }
-}
-
+/* Творчество: the poetry banner and two short lists of poems on the left,
+   three more banners on the right, the first as tall as the poetry banner. */
 .home-creativity {
   --home-poetry-banner-height: clamp(7.5rem, 14vw, 10rem);
 }
@@ -3260,7 +3197,40 @@ html.photo-viewer-open body {
   max-width: 88%;
 }
 
+/* 741px: from here on the column is at least as wide as on a desktop with
+   the sidebar (700px), so the cards can stand three in a row. */
 @media (min-width: 741px) {
+  .home-humanities,
+  .home-creativity {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .home-creativity__poetry {
+    grid-column: span 2;
+    min-width: 0;
+  }
+
+  .home-humanities > .home-card {
+    aspect-ratio: 1;
+  }
+
+  .home-visualizations {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .home-visualizations > .home-card {
+    grid-column: 1;
+  }
+
+  .home-visualizations > .home-visualization--featured {
+    grid-column: 2;
+    grid-row: 1 / span 3;
+  }
+
+  .home-visualization--featured .home-card__title {
+    font-size: clamp(1.15rem, 2.1vw, 1.55rem);
+  }
+
   #home-favorite-poems > :last-child {
     margin-block-end: 0;
   }
@@ -3278,6 +3248,7 @@ html.photo-viewer-open body {
   }
 }
 
+/* Beyond: two banners side by side, one under another on phones. */
 .home-beyond {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
@@ -3406,8 +3377,11 @@ html.photo-viewer-open body {
     transition: none;
   }
 }
+/* ==========================================================================
+   About (_pages/about.md): the text with a portrait on the right, the
+   degrees with their logos, and photos floated to the right of the text.
+   ========================================================================== */
 
-/* About (_pages/about.md) */
 .page__content:has(> .about-intro) h2 {
   margin-top: 1.5rem;
 }
@@ -3468,6 +3442,12 @@ html.photo-viewer-open body {
   display: block;
   width: 100%;
   height: auto;
+}
+
+/* The logos of schools and companies (here and on /career/) stay on a white
+   plate in the dark theme too. */
+.about-education__logo,
+.career-organization__logo {
   border-radius: var(--site-radius);
   background: #fff;
   box-shadow: 0 0 0 1px var(--site-line);
@@ -3498,6 +3478,408 @@ html.photo-viewer-open body {
   .page__content .about-photo-section__photo {
     float: none;
     margin: 0 auto 1rem;
+  }
+}
+
+
+/* ==========================================================================
+   Professional experience (_pages/career.md): the intro with the CVs, the
+   four directions as tabs (assets/career/career.js; without the script they
+   are sections one under another), then the jobs and the degrees, each
+   under its logo. The page measures its own width (the career container),
+   so the layout follows the column, not the window.
+   ========================================================================== */
+
+.career {
+  container: career / inline-size;
+  --career-logo-size: 3rem;
+  --career-logo-gap: 0.8rem;
+}
+
+.career-intro {
+  display: grid;
+  align-items: start;
+  gap: 1rem;
+  margin: 1.1rem 0 1.7rem;
+}
+
+.career-cvs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+.career-cvs button {
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.55rem 0.65rem;
+  border: 1px solid var(--site-line);
+  border-radius: var(--site-radius);
+  background: var(--site-placeholder);
+  color: var(--site-ink-soft);
+  font: inherit;
+  font-size: 0.9em;
+  line-height: 1.25;
+  text-align: left;
+  opacity: 1;
+  cursor: default;
+}
+
+.career-cvs__icon {
+  position: relative;
+  width: 1.1em;
+  height: 1.2em;
+  color: var(--site-muted);
+  font-size: 1.2em;
+}
+
+.career-cvs__sheet {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0.72em;
+  height: 0.9em;
+  transform: translate(-50%, -50%);
+  border: 1px solid currentColor;
+  border-radius: 0.09em;
+  background: var(--site-placeholder);
+}
+
+.career-cvs__sheet::after {
+  position: absolute;
+  inset: 27% 22% auto;
+  height: 1px;
+  background: currentColor;
+  box-shadow: 0 0.18em currentColor, 0 0.36em currentColor;
+  content: "";
+}
+
+.career-cvs__icon--stack .career-cvs__sheet:first-child {
+  translate: 0.16em -0.13em;
+}
+
+.career-cvs__icon--stack .career-cvs__sheet:last-child {
+  translate: -0.16em 0.13em;
+}
+
+.career-cvs__label {
+  display: grid;
+  gap: 0.15rem;
+}
+
+.career-cvs small {
+  color: var(--site-muted);
+  font-size: 0.78em;
+}
+
+.career-summary {
+  border: 1px solid var(--site-line);
+  border-radius: var(--site-radius);
+  background: var(--site-paper);
+}
+
+/* The site reset gives sections an explicit display value. */
+.career-summary [hidden] {
+  display: none;
+}
+
+.career-summary__tabs:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.25rem;
+  padding: 0.35rem;
+  border-width: 0 0 1px;
+  border-radius: var(--site-radius) var(--site-radius) 0 0;
+}
+
+.site-switch.career-summary__tabs button {
+  min-height: 2.75rem;
+  padding: 0.45rem 0.35rem;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+.career-summary__panel:focus-visible {
+  outline: 2px solid var(--site-accent);
+  outline-offset: -2px;
+}
+
+.career-summary__panel {
+  padding: 1rem clamp(0.85rem, 3cqi, 1.4rem);
+}
+
+.career-summary__panel + .career-summary__panel:has(.career-summary__title:not([hidden])) {
+  border-top: 1px solid var(--site-line-soft);
+}
+
+.career .career-summary__title {
+  margin: 0 0 0.6rem;
+  padding: 0;
+  border: 0;
+  font-size: 1.05em;
+}
+
+.career-intro p,
+.career-summary__panel p,
+.career-role p,
+.career-study__body p {
+  margin: 0 0 0.65rem;
+}
+
+.career-prose > :first-child {
+  margin-top: 0;
+}
+
+.career-summary__panel > .career-prose,
+.career-role > .career-prose {
+  margin-bottom: 0.65rem;
+}
+
+.career-prose > :last-child,
+.career-summary__panel > :last-child,
+.career-role > :last-child,
+.career-study__body > :last-child {
+  margin-bottom: 0;
+}
+
+.career-section {
+  margin-top: 2.2rem;
+}
+
+.career .career-section__title {
+  margin: 0 0 0.55rem;
+  padding: 0 0 0.4rem;
+  border-bottom: 1px solid var(--site-line);
+}
+
+.career-company + .career-company,
+.career-study + .career-study {
+  border-top: 1px solid var(--site-line);
+}
+
+.career-organization {
+  display: grid;
+  grid-template-columns: var(--career-logo-size) minmax(0, 1fr);
+  align-items: center;
+  gap: var(--career-logo-gap);
+}
+
+.career-organization__logo {
+  display: block;
+  width: var(--career-logo-size);
+  height: var(--career-logo-size);
+  object-fit: contain;
+}
+
+.career .career-organization h3,
+.career .career-role h4 {
+  margin: 0 0 0.15rem;
+  line-height: 1.35;
+}
+
+.career-organization h3 {
+  font-size: 1.13em;
+}
+
+.career-role h4 {
+  font-size: 1em;
+}
+
+.career-role h4[id] {
+  scroll-margin-top: calc(var(--career-logo-size) + 2rem);
+}
+
+.career-organization p {
+  margin: 0;
+}
+
+.career-meta {
+  color: var(--site-muted);
+  font-size: 0.84em;
+  line-height: 1.45;
+  font-variant-numeric: tabular-nums;
+}
+
+.career-company__heading {
+  position: sticky;
+  top: var(--site-header-height, 4.5rem);
+  z-index: 4;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--site-line-soft);
+  background: var(--site-page);
+}
+
+.career-roles {
+  margin: 0;
+  padding: 0.85rem 0 0;
+  list-style: none;
+}
+
+.career-role {
+  position: relative;
+  margin: 0;
+  padding-bottom: 1.45rem;
+}
+
+.career-role__meta span {
+  display: block;
+}
+
+.career-tldr {
+  margin: 0 0 0.65rem;
+  padding: 0.55rem 0.7rem;
+  border-left: 2px solid var(--site-line);
+  background: var(--site-paper-tint);
+}
+
+.career-tldr__label {
+  display: block;
+  margin-bottom: 0.2rem;
+  color: var(--site-accent);
+  font-size: 0.85em;
+  white-space: nowrap;
+}
+
+.career-points {
+  margin: 0 0 0.65rem;
+  padding-left: 1.2em;
+  list-style: disc;
+}
+
+.career-points li + li {
+  margin-top: 0.3em;
+}
+
+.career-points li::marker {
+  color: var(--site-accent);
+}
+
+.career-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.95rem;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.84em;
+}
+
+.career-study {
+  padding: 0.9rem 0 1.3rem;
+}
+
+.career-degree {
+  color: var(--site-ink-soft);
+  font-weight: 600;
+}
+
+.career-study__body {
+  margin-top: 0.7rem;
+}
+
+.career-study__facts {
+  display: grid;
+  gap: 0.2rem;
+  margin: 0 0 0.7rem;
+  color: var(--site-ink-soft);
+  font-size: 0.87em;
+}
+
+.career-study__facts > div {
+  display: flex;
+  align-items: baseline;
+  gap: 0.45em;
+}
+
+.career-study__facts dd {
+  min-width: 0;
+  margin: 0;
+}
+
+.career-study__facts dt {
+  flex: 0 0 auto;
+  font-weight: 700;
+}
+
+@container career (width < 34rem) {
+  .site-switch.career-summary__tabs:not([hidden]) {
+    gap: 0.5rem;
+    padding: 0.55rem;
+    border-width: 0;
+    background: transparent;
+  }
+
+  .site-switch.career-summary__tabs button {
+    border: 1px solid var(--site-line);
+    border-radius: var(--site-radius);
+    background: var(--site-sand);
+  }
+
+  .site-switch.career-summary__tabs button[aria-selected="true"] {
+    border-color: var(--site-accent);
+    background: var(--site-sand-strong);
+    color: var(--site-accent-strong);
+    box-shadow: none;
+  }
+
+  .career-summary__tabs:not([hidden]) ~ .career-summary__panel:not([hidden]) {
+    border-top: 1px solid var(--site-line-soft);
+  }
+}
+
+@container career (min-width: 34rem) {
+  .career-intro {
+    grid-template-columns: minmax(0, 1fr) 12rem;
+    gap: 1.35rem;
+  }
+
+  .career-cvs {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .career-cvs button {
+    min-height: 4.35rem;
+    gap: 0.75rem;
+    padding: 0.65rem 0.85rem;
+  }
+
+  .career-cvs__icon {
+    font-size: 1.45em;
+  }
+
+  .career-summary__tabs:not([hidden]) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .career-role,
+  .career-study__body {
+    padding-left: calc(var(--career-logo-size) + var(--career-logo-gap));
+  }
+
+  .career-role:not(:only-child)::before,
+  .career-role:not(:last-child)::after {
+    position: absolute;
+    top: 0.65em;
+    left: calc(var(--career-logo-size) / 2);
+    transform: translateX(-50%);
+    content: "";
+  }
+
+  .career-role:not(:only-child)::before {
+    z-index: 1;
+    width: 0.42rem;
+    height: 0.42rem;
+    border-radius: 50%;
+    background: var(--site-accent);
+  }
+
+  .career-role:not(:last-child)::after {
+    bottom: -0.65em;
+    width: 1px;
+    background: var(--site-line);
   }
 }
 
@@ -3577,5 +3959,129 @@ html.photo-viewer-open body {
 
   .photo-grid__item .photo-link:hover img {
     transform: none;
+  }
+}
+
+
+/* ==========================================================================
+   The Chinese database (_pages/database.md): the intro next to the link to
+   the sheet, then the screenshots, two side by side in proportion to their
+   widths (--ratio), one under another on phones. They open in the photo
+   viewer.
+   ========================================================================== */
+
+.chinese-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 1.2rem 1.75rem;
+  margin-bottom: 1.75rem;
+}
+
+.chinese-intro p {
+  margin: 0;
+}
+
+.archive .chinese-intro__link {
+  display: grid;
+  align-self: stretch;
+  align-content: center;
+  gap: 0.3rem;
+  padding: 1.15rem 1rem;
+  border: 1px solid var(--site-line);
+  border-radius: var(--site-radius);
+  background: var(--site-sand);
+  color: var(--site-link);
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+  text-decoration: none;
+}
+
+.archive .chinese-intro__link:hover {
+  background: var(--site-sand-strong);
+  text-decoration: none;
+}
+
+.chinese-intro__link span {
+  color: var(--site-ink-soft);
+  font-size: 0.84rem;
+  font-weight: 400;
+}
+
+.chinese-intro__link:focus-visible,
+.chinese-figures .photo-link:focus-visible {
+  outline: 2px solid var(--site-accent);
+  outline-offset: 3px;
+}
+
+.chinese-figures {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.35rem;
+  margin: 1.2rem 0 2rem;
+}
+
+.archive .chinese-figures figure {
+  display: block;
+  margin: 0;
+}
+
+.chinese-figures__pair {
+  display: flex;
+  gap: 1rem;
+}
+
+.chinese-figures__pair > figure {
+  flex: var(--ratio) 1 0;
+  min-width: 0;
+}
+
+.chinese-figures .photo-link,
+.archive .chinese-figures img {
+  display: block;
+  width: 100%;
+  margin: 0;
+}
+
+.chinese-figures .photo-link {
+  cursor: zoom-in;
+}
+
+.archive .chinese-figures img {
+  height: auto;
+  border-radius: 0;
+}
+
+.chinese-figures figcaption {
+  margin: 0.45rem 0 0;
+  color: var(--site-muted);
+  font-size: 0.82rem;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.chinese-history > p:first-of-type {
+  margin-top: 1rem;
+}
+
+@media (max-width: 679px) {
+  .chinese-intro {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .chinese-figures__pair {
+    flex-direction: column;
+    gap: 1.35rem;
+  }
+
+  .chinese-figures__pair > figure {
+    flex: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .chinese-figures .photo-link {
+    cursor: default;
   }
 }
