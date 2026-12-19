@@ -2900,7 +2900,7 @@ html.photo-viewer-open body {
 
 .page__content a.home-research__link {
   display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-columns: auto minmax(0, 1fr);
   align-items: center;
   gap: 0.75rem;
   min-height: 5.35rem;
@@ -2923,15 +2923,6 @@ html.photo-viewer-open body {
 
 .home-research__publications-title > .home-research__link:focus-visible {
   outline-offset: -3px;
-}
-
-.home-research__link::after {
-  content: "";
-  width: 0.47rem;
-  height: 0.47rem;
-  border-top: 2px solid;
-  border-right: 2px solid;
-  transform: rotate(45deg);
 }
 
 .home-research__link-description {
@@ -3027,18 +3018,14 @@ html.photo-viewer-open body {
   margin: 1rem var(--home-publications-inset) 0;
 }
 
-/* "Publications ›": the arrow stands right after the word, so that the
+/* "Publications ›": the arrow stands right after the title, so that the
    header reads as a link even with the Scholar box in it, and moves a little
-   on hover. */
-.home-research__link--publications {
-  grid-template-columns: auto minmax(0, 1fr);
+   on hover. Academic work and Datasets do the same. */
+.home-research__link strong {
+  font-weight: 700;
 }
 
-.home-research__link--publications::after {
-  display: none;
-}
-
-.home-research__link--publications strong::after {
+.home-research__link strong::after {
   content: "";
   display: inline-block;
   width: 0.47rem;
@@ -3051,7 +3038,7 @@ html.photo-viewer-open body {
   transition: transform 160ms ease;
 }
 
-.home-research__link--publications:is(:hover, :focus-visible) strong::after {
+.home-research__link:is(:hover, :focus-visible) strong::after {
   transform: translateX(0.22rem) rotate(45deg);
 }
 
@@ -3529,7 +3516,8 @@ html[data-theme="dark"] .archive__item-icon img {
   }
 
   .home-research__scholar {
-    width: min(100%, 22rem);
+    width: auto;
+    max-width: 22rem;
   }
 }
 
