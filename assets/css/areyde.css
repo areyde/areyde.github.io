@@ -3047,10 +3047,10 @@ html.photo-viewer-open body {
 :is(.home-visualizations, .home-humanities) > .home-card::after {
   background: radial-gradient(
     ellipse 80% 75% at center,
-    color-mix(in srgb, var(--site-paper) 87%, transparent),
-    color-mix(in srgb, var(--site-paper) 79%, transparent) 35%,
-    color-mix(in srgb, var(--site-paper) 58%, transparent) 70%,
-    color-mix(in srgb, var(--site-paper) 42%, transparent)
+    color-mix(in srgb, var(--site-paper) 90%, transparent),
+    color-mix(in srgb, var(--site-paper) 83%, transparent) 35%,
+    color-mix(in srgb, var(--site-paper) 65%, transparent) 70%,
+    color-mix(in srgb, var(--site-paper) 50%, transparent)
   );
 }
 
