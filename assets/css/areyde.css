@@ -2803,6 +2803,12 @@ html.photo-viewer-open body {
   object-position: left 10%;
 }
 
+.home-card--career .home-card__photo {
+  object-position: center 23%;
+  transform: scale(1.55);
+  transform-origin: center top;
+}
+
 .page__content .home-intro__links .home-card {
   align-items: end;
   background: #211c1a;
@@ -2847,6 +2853,14 @@ html.photo-viewer-open body {
   font-size: clamp(0.72rem, 1.15vw, 0.88rem);
   line-height: 1.25;
   text-wrap: balance;
+}
+
+.home-intro__links .home-card__title {
+  font-size: clamp(0.85rem, 1.35vw, 1.03rem);
+}
+
+.home-intro__links .home-card__description {
+  font-size: clamp(0.7rem, 0.98vw, 0.78rem);
 }
 
 .home-intro__links :is(.home-card__title, .home-card__description) {
