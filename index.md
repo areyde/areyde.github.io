@@ -4,6 +4,16 @@ title: "Yaroslav Golubev"
 description: "The personal website of Yaroslav Golubev."
 author_profile: true
 hide_title: true
+visualization_cards:
+  - url: /chinese/
+    image: /images/chinese/unlocked-characters.png
+    featured: true
+  - url: /western_thought/
+    image: /images/home/western-thought.webp
+  - url: /war_and_peace/?lang=en
+    image: /images/home/war-and-peace.webp
+  - url: /travels/
+    image: /images/home/travels.webp
 ---
 
 {% include base_path %}
@@ -43,7 +53,7 @@ hide_title: true
     </h3>
 
     <div class="home-research__summary">
-      <p>The list includes <strong>{{ home_papers.size }} papers and preprints</strong> in software engineering, AI, and laser physics, as well as my theses.</p>
+      <p>In total, I published <strong>{{ home_papers.size }} papers and preprints</strong>, mostly in software engineering and AI, with a couple in laser physics. The list also contains my theses.</p>
       <a class="home-research__scholar" href="{{ site.author.googlescholar }}">
         <span class="site-highlight__label">Google Scholar</span>
         <span class="home-research__scholar-metrics">
@@ -54,7 +64,7 @@ hide_title: true
     </div>
 
     <section class="home-research__papers" aria-labelledby="home-latest-papers">
-      <p class="home-research__papers-label" id="home-latest-papers">Latest three papers</p>
+      <p class="home-research__papers-label" id="home-latest-papers">Three latest papers:</p>
       {% for post in home_latest_papers limit: 3 %}
         {% include archive-single.html date=true %}
       {% endfor %}
@@ -78,3 +88,18 @@ hide_title: true
 </div>
 
 <h2 class="home-section-heading" id="data-visualizations">Data &amp; Visualizations</h2>
+
+{% assign everything = site.pages | where: "url", "/everything/" | first %}
+{% assign visualization_group = everything.groups | where: "title", "Data & Visualizations" | first %}
+<nav class="home-visualizations" aria-labelledby="data-visualizations" markdown="0">
+  {% for card in page.visualization_cards %}
+    {% assign item = visualization_group.items | where: "url", card.url | first %}
+    <a class="home-card{% if card.featured %} home-visualization--featured{% endif %}" href="{{ base_path }}{{ item.url }}">
+      <img class="home-card__photo" src="{{ base_path }}{{ card.image }}" alt="" loading="lazy" decoding="async">
+      <span class="home-card__copy">
+        <strong class="home-card__title">{{ item.title | escape }}{% if item.title_emphasis %} <em>{{ item.title_emphasis | escape }}</em>{% endif %}</strong>
+        <span class="home-card__description">{{ item.description | escape }}</span>
+      </span>
+    </a>
+  {% endfor %}
+</nav>
