@@ -2339,21 +2339,6 @@ html[data-theme="dark"] .poetry-year .poem-item__icon img[src*="/esotericism/"] 
   clip-path: circle();
 }
 
-.everything-index .everything-index__chart {
-  background: #fdfdfd;
-}
-
-/* Fit the chart, including both axes, inside the circle. */
-.everything-index__chart-viewport {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 83%;
-  aspect-ratio: 604 / 376;
-  transform: translate(-50%, -50%);
-  overflow: hidden;
-}
-
 @media (max-width: 600px) {
   .everything-index .poem-item__icon {
     width: 48px;
@@ -2787,6 +2772,26 @@ html.photo-viewer-open body {
   object-position: center 24%;
   transform: scale(1.46);
   transform-origin: 39% top;
+}
+
+/* Each card is a figure with a caption under it, like the photos on the
+   site (a bit of self-irony about two photos of me at the top). */
+.page__content .home-intro__figure {
+  display: block;
+  margin: 0;
+}
+
+.home-intro__figure .home-card__photo {
+  margin: 0;
+  border-radius: 0;
+}
+
+.home-intro__figure figcaption {
+  margin: 0.45rem 0 0;
+  color: var(--site-muted);
+  font-size: 0.78rem;
+  line-height: 1.4;
+  text-align: center;
 }
 
 .page__content .home-intro__links .home-card {

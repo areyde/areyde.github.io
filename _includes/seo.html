@@ -77,8 +77,14 @@
 <meta property="og:description" content="{{ seo_description }}">
 {% endif %}
 
-{% comment %} A poem's painting is its picture in link previews. {% endcomment %}
+{% comment %}
+  The picture in link previews: the page's og_image, a poem's painting, or
+  else the default card of the site (og_image in _config.yml).
+{% endcomment %}
 {% assign seo_og_image = page.og_image | default: page.painting.image %}
+{% unless seo_og_image or page.header.image or page.header.overlay_image %}
+  {% if site.og_image %}{% assign seo_og_image = site.og_image | prepend: "/images/" %}{% endif %}
+{% endunless %}
 
 {% if site.twitter.username %}
   <meta name="twitter:site" content="@{{ site.twitter.username | replace: "@", "" }}">

@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Yaroslav Golubev"
 title_separator          : "—"
 name                     : &name "Yaroslav Golubev"
-description              : &description "Personal website of Yaroslav Golubev: software engineering and AI research, poetry, philosophy, history, and Chinese language resources."
+description              : &description "Personal website of Yaroslav Golubev: software engineering and AI research, cool data visualizations, poetry, philosophy, and languages."
 url                      : "https://areyde.com" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "areyde/areyde.github.io"
@@ -62,7 +62,7 @@ facebook:
   username               : areyde
   app_id                 :
   publisher              :
-og_image                 :  # Open Graph/Twitter default site image
+og_image                 : "og/default.jpg" # Open Graph/Twitter default site image (in /images/), 1200×630
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
@@ -89,7 +89,7 @@ analytics:
 # Site Author
 author:
   name             : "Yaroslav Golubev"
-  avatar           : "face.png"
+  avatar           : "face.webp"
   bio              : "以卮言為曼衍。"
   position         : "Research Operations Lead"
   location         : "Belgrade, Serbia"
@@ -160,6 +160,21 @@ exclude:
   - package.json
   - tmp
   - vendor
+  # Not part of the site: notebooks and the raw data the maps are made from
+  - "*.ipynb"
+  - .ipynb_checkpoints
+  - srbija/trips
+  - travels/boats
+  - travels/flights
+  - travels/ships
+  - travels/trains
+  # Leftovers of the old template and the old maps (deleted from the repo)
+  - CONTRIBUTING.md
+  - markdown_generator
+  - talkmap.py
+  - talkmap
+  - srbija/srbija.html
+  - travels/travels.html
 keep_files:
   - .git
   - .svn
@@ -205,9 +220,6 @@ collections:
     output: true
     permalink: /:collection/:path/
   datasets:
-    output: true
-    permalink: /:collection/:path/
-  talks:
     output: true
     permalink: /:collection/:path/
 
@@ -286,25 +298,17 @@ defaults:
       author_profile: true
       share: true
       comments: true
-  # _talks
+  # Maps and schemes embedded in their pages: keep out of sitemap.xml
   - scope:
-      path: ""
-      type: talks
-    values:
-      layout: talk
-      author_profile: true
-      share: true
-  # Embedded map files (shown inside their pages): keep out of sitemap.xml
-  - scope:
-      path: "srbija/srbija.html"
+      path: "assets/travels/map.html"
     values:
       sitemap: false
   - scope:
-      path: "travels/travels.html"
+      path: "assets/travels/srbija.html"
     values:
       sitemap: false
   - scope:
-      path: "talkmap/map.html"
+      path: "assets/philosophy/timeline.html"
     values:
       sitemap: false
   - scope:

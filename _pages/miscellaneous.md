@@ -24,11 +24,9 @@ author_profile: true
       {% assign item_href = item.url %}
       {% unless item.url contains '://' %}{% assign item_href = item.url | prepend: base_path %}{% endunless %}
       <li class="poem-item">
-        <span class="poem-item__icon{% if item.chart %} everything-index__chart{% endif %}{% if item.extend_edges %} everything-index__icon--extend-edges{% endif %}"{% if item.crop %} style="--crop-width: {{ item.crop[0] }}%; --crop-left: {{ item.crop[1] }}%; --crop-top: {{ item.crop[2] }}%{% if item.extend_edges %}; --crop-image: url('{{ base_path }}{{ item.image }}'){% endif %}"{% endif %} aria-hidden="true">
+        <span class="poem-item__icon{% if item.extend_edges %} everything-index__icon--extend-edges{% endif %}"{% if item.crop %} style="--crop-width: {{ item.crop[0] }}%; --crop-left: {{ item.crop[1] }}%; --crop-top: {{ item.crop[2] }}%{% if item.extend_edges %}; --crop-image: url('{{ base_path }}{{ item.image }}'){% endif %}"{% endif %} aria-hidden="true">
           {% if item.image %}
-            {% if item.chart %}<span class="everything-index__chart-viewport">{% endif %}
             <img{% if item.crop %} class="everything-index__crop"{% endif %} src="{{ base_path }}{{ item.image }}" alt="" loading="lazy" decoding="async">
-            {% if item.chart %}</span>{% endif %}
           {% endif %}
         </span>
         <div class="poem-item__body">

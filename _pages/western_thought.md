@@ -3,6 +3,7 @@ layout: archive
 title: 'Timeline of Western thought'
 description: "A visual timeline of Western philosophy, religious, and esoteric thought, with major philosophers and thinkers organized by historical era and school."
 permalink: /western_thought/
+og_image: /images/og/western-thought.jpg
 author_profile: true
 photo_viewer: true
 redirect_from:

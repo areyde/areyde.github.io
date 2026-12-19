@@ -3,6 +3,7 @@ layout: archive
 title: "Chinese character & word database"
 description: "A free Mandarin Chinese database with character and word frequency lists, HSK 2.0 and HSK 3.0 levels, pinyin, meanings, radicals, and stroke counts."
 permalink: /chinese/
+og_image: /images/og/chinese.jpg
 author_profile: true
 photo_viewer: true
 ---
