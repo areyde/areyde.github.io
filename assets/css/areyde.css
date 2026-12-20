@@ -2774,7 +2774,7 @@ html.photo-viewer-open body {
   transform-origin: 39% top;
 }
 
-/* Each card is a figure with a caption under it, like the photos on the
+/* Each card is a figure with a caption above it, like the photos on the
    site (a bit of self-irony about two photos of me at the top). */
 .page__content .home-intro__figure {
   display: block;
@@ -2787,7 +2787,7 @@ html.photo-viewer-open body {
 }
 
 .home-intro__figure figcaption {
-  margin: 0.45rem 0 0;
+  margin: 0 0 0.4rem;
   color: var(--site-muted);
   font-size: 0.78rem;
   line-height: 1.4;

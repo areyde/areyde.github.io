@@ -39,6 +39,7 @@ humanities_cards:
 
   <nav class="home-intro__links" aria-label="About and career">
     <figure class="home-intro__figure">
+    <figcaption>I like flowers...</figcaption>
     <a class="home-card home-card--about" href="{{ base_path }}{{ home_about.url }}">
       <img class="home-card__photo" src="{{ base_path }}/images/about/portrait.webp" alt="" width="960" height="1200">
       <span class="home-card__copy">
@@ -46,9 +47,9 @@ humanities_cards:
         <span class="home-card__description">{{ home_about.description | escape }}</span>
       </span>
     </a>
-    <figcaption>I like flowers...</figcaption>
     </figure>
     <figure class="home-intro__figure">
+    <figcaption>...and the 19th century!</figcaption>
     <a class="home-card home-card--career" href="{{ base_path }}{{ home_career.url }}">
       <img class="home-card__photo" src="{{ base_path }}/images/about/research.webp" alt="" width="960" height="1201">
       <span class="home-card__copy">
@@ -56,7 +57,6 @@ humanities_cards:
         <span class="home-card__description">{{ home_career.description | escape }}</span>
       </span>
     </a>
-    <figcaption>...and the 19th century!</figcaption>
     </figure>
   </nav>
 </div>
