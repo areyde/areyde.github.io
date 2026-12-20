@@ -2872,8 +2872,10 @@ html.photo-viewer-open body {
   outline-offset: 3px;
 }
 
+/* A little more air between the sections of the homepage. */
 .page__content .home-section-heading {
-  margin-top: 1.8rem;
+  margin-top: 2.6rem;
+  margin-bottom: 1.15rem;
   text-align: center;
 }
 
