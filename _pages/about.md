@@ -12,11 +12,11 @@ redirect_from:
 <div class="about-intro">
 <div class="about-intro__text" markdown="1">
 
-My name is Yaroslav Golubev, it's a pleasure to have you here. Until recently, I worked as a Research Operations Lead and Data Analyst at [JetBrains Research](https://kairos.jetbrains.com/research), where we built something really cool. I am also currently finishing a Master's degree in Religious Studies of mystical and esoteric traditions.
+My name is Yaroslav Golubev, it's a pleasure to have you here! Until recently, I worked as a Research Operations Lead and Data Analyst at [JetBrains Research](https://kairos.jetbrains.com/research), where we built something really cool. I am also currently finishing a Master's degree in Religious Studies of mystical and esoteric traditions.
 
 I was born and raised in Saint Petersburg, the most beautiful city in the world. After the war started, I left Russia, traveled the six continents thanks to my work, and currently live in the lovely Belgrade, Serbia. I love philosophy, linguistics, history, the Chinese language, and writing poetry. 
 
-This page is more of an informal write-up of most things important to me. You can find my work history and CVs on a [separate page]({{ base_path }}/career/). And, of course, feel free to drop me a line by [email](mailto:yarogolubev@gmail.com) or on [Telegram](https://t.me/areyde)!
+This page is more of an informal write-up of things most important to me, you can find my work history and CVs on a [separate page]({{ base_path }}/career/).
 
 <nav class="site-chips" aria-label="Sections">
   <a href="#background-education">Background &amp; Education</a>

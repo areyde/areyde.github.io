@@ -35,7 +35,7 @@ humanities_cards:
 {% assign home_career = everything_items | where: "url", "/career/" | first %}
 
 <div class="home-intro">
-  <p class="home-intro__text">Hi, nice to meet you! My name is Yaroslav Golubev. I am a researcher and educator in the areas of software engineering and AI, having spent the last eight years at JetBrains Research, most recently as the Research Operations Lead. I am also in love with humanities: poetry, philosophy, linguistics, history, and everything in between. On this website, I aim to collect all the various things I did that I am proud of and that you might find interesting. Thank you!</p>
+  <p class="home-intro__text">Hi, nice to meet you! My name is Yaroslav Golubev. I am a researcher and educator in the areas of software engineering and AI, having spent the last eight years at JetBrains Research, most recently as the Research Operations Lead. I am also in love with humanities: poetry, philosophy, linguistics, history, and everything in between. On this website, I aim to collect all the various things I did that I am proud of and that you might find interesting. If I can be of help, feel free to drop me a line by [email](mailto:yarogolubev@gmail.com) or on [Telegram](https://t.me/areyde). Thank you!</p>
 
   <nav class="home-intro__links" aria-label="About and career">
     <figure class="home-intro__figure">
