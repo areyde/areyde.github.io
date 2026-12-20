@@ -3060,6 +3060,22 @@ html.photo-viewer-open body {
   transform: translateX(0.22rem) rotate(45deg);
 }
 
+/* Where the long title would push the arrow onto a line of its own, a
+   shorter one is shown instead ("Datasets & Tools"). */
+.home-research__title-short {
+  display: none;
+}
+
+@media (max-width: 469px), (min-width: 741px) and (max-width: 1279px) {
+  .home-research__title-full {
+    display: none;
+  }
+
+  .home-research__title-short {
+    display: inline;
+  }
+}
+
 /* Wider screens: the Scholar box sits inside the header, on the right. The
    header (not the link) carries the background and the border, so that it
    spans both; it lights up when the link is hovered, not the box. */

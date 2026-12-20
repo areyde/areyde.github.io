@@ -124,7 +124,11 @@ humanities_cards:
     <a class="home-research__link" href="{{ base_path }}{{ item.url }}">
       {% include highlight-icon.html name=link_icon %}
       <span>
+        {% if item.short_title %}
+        <strong><span class="home-research__title-full">{{ item.title | escape }}</span><span class="home-research__title-short">{{ item.short_title | escape }}</span></strong>
+        {% else %}
         <strong>{{ item.title | escape }}</strong>
+        {% endif %}
         <span class="home-research__link-description">{{ item.description | escape }}</span>
       </span>
     </a>

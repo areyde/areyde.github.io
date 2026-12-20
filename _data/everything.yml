@@ -28,6 +28,7 @@
       url: /academic_work/
       image: /images/everything/academic-work-talk.jpg
     - title: 'Datasets, benchmarks, & tools'
+      short_title: 'Datasets & Tools'
       description: 'reusable artifacts from my research'
       url: /datasets_and_tools/
       image: /images/everything/datasets-and-tools.webp
