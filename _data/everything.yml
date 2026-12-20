@@ -12,7 +12,7 @@
       description: 'if Wikipedia will not do it'
       url: /about/
       image: /images/everything/about.webp
-    - title: 'Professional experience'
+    - title: 'Career'
       description: 'my work history and CVs'
       url: /career/
       image: /images/everything/academic-work.webp
