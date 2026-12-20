@@ -9,7 +9,7 @@
 - nav: 'About me'
   items:
     - title: 'About me'
-      description: 'everything important in one short text'
+      description: 'if Wikipedia will not do it'
       url: /about/
       image: /images/everything/about.webp
     - title: 'Professional experience'
