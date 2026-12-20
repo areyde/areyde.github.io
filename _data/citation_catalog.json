@@ -4,12 +4,12 @@
     "google_scholar": {
       "profile_id": "qb_dl6AAAAAJ",
       "snapshot_at": "2026-11-26T22:10:01.000Z",
-      "last_profile_check_at": "2026-12-13T19:03:09.000Z"
+      "last_profile_check_at": "2026-12-20T18:05:05.000Z"
     },
     "researchgate": {
       "source_sheet_url": "https://docs.google.com/spreadsheets/d/1EzhlDMjJzBeuTbsL7mfTNqHBRWi-SPBzSjyTr-a3bzA/edit?usp=sharing",
       "backlog_reviewed_on": "2026-11-27",
-      "last_batch_reviewed_on": "2026-12-13"
+      "last_batch_reviewed_on": "2026-12-20"
     }
   },
   "model": {
@@ -35215,7 +35215,7 @@
         "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4700539189779136422",
         "authors": "K Grotov, S Titov, V Sotnikov, Y Golubev, T Bryksin",
         "publication_summary": "🏆 [MSR'22 Technical] Proceedings of the 19th International Conference on …, 2022",
-        "reported_citation_count": 84,
+        "reported_citation_count": 85,
         "capture_status": "matched"
       }
     },
@@ -40392,7 +40392,7 @@
         "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13929599743902819088",
         "authors": "D Karol, E Artser, I Vlasov, Y Golubev, H Keuning, A Birillo",
         "publication_summary": "[CompEd'25 Tools] Proceedings of the ACM Global on Computing Education …, 2025",
-        "reported_citation_count": 5,
+        "reported_citation_count": 7,
         "capture_status": "matched"
       }
     },
@@ -54659,7 +54659,7 @@
         "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17036604470012911720",
         "authors": "T Wang*, Y Golubev*, O Smirnov, J Li, T Bryksin, I Ahmed",
         "publication_summary": "[ASE'21 Research] 2021 36th IEEE/ACM International Conference on Automated …, 2021",
-        "reported_citation_count": 77,
+        "reported_citation_count": 78,
         "capture_status": "matched"
       }
     },
@@ -56744,7 +56744,7 @@
         "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1820434812356595826,16306603803809119627",
         "authors": "A Sergeyuk*, Y Golubev*, T Bryksin, I Ahmed",
         "publication_summary": "[IST] Information and Software Technology 178, 107610, 2025",
-        "reported_citation_count": 261,
+        "reported_citation_count": 268,
         "capture_status": "matched"
       }
     },
@@ -56913,7 +56913,7 @@
         "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15767639773454263093",
         "authors": "T Galimzyanov, S Titov, Y Golubev, E Bogomolov",
         "publication_summary": "[MSR'25 Dataset] 2025 IEEE/ACM 22nd International Conference on Mining …, 2025",
-        "reported_citation_count": 31,
+        "reported_citation_count": 32,
         "capture_status": "matched"
       }
     },
@@ -57399,13 +57399,31 @@
         "Junior Software Developers’ Perspectives on Adopting LLMs for Software Engineering: a Systematic Literature Review"
       ],
       "identifiers": {
-        "doi": [],
+        "doi": [
+          "10.1145/3800580"
+        ],
         "arxiv": [
           "2503.07556"
         ],
-        "scholar_clusters": []
+        "scholar_clusters": [
+          "3097088416460232967"
+        ]
       },
-      "related_versions": []
+      "related_versions": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "Novice developers' perspectives on adopting llms for software development: A systematic literature review",
+          "publication_summary": "S Ferino, R Hoda, J Grundy, C Treude - ACM Transactions on Software …, 2026 - dl.acm.org",
+          "result_type": null,
+          "resource_urls": [
+            "https://dl.acm.org/doi/pdf/10.1145/3800580",
+            "https://scholar.google.com/scholar?output=instlink&q=info:B9kWdYER-yoJ:scholar.google.com/&hl=en&num=20&as_sdt=5,31&sciodt=0,31&scillfp=10583719384862409458&oi=lle"
+          ],
+          "result_ids": [
+            "B9kWdYER-yoJ"
+          ]
+        }
+      }
     },
     {
       "id": "doi:10.13140/rg.2.2.10199.79523",
@@ -59194,6 +59212,459 @@
             "zbmVeG7DjPwJ"
           ]
         }
+      }
+    },
+    {
+      "id": "result:GCoZ79viVOoJ",
+      "title": "Designing an Efficient Decomposition Method for the Deployment of Machine Learning Models on Serverless Platforms",
+      "authors": [
+        "Adrien Gallego"
+      ],
+      "year": null,
+      "venue": "Master's thesis",
+      "url": "https://virtualdetector.com/artefact/abstract/th-2309-e5c2db088331",
+      "identifiers": {
+        "doi": [],
+        "arxiv": [],
+        "scholar_clusters": []
+      },
+      "alternate_titles": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "Designing an Efficient Decomposition Method for the Deployment of Machine Learning Models on Serverless Platforms",
+          "publication_summary": "A Gallego - virtualdetector.com",
+          "result_type": "Pdf",
+          "resource_urls": [
+            "https://virtualdetector.com/artefact/download/th-2309-e5c2db088331.pdf"
+          ],
+          "result_ids": [
+            "GCoZ79viVOoJ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cluster:7108020664928144138",
+      "title": "Domain Analysis of Jupyter Notebooks using NLP",
+      "authors": [
+        "Tushar Gupta"
+      ],
+      "year": 2025,
+      "venue": "Bachelor's thesis, Eindhoven University of Technology",
+      "url": "https://pure.tue.nl/ws/files/373045312/Thesis_BDS_Tushar_Gupta.pdf",
+      "identifiers": {
+        "doi": [],
+        "arxiv": [],
+        "scholar_clusters": [
+          "7108020664928144138"
+        ]
+      },
+      "alternate_titles": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "Domain Analysis of Jupyter Notebooks using NLP",
+          "publication_summary": "T Gupta - pure.tue.nl",
+          "result_type": "Pdf",
+          "resource_urls": [
+            "https://pure.tue.nl/ws/files/373045312/Thesis_BDS_Tushar_Gupta.pdf"
+          ],
+          "result_ids": [
+            "CosthSLDpGIJ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cluster:3210918992057913152",
+      "title": "Exploitation des outils de gestion de version pour accompagner la décision enseignante dans l'animation des séquences pédagogiques",
+      "authors": [
+        "Mika Pons"
+      ],
+      "year": 2026,
+      "venue": "Doctoral thesis, Université Toulouse Capitole",
+      "url": "https://www.atief.fr/theses-soutenues",
+      "identifiers": {
+        "doi": [],
+        "arxiv": [],
+        "scholar_clusters": [
+          "3210918992057913152"
+        ]
+      },
+      "alternate_titles": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "Exploitation des outils de gestion de version pour accompagner la décision enseignante dans l'animation des séquences pédagogiques",
+          "publication_summary": "M Pons - 2026",
+          "result_type": "Citation",
+          "resource_urls": [],
+          "result_ids": [
+            "QM8qpM95jywJ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "doi:10.1016/j.infsof.2026.108427",
+      "title": "Decoupling test smell detection from programming language: The AromaLIA approach",
+      "authors": [
+        "Publio Silva",
+        "Márcio Ribeiro",
+        "Ivan Machado",
+        "Breno Miranda",
+        "Carla Bezerra"
+      ],
+      "year": 2027,
+      "venue": "Information and Software Technology 203, 108427",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0950584926004167",
+      "identifiers": {
+        "doi": [
+          "10.1016/j.infsof.2026.108427"
+        ],
+        "arxiv": [],
+        "scholar_clusters": []
+      },
+      "alternate_titles": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "Decoupling test smell detection from programming language: The AromaLIA approach",
+          "publication_summary": "P Silva, M Ribeiro, I Machado, B Miranda… - Information and Software …, 2026 - Elsevier",
+          "result_type": null,
+          "resource_urls": [],
+          "result_ids": [
+            "4bYRBq6qlGYJ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "doi:10.1515/icom-2026-0055",
+      "title": "Experiencing vibe coding as secondary-school mathematics teachers: a process model of competence demands for creating interactive applets",
+      "authors": [
+        "Tobias Hermanns",
+        "Christian Meske",
+        "Frederik Dilling",
+        "Benedikt Heer"
+      ],
+      "year": 2026,
+      "venue": "i-com",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/icom-2026-0055/html",
+      "identifiers": {
+        "doi": [
+          "10.1515/icom-2026-0055"
+        ],
+        "arxiv": [],
+        "scholar_clusters": []
+      },
+      "alternate_titles": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "Experiencing vibe coding as secondary-school mathematics teachers: a process model of competence demands for creating interactive applets",
+          "publication_summary": "T Hermanns, C Meske, F Dilling, B Heer - i-com, 2026 - degruyterbrill.com",
+          "result_type": "Html",
+          "resource_urls": [
+            "https://www.degruyterbrill.com/document/doi/10.1515/icom-2026-0055/html"
+          ],
+          "result_ids": [
+            "Z1IgMWOjsF8J"
+          ]
+        }
+      }
+    },
+    {
+      "id": "result:_7X_V_mObcYJ",
+      "title": "May (A)I Help You?: An EEG Study on How AI Scaffolding Influences Flow in Software Development",
+      "authors": [
+        "Kris Zhangguang Kang",
+        "Fiona Fui-Hoon Nah",
+        "Keng Leng Siau"
+      ],
+      "year": 2026,
+      "venue": "SIGHCI 2026 Proceedings, 38",
+      "url": "https://aisel.aisnet.org/sighci2026/38/",
+      "identifiers": {
+        "doi": [],
+        "arxiv": [],
+        "scholar_clusters": []
+      },
+      "alternate_titles": [
+        "May (A) I Help You?: An EEG Study on How AI Scaffolding Influences Flow in Software Development"
+      ],
+      "metadata": {
+        "google_scholar": {
+          "title": "May (A) I Help You?: An EEG Study on How AI Scaffolding Influences Flow in Software Development",
+          "publication_summary": "KZ Kang, FFH Nah, KL Siau - 2026 - aisel.aisnet.org",
+          "result_type": null,
+          "resource_urls": [],
+          "result_ids": [
+            "_7X_V_mObcYJ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "result:_rJTdlHvzD4J",
+      "title": "From Writing Code to Supervising Agents: A Narrative Review of How Developer Expertise Requirements Shift When Specialized Tasks Are Delegated to Autonomous AI Agents",
+      "authors": [
+        "Daniil Zhilkin",
+        "Araik Zulalyan"
+      ],
+      "year": 2026,
+      "venue": "Proceedings of the Advanced Research Institute",
+      "url": "https://advres.org/publications/a56146590/",
+      "identifiers": {
+        "doi": [],
+        "arxiv": [],
+        "scholar_clusters": []
+      },
+      "alternate_titles": [
+        "From Writing Code to Supervising Agents: A Narrative Review of How Developer Expertise Requirements Shift When Specialized Tasks Are Delegated to …"
+      ],
+      "metadata": {
+        "google_scholar": {
+          "title": "From Writing Code to Supervising Agents: A Narrative Review of How Developer Expertise Requirements Shift When Specialized Tasks Are Delegated to …",
+          "publication_summary": "D Zhilkin, A Zulalyan - Proceedings of the Advanced Research Institute, 2026 - advres.org",
+          "result_type": null,
+          "resource_urls": [
+            "https://advres.org/publications/a56146590/fulltext.pdf"
+          ],
+          "result_ids": [
+            "_rJTdlHvzD4J"
+          ]
+        }
+      }
+    },
+    {
+      "id": "doi:10.5753/reviews.2026.7893",
+      "title": "A Metaprotocol to Guide a Family of Rapid Multivocal Reviews on Generative AI in Software Engineering Practices",
+      "authors": [
+        "Sabrina Rocha de Souza",
+        "Rodrigo Feitosa",
+        "Larissa Galeno",
+        "Guilherme Horta Travassos"
+      ],
+      "year": 2026,
+      "venue": "SBC Computing Reviews 6 (1), 43–60",
+      "url": "https://journals-sol.sbc.org.br/index.php/reviews/article/view/7893",
+      "identifiers": {
+        "doi": [
+          "10.5753/reviews.2026.7893"
+        ],
+        "arxiv": [],
+        "scholar_clusters": []
+      },
+      "alternate_titles": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "A Metaprotocol to Guide a Family of Rapid Multivocal Reviews on Generative AI in Software Engineering Practices",
+          "publication_summary": "SR de Souza, R Feitosa, L Galeno… - SBC Computing …, 2026 - journals-sol.sbc.org.br",
+          "result_type": null,
+          "resource_urls": [
+            "https://journals-sol.sbc.org.br/index.php/reviews/article/download/7893/4537"
+          ],
+          "result_ids": [
+            "c99VnR5u3_0J"
+          ]
+        }
+      }
+    },
+    {
+      "id": "doi:10.20944/preprints202612.1544.v1",
+      "title": "Can We Trust LLM Explanations of Software Task Status? Protocol for an Evaluation Study with Non-Technical Managers",
+      "authors": [
+        "Burulai Tokobaeva",
+        "Burul Shambetova"
+      ],
+      "year": 2026,
+      "venue": "Preprints.org",
+      "url": "https://www.preprints.org/manuscript/202612.1544",
+      "identifiers": {
+        "doi": [
+          "10.20944/preprints202612.1544.v1"
+        ],
+        "arxiv": [],
+        "scholar_clusters": []
+      },
+      "alternate_titles": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "Can We Trust LLM Explanations of Software Task Status? Protocol for an Evaluation Study with Non-Technical Managers",
+          "publication_summary": "B Tokobaeva, B Shambetova - 2026 - preprints.org",
+          "result_type": null,
+          "resource_urls": [
+            "https://www.preprints.org/frontend/manuscript/2ca983ab16cc02d3494aa38a0fa880ab/download_pub"
+          ],
+          "result_ids": [
+            "d9kUkGvgx98J"
+          ]
+        }
+      }
+    },
+    {
+      "id": "result:7tVCu7YjA98J",
+      "title": "La inteligencia artificial como apoyo en el desarrollo de software",
+      "authors": [
+        "Leonela Fernanda Reina Riaño"
+      ],
+      "year": 2026,
+      "venue": "Monograph, Universidad Nacional Abierta y a Distancia (UNAD)",
+      "url": "https://repository.unad.edu.co/handle/10596/89478",
+      "identifiers": {
+        "doi": [],
+        "arxiv": [],
+        "scholar_clusters": []
+      },
+      "alternate_titles": [
+        "La inteligencia artificial como apoyo en el desarrollo de software."
+      ],
+      "metadata": {
+        "google_scholar": {
+          "title": "La inteligencia artificial como apoyo en el desarrollo de software.",
+          "publication_summary": "LF Reina Riaño - repository.unad.edu.co",
+          "result_type": null,
+          "resource_urls": [
+            "https://repository.unad.edu.co/bitstreams/ce33900e-6175-4ffd-942c-82df1a5e904f/download"
+          ],
+          "result_ids": [
+            "7tVCu7YjA98J"
+          ]
+        }
+      }
+    },
+    {
+      "id": "arxiv:2612.22335",
+      "title": "StructReveal-Bench: Evaluating Evidence-Aware Claim Adjudication with Selective Visualization in Data Agents",
+      "authors": [
+        "Guohao Zhang",
+        "Yongshuo Chen",
+        "Ji Pei",
+        "Lin Xu",
+        "Shuai Yuan"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint arXiv:2612.22335",
+      "url": "https://arxiv.org/abs/2612.22335",
+      "identifiers": {
+        "doi": [
+          "10.48550/arXiv.2612.22335"
+        ],
+        "arxiv": [
+          "2612.22335"
+        ],
+        "scholar_clusters": []
+      },
+      "alternate_titles": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "StructReveal-Bench: Evaluating Evidence-Aware Claim Adjudication with Selective Visualization in Data Agents",
+          "publication_summary": "G Zhang, Y Chen, J Pei, L Xu, S Yuan - arXiv preprint arXiv:2612.22335, 2026 - arxiv.org",
+          "result_type": null,
+          "resource_urls": [
+            "https://arxiv.org/pdf/2612.22335"
+          ],
+          "result_ids": [
+            "OaG4dyY6UMkJ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "doi:10.13140/RG.2.2.33450.45769",
+      "title": "AI-assisted information seeking across societal groups: Investigating prompts donated by ChatGPT users",
+      "authors": [
+        "Joshua Claassen",
+        "Florian Bemmann",
+        "Florian Keusch",
+        "Jan Karem Höhne"
+      ],
+      "year": 2026,
+      "venue": "ResearchGate preprint",
+      "url": "https://www.researchgate.net/publication/419270984_AI-assisted_information_seeking_across_societal_groups_Investigating_prompts_donated_by_ChatGPT_users",
+      "alternate_titles": [],
+      "identifiers": {
+        "doi": [
+          "10.13140/RG.2.2.33450.45769"
+        ],
+        "arxiv": [],
+        "scholar_clusters": []
+      }
+    },
+    {
+      "id": "doi:10.13140/RG.2.2.18658.98245",
+      "title": "Using Claude in Software Development: A Literature-Grounded Empirical Analysis",
+      "authors": [
+        "Kevin Ayan-Andrei Vasilescu"
+      ],
+      "year": 2026,
+      "venue": "ResearchGate preprint (Titu Maiorescu University)",
+      "url": "https://www.researchgate.net/publication/419374357_Using_Claude_in_Software_Development_A_Literature-_Grounded_Empirical_Analysis",
+      "alternate_titles": [
+        "Using Claude in Software Development: A Literature- Grounded Empirical Analysis"
+      ],
+      "identifiers": {
+        "doi": [
+          "10.13140/RG.2.2.18658.98245"
+        ],
+        "arxiv": [],
+        "scholar_clusters": []
+      }
+    },
+    {
+      "id": "doi:10.1007/s10664-026-11003-1",
+      "title": "Understanding the risks of generative ai for security practices in software organizations",
+      "authors": [
+        "David Kinnberg Hein",
+        "John Stouby Persson",
+        "Peter Axel Nielsen"
+      ],
+      "year": 2027,
+      "venue": "Empirical Software Engineering 32 (3), 99",
+      "url": "https://link.springer.com/article/10.1007/s10664-026-11003-1",
+      "alternate_titles": [],
+      "identifiers": {
+        "doi": [
+          "10.1007/s10664-026-11003-1"
+        ],
+        "arxiv": [],
+        "scholar_clusters": []
+      }
+    },
+    {
+      "id": "doi:10.56578/jorit050401",
+      "title": "Task Portfolios and the Measurement of Artificial Intelligence Adoption in Software Development",
+      "authors": [
+        "Yanjie Ren"
+      ],
+      "year": 2026,
+      "venue": "Journal of Research, Innovation and Technologies 5 (4), 349–361",
+      "url": "https://www.acadlore.com/article/JORIT/2026_5_4/jorit050401",
+      "alternate_titles": [],
+      "identifiers": {
+        "doi": [
+          "10.56578/jorit050401"
+        ],
+        "arxiv": [],
+        "scholar_clusters": []
+      }
+    },
+    {
+      "id": "arxiv:2612.27601",
+      "title": "Surfacing Latent Reasoning Gaps: Contextualized Nudges from Think-Aloud in AI-Assisted Writing",
+      "authors": [
+        "Zeinabsadat Saghi",
+        "Sanidhya Sanidhya",
+        "Haocong Jiang",
+        "Souti Chattopadhyay"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint arXiv:2612.27601",
+      "url": "https://arxiv.org/abs/2612.27601",
+      "alternate_titles": [],
+      "identifiers": {
+        "doi": [],
+        "arxiv": [
+          "2612.27601"
+        ],
+        "scholar_clusters": []
       }
     }
   ],
@@ -61548,7 +62019,7 @@
       "id": "citation:fb924f6abeb21ab1dc538f2d840c4ffe0af37b4e6ea1989d00d3317103369c77",
       "citing_work_id": "result:k9UYbilqvOMJ",
       "cited_work_id": "doi:10.1145/3524842.3528447",
-      "source": "google_scholar"
+      "source": "researchgate"
     },
     {
       "id": "citation:d2ebca4460e324d74ae7c17f6da304ca4b793be4bdafab0317510cb366cfef74",
@@ -66426,7 +66897,7 @@
       "id": "citation:e053962917a271180324366df8d13ffb92979a6fb16bf2b11591a8fcbd2a235c",
       "citing_work_id": "arxiv:2503.07556",
       "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
-      "source": "researchgate"
+      "source": "google_scholar"
     },
     {
       "id": "citation:a9c4b9d1d88c3253901600705aaa9e85dc6726f58f9df00ace1abefbba0524a2",
@@ -66859,6 +67330,102 @@
       "citing_work_id": "result:zbmVeG7DjPwJ",
       "cited_work_id": "qb_dl6AAAAAJ:YsMSGLbcyi4C",
       "source": "google_scholar"
+    },
+    {
+      "id": "citation:49a8c25053242f27342c0fa2c90453ae91efb1d7675e14e6114a2268161b084f",
+      "citing_work_id": "result:GCoZ79viVOoJ",
+      "cited_work_id": "doi:10.1145/3524842.3528447",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:396cdbb2f67695029e941aef47166f958e4cb8fae77cdf2ee9c3b31d3f2470f7",
+      "citing_work_id": "cluster:7108020664928144138",
+      "cited_work_id": "doi:10.1145/3524842.3528447",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:988b883fbe4a65d79655683c42635485efaa25a5f10dcacfa160c459c2d4e78a",
+      "citing_work_id": "cluster:3210918992057913152",
+      "cited_work_id": "doi:10.1145/3736181.3747129",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:6395480fdaf88e7bcf34d8c4d83bf90bd8183a1b603d497b14dc81138e2ed810",
+      "citing_work_id": "doi:10.1016/j.infsof.2026.108427",
+      "cited_work_id": "cluster:17036604470012911720",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:a44a8037b652b6dc7741b39f74c1daa2295180bdcf463452b5b0162ca9080aae",
+      "citing_work_id": "doi:10.1515/icom-2026-0055",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:42ac081b3432f13ed7848ed620df132709fd0ffc61a5b4ac6eb08aefc3c43e2a",
+      "citing_work_id": "result:_7X_V_mObcYJ",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:4d06c6e8bbbc9fae1a7b45412fe30550318d82474a411d31c4895ff091acef2a",
+      "citing_work_id": "result:_rJTdlHvzD4J",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:26b05ee7e9357d27fd34e0a723ec811d6376ff02da3d15ac436bf78dc3ad9fed",
+      "citing_work_id": "doi:10.5753/reviews.2026.7893",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:c0fabe8a7ff9c28785e66c274f9183f04fe87c3af76d4f661afaac5e5451ecfd",
+      "citing_work_id": "doi:10.20944/preprints202612.1544.v1",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:dee91a1bf6b6abec8462432bb22f421e27dfd2286c873e0cbe7c3cef1522cae4",
+      "citing_work_id": "result:7tVCu7YjA98J",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:9c045aa5379d1f547cbc2899ed6ef2bdec21e98b04570b0f5d65cc3a089e7d49",
+      "citing_work_id": "arxiv:2612.22335",
+      "cited_work_id": "qb_dl6AAAAAJ:RYcK_YlVTxYC",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:924a95f24dc91951cb7010ce233b75390465a2e2b37e15834dd503a36bc4ac64",
+      "citing_work_id": "doi:10.13140/RG.2.2.33450.45769",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "source": "researchgate"
+    },
+    {
+      "id": "citation:2b503a6f20b084374e6cd128058c4c7b78ad1d11d1ac3814a43817a8f2870072",
+      "citing_work_id": "doi:10.13140/RG.2.2.18658.98245",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "source": "researchgate"
+    },
+    {
+      "id": "citation:27eed3d46d46c1eb38d0356fa3e773c867d6d089f47552ad6171c0580c36e148",
+      "citing_work_id": "doi:10.1007/s10664-026-11003-1",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "source": "researchgate"
+    },
+    {
+      "id": "citation:3441ae86740ed6b883d8a32d5c7b9e1a74f69e26d316161e2c4c1af74a11ff3c",
+      "citing_work_id": "doi:10.56578/jorit050401",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "source": "researchgate"
+    },
+    {
+      "id": "citation:2d23b17ea19fa4db3386f886e487b4bd61aede4f0b69d38231a1f89749d2351e",
+      "citing_work_id": "arxiv:2612.27601",
+      "cited_work_id": "doi:10.1145/3744916.3787811",
+      "source": "researchgate"
     }
   ],
   "observations": [
@@ -76181,30 +76748,6 @@
         "type": ""
       },
       "citation_id": "citation:22676d97a65dd34a7302e721437a74910a33c63bf2737f42ad874588fdc9c3a4"
-    },
-    {
-      "id": "scholar:qb_dl6AAAAAJ:Wp0gIr-vW9MC:k9UYbilqvOMJ",
-      "source": "google_scholar",
-      "observed_at": "2026-11-26T22:10:01.000Z",
-      "disposition": "accepted",
-      "citing_work_id": "result:k9UYbilqvOMJ",
-      "cited_work_id": "doi:10.1145/3524842.3528447",
-      "raw_title": "Key Challenges and Limitations of MLOps in Context of Machine Learning",
-      "source_record": {
-        "result_id": "k9UYbilqvOMJ",
-        "cluster_id": null,
-        "rank": 76,
-        "url": "https://ijsrem.com/download/key-challenges-and-limitations-of-mlops-in-context-of-machine-learning",
-        "title": "Key Challenges and Limitations of MLOps in Context of Machine Learning",
-        "authors": [
-          "VAS Sribhashyam",
-          "G Devu",
-          "DVST Ponnuru"
-        ],
-        "publication_summary": "VAS Sribhashyam, G Devu, DVST Ponnuru… - International Journal of …, 2025 - ijsrem.com",
-        "type": ""
-      },
-      "citation_id": "citation:fb924f6abeb21ab1dc538f2d840c4ffe0af37b4e6ea1989d00d3317103369c77"
     },
     {
       "id": "scholar:qb_dl6AAAAAJ:Wp0gIr-vW9MC:nZ6UMZeUfb0J",
@@ -98375,7 +98918,7 @@
       "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
       "raw_title": "Junior Software Developers' Perspectives on Adopting LLMs for Software Engineering: a Systematic Literature Review",
       "backlog_row_id": 1,
-      "disposition": "accepted",
+      "disposition": "ignored",
       "citing_work_id": "arxiv:2503.07556",
       "source_url": "https://arxiv.org/abs/2503.07556",
       "evidence": {
@@ -98384,7 +98927,8 @@
         "locator": "PDF page 34"
       },
       "notes": null,
-      "citation_id": "citation:e053962917a271180324366df8d13ffb92979a6fb16bf2b11591a8fcbd2a235c"
+      "reason_code": "promoted_to_scholar",
+      "related_citation_id": "citation:e053962917a271180324366df8d13ffb92979a6fb16bf2b11591a8fcbd2a235c"
     },
     {
       "id": "researchgate:backlog-2026-11-27:2",
@@ -99397,13 +99941,35 @@
       "cited_work_id": "doi:10.1145/3524842.3528447",
       "raw_title": "Key Challenges and Limitations of MLOps in Context of Machine Learning",
       "backlog_row_id": 27,
-      "disposition": "ignored",
+      "disposition": "accepted",
       "citing_work_id": "result:k9UYbilqvOMJ",
       "evidence": {
         "url": "https://ijsrem.com/download/key-challenges-and-limitations-of-mlops-in-context-of-machine-learning/fulltext.pdf#page=12"
       },
-      "reason_code": "already_counted_on_scholar",
-      "related_citation_id": "citation:fb924f6abeb21ab1dc538f2d840c4ffe0af37b4e6ea1989d00d3317103369c77"
+      "citation_id": "citation:fb924f6abeb21ab1dc538f2d840c4ffe0af37b4e6ea1989d00d3317103369c77",
+      "history": [
+        {
+          "replaced_on": "2026-12-20",
+          "previous_id": "scholar:qb_dl6AAAAAJ:Wp0gIr-vW9MC:k9UYbilqvOMJ",
+          "previous_observed_at": "2026-11-26T22:10:01.000Z",
+          "previous_raw_title": "Key Challenges and Limitations of MLOps in Context of Machine Learning",
+          "previous_source_record": {
+            "result_id": "k9UYbilqvOMJ",
+            "cluster_id": null,
+            "rank": 76,
+            "url": "https://ijsrem.com/download/key-challenges-and-limitations-of-mlops-in-context-of-machine-learning",
+            "title": "Key Challenges and Limitations of MLOps in Context of Machine Learning",
+            "authors": [
+              "VAS Sribhashyam",
+              "G Devu",
+              "DVST Ponnuru"
+            ],
+            "publication_summary": "VAS Sribhashyam, G Devu, DVST Ponnuru… - International Journal of …, 2025 - ijsrem.com",
+            "type": ""
+          },
+          "note": "Google Scholar no longer lists this result (full scan of all 85 results). The citation was verified in the PDF, so the link is kept as a supplemental ResearchGate link."
+        }
+      ]
     },
     {
       "id": "researchgate:backlog-2026-11-27:42",
@@ -100171,6 +100737,510 @@
       "notes": "Journal version of arXiv:2512.23327 (same four authors; arXiv v4 retitled to the JSS title and carries the JSS journal reference). The catalog already has that work as cluster:16279467050276655378 ('An Empirical Study of Generative AI Adoption in Software Engineering'), counted on Google Scholar for this paper.",
       "reason_code": "already_counted_on_scholar",
       "related_citation_id": "citation:8b4e52a60825e591a28ef90991216cd129128a19e42b9d71d8819f659848a7de"
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:Wp0gIr-vW9MC:GCoZ79viVOoJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-20T18:05:07.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "result:GCoZ79viVOoJ",
+      "cited_work_id": "doi:10.1145/3524842.3528447",
+      "raw_title": "Designing an Efficient Decomposition Method for the Deployment of Machine Learning Models on Serverless Platforms",
+      "source_record": {
+        "result_id": "GCoZ79viVOoJ",
+        "cluster_id": null,
+        "rank": 74,
+        "url": "https://virtualdetector.com/artefact/download/th-2309-e5c2db088331.pdf",
+        "title": "Designing an Efficient Decomposition Method for the Deployment of Machine Learning Models on Serverless Platforms",
+        "authors": [
+          "A Gallego"
+        ],
+        "publication_summary": "A Gallego - virtualdetector.com",
+        "type": "Pdf"
+      },
+      "citation_id": "citation:49a8c25053242f27342c0fa2c90453ae91efb1d7675e14e6114a2268161b084f",
+      "evidence": {
+        "url": "https://virtualdetector.com/artefact/download/th-2309-e5c2db088331.pdf",
+        "locator": "Accepted on Google Scholar; reference checked by Yaroslav Golubev on 2026-12-20 (source not accessible to Claude)"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:Wp0gIr-vW9MC:CosthSLDpGIJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-20T18:05:07.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "cluster:7108020664928144138",
+      "cited_work_id": "doi:10.1145/3524842.3528447",
+      "raw_title": "Domain Analysis of Jupyter Notebooks using NLP",
+      "source_record": {
+        "result_id": "CosthSLDpGIJ",
+        "cluster_id": "7108020664928144138",
+        "rank": 78,
+        "url": "https://pure.tue.nl/ws/files/373045312/Thesis_BDS_Tushar_Gupta.pdf",
+        "title": "Domain Analysis of Jupyter Notebooks using NLP",
+        "authors": [
+          "T Gupta"
+        ],
+        "publication_summary": "T Gupta - pure.tue.nl",
+        "type": "Pdf"
+      },
+      "citation_id": "citation:396cdbb2f67695029e941aef47166f958e4cb8fae77cdf2ee9c3b31d3f2470f7",
+      "evidence": {
+        "url": "https://pure.tue.nl/ws/files/373045312/Thesis_BDS_Tushar_Gupta.pdf",
+        "locator": "Reference 21 (arXiv:2203.16718)"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:dfsIfKJdRG4C:QM8qpM95jywJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-20T18:05:11.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "cluster:3210918992057913152",
+      "cited_work_id": "doi:10.1145/3736181.3747129",
+      "raw_title": "Exploitation des outils de gestion de version pour accompagner la décision enseignante dans l'animation des séquences pédagogiques",
+      "source_record": {
+        "result_id": "QM8qpM95jywJ",
+        "cluster_id": "3210918992057913152",
+        "rank": 6,
+        "url": null,
+        "title": "Exploitation des outils de gestion de version pour accompagner la décision enseignante dans l'animation des séquences pédagogiques",
+        "authors": [
+          "M Pons"
+        ],
+        "publication_summary": "M Pons - 2026",
+        "type": "Citation"
+      },
+      "citation_id": "citation:988b883fbe4a65d79655683c42635485efaa25a5f10dcacfa160c459c2d4e78a",
+      "evidence": {
+        "url": "https://www.atief.fr/theses-soutenues",
+        "locator": "Accepted on Google Scholar; reference checked by Yaroslav Golubev on 2026-12-20 (source not accessible to Claude)"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:dfsIfKJdRG4C:H-AghvduA74J",
+      "source": "google_scholar",
+      "observed_at": "2026-12-20T18:05:11.000Z",
+      "disposition": "excluded",
+      "cited_work_id": "doi:10.1145/3736181.3747129",
+      "raw_title": "de l'UNIVERSITÉ TOULOUSE CAPITOLE",
+      "related_citation_id": "citation:988b883fbe4a65d79655683c42635485efaa25a5f10dcacfa160c459c2d4e78a",
+      "reason_code": "duplicate",
+      "reason": "Second record of Mika Pons's 2026 thesis at Université Toulouse Capitole. Scholar took part of the title page (the university name) as the title; the author and year match. The record with the real thesis title is counted.",
+      "source_record": {
+        "scholar_result_id": "H-AghvduA74J",
+        "scholar_cluster_id": null,
+        "title": "de l'UNIVERSITÉ TOULOUSE CAPITOLE",
+        "authors": [
+          "MM PONS"
+        ],
+        "publication_summary": "MM PONS - 2026 - Institut de Recherche en …",
+        "scholar_result_type": "Citation",
+        "url": null,
+        "doi": null,
+        "snapshot_rank": 7,
+        "review_id": "W2026-12-20-X1",
+        "category": "duplicate",
+        "reason": "Second record of Mika Pons's 2026 thesis at Université Toulouse Capitole. Scholar took part of the title page (the university name) as the title; the author and year match. The record with the real thesis title is counted."
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:5nxA0vEk-isC:4bYRBq6qlGYJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-20T18:05:14.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.1016/j.infsof.2026.108427",
+      "cited_work_id": "cluster:17036604470012911720",
+      "raw_title": "Decoupling test smell detection from programming language: The AromaLIA approach",
+      "source_record": {
+        "result_id": "4bYRBq6qlGYJ",
+        "cluster_id": null,
+        "rank": 31,
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950584926004167",
+        "title": "Decoupling test smell detection from programming language: The AromaLIA approach",
+        "authors": [
+          "P Silva",
+          "M Ribeiro",
+          "I Machado",
+          "B Miranda"
+        ],
+        "publication_summary": "P Silva, M Ribeiro, I Machado, B Miranda… - Information and Software …, 2026 - Elsevier",
+        "type": ""
+      },
+      "citation_id": "citation:6395480fdaf88e7bcf34d8c4d83bf90bd8183a1b603d497b14dc81138e2ed810",
+      "evidence": {
+        "url": "https://api.crossref.org/works/10.1016/j.infsof.2026.108427",
+        "locator": "Publisher bibliography via Crossref, reference b50",
+        "note": "Separate from the CBSoft 2026 thesis-competition paper \"AromaLIA: A Language-Independent Approach to Detect Test Smells\" (doi:10.5753/cbsoft_estendido.2026.29714, already counted): different title, venue and author list."
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:TFP_iSt0sucC:B9kWdYER-yoJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-20T18:05:14.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "arxiv:2503.07556",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "Novice developers' perspectives on adopting llms for software development: A systematic literature review",
+      "source_record": {
+        "result_id": "B9kWdYER-yoJ",
+        "cluster_id": "3097088416460232967",
+        "rank": 18,
+        "url": "https://dl.acm.org/doi/abs/10.1145/3800580",
+        "title": "Novice developers' perspectives on adopting llms for software development: A systematic literature review",
+        "authors": [
+          "S Ferino",
+          "R Hoda",
+          "J Grundy",
+          "C Treude"
+        ],
+        "publication_summary": "S Ferino, R Hoda, J Grundy, C Treude - ACM Transactions on Software …, 2026 - dl.acm.org",
+        "type": ""
+      },
+      "citation_id": "citation:e053962917a271180324366df8d13ffb92979a6fb16bf2b11591a8fcbd2a235c",
+      "evidence": {
+        "url": "https://nzjohng.github.io/publications/papers/tosem2026_2.pdf#page=34",
+        "pdf_page": 34,
+        "locator": "PDF page 34"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:TFP_iSt0sucC:Z1IgMWOjsF8J",
+      "source": "google_scholar",
+      "observed_at": "2026-12-20T18:05:34.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.1515/icom-2026-0055",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "Experiencing vibe coding as secondary-school mathematics teachers: a process model of competence demands for creating interactive applets",
+      "source_record": {
+        "result_id": "Z1IgMWOjsF8J",
+        "cluster_id": null,
+        "rank": 141,
+        "url": "https://www.degruyterbrill.com/document/doi/10.1515/icom-2026-0055/html",
+        "title": "Experiencing vibe coding as secondary-school mathematics teachers: a process model of competence demands for creating interactive applets",
+        "authors": [
+          "T Hermanns",
+          "C Meske",
+          "F Dilling",
+          "B Heer"
+        ],
+        "publication_summary": "T Hermanns, C Meske, F Dilling, B Heer - i-com, 2026 - degruyterbrill.com",
+        "type": "Html"
+      },
+      "citation_id": "citation:a44a8037b652b6dc7741b39f74c1daa2295180bdcf463452b5b0162ca9080aae",
+      "evidence": {
+        "url": "https://www.degruyterbrill.com/document/doi/10.1515/icom-2026-0055/html",
+        "locator": "Publisher full text, reference 2 (DOI 10.1016/j.infsof.2024.107610)"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:TFP_iSt0sucC:_7X_V_mObcYJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-20T18:05:35.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "result:_7X_V_mObcYJ",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "May (A) I Help You?: An EEG Study on How AI Scaffolding Influences Flow in Software Development",
+      "source_record": {
+        "result_id": "_7X_V_mObcYJ",
+        "cluster_id": null,
+        "rank": 189,
+        "url": "https://aisel.aisnet.org/sighci2026/38/",
+        "title": "May (A) I Help You?: An EEG Study on How AI Scaffolding Influences Flow in Software Development",
+        "authors": [
+          "KZ Kang",
+          "FFH Nah",
+          "KL Siau"
+        ],
+        "publication_summary": "KZ Kang, FFH Nah, KL Siau - 2026 - aisel.aisnet.org",
+        "type": ""
+      },
+      "citation_id": "citation:42ac081b3432f13ed7848ed620df132709fd0ffc61a5b4ac6eb08aefc3c43e2a",
+      "evidence": {
+        "url": "https://aisel.aisnet.org/cgi/viewcontent.cgi?article=1037&context=sighci2026",
+        "locator": "Reference 36, cited in the Introduction"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:TFP_iSt0sucC:_rJTdlHvzD4J",
+      "source": "google_scholar",
+      "observed_at": "2026-12-20T18:05:35.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "result:_rJTdlHvzD4J",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "From Writing Code to Supervising Agents: A Narrative Review of How Developer Expertise Requirements Shift When Specialized Tasks Are Delegated to …",
+      "source_record": {
+        "result_id": "_rJTdlHvzD4J",
+        "cluster_id": null,
+        "rank": 193,
+        "url": "https://advres.org/publications/a56146590/",
+        "title": "From Writing Code to Supervising Agents: A Narrative Review of How Developer Expertise Requirements Shift When Specialized Tasks Are Delegated to …",
+        "authors": [
+          "D Zhilkin",
+          "A Zulalyan"
+        ],
+        "publication_summary": "D Zhilkin, A Zulalyan - Proceedings of the Advanced Research Institute, 2026 - advres.org",
+        "type": ""
+      },
+      "citation_id": "citation:4d06c6e8bbbc9fae1a7b45412fe30550318d82474a411d31c4895ff091acef2a",
+      "evidence": {
+        "url": "https://advres.org/publications/a56146590/fulltext.pdf",
+        "locator": "Cited in section 4.4; bibliography entry with DOI 10.1016/j.infsof.2024.107610"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:TFP_iSt0sucC:c99VnR5u3_0J",
+      "source": "google_scholar",
+      "observed_at": "2026-12-20T18:05:37.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.5753/reviews.2026.7893",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "A Metaprotocol to Guide a Family of Rapid Multivocal Reviews on Generative AI in Software Engineering Practices",
+      "source_record": {
+        "result_id": "c99VnR5u3_0J",
+        "cluster_id": null,
+        "rank": 207,
+        "url": "https://journals-sol.sbc.org.br/index.php/reviews/article/view/7893",
+        "title": "A Metaprotocol to Guide a Family of Rapid Multivocal Reviews on Generative AI in Software Engineering Practices",
+        "authors": [
+          "SR de Souza",
+          "R Feitosa",
+          "L Galeno"
+        ],
+        "publication_summary": "SR de Souza, R Feitosa, L Galeno… - SBC Computing …, 2026 - journals-sol.sbc.org.br",
+        "type": ""
+      },
+      "citation_id": "citation:26b05ee7e9357d27fd34e0a723ec811d6376ff02da3d15ac436bf78dc3ad9fed",
+      "evidence": {
+        "url": "https://journals-sol.sbc.org.br/index.php/reviews/article/view/7893",
+        "locator": "Publisher bibliography (DOI 10.1016/j.infsof.2024.107610)"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:TFP_iSt0sucC:d9kUkGvgx98J",
+      "source": "google_scholar",
+      "observed_at": "2026-12-20T18:05:39.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.20944/preprints202612.1544.v1",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "Can We Trust LLM Explanations of Software Task Status? Protocol for an Evaluation Study with Non-Technical Managers",
+      "source_record": {
+        "result_id": "d9kUkGvgx98J",
+        "cluster_id": null,
+        "rank": 229,
+        "url": "https://www.preprints.org/manuscript/202612.1544",
+        "title": "Can We Trust LLM Explanations of Software Task Status? Protocol for an Evaluation Study with Non-Technical Managers",
+        "authors": [
+          "B Tokobaeva",
+          "B Shambetova"
+        ],
+        "publication_summary": "B Tokobaeva, B Shambetova - 2026 - preprints.org",
+        "type": ""
+      },
+      "citation_id": "citation:c0fabe8a7ff9c28785e66c274f9183f04fe87c3af76d4f661afaac5e5451ecfd",
+      "evidence": {
+        "url": "https://www.preprints.org/manuscript/202612.1544",
+        "locator": "Reference 16 (DOI 10.1016/j.infsof.2024.107610)"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:TFP_iSt0sucC:7tVCu7YjA98J",
+      "source": "google_scholar",
+      "observed_at": "2026-12-20T18:05:40.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "result:7tVCu7YjA98J",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "La inteligencia artificial como apoyo en el desarrollo de software.",
+      "source_record": {
+        "result_id": "7tVCu7YjA98J",
+        "cluster_id": null,
+        "rank": 258,
+        "url": "https://repository.unad.edu.co/items/927c3d8c-6ba3-4c7e-8b7a-976ebf76faad",
+        "title": "La inteligencia artificial como apoyo en el desarrollo de software.",
+        "authors": [
+          "LF Reina Riaño"
+        ],
+        "publication_summary": "LF Reina Riaño - repository.unad.edu.co",
+        "type": ""
+      },
+      "citation_id": "citation:dee91a1bf6b6abec8462432bb22f421e27dfd2286c873e0cbe7c3cef1522cae4",
+      "evidence": {
+        "url": "https://repository.unad.edu.co/items/927c3d8c-6ba3-4c7e-8b7a-976ebf76faad",
+        "locator": "Accepted on Google Scholar; reference checked by Yaroslav Golubev on 2026-12-20 (source not accessible to Claude)"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:RYcK_YlVTxYC:OaG4dyY6UMkJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-20T18:05:44.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "arxiv:2612.22335",
+      "cited_work_id": "qb_dl6AAAAAJ:RYcK_YlVTxYC",
+      "raw_title": "StructReveal-Bench: Evaluating Evidence-Aware Claim Adjudication with Selective Visualization in Data Agents",
+      "source_record": {
+        "result_id": "OaG4dyY6UMkJ",
+        "cluster_id": null,
+        "rank": 23,
+        "url": "https://arxiv.org/abs/2612.22335",
+        "title": "StructReveal-Bench: Evaluating Evidence-Aware Claim Adjudication with Selective Visualization in Data Agents",
+        "authors": [
+          "G Zhang",
+          "Y Chen",
+          "J Pei",
+          "L Xu",
+          "S Yuan"
+        ],
+        "publication_summary": "G Zhang, Y Chen, J Pei, L Xu, S Yuan - arXiv preprint arXiv:2612.22335, 2026 - arxiv.org",
+        "type": ""
+      },
+      "citation_id": "citation:9c045aa5379d1f547cbc2899ed6ef2bdec21e98b04570b0f5d65cc3a089e7d49",
+      "evidence": {
+        "url": "https://arxiv.org/html/2612.22335",
+        "locator": "Galimzyanov et al. 2025, cited in Related Work"
+      }
+    },
+    {
+      "id": "researchgate:weekly-2026-12-20:1",
+      "source": "researchgate",
+      "reviewed_on": "2026-12-20",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "AI-assisted information seeking across societal groups: Investigating prompts donated by ChatGPT users",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.13140/RG.2.2.33450.45769",
+      "source_url": "https://www.researchgate.net/publication/419270984_AI-assisted_information_seeking_across_societal_groups_Investigating_prompts_donated_by_ChatGPT_users",
+      "evidence": {
+        "url": "https://www.researchgate.net/publication/419270984_AI-assisted_information_seeking_across_societal_groups_Investigating_prompts_donated_by_ChatGPT_users",
+        "locator": "Full text on ResearchGate: cited in the Discussion; bibliography entry with DOI 10.1016/j.infsof.2024.107610."
+      },
+      "citation_id": "citation:924a95f24dc91951cb7010ce233b75390465a2e2b37e15834dd503a36bc4ac64"
+    },
+    {
+      "id": "researchgate:weekly-2026-12-20:2",
+      "source": "researchgate",
+      "reviewed_on": "2026-12-20",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "Using Claude in Software Development: A Literature- Grounded Empirical Analysis",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.13140/RG.2.2.18658.98245",
+      "source_url": "https://www.researchgate.net/publication/419374357_Using_Claude_in_Software_Development_A_Literature-_Grounded_Empirical_Analysis",
+      "evidence": {
+        "url": "https://www.researchgate.net/publication/419374357_Using_Claude_in_Software_Development_A_Literature-_Grounded_Empirical_Analysis",
+        "locator": "Full text on ResearchGate: reference [5], cited in the text (survey with n = 481)."
+      },
+      "notes": "Unfinished student draft: many references, including this one, still carry a \"[VERIFY]\" marker, and the text contains a \"Verification Notes (Delete Before Submission)\" section. Yaroslav Golubev decided to keep it on 2026-12-20.",
+      "citation_id": "citation:2b503a6f20b084374e6cd128058c4c7b78ad1d11d1ac3814a43817a8f2870072"
+    },
+    {
+      "id": "researchgate:weekly-2026-12-20:3",
+      "source": "researchgate",
+      "reviewed_on": "2026-12-20",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "Experiencing vibe coding as secondary-school mathematics teachers: a process model of competence demands for creating interactive applets",
+      "disposition": "ignored",
+      "citing_work_id": "doi:10.1515/icom-2026-0055",
+      "source_url": "https://www.degruyterbrill.com/document/doi/10.1515/icom-2026-0055/html",
+      "evidence": {
+        "url": "https://www.degruyterbrill.com/document/doi/10.1515/icom-2026-0055/html",
+        "locator": "Publisher full text, reference 2 (DOI 10.1016/j.infsof.2024.107610)."
+      },
+      "notes": "Google Scholar lists this work as a new result in the same weekly check.",
+      "reason_code": "already_counted_on_scholar",
+      "related_citation_id": "citation:a44a8037b652b6dc7741b39f74c1daa2295180bdcf463452b5b0162ca9080aae"
+    },
+    {
+      "id": "researchgate:weekly-2026-12-20:4",
+      "source": "researchgate",
+      "reviewed_on": "2026-12-20",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "Understanding the risks of generative ai for security practices in software organizations",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.1007/s10664-026-11003-1",
+      "source_url": "https://link.springer.com/article/10.1007/s10664-026-11003-1",
+      "evidence": {
+        "url": "https://api.crossref.org/works/10.1007/s10664-026-11003-1",
+        "locator": "Publisher bibliography via Crossref, reference 11003_CR43 (DOI 10.1016/j.infsof.2024.107610)."
+      },
+      "notes": "Separate from two other works by David Kinnberg Hein that are already counted (doi:10.1007/978-3-032-14518-5_12 and doi:10.1016/j.infsof.2026.108202).",
+      "citation_id": "citation:27eed3d46d46c1eb38d0356fa3e773c867d6d089f47552ad6171c0580c36e148"
+    },
+    {
+      "id": "researchgate:weekly-2026-12-20:5",
+      "source": "researchgate",
+      "reviewed_on": "2026-12-20",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "Task Portfolios and the Measurement of Artificial Intelligence Adoption in Software Development",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.56578/jorit050401",
+      "source_url": "https://www.acadlore.com/article/JORIT/2026_5_4/jorit050401",
+      "evidence": {
+        "url": "https://www.acadlore.com/article/JORIT/2026_5_4/jorit050401",
+        "locator": "Publisher full text: cited in sections 2.3 and 2.4; bibliography entry with DOI 10.1016/j.infsof.2024.107610."
+      },
+      "citation_id": "citation:3441ae86740ed6b883d8a32d5c7b9e1a74f69e26d316161e2c4c1af74a11ff3c"
+    },
+    {
+      "id": "researchgate:weekly-2026-12-20:6",
+      "source": "researchgate",
+      "reviewed_on": "2026-12-20",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "GazeCopilot: Evaluating Novel Gaze-Informed Prompting for AI-Supported Code Comprehension and Readability",
+      "disposition": "ignored",
+      "citing_work_id": "cluster:12027748640561058660",
+      "source_url": "https://arxiv.org/abs/2511.08177",
+      "evidence": {
+        "url": "https://arxiv.org/abs/2511.08177",
+        "locator": "Same title, authors and arXiv ID (2511.08177) as the work already counted on Google Scholar."
+      },
+      "reason_code": "already_counted_on_scholar",
+      "related_citation_id": "citation:702040465767cf27868d5f379c9704e123878f0fb574428ae08866d4fe405779"
+    },
+    {
+      "id": "researchgate:weekly-2026-12-20:7",
+      "source": "researchgate",
+      "reviewed_on": "2026-12-20",
+      "cited_work_id": "cluster:17036604470012911720",
+      "raw_title": "Decoupling test smell detection from programming language: The AromaLIA approach",
+      "disposition": "ignored",
+      "citing_work_id": "doi:10.1016/j.infsof.2026.108427",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0950584926004167",
+      "evidence": {
+        "url": "https://api.crossref.org/works/10.1016/j.infsof.2026.108427",
+        "locator": "Publisher bibliography via Crossref, reference b50 (PyNose, ASE 2021)."
+      },
+      "notes": "Google Scholar lists this work as a new result in the same weekly check.",
+      "reason_code": "already_counted_on_scholar",
+      "related_citation_id": "citation:6395480fdaf88e7bcf34d8c4d83bf90bd8183a1b603d497b14dc81138e2ed810"
+    },
+    {
+      "id": "researchgate:weekly-2026-12-20:8",
+      "source": "researchgate",
+      "reviewed_on": "2026-12-20",
+      "cited_work_id": "qb_dl6AAAAAJ:RYcK_YlVTxYC",
+      "raw_title": "StructReveal-Bench: Evaluating Evidence-Aware Claim Adjudication with Selective Visualization in Data Agents",
+      "disposition": "ignored",
+      "citing_work_id": "arxiv:2612.22335",
+      "source_url": "https://arxiv.org/abs/2612.22335",
+      "evidence": {
+        "url": "https://arxiv.org/html/2612.22335",
+        "locator": "arXiv full text: Galimzyanov et al. 2025, cited in Related Work."
+      },
+      "notes": "Google Scholar lists this work as a new result in the same weekly check.",
+      "reason_code": "already_counted_on_scholar",
+      "related_citation_id": "citation:9c045aa5379d1f547cbc2899ed6ef2bdec21e98b04570b0f5d65cc3a089e7d49"
+    },
+    {
+      "id": "researchgate:weekly-2026-12-20:9",
+      "source": "researchgate",
+      "reviewed_on": "2026-12-20",
+      "cited_work_id": "doi:10.1145/3744916.3787811",
+      "raw_title": "Surfacing Latent Reasoning Gaps: Contextualized Nudges from Think-Aloud in AI-Assisted Writing",
+      "disposition": "accepted",
+      "citing_work_id": "arxiv:2612.27601",
+      "source_url": "https://arxiv.org/abs/2612.27601",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/2612.27601",
+        "locator": "arXiv full text, reference [59] (DOI 10.1145/3744916.3787811)."
+      },
+      "citation_id": "citation:2d23b17ea19fa4db3386f886e487b4bd61aede4f0b69d38231a1f89749d2351e"
     }
   ]
 }
