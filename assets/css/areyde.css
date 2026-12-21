@@ -3851,6 +3851,15 @@ html[data-theme="dark"] .archive__item-icon img {
   margin-top: 2.2rem;
 }
 
+/* The jumps to the sections, right under the summary box. */
+.career > .site-chips {
+  margin: 1.2rem 0 0;
+}
+
+.career > .site-chips + .career-section {
+  margin-top: 1.6rem;
+}
+
 .career .career-section__title {
   margin: 0 0 0.55rem;
   padding: 0 0 0.4rem;

@@ -376,8 +376,13 @@ education:
     {% endfor %}
   </div>
 
+  <nav class="site-chips" aria-label="Sections">
+    <a href="#career-experience">Work history</a>
+    <a href="#career-education">Education</a>
+  </nav>
+
   <section class="career-section" aria-labelledby="career-experience">
-    <h2 class="career-section__title" id="career-experience">Experience</h2>
+    <h2 class="career-section__title" id="career-experience">Work history</h2>
     {% for company in page.experience %}
     <section class="career-company" aria-labelledby="career-company-{{ company.id }}">
       <header class="career-company__heading career-organization">
