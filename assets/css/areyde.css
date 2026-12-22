@@ -2764,10 +2764,9 @@ html.photo-viewer-open body {
   transition: filter 180ms ease;
 }
 
-/* The two cards mirror each other: the heads are of the same size, a bit to
-   the outer edges, with a gap between the beard and the title. The left photo
-   keeps its top left corner; past the right edge of the right one is another
-   person. */
+/* The heads on the two cards are of about the same size, a bit to the outer
+   edges, with a gap between the beard and the title. The left photo keeps its
+   top left corner; past the right edge of the right one is another person. */
 .home-card--about .home-card__photo {
   object-position: left 23%;
   transform: scale(1.058);
@@ -2775,9 +2774,9 @@ html.photo-viewer-open body {
 }
 
 .home-card--career .home-card__photo {
-  object-position: center 26.3%;
-  transform: scale(1.73);
-  transform-origin: 30.7% top;
+  object-position: center 20%;
+  transform: scale(1.641);
+  transform-origin: 36.8% top;
 }
 
 /* Each card is a figure with a caption above it, like the photos on the
