@@ -2764,20 +2764,20 @@ html.photo-viewer-open body {
   transition: filter 180ms ease;
 }
 
-/* On both cards the face sits in the middle of the free space above the
-   title: the ring is as far from the top edge as the chin is from the title,
-   and so is the forehead on the right card. The left photo keeps its top
-   left corner, the right one its right edge (past it is another person). */
+/* The two cards mirror each other: the heads are of the same size, a bit to
+   the outer edges, with a gap between the beard and the title. The left photo
+   keeps its top left corner; past the right edge of the right one is another
+   person. */
 .home-card--about .home-card__photo {
   object-position: left 23%;
-  transform: scale(1.228);
+  transform: scale(1.058);
   transform-origin: left top;
 }
 
 .home-card--career .home-card__photo {
-  object-position: center 27.4%;
-  transform: scale(1.829);
-  transform-origin: 57.6% top;
+  object-position: center 26.3%;
+  transform: scale(1.73);
+  transform-origin: 30.7% top;
 }
 
 /* Each card is a figure with a caption above it, like the photos on the
