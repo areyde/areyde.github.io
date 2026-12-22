@@ -2776,7 +2776,7 @@ html.photo-viewer-open body {
 .home-card--career .home-card__photo {
   object-position: center 20%;
   transform: scale(1.641);
-  transform-origin: 36.8% top;
+  transform-origin: 42.8% top;
 }
 
 /* Each card is a figure with a caption above it, like the photos on the
