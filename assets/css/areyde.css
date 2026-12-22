@@ -2764,14 +2764,20 @@ html.photo-viewer-open body {
   transition: filter 180ms ease;
 }
 
+/* On both cards the face sits in the middle of the free space above the
+   title: the ring is as far from the top edge as the chin is from the title,
+   and so is the forehead on the right card. The left photo keeps its top
+   left corner, the right one its right edge (past it is another person). */
 .home-card--about .home-card__photo {
   object-position: left 23%;
+  transform: scale(1.228);
+  transform-origin: left top;
 }
 
 .home-card--career .home-card__photo {
-  object-position: center 24%;
-  transform: scale(1.46);
-  transform-origin: 39% top;
+  object-position: center 27.4%;
+  transform: scale(1.829);
+  transform-origin: 57.6% top;
 }
 
 /* Each card is a figure with a caption above it, like the photos on the
@@ -2841,13 +2847,6 @@ html.photo-viewer-open body {
 
 .home-intro__links .home-card__title {
   font-size: clamp(0.8rem, 1.16vw, 0.91rem);
-}
-
-/* "Professional experience" always on two lines, one word on each. */
-.home-card--career .home-card__title {
-  justify-self: center;
-  width: min-content;
-  line-height: 1.08;
 }
 
 .home-intro__links .home-card__description {
