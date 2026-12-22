@@ -61,7 +61,7 @@ humanities_cards:
   </nav>
 </div>
 
-<h2 class="home-section-heading" id="research">Research</h2>
+<h2 class="home-section-heading" id="research">Research & Academia</h2>
 
 {% assign home_publications_link = everything_items | where: "url", "/publications/" | first %}
 {% assign home_papers = site.publications | concat: site.publicationsphilosophy | concat: site.publicationsphysics | where_exp: "paper", "paper.status != 'thesis'" %}

@@ -4,7 +4,7 @@ main:
     url: /about/
     icon: person
 
-  - title: "Research"
+  - title: "Research & Academia"
     url: "/#research"
     icon: reviewing
 
