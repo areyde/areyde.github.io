@@ -3,3 +3,15 @@ _site/
 # Editor and notebook files
 .idea/
 .ipynb_checkpoints/
+
+# CVs for specific jobs stay on this computer, because the repo is public
+_cv/jobs/
+
+# LaTeX build files of the CVs (the final PDFs are in files/cv)
+_cv/out/
+_cv/auxil/
+_cv/*.pdf
+_cv/*.aux
+_cv/*.log
+_cv/*.out
+_cv/*.synctex.gz

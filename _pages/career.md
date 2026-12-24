@@ -3,7 +3,7 @@ layout: archive
 title: 'Professional experience'
 permalink: /career/
 author_profile: true
-description: 'My professional experience research, data analysis, and education, with details and CVs.'
+description: 'My professional experience in research, data analysis, and education, with details and CVs.'
 
 intro: |-
   I joined JetBrains to help write papers in its six-person Machine Learning for Software Engineering lab. Eight years later, I left as a Research Operations Lead of the 100-person JetBrains Research department. In between, just like the team itself, I did a lot of different and exciting things that are somewhat difficult to unify under a single name. On this page, you can find a shorter and longer version of my overall CV, a brief summary of the four main directions of my work, and a more detailed breakdown of my career and education.
@@ -257,7 +257,7 @@ education:
     activities: |-
       Scientific and Educational Center "Oriens"
     summary: |-
-      Fulfilled my life-long dream of getting an education in humanities. While the courses were mainly about Western philosophy and gnoseology, I personally also studied Chinese philosophy and the Chinese language. Additionally, I helped my advisor run his conferences and seminars about Eastern culture.
+      Fulfilled my life-long dream of getting an education in humanities. While the courses were mainly about Western philosophy and epistemology, I personally also studied Chinese philosophy and the Chinese language. Additionally, I helped my advisor run his conferences and seminars about Eastern culture.
     points:
       - |-
         Studied the history of philosophy, with a major in philosophical anthropology and a particular personal focus on Chinese philosophy and Taoism, learned the [Chinese language](/chinese/) and linguistics.
@@ -324,7 +324,7 @@ education:
       - |-
         Led the School of Laser Technologies for high school students, advised on a project about laser spectroscopy of pharmaceutical products.
       - |-
-        Visited the [THE BRICS & EE Universities Summit](/brics/) as a representative of Russian students, participated in the [WorldSkills](/worldskills/) championship.
+        Visited the [Times Higher Education BRICS & Emerging Economies Universities Summit](/brics/) as a representative of Russian students, participated in the [WorldSkills](/worldskills/) championship.
       - |-
         Gave classes at my local high school about laser physics, linguistics, and classical Russian literature.
 #    links:
