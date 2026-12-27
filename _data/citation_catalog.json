@@ -4,12 +4,12 @@
     "google_scholar": {
       "profile_id": "qb_dl6AAAAAJ",
       "snapshot_at": "2026-11-26T22:10:01.000Z",
-      "last_profile_check_at": "2026-12-20T18:05:05.000Z"
+      "last_profile_check_at": "2026-12-27T18:26:58.000Z"
     },
     "researchgate": {
       "source_sheet_url": "https://docs.google.com/spreadsheets/d/1EzhlDMjJzBeuTbsL7mfTNqHBRWi-SPBzSjyTr-a3bzA/edit?usp=sharing",
       "backlog_reviewed_on": "2026-11-27",
-      "last_batch_reviewed_on": "2026-12-20"
+      "last_batch_reviewed_on": "2026-12-27"
     }
   },
   "model": {
@@ -1289,7 +1289,7 @@
         "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11210210295581424022",
         "authors": "A Sergeyuk, E Huang, D Karaeva, A Serova, Y Golubev, I Ahmed",
         "publication_summary": "[ICSE'26 Research] Proceedings of the 2026 IEEE/ACM 48th International …, 2026",
-        "reported_citation_count": 8,
+        "reported_citation_count": 9,
         "capture_status": "matched"
       }
     },
@@ -12621,7 +12621,7 @@
         "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9673792353976424599,15622761034687666729,6318527263162417435",
         "authors": "EA AlOmar, A Ivanov, Z Kurbatova, Y Golubev, MW Mkaouer, A Ouni, ...",
         "publication_summary": "[IST] Information and Software Technology, 107169, 2023",
-        "reported_citation_count": 28,
+        "reported_citation_count": 29,
         "capture_status": "matched"
       }
     },
@@ -16336,7 +16336,7 @@
         "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1460283144889213028,11808157290444034314",
         "authors": "A Eliseeva, Y Sokolov, E Bogomolov, Y Golubev, D Dig, T Bryksin",
         "publication_summary": "[ASE'23 Research] 2023 38th IEEE/ACM International Conference on Automated …, 2023",
-        "reported_citation_count": 71,
+        "reported_citation_count": 72,
         "capture_status": "matched"
       }
     },
@@ -22405,7 +22405,7 @@
         "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14623631970997990376",
         "authors": "N Pavlichenko, I Nazarov, I Dolgov, E Garanina, D Ustalov, I Bondyrev, ...",
         "publication_summary": "arXiv preprint arXiv:2510.05788, 2025",
-        "reported_citation_count": 8,
+        "reported_citation_count": 9,
         "capture_status": "matched"
       }
     },
@@ -23313,7 +23313,7 @@
         "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3268743020705423081",
         "authors": "E Glukhov, M Conti, E Bogomolov, Y Golubev, A Bezzubov",
         "publication_summary": "[DL4Code'25] arXiv preprint arXiv:2510.12487, 2025",
-        "reported_citation_count": 4,
+        "reported_citation_count": 6,
         "capture_status": "matched"
       }
     },
@@ -29260,7 +29260,7 @@
         "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15993444050702760686,6853660955860687698",
         "authors": "E Bogomolov, A Eliseeva, T Galimzyanov, E Glukhov, A Shapkin, ...",
         "publication_summary": "arXiv preprint arXiv:2406.11612, 2024",
-        "reported_citation_count": 84,
+        "reported_citation_count": 85,
         "capture_status": "matched"
       }
     },
@@ -41264,7 +41264,7 @@
         "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10481009059385587236",
         "authors": "A Birillo, A Rostovskii, Y Golubev, H Keuning",
         "publication_summary": "[SIGCSE'26 Research] Proceedings of the 57th ACM Technical Symposium on …, 2026",
-        "reported_citation_count": 2,
+        "reported_citation_count": 3,
         "capture_status": "matched"
       }
     },
@@ -42212,7 +42212,7 @@
         "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1731193323558195539",
         "authors": "E Shibaev, D Sushentsev, Y Golubev, A Khvorov",
         "publication_summary": "[SANER'25 Research] 2025 IEEE International Conference on Software Analysis …, 2025",
-        "reported_citation_count": 7,
+        "reported_citation_count": 8,
         "capture_status": "matched"
       }
     },
@@ -46798,7 +46798,9 @@
       "url": "https://www.sciencedirect.com/science/article/pii/S0164121225001645",
       "alternate_titles": [],
       "identifiers": {
-        "doi": [],
+        "doi": [
+          "10.1016/j.jss.2025.112496"
+        ],
         "arxiv": [],
         "scholar_clusters": [
           "11569851094147155247"
@@ -56744,7 +56746,7 @@
         "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1820434812356595826,16306603803809119627",
         "authors": "A Sergeyuk*, Y Golubev*, T Bryksin, I Ahmed",
         "publication_summary": "[IST] Information and Software Technology 178, 107610, 2025",
-        "reported_citation_count": 268,
+        "reported_citation_count": 271,
         "capture_status": "matched"
       }
     },
@@ -56826,7 +56828,7 @@
         "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4698490699827570046",
         "authors": "Y Golubev, M Eliseeva, N Povarov, T Bryksin",
         "publication_summary": "[MSR'20 Technical] Proceedings of the 17th International Conference on …, 2020",
-        "reported_citation_count": 54,
+        "reported_citation_count": 55,
         "capture_status": "matched"
       }
     },
@@ -56886,7 +56888,7 @@
         "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12500933415093811239",
         "authors": "S Kudryashov, A Samokhvalov, Y Golubev, D Ivanov, M Garcia, V Veiko, ...",
         "publication_summary": "Applied Surface Science 537, 147940, 2021",
-        "reported_citation_count": 34,
+        "reported_citation_count": 35,
         "capture_status": "matched"
       }
     },
@@ -56968,7 +56970,7 @@
         "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9854737369306360046",
         "authors": "M Tigina, A Birillo, Y Golubev, H Keuning, N Vyahhi, T Bryksin",
         "publication_summary": "[ICSE'23 SEET] 2023 IEEE/ACM 45th International Conference on Software …, 2023",
-        "reported_citation_count": 20,
+        "reported_citation_count": 21,
         "capture_status": "matched"
       }
     },
@@ -57077,7 +57079,7 @@
         "cited_by_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11314099628712039192",
         "authors": "N Karasov, A Khvorov, R Vasiliev, Y Golubev, T Bryksin",
         "publication_summary": "arXiv preprint arXiv:2205.00212, 2022",
-        "reported_citation_count": 8,
+        "reported_citation_count": 9,
         "capture_status": "matched"
       }
     },
@@ -59586,6 +59588,19 @@
         ],
         "arxiv": [],
         "scholar_clusters": []
+      },
+      "metadata": {
+        "google_scholar": {
+          "title": "AI-assisted information seeking across societal groups: Investigating prompts donated by ChatGPT users",
+          "publication_summary": "J Claassen, F Bemmann, F Keusch, JK Höhne - jkhoehne.eu",
+          "result_type": "Pdf",
+          "resource_urls": [
+            "https://jkhoehne.eu/wp-content/uploads/2026/12/claassen-et-al-2026-ai-assisted-information-seeking-preprint.pdf"
+          ],
+          "result_ids": [
+            "CvQhBZZCNtoJ"
+          ]
+        }
       }
     },
     {
@@ -59626,6 +59641,17 @@
         ],
         "arxiv": [],
         "scholar_clusters": []
+      },
+      "metadata": {
+        "google_scholar": {
+          "title": "Understanding the risks of generative ai for security practices in software organizations",
+          "publication_summary": "DK Hein, JS Persson, PA Nielsen - Empirical Software Engineering, 2027 - Springer",
+          "result_type": null,
+          "resource_urls": [],
+          "result_ids": [
+            "rAFlHmbQHIsJ"
+          ]
+        }
       }
     },
     {
@@ -59664,6 +59690,419 @@
         "arxiv": [
           "2612.27601"
         ],
+        "scholar_clusters": [
+          "6048174683052383439"
+        ]
+      },
+      "metadata": {
+        "google_scholar": {
+          "title": "Surfacing Latent Reasoning Gaps: Contextualized Nudges from Think-Aloud in AI-Assisted Writing",
+          "publication_summary": "Z Saghi, S Sanidhya, H Jiang… - arXiv preprint arXiv …, 2026 - arxiv.org",
+          "result_type": null,
+          "resource_urls": [
+            "https://arxiv.org/pdf/2612.27601"
+          ],
+          "result_ids": [
+            "zxzZYtRu71MJ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "arxiv:2612.39124",
+      "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
+      "authors": [
+        "Di Yin",
+        "Junru Lu",
+        "Xinyi Dai",
+        "Lingfeng Qiao",
+        "Yunjia Xi",
+        "Qinglong Zhang",
+        "Yun Liu",
+        "Zhijun Chen"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint arXiv:2612.39124",
+      "url": "https://arxiv.org/abs/2612.39124",
+      "identifiers": {
+        "doi": [
+          "10.48550/arXiv.2612.39124"
+        ],
+        "arxiv": [
+          "2612.39124"
+        ],
+        "scholar_clusters": []
+      },
+      "alternate_titles": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
+          "publication_summary": "D Yin, J Lu, X Dai, L Qiao, Y Xi, Q Zhang, Y Liu… - arXiv preprint arXiv …, 2026 - arxiv.org",
+          "result_type": null,
+          "resource_urls": [
+            "https://arxiv.org/pdf/2612.39124"
+          ],
+          "result_ids": [
+            "sRJAeSnzhWgJ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "arxiv:2612.32520",
+      "title": "SERSEM++: Block-Aware Membership Inference in Code Language Models",
+      "authors": [
+        "Erkam Uysal",
+        "Semih Çağlar",
+        "Serdar Kara",
+        "Kıvanç Kuzey Dikici",
+        "Sinem Sav",
+        "Eray Tüzün"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint arXiv:2612.32520",
+      "url": "https://arxiv.org/abs/2612.32520",
+      "identifiers": {
+        "doi": [
+          "10.48550/arXiv.2612.32520"
+        ],
+        "arxiv": [
+          "2612.32520"
+        ],
+        "scholar_clusters": []
+      },
+      "alternate_titles": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "SERSEM++: Block-Aware Membership Inference in Code Language Models",
+          "publication_summary": "E Uysal, S Çağlar, S Kara, KK Dikici, S Sav… - arXiv preprint arXiv …, 2026 - arxiv.org",
+          "result_type": null,
+          "resource_urls": [
+            "https://arxiv.org/pdf/2612.32520"
+          ],
+          "result_ids": [
+            "p3B4YY0IFzAJ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "doi:10.13140/RG.2.2.21345.95845",
+      "title": "No Harness Fits All? Evaluating and Adapting LLM Agents for Procedural 3D Modeling",
+      "authors": [
+        "Chi Zhang"
+      ],
+      "year": 2026,
+      "venue": "ResearchGate preprint (Beijing University of Technology)",
+      "url": "https://www.researchgate.net/publication/419452683_No_Harness_Fits_All_Evaluating_and_Adapting_LLM_Agents_for_Procedural_3D_Modeling",
+      "identifiers": {
+        "doi": [
+          "10.13140/RG.2.2.21345.95845"
+        ],
+        "arxiv": [],
+        "scholar_clusters": []
+      },
+      "alternate_titles": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "No Harness Fits All? Evaluating and Adapting LLM Agents for Procedural 3D Modeling",
+          "publication_summary": "C Zhang - researchgate.net",
+          "result_type": "Pdf",
+          "resource_urls": [
+            "https://www.researchgate.net/profile/Chi-Zhang-549/publication/419452683_No_Harness_Fits_All_Evaluating_and_Adapting_LLM_Agents_for_Procedural_3D_Modeling/links/6b23ddd2eeb9bf12d0b1b534/No-Harness-Fits-All-Evaluating-and-Adapting-LLM-Agents-for-Procedural-3D-Modeling.pdf"
+          ],
+          "result_ids": [
+            "7m-eQO48D5oJ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "arxiv:2612.32792",
+      "title": "Not All Pixels Cost the Same: Vision Encoder Type Governs the Text-vs-Image Trade-off in Coding Tasks",
+      "authors": [
+        "Yong Wang",
+        "Shaowei Wang",
+        "Chengzhou Tang",
+        "Shaiful Chowdhury"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint arXiv:2612.32792",
+      "url": "https://arxiv.org/abs/2612.32792",
+      "identifiers": {
+        "doi": [
+          "10.48550/arXiv.2612.32792"
+        ],
+        "arxiv": [
+          "2612.32792"
+        ],
+        "scholar_clusters": []
+      },
+      "alternate_titles": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "Not All Pixels Cost the Same: Vision Encoder Type Governs the Text-vs-Image Trade-off in Coding Tasks",
+          "publication_summary": "Y Wang, S Wang, C Tang, S Chowdhury - arXiv preprint arXiv:2612.32792, 2026 - arxiv.org",
+          "result_type": null,
+          "resource_urls": [
+            "https://arxiv.org/pdf/2612.32792"
+          ],
+          "result_ids": [
+            "UEFwdcj4t5MJ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "doi:10.1145/3848037.3872146",
+      "title": "Mind the Accessibility Gap: A Systematic Literature Review, Classification, and Tool Analysis on GenAI in Computing Education",
+      "authors": [
+        "Natalie Kiesler",
+        "Bedour Alshaigy",
+        "Yasmine N. Elglaly",
+        "Ilenia Fronza",
+        "Alex Gerdes",
+        "Earl W. Huff Jr.",
+        "Sven Jacobs",
+        "Dominic Lohr",
+        "Raymond Pettit",
+        "Andreas Scholl",
+        "Sandra Schulz",
+        "David H. Smith IV"
+      ],
+      "year": 2026,
+      "venue": "2026 Working Group Reports on Innovation and Technology in Computer Science Education",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3848037.3872146",
+      "identifiers": {
+        "doi": [
+          "10.1145/3848037.3872146"
+        ],
+        "arxiv": [],
+        "scholar_clusters": [
+          "11125694084632374624"
+        ]
+      },
+      "alternate_titles": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "Mind the Accessibility Gap: A Systematic Literature Review, Classification, and Tool Analysis on GenAI in Computing Education",
+          "publication_summary": "N Kiesler, B Alshaigy, YN Elglaly, I Fronza… - 2026 Working Group …, 2026 - dl.acm.org",
+          "result_type": null,
+          "resource_urls": [
+            "https://dl.acm.org/doi/pdf/10.1145/3848037.3872146"
+          ],
+          "result_ids": [
+            "YG0t0tJnZpoJ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "doi:10.1016/j.cose.2026.105288",
+      "title": "SyzDedup: Runtime crash deduplication for kernel fuzzing",
+      "authors": [
+        "Yuanzhi Fu",
+        "Qianxiang Zhang",
+        "Guoyun Duan",
+        "Jianhua Sun",
+        "Hao Chen"
+      ],
+      "year": 2027,
+      "venue": "Computers & Security 174, 105288",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0167404826004645",
+      "identifiers": {
+        "doi": [
+          "10.1016/j.cose.2026.105288"
+        ],
+        "arxiv": [],
+        "scholar_clusters": []
+      },
+      "alternate_titles": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "SyzDedup: Runtime crash deduplication for kernel fuzzing",
+          "publication_summary": "Y Fu, Q Zhang, G Duan, J Sun, H Chen - Computers & Security, 2026 - Elsevier",
+          "result_type": null,
+          "resource_urls": [],
+          "result_ids": [
+            "6XgGftbz4zEJ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "doi:10.1016/j.jss.2026.113232",
+      "title": "Generative AI and the developer role: Industrial software engineering at a Swedish manufacturing company",
+      "authors": [
+        "Cecilia Sundell",
+        "Samuel Falck",
+        "Daniel Strüber"
+      ],
+      "year": 2027,
+      "venue": "Journal of Systems and Software 247, 113232",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0164121226004656",
+      "identifiers": {
+        "doi": [
+          "10.1016/j.jss.2026.113232"
+        ],
+        "arxiv": [],
+        "scholar_clusters": []
+      },
+      "alternate_titles": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "Generative AI and the developer role: Industrial software engineering at a Swedish manufacturing company",
+          "publication_summary": "C Sundell, S Falck, D Strüber - Journal of Systems and Software, 2026 - Elsevier",
+          "result_type": "Html",
+          "resource_urls": [
+            "https://www.sciencedirect.com/science/article/pii/S0164121226004656"
+          ],
+          "result_ids": [
+            "nKkxkFQuA5YJ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "arxiv:2612.36540",
+      "title": "How Are Agent Skills Licensed? Prevalence, Consistency, Evolution, and Conflicts",
+      "authors": [
+        "Wenbo Guo",
+        "Kaixuan Li",
+        "Yang Liu"
+      ],
+      "year": 2026,
+      "venue": "arXiv preprint arXiv:2612.36540",
+      "url": "https://arxiv.org/abs/2612.36540",
+      "identifiers": {
+        "doi": [
+          "10.48550/arXiv.2612.36540"
+        ],
+        "arxiv": [
+          "2612.36540"
+        ],
+        "scholar_clusters": []
+      },
+      "alternate_titles": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "How Are Agent Skills Licensed? Prevalence, Consistency, Evolution, and Conflicts",
+          "publication_summary": "W Guo, K Li, Y Liu - arXiv preprint arXiv:2612.36540, 2026 - arxiv.org",
+          "result_type": null,
+          "resource_urls": [
+            "https://arxiv.org/pdf/2612.36540"
+          ],
+          "result_ids": [
+            "R2ao4UsdTF0J"
+          ]
+        }
+      }
+    },
+    {
+      "id": "doi:10.1016/j.jmapro.2026.12.022",
+      "title": "Temporally regulated femtosecond laser shock peening of TC4: Mechanical strengthening, ultrafast dynamics and surface functionalization",
+      "authors": [
+        "Ziqian Ning",
+        "Ruonan Li",
+        "Jingya Sun",
+        "Baoshan Guo",
+        "Binhang Gao",
+        "Ruochen Zhang",
+        "Kailong Luo",
+        "Yan Tan",
+        "Yang Yang"
+      ],
+      "year": 2027,
+      "venue": "Journal of Manufacturing Processes 181, 910–926",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1526612526012065",
+      "identifiers": {
+        "doi": [
+          "10.1016/j.jmapro.2026.12.022"
+        ],
+        "arxiv": [],
+        "scholar_clusters": []
+      },
+      "alternate_titles": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "Temporally regulated femtosecond laser shock peening of TC4: Mechanical strengthening, ultrafast dynamics and surface functionalization",
+          "publication_summary": "Z Ning, R Li, J Sun, B Guo, B Gao, R Zhang… - Journal of Manufacturing …, 2027 - Elsevier",
+          "result_type": "Html",
+          "resource_urls": [
+            "https://www.sciencedirect.com/science/article/pii/S1526612526012065"
+          ],
+          "result_ids": [
+            "XuCBNIK6WNsJ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cluster:8449857190984836106",
+      "title": "Code Quality Defects and How to Find Them Automatically",
+      "authors": [
+        "Anna Řechtáčková"
+      ],
+      "year": 2026,
+      "venue": "Doctoral thesis, Masaryk University, Faculty of Informatics",
+      "url": "https://is.muni.cz/th/pey6d/",
+      "identifiers": {
+        "doi": [],
+        "arxiv": [],
+        "scholar_clusters": [
+          "8449857190984836106"
+        ]
+      },
+      "alternate_titles": [],
+      "metadata": {
+        "google_scholar": {
+          "title": "Code Quality Defects and How to Find Them Automatically",
+          "publication_summary": "A Řechtáčková - is.muni.cz",
+          "result_type": null,
+          "resource_urls": [
+            "https://is.muni.cz/th/pey6d/thesis.pdf"
+          ],
+          "result_ids": [
+            "CmRuj1jsQ3UJ"
+          ]
+        }
+      }
+    },
+    {
+      "id": "doi:10.63158/journalisi.v8i6.1854",
+      "title": "Generative AI Adoption and Perceived Governance Outcomes in FOSS Communities: A Mixed Methods Study",
+      "authors": [
+        "Nicodemus Sanga",
+        "Phesto Namayala",
+        "Nabahani Hamadi"
+      ],
+      "year": 2026,
+      "venue": "Journal of Information Systems and Informatics 8 (6), 7220–7257",
+      "url": "https://journal-isi.org/index.php/isi/article/view/1854",
+      "alternate_titles": [],
+      "identifiers": {
+        "doi": [
+          "10.63158/journalisi.v8i6.1854"
+        ],
+        "arxiv": [],
+        "scholar_clusters": []
+      }
+    },
+    {
+      "id": "doi:10.63158/journalisi.v8i6.1955",
+      "title": "Revisiting Lehman's Laws of Software Evolution in the Generative AI Era: An Empirical Study of Trending Open Source Python Projects",
+      "authors": [
+        "Md. Hasan Tarek"
+      ],
+      "year": 2026,
+      "venue": "Journal of Information Systems and Informatics 8 (6), 6969–7005",
+      "url": "https://journal-isi.org/index.php/isi/article/view/1955",
+      "alternate_titles": [],
+      "identifiers": {
+        "doi": [
+          "10.63158/journalisi.v8i6.1955"
+        ],
+        "arxiv": [],
         "scholar_clusters": []
       }
     }
@@ -67401,7 +67840,7 @@
       "id": "citation:924a95f24dc91951cb7010ce233b75390465a2e2b37e15834dd503a36bc4ac64",
       "citing_work_id": "doi:10.13140/RG.2.2.33450.45769",
       "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
-      "source": "researchgate"
+      "source": "google_scholar"
     },
     {
       "id": "citation:2b503a6f20b084374e6cd128058c4c7b78ad1d11d1ac3814a43817a8f2870072",
@@ -67413,7 +67852,7 @@
       "id": "citation:27eed3d46d46c1eb38d0356fa3e773c867d6d089f47552ad6171c0580c36e148",
       "citing_work_id": "doi:10.1007/s10664-026-11003-1",
       "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
-      "source": "researchgate"
+      "source": "google_scholar"
     },
     {
       "id": "citation:3441ae86740ed6b883d8a32d5c7b9e1a74f69e26d316161e2c4c1af74a11ff3c",
@@ -67425,6 +67864,90 @@
       "id": "citation:2d23b17ea19fa4db3386f886e487b4bd61aede4f0b69d38231a1f89749d2351e",
       "citing_work_id": "arxiv:2612.27601",
       "cited_work_id": "doi:10.1145/3744916.3787811",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:f2f6b7015a46d9d19d4e86be69f6338e48cec94abf9b886154b90635922e5928",
+      "citing_work_id": "arxiv:2612.39124",
+      "cited_work_id": "cluster:1460283144889213028",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:57291ea6d756f51371161b16e0ae54c8e74e4dfc7d97f2474cd8165f28f18aca",
+      "citing_work_id": "arxiv:2612.32520",
+      "cited_work_id": "cluster:14623631970997990376",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:3ef42167d016767ef3c018184be566470c6862c3509e63c13d902b79c1776a88",
+      "citing_work_id": "arxiv:2612.39124",
+      "cited_work_id": "cluster:3268743020705423081",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:e9fb5beb32c0512010fdb6e4afa680fe616536959aa7ec0ff7295736a058df25",
+      "citing_work_id": "doi:10.13140/RG.2.2.21345.95845",
+      "cited_work_id": "cluster:3268743020705423081",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:12004178ebcae32ed8221e60fe733b4635997e9ba6d676d99038648404a95577",
+      "citing_work_id": "arxiv:2612.32792",
+      "cited_work_id": "cluster:15993444050702760686",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:e0509b2345da16ef8a443d483d80158492f848a4f1a330b4ab4e97641687778d",
+      "citing_work_id": "doi:10.1145/3848037.3872146",
+      "cited_work_id": "doi:10.1145/3770762.3772544",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:3d9b96ab39fd61e01f3b9247d2cf24de8e2f4de5a1112b9f236f667c5ec5a422",
+      "citing_work_id": "doi:10.1016/j.cose.2026.105288",
+      "cited_work_id": "cluster:1731193323558195539",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:f57f5b2d7ccfb3e221a5acd2bf5afa7e30fc2874a473d8cf7b2a3e8a7fa5e13d",
+      "citing_work_id": "doi:10.1016/j.jss.2026.113232",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:252362c9af228f6758548a921bf19c76b7572cb0dba91e0a2157b524b7e9969d",
+      "citing_work_id": "arxiv:2612.36540",
+      "cited_work_id": "qb_dl6AAAAAJ:9yKSN-GCB0IC",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:af7b52c592544b231e595de3187bbee38000ab8f39d8e3b1d7c0644de2143cd0",
+      "citing_work_id": "doi:10.1016/j.jmapro.2026.12.022",
+      "cited_work_id": "qb_dl6AAAAAJ:YsMSGLbcyi4C",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:27eb4062836d43a236e7e4401975e60871079bbe5c753d0a66961d3f2ac79962",
+      "citing_work_id": "cluster:8449857190984836106",
+      "cited_work_id": "qb_dl6AAAAAJ:IWHjjKOFINEC",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:b23f88e78f3561149b55698d41b8157b6c52fa1936a71ace32509b942e172f46",
+      "citing_work_id": "doi:10.1016/j.cose.2026.105288",
+      "cited_work_id": "qb_dl6AAAAAJ:mVmsd5A6BfQC",
+      "source": "google_scholar"
+    },
+    {
+      "id": "citation:248d2353f968b3418e4feb371dcabe93815195139e5230851b8e89c4474f989e",
+      "citing_work_id": "doi:10.63158/journalisi.v8i6.1854",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "source": "researchgate"
+    },
+    {
+      "id": "citation:4489acea6477f644395035f36be43ae910e2dea653620c45967ea2fd63ba6522",
+      "citing_work_id": "doi:10.63158/journalisi.v8i6.1955",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
       "source": "researchgate"
     }
   ],
@@ -101104,14 +101627,15 @@
       "reviewed_on": "2026-12-20",
       "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
       "raw_title": "AI-assisted information seeking across societal groups: Investigating prompts donated by ChatGPT users",
-      "disposition": "accepted",
+      "disposition": "ignored",
       "citing_work_id": "doi:10.13140/RG.2.2.33450.45769",
       "source_url": "https://www.researchgate.net/publication/419270984_AI-assisted_information_seeking_across_societal_groups_Investigating_prompts_donated_by_ChatGPT_users",
       "evidence": {
         "url": "https://www.researchgate.net/publication/419270984_AI-assisted_information_seeking_across_societal_groups_Investigating_prompts_donated_by_ChatGPT_users",
         "locator": "Full text on ResearchGate: cited in the Discussion; bibliography entry with DOI 10.1016/j.infsof.2024.107610."
       },
-      "citation_id": "citation:924a95f24dc91951cb7010ce233b75390465a2e2b37e15834dd503a36bc4ac64"
+      "reason_code": "promoted_to_scholar",
+      "related_citation_id": "citation:924a95f24dc91951cb7010ce233b75390465a2e2b37e15834dd503a36bc4ac64"
     },
     {
       "id": "researchgate:weekly-2026-12-20:2",
@@ -101152,7 +101676,7 @@
       "reviewed_on": "2026-12-20",
       "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
       "raw_title": "Understanding the risks of generative ai for security practices in software organizations",
-      "disposition": "accepted",
+      "disposition": "ignored",
       "citing_work_id": "doi:10.1007/s10664-026-11003-1",
       "source_url": "https://link.springer.com/article/10.1007/s10664-026-11003-1",
       "evidence": {
@@ -101160,7 +101684,8 @@
         "locator": "Publisher bibliography via Crossref, reference 11003_CR43 (DOI 10.1016/j.infsof.2024.107610)."
       },
       "notes": "Separate from two other works by David Kinnberg Hein that are already counted (doi:10.1007/978-3-032-14518-5_12 and doi:10.1016/j.infsof.2026.108202).",
-      "citation_id": "citation:27eed3d46d46c1eb38d0356fa3e773c867d6d089f47552ad6171c0580c36e148"
+      "reason_code": "promoted_to_scholar",
+      "related_citation_id": "citation:27eed3d46d46c1eb38d0356fa3e773c867d6d089f47552ad6171c0580c36e148"
     },
     {
       "id": "researchgate:weekly-2026-12-20:5",
@@ -101233,14 +101758,595 @@
       "reviewed_on": "2026-12-20",
       "cited_work_id": "doi:10.1145/3744916.3787811",
       "raw_title": "Surfacing Latent Reasoning Gaps: Contextualized Nudges from Think-Aloud in AI-Assisted Writing",
-      "disposition": "accepted",
+      "disposition": "ignored",
       "citing_work_id": "arxiv:2612.27601",
       "source_url": "https://arxiv.org/abs/2612.27601",
       "evidence": {
         "url": "https://arxiv.org/pdf/2612.27601",
         "locator": "arXiv full text, reference [59] (DOI 10.1145/3744916.3787811)."
       },
-      "citation_id": "citation:2d23b17ea19fa4db3386f886e487b4bd61aede4f0b69d38231a1f89749d2351e"
+      "reason_code": "promoted_to_scholar",
+      "related_citation_id": "citation:2d23b17ea19fa4db3386f886e487b4bd61aede4f0b69d38231a1f89749d2351e"
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:dshw04ExmUIC:zxzZYtRu71MJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-27T18:27:06.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "arxiv:2612.27601",
+      "cited_work_id": "doi:10.1145/3744916.3787811",
+      "raw_title": "Surfacing Latent Reasoning Gaps: Contextualized Nudges from Think-Aloud in AI-Assisted Writing",
+      "source_record": {
+        "result_id": "zxzZYtRu71MJ",
+        "cluster_id": "6048174683052383439",
+        "rank": 5,
+        "url": "https://arxiv.org/abs/2612.27601",
+        "title": "Surfacing Latent Reasoning Gaps: Contextualized Nudges from Think-Aloud in AI-Assisted Writing",
+        "authors": [
+          "Z Saghi",
+          "S Sanidhya",
+          "H Jiang"
+        ],
+        "publication_summary": "Z Saghi, S Sanidhya, H Jiang… - arXiv preprint arXiv …, 2026 - arxiv.org",
+        "type": ""
+      },
+      "citation_id": "citation:2d23b17ea19fa4db3386f886e487b4bd61aede4f0b69d38231a1f89749d2351e",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/2612.27601",
+        "locator": "arXiv full text, reference [59] (DOI 10.1145/3744916.3787811)."
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:hC7cP41nSMkC:KzQdLUTR_0EJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-27T18:27:08.000Z",
+      "disposition": "excluded",
+      "cited_work_id": "cluster:9673792353976424599",
+      "raw_title": "The Journal of Systems & Software",
+      "related_citation_id": "citation:b89a12662893f03e8f88b61835fb53eaca94a5bd6bbb3e7a0aa9b3a2103c983c",
+      "reason_code": "heading_artifact",
+      "reason": "Scholar indexed the journal masthead as the title. The same four authors (van der Zwaag, Driesens, Postma, Capiluppi) wrote the JSS paper \"Refactoring cross-project code duplication in an industrial software product line: A case study from RDW\" (DOI 10.1016/j.jss.2025.112496), which is already counted for this paper.",
+      "source_record": {
+        "scholar_result_id": "KzQdLUTR_0EJ",
+        "scholar_cluster_id": null,
+        "title": "The Journal of Systems & Software",
+        "authors": [
+          "J van der Zwaag",
+          "F Driesens",
+          "B Postma",
+          "A Capiluppi"
+        ],
+        "publication_summary": "J van der Zwaag, F Driesens, B Postma, A Capiluppi",
+        "scholar_result_type": "Citation",
+        "url": null,
+        "doi": null,
+        "snapshot_rank": 26,
+        "review_id": "W2026-12-27-X1",
+        "category": "heading_artifact",
+        "reason": "Scholar indexed the journal masthead as the title. The same four authors (van der Zwaag, Driesens, Postma, Capiluppi) wrote the JSS paper \"Refactoring cross-project code duplication in an industrial software product line: A case study from RDW\" (DOI 10.1016/j.jss.2025.112496), which is already counted for this paper."
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:RHpTSmoSYBkC:sRJAeSnzhWgJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-27T18:27:12.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "arxiv:2612.39124",
+      "cited_work_id": "cluster:1460283144889213028",
+      "raw_title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
+      "source_record": {
+        "result_id": "sRJAeSnzhWgJ",
+        "cluster_id": null,
+        "rank": 47,
+        "url": "https://arxiv.org/abs/2612.39124",
+        "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
+        "authors": [
+          "D Yin",
+          "J Lu",
+          "X Dai",
+          "L Qiao",
+          "Y Xi",
+          "Q Zhang",
+          "Y Liu"
+        ],
+        "publication_summary": "D Yin, J Lu, X Dai, L Qiao, Y Xi, Q Zhang, Y Liu… - arXiv preprint arXiv …, 2026 - arxiv.org",
+        "type": ""
+      },
+      "citation_id": "citation:f2f6b7015a46d9d19d4e86be69f6338e48cec94abf9b886154b90635922e5928",
+      "evidence": {
+        "url": "https://arxiv.org/html/2612.39124",
+        "locator": "Reference [663]"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:u_35RYKgDlwC:p3B4YY0IFzAJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-27T18:27:14.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "arxiv:2612.32520",
+      "cited_work_id": "cluster:14623631970997990376",
+      "raw_title": "SERSEM++: Block-Aware Membership Inference in Code Language Models",
+      "source_record": {
+        "result_id": "p3B4YY0IFzAJ",
+        "cluster_id": null,
+        "rank": 6,
+        "url": "https://arxiv.org/abs/2612.32520",
+        "title": "SERSEM++: Block-Aware Membership Inference in Code Language Models",
+        "authors": [
+          "E Uysal",
+          "S Çağlar",
+          "S Kara",
+          "KK Dikici",
+          "S Sav"
+        ],
+        "publication_summary": "E Uysal, S Çağlar, S Kara, KK Dikici, S Sav… - arXiv preprint arXiv …, 2026 - arxiv.org",
+        "type": ""
+      },
+      "citation_id": "citation:57291ea6d756f51371161b16e0ae54c8e74e4dfc7d97f2474cd8165f28f18aca",
+      "evidence": {
+        "url": "https://arxiv.org/html/2612.32520",
+        "locator": "Reference [17], cited in section III-A (Mellum-4B evaluated as a target model)"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:fPk4N6BV_jEC:sRJAeSnzhWgJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-27T18:27:14.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "arxiv:2612.39124",
+      "cited_work_id": "cluster:3268743020705423081",
+      "raw_title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
+      "source_record": {
+        "result_id": "sRJAeSnzhWgJ",
+        "cluster_id": null,
+        "rank": 1,
+        "url": "https://arxiv.org/abs/2612.39124",
+        "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
+        "authors": [
+          "D Yin",
+          "J Lu",
+          "X Dai",
+          "L Qiao",
+          "Y Xi",
+          "Q Zhang",
+          "Y Liu"
+        ],
+        "publication_summary": "D Yin, J Lu, X Dai, L Qiao, Y Xi, Q Zhang, Y Liu… - arXiv preprint arXiv …, 2026 - arxiv.org",
+        "type": ""
+      },
+      "citation_id": "citation:3ef42167d016767ef3c018184be566470c6862c3509e63c13d902b79c1776a88",
+      "evidence": {
+        "url": "https://arxiv.org/html/2612.39124",
+        "locator": "Reference [669] (arXiv:2510.12487), cited in the code-editing data section"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:fPk4N6BV_jEC:7m-eQO48D5oJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-27T18:27:14.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.13140/RG.2.2.21345.95845",
+      "cited_work_id": "cluster:3268743020705423081",
+      "raw_title": "No Harness Fits All? Evaluating and Adapting LLM Agents for Procedural 3D Modeling",
+      "source_record": {
+        "result_id": "7m-eQO48D5oJ",
+        "cluster_id": null,
+        "rank": 4,
+        "url": "https://www.researchgate.net/profile/Chi-Zhang-549/publication/419452683_No_Harness_Fits_All_Evaluating_and_Adapting_LLM_Agents_for_Procedural_3D_Modeling/links/6b23ddd2eeb9bf12d0b1b534/No-Harness-Fits-All-Evaluating-and-Adapting-LLM-Agents-for-Procedural-3D-Modeling.pdf",
+        "title": "No Harness Fits All? Evaluating and Adapting LLM Agents for Procedural 3D Modeling",
+        "authors": [
+          "C Zhang"
+        ],
+        "publication_summary": "C Zhang - researchgate.net",
+        "type": "Pdf"
+      },
+      "citation_id": "citation:e9fb5beb32c0512010fdb6e4afa680fe616536959aa7ec0ff7295736a058df25",
+      "evidence": {
+        "url": "https://www.researchgate.net/publication/419452683_No_Harness_Fits_All_Evaluating_and_Adapting_LLM_Agents_for_Procedural_3D_Modeling",
+        "locator": "Author-uploaded PDF, reference [20] (arXiv:2510.12487)"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:isC4tDSrTZIC:UEFwdcj4t5MJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-27T18:27:18.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "arxiv:2612.32792",
+      "cited_work_id": "cluster:15993444050702760686",
+      "raw_title": "Not All Pixels Cost the Same: Vision Encoder Type Governs the Text-vs-Image Trade-off in Coding Tasks",
+      "source_record": {
+        "result_id": "UEFwdcj4t5MJ",
+        "cluster_id": null,
+        "rank": 64,
+        "url": "https://arxiv.org/abs/2612.32792",
+        "title": "Not All Pixels Cost the Same: Vision Encoder Type Governs the Text-vs-Image Trade-off in Coding Tasks",
+        "authors": [
+          "Y Wang",
+          "S Wang",
+          "C Tang",
+          "S Chowdhury"
+        ],
+        "publication_summary": "Y Wang, S Wang, C Tang, S Chowdhury - arXiv preprint arXiv:2612.32792, 2026 - arxiv.org",
+        "type": ""
+      },
+      "citation_id": "citation:12004178ebcae32ed8221e60fe733b4635997e9ba6d676d99038648404a95577",
+      "evidence": {
+        "url": "https://arxiv.org/html/2612.32792",
+        "locator": "Bogomolov et al. (2024), cited for the Long Code Arena module-summarization benchmark used in the evaluation"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:bFI3QPDXJZMC:YG0t0tJnZpoJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-27T18:27:19.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.1145/3848037.3872146",
+      "cited_work_id": "doi:10.1145/3770762.3772544",
+      "raw_title": "Mind the Accessibility Gap: A Systematic Literature Review, Classification, and Tool Analysis on GenAI in Computing Education",
+      "source_record": {
+        "result_id": "YG0t0tJnZpoJ",
+        "cluster_id": "11125694084632374624",
+        "rank": 1,
+        "url": "https://dl.acm.org/doi/abs/10.1145/3848037.3872146",
+        "title": "Mind the Accessibility Gap: A Systematic Literature Review, Classification, and Tool Analysis on GenAI in Computing Education",
+        "authors": [
+          "N Kiesler",
+          "B Alshaigy",
+          "YN Elglaly",
+          "I Fronza"
+        ],
+        "publication_summary": "N Kiesler, B Alshaigy, YN Elglaly, I Fronza… - 2026 Working Group …, 2026 - dl.acm.org",
+        "type": ""
+      },
+      "citation_id": "citation:e0509b2345da16ef8a443d483d80158492f848a4f1a330b4ab4e97641687778d",
+      "evidence": {
+        "url": "https://api.crossref.org/works/10.1145/3848037.3872146",
+        "locator": "Publisher bibliography via Crossref, reference e_1_3_2_1_20_1 (DOI 10.1145/3770762.3772544)"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:J_g5lzvAfSwC:6XgGftbz4zEJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-27T18:27:21.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.1016/j.cose.2026.105288",
+      "cited_work_id": "cluster:1731193323558195539",
+      "raw_title": "SyzDedup: Runtime crash deduplication for kernel fuzzing",
+      "source_record": {
+        "result_id": "6XgGftbz4zEJ",
+        "cluster_id": null,
+        "rank": 1,
+        "url": "https://www.sciencedirect.com/science/article/pii/S0167404826004645",
+        "title": "SyzDedup: Runtime crash deduplication for kernel fuzzing",
+        "authors": [
+          "Y Fu",
+          "Q Zhang",
+          "G Duan",
+          "J Sun",
+          "H Chen"
+        ],
+        "publication_summary": "Y Fu, Q Zhang, G Duan, J Sun, H Chen - Computers & Security, 2026 - Elsevier",
+        "type": ""
+      },
+      "citation_id": "citation:3d9b96ab39fd61e01f3b9247d2cf24de8e2f4de5a1112b9f236f667c5ec5a422",
+      "evidence": {
+        "url": "https://api.crossref.org/works/10.1016/j.cose.2026.105288",
+        "locator": "Publisher bibliography via Crossref, reference b25"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:TFP_iSt0sucC:rAFlHmbQHIsJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-27T18:27:27.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.1007/s10664-026-11003-1",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "Understanding the risks of generative ai for security practices in software organizations",
+      "source_record": {
+        "result_id": "rAFlHmbQHIsJ",
+        "cluster_id": null,
+        "rank": 88,
+        "url": "https://link.springer.com/article/10.1007/s10664-026-11003-1",
+        "title": "Understanding the risks of generative ai for security practices in software organizations",
+        "authors": [
+          "DK Hein",
+          "JS Persson",
+          "PA Nielsen"
+        ],
+        "publication_summary": "DK Hein, JS Persson, PA Nielsen - Empirical Software Engineering, 2027 - Springer",
+        "type": ""
+      },
+      "citation_id": "citation:27eed3d46d46c1eb38d0356fa3e773c867d6d089f47552ad6171c0580c36e148",
+      "evidence": {
+        "url": "https://api.crossref.org/works/10.1007/s10664-026-11003-1",
+        "locator": "Publisher bibliography via Crossref, reference 11003_CR43 (DOI 10.1016/j.infsof.2024.107610)."
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:TFP_iSt0sucC:nKkxkFQuA5YJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-27T18:27:27.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.1016/j.jss.2026.113232",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "Generative AI and the developer role: Industrial software engineering at a Swedish manufacturing company",
+      "source_record": {
+        "result_id": "nKkxkFQuA5YJ",
+        "cluster_id": null,
+        "rank": 91,
+        "url": "https://www.sciencedirect.com/science/article/pii/S0164121226004656",
+        "title": "Generative AI and the developer role: Industrial software engineering at a Swedish manufacturing company",
+        "authors": [
+          "C Sundell",
+          "S Falck",
+          "D Strüber"
+        ],
+        "publication_summary": "C Sundell, S Falck, D Strüber - Journal of Systems and Software, 2026 - Elsevier",
+        "type": "Html"
+      },
+      "citation_id": "citation:f57f5b2d7ccfb3e221a5acd2bf5afa7e30fc2874a473d8cf7b2a3e8a7fa5e13d",
+      "evidence": {
+        "url": "https://api.crossref.org/works/10.1016/j.jss.2026.113232",
+        "locator": "Publisher bibliography via Crossref, reference b39 (DOI 10.1016/j.infsof.2024.107610)"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:TFP_iSt0sucC:CvQhBZZCNtoJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-27T18:27:37.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.13140/RG.2.2.33450.45769",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "AI-assisted information seeking across societal groups: Investigating prompts donated by ChatGPT users",
+      "source_record": {
+        "result_id": "CvQhBZZCNtoJ",
+        "cluster_id": null,
+        "rank": 239,
+        "url": "https://jkhoehne.eu/wp-content/uploads/2026/12/claassen-et-al-2026-ai-assisted-information-seeking-preprint.pdf",
+        "title": "AI-assisted information seeking across societal groups: Investigating prompts donated by ChatGPT users",
+        "authors": [
+          "J Claassen",
+          "F Bemmann",
+          "F Keusch",
+          "JK Höhne"
+        ],
+        "publication_summary": "J Claassen, F Bemmann, F Keusch, JK Höhne - jkhoehne.eu",
+        "type": "Pdf"
+      },
+      "citation_id": "citation:924a95f24dc91951cb7010ce233b75390465a2e2b37e15834dd503a36bc4ac64",
+      "evidence": {
+        "url": "https://www.researchgate.net/publication/419270984_AI-assisted_information_seeking_across_societal_groups_Investigating_prompts_donated_by_ChatGPT_users",
+        "locator": "Full text on ResearchGate: cited in the Discussion; bibliography entry with DOI 10.1016/j.infsof.2024.107610."
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:9yKSN-GCB0IC:R2ao4UsdTF0J",
+      "source": "google_scholar",
+      "observed_at": "2026-12-27T18:27:40.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "arxiv:2612.36540",
+      "cited_work_id": "qb_dl6AAAAAJ:9yKSN-GCB0IC",
+      "raw_title": "How Are Agent Skills Licensed? Prevalence, Consistency, Evolution, and Conflicts",
+      "source_record": {
+        "result_id": "R2ao4UsdTF0J",
+        "cluster_id": null,
+        "rank": 22,
+        "url": "https://arxiv.org/abs/2612.36540",
+        "title": "How Are Agent Skills Licensed? Prevalence, Consistency, Evolution, and Conflicts",
+        "authors": [
+          "W Guo",
+          "K Li",
+          "Y Liu"
+        ],
+        "publication_summary": "W Guo, K Li, Y Liu - arXiv preprint arXiv:2612.36540, 2026 - arxiv.org",
+        "type": ""
+      },
+      "citation_id": "citation:252362c9af228f6758548a921bf19c76b7572cb0dba91e0a2157b524b7e9969d",
+      "evidence": {
+        "url": "https://arxiv.org/html/2612.36540v1",
+        "locator": "Golubev et al. (2020), cited in section 7.1"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:YsMSGLbcyi4C:XuCBNIK6WNsJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-27T18:27:44.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.1016/j.jmapro.2026.12.022",
+      "cited_work_id": "qb_dl6AAAAAJ:YsMSGLbcyi4C",
+      "raw_title": "Temporally regulated femtosecond laser shock peening of TC4: Mechanical strengthening, ultrafast dynamics and surface functionalization",
+      "source_record": {
+        "result_id": "XuCBNIK6WNsJ",
+        "cluster_id": null,
+        "rank": 11,
+        "url": "https://www.sciencedirect.com/science/article/pii/S1526612526012065",
+        "title": "Temporally regulated femtosecond laser shock peening of TC4: Mechanical strengthening, ultrafast dynamics and surface functionalization",
+        "authors": [
+          "Z Ning",
+          "R Li",
+          "J Sun",
+          "B Guo",
+          "B Gao",
+          "R Zhang"
+        ],
+        "publication_summary": "Z Ning, R Li, J Sun, B Guo, B Gao, R Zhang… - Journal of Manufacturing …, 2027 - Elsevier",
+        "type": "Html"
+      },
+      "citation_id": "citation:af7b52c592544b231e595de3187bbee38000ab8f39d8e3b1d7c0644de2143cd0",
+      "evidence": {
+        "url": "https://api.crossref.org/works/10.1016/j.jmapro.2026.12.022",
+        "locator": "Publisher bibliography via Crossref, reference bb0135 (DOI 10.1016/j.apsusc.2020.147940)"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:IWHjjKOFINEC:CmRuj1jsQ3UJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-27T18:27:48.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "cluster:8449857190984836106",
+      "cited_work_id": "qb_dl6AAAAAJ:IWHjjKOFINEC",
+      "raw_title": "Code Quality Defects and How to Find Them Automatically",
+      "source_record": {
+        "result_id": "CmRuj1jsQ3UJ",
+        "cluster_id": "8449857190984836106",
+        "rank": 18,
+        "url": "https://is.muni.cz/th/pey6d/",
+        "title": "Code Quality Defects and How to Find Them Automatically",
+        "authors": [
+          "A Řechtáčková"
+        ],
+        "publication_summary": "A Řechtáčková - is.muni.cz",
+        "type": ""
+      },
+      "citation_id": "citation:27eb4062836d43a236e7e4401975e60871079bbe5c753d0a66961d3f2ac79962",
+      "evidence": {
+        "url": "https://is.muni.cz/th/pey6d/thesis.pdf",
+        "locator": "Reference [148], printed bibliography (PDF page 162)"
+      }
+    },
+    {
+      "id": "scholar:qb_dl6AAAAAJ:mVmsd5A6BfQC:6XgGftbz4zEJ",
+      "source": "google_scholar",
+      "observed_at": "2026-12-27T18:27:49.000Z",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.1016/j.cose.2026.105288",
+      "cited_work_id": "qb_dl6AAAAAJ:mVmsd5A6BfQC",
+      "raw_title": "SyzDedup: Runtime crash deduplication for kernel fuzzing",
+      "source_record": {
+        "result_id": "6XgGftbz4zEJ",
+        "cluster_id": null,
+        "rank": 4,
+        "url": "https://www.sciencedirect.com/science/article/pii/S0167404826004645",
+        "title": "SyzDedup: Runtime crash deduplication for kernel fuzzing",
+        "authors": [
+          "Y Fu",
+          "Q Zhang",
+          "G Duan",
+          "J Sun",
+          "H Chen"
+        ],
+        "publication_summary": "Y Fu, Q Zhang, G Duan, J Sun, H Chen - Computers & Security, 2026 - Elsevier",
+        "type": ""
+      },
+      "citation_id": "citation:b23f88e78f3561149b55698d41b8157b6c52fa1936a71ace32509b942e172f46",
+      "evidence": {
+        "url": "https://api.crossref.org/works/10.1016/j.cose.2026.105288",
+        "locator": "Publisher bibliography via Crossref, reference b12"
+      }
+    },
+    {
+      "id": "researchgate:weekly-2026-12-27:1",
+      "source": "researchgate",
+      "reviewed_on": "2026-12-27",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "Generative AI and the developer role: Industrial software engineering at a Swedish manufacturing company",
+      "disposition": "ignored",
+      "citing_work_id": "doi:10.1016/j.jss.2026.113232",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0164121226004656",
+      "evidence": {
+        "url": "https://api.crossref.org/works/10.1016/j.jss.2026.113232",
+        "locator": "Publisher bibliography via Crossref, reference b39 (DOI 10.1016/j.infsof.2024.107610)."
+      },
+      "notes": "Google Scholar lists this work as a new result in the same weekly check.",
+      "reason_code": "already_counted_on_scholar",
+      "related_citation_id": "citation:f57f5b2d7ccfb3e221a5acd2bf5afa7e30fc2874a473d8cf7b2a3e8a7fa5e13d"
+    },
+    {
+      "id": "researchgate:weekly-2026-12-27:2",
+      "source": "researchgate",
+      "reviewed_on": "2026-12-27",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "A Metaprotocol to Guide a Family of Rapid Multivocal Reviews on Generative AI in Software Engineering Practices",
+      "disposition": "ignored",
+      "citing_work_id": "doi:10.5753/reviews.2026.7893",
+      "source_url": "https://journals-sol.sbc.org.br/index.php/reviews/article/view/7893",
+      "evidence": {
+        "url": "https://journals-sol.sbc.org.br/index.php/reviews/article/view/7893",
+        "locator": "Publisher bibliography (DOI 10.1016/j.infsof.2024.107610)."
+      },
+      "notes": "Counted on Google Scholar since the 2026-12-20 batch.",
+      "reason_code": "already_counted_on_scholar",
+      "related_citation_id": "citation:26b05ee7e9357d27fd34e0a723ec811d6376ff02da3d15ac436bf78dc3ad9fed"
+    },
+    {
+      "id": "researchgate:weekly-2026-12-27:3",
+      "source": "researchgate",
+      "reviewed_on": "2026-12-27",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "Generative AI Adoption and Perceived Governance Outcomes in FOSS Communities: A Mixed Methods Study",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.63158/journalisi.v8i6.1854",
+      "source_url": "https://journal-isi.org/index.php/isi/article/view/1854",
+      "evidence": {
+        "url": "https://journal-isi.org/index.php/isi/article/view/1854",
+        "locator": "Publisher bibliography, reference [14] (DOI 10.1016/j.infsof.2024.107610)."
+      },
+      "citation_id": "citation:248d2353f968b3418e4feb371dcabe93815195139e5230851b8e89c4474f989e"
+    },
+    {
+      "id": "researchgate:weekly-2026-12-27:4",
+      "source": "researchgate",
+      "reviewed_on": "2026-12-27",
+      "cited_work_id": "qb_dl6AAAAAJ:TFP_iSt0sucC",
+      "raw_title": "Revisiting Lehman's Laws of Software Evolution in the Generative AI Era: An Empirical Study of Trending Open Source Python Projects",
+      "disposition": "accepted",
+      "citing_work_id": "doi:10.63158/journalisi.v8i6.1955",
+      "source_url": "https://journal-isi.org/index.php/isi/article/view/1955",
+      "evidence": {
+        "url": "https://journal-isi.org/index.php/isi/article/view/1955",
+        "locator": "Publisher bibliography, reference [11] (DOI 10.1016/j.infsof.2024.107610)."
+      },
+      "citation_id": "citation:4489acea6477f644395035f36be43ae910e2dea653620c45967ea2fd63ba6522"
+    },
+    {
+      "id": "researchgate:weekly-2026-12-27:5",
+      "source": "researchgate",
+      "reviewed_on": "2026-12-27",
+      "cited_work_id": "qb_dl6AAAAAJ:9yKSN-GCB0IC",
+      "raw_title": "How Are Agent Skills Licensed? Prevalence, Consistency, Evolution, and Conflicts",
+      "disposition": "ignored",
+      "citing_work_id": "arxiv:2612.36540",
+      "source_url": "https://arxiv.org/abs/2612.36540",
+      "evidence": {
+        "url": "https://arxiv.org/html/2612.36540v1",
+        "locator": "Golubev et al. (2020), cited in section 7.1."
+      },
+      "notes": "Google Scholar lists this work as a new result in the same weekly check.",
+      "reason_code": "already_counted_on_scholar",
+      "related_citation_id": "citation:252362c9af228f6758548a921bf19c76b7572cb0dba91e0a2157b524b7e9969d"
+    },
+    {
+      "id": "researchgate:weekly-2026-12-27:6",
+      "source": "researchgate",
+      "reviewed_on": "2026-12-27",
+      "cited_work_id": "qb_dl6AAAAAJ:Y0pCki6q_DkC",
+      "raw_title": "ReFilter : Bridging Embeddings and LLM Filtering for Similar Mobile App Retrieval",
+      "disposition": "ignored",
+      "citing_work_id": "cluster:11612997529191582989",
+      "source_url": "https://arxiv.org/abs/2609.25306",
+      "evidence": {
+        "url": "https://arxiv.org/abs/2609.25306",
+        "locator": "Same title and work (arXiv:2609.25306) as the one already counted on Google Scholar."
+      },
+      "reason_code": "already_counted_on_scholar",
+      "related_citation_id": "citation:64c7ce06caa9ee25b6487d4e30ad1642aa24e155088f366dc24e1eb1c45f30a2"
+    },
+    {
+      "id": "researchgate:weekly-2026-12-27:7",
+      "source": "researchgate",
+      "reviewed_on": "2026-12-27",
+      "cited_work_id": "cluster:1731193323558195539",
+      "raw_title": "SyzDedup: Runtime crash deduplication for kernel fuzzing",
+      "disposition": "ignored",
+      "citing_work_id": "doi:10.1016/j.cose.2026.105288",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0167404826004645",
+      "evidence": {
+        "url": "https://api.crossref.org/works/10.1016/j.cose.2026.105288",
+        "locator": "Publisher bibliography via Crossref, reference b25."
+      },
+      "notes": "Google Scholar lists this work as a new result in the same weekly check (for this paper and for the Aggregation paper).",
+      "reason_code": "already_counted_on_scholar",
+      "related_citation_id": "citation:3d9b96ab39fd61e01f3b9247d2cf24de8e2f4de5a1112b9f236f667c5ec5a422"
     }
   ]
 }
