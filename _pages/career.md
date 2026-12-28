@@ -82,7 +82,7 @@ experience:
 #            url: /publications/2025-02-01-ai-assistants-in-sdlc
 #          - title: Academic work
 #            url: /academic_work/
-      - title: 'Data Analyst @ BigCode'
+      - title: 'Data Analyst @ Software Engineering Analytics'
         id: data-analyst
         dates: 'Jun 2023 – Jan 2027'
         metadata: 'Part-time · Belgrade, Serbia'
@@ -103,7 +103,7 @@ experience:
             Example 2: when LLMs were picking up steam, I tracked how Python projects' imports shifted between traditional ML libraries and LLM-related libraries, informing the prioritization of our AI tools.
           - |-
             For the last two years, I maintained the entire analytical pipeline by myself: finding tasks, coming up with metrics, communicating the results, and following up to make sure they are useful.
-      - title: 'Senior Researcher @ ML4SE Lab'
+      - title: 'Senior Researcher @ Machine Learning for Software Engineering'
         id: senior-researcher
         dates: 'Jul 2021 – Dec 2023'
         metadata: 'Full-time · Belgrade, Serbia'
@@ -127,7 +127,7 @@ experience:
 #        links:
 #          - title: ACM SIGSOFT Distinguished Paper Award paper
 #            url: /publications/2022-05-18-jupyter-analysis
-      - title: 'Researcher @ ML4SE Lab'
+      - title: 'Researcher @ Machine Learning for Software Engineering'
         id: researcher
         dates: 'Mar 2020 – Jul 2021'
         metadata: 'Full-time · Saint Petersburg, Russia'
@@ -153,7 +153,7 @@ experience:
 #        links:
 #          - title: Buckwheat
 #            url: https://github.com/JetBrains-Research/buckwheat
-      - title: 'Junior Researcher @ ML4SE Lab'
+      - title: 'Junior Researcher @ Machine Learning for Software Engineering'
         id: junior-researcher
         dates: 'Mar 2019 – Mar 2020'
         metadata: 'Part-time · Saint Petersburg, Russia'
