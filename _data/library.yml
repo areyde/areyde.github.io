@@ -368,6 +368,11 @@
       cover: scholem_major_trends_in_jewish_mysticism.webp
   - name: Magic
     books:
+    - title: 'A History of Magic, Witchcraft & the Occult'
+      author: Thomas Cussans, John Farndon, Ann Kay, Philip Parker
+      url: https://www.amazon.co.uk/dp/024138611X
+      details: Dorling Kindersley, 320 p.
+      cover: cussans_a_history_of_magic_witchcraft_and_the_occult.webp
     - title: 'The History of Magic: From Alchemy to Witchcraft, from the Ice Age to the Present'
       author: Chris Gosden
       url: https://www.amazon.com/dp/0374200122
