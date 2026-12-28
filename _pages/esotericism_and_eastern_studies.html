@@ -16,7 +16,9 @@ author_profile: true
 #   month: when, in lower case
 #   logo:  aiem (by default), orientir, or mixed (both, cut diagonally)
 #   part, part_url: when the link is not to the whole event, but to a part of
-#          it: «Name, в частности, <part>», with the link on the part (optional)
+#          it: «Name, включая <part>», with the link on the part (optional)
+#   part_intro: the words between the name and the part, with the comma if it
+#          is needed there: ', включая' (by default), ' и'…
 #   role:  my role, if I had one (optional): a blue band and a mark with it on hover
 orientir_seminars:
   title: Научно-образовательный центр «Ориентир»
@@ -34,7 +36,8 @@ years:
         kind: XXIX всероссийская научно-практическая конференция с международным участием, секция «Научные исследования эзотеризма и мистицизма»
         month: декабрь
       - title: 'История психоделических практик: от шаманизма до mindfulness'
-        part: одноимённая открытая вводная лекция
+        part_intro: ', включая'
+        part: одноимённую открытую вводную лекцию
         part_url: https://www.youtube.com/watch?v=-hP0Mboss64
         kind: авторский курс А. С. Безмолитвенного
         month: ноябрь–декабрь
@@ -205,7 +208,7 @@ years:
       <span class="poem-item__icon" aria-hidden="true"><img src="{{ base_path }}/images/esotericism/{{ event_logo }}.jpg" alt="" loading="lazy"></span>
       <div class="poem-item__body">
         {% capture event_title %}{% if e.role %}{% include title-with-mark.html text=e.title name="person" label=e.role %}{% else %}{{ e.title }}{% endif %}{% endcapture %}
-        {% if e.url %}<a class="poem-item__title" href="{{ e.url }}">{{ event_title }}</a>{% else %}<span class="poem-item__title">{{ event_title }}</span>{% endif %}{% if e.part %}<span class="poem-item__part">, в частности, <a href="{{ e.part_url }}">{{ e.part }}</a></span>{% endif %}
+        {% if e.url %}<a class="poem-item__title" href="{{ e.url }}">{{ event_title }}</a>{% else %}<span class="poem-item__title">{{ event_title }}</span>{% endif %}{% if e.part %}{{ e.part_intro | default: ", включая" }} <a class="poem-item__title" href="{{ e.part_url }}">{{ e.part }}</a>{% endif %}
         <span class="poem-item__meta">{{ e.kind }}, {{ e.month }}</span>
       </div>
     </li>
