@@ -103,7 +103,7 @@ experience:
             Example 2: when LLMs were picking up steam, I tracked how Python projects' imports shifted between traditional ML libraries and LLM-related libraries, informing the prioritization of our AI tools.
           - |-
             For the last two years, I maintained the entire analytical pipeline by myself: finding tasks, coming up with metrics, communicating the results, and following up to make sure they are useful.
-      - title: 'Senior Researcher @ Machine Learning for Software Engineering'
+      - title: 'Senior Researcher @ Machine Learning for Software Engineering Lab'
         id: senior-researcher
         dates: 'Jul 2021 – Dec 2023'
         metadata: 'Full-time · Belgrade, Serbia'
@@ -127,7 +127,7 @@ experience:
 #        links:
 #          - title: ACM SIGSOFT Distinguished Paper Award paper
 #            url: /publications/2022-05-18-jupyter-analysis
-      - title: 'Researcher @ Machine Learning for Software Engineering'
+      - title: 'Researcher @ Machine Learning for Software Engineering Lab'
         id: researcher
         dates: 'Mar 2020 – Jul 2021'
         metadata: 'Full-time · Saint Petersburg, Russia'
@@ -153,7 +153,7 @@ experience:
 #        links:
 #          - title: Buckwheat
 #            url: https://github.com/JetBrains-Research/buckwheat
-      - title: 'Junior Researcher @ Machine Learning for Software Engineering'
+      - title: 'Junior Researcher @ Machine Learning for Software Engineering Lab'
         id: junior-researcher
         dates: 'Mar 2019 – Mar 2020'
         metadata: 'Part-time · Saint Petersburg, Russia'
